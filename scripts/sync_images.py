@@ -17,7 +17,8 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 IMAGES_DIR = ROOT / "images"
 MANIFEST_PATH = ROOT / "data" / "image_manifest.json"
-REPO_SLUG = "alexbnewhouse/Front-Range-Plant-Wiki"
+DEFAULT_REPO = "kethordarson/Front-Range-Plant-Wiki"
+UPSTREAM_REPO = "alexbnewhouse/Front-Range-Plant-Wiki"
 ASSET_PREFIX = "front-range-plant-wiki-images"
 
 
@@ -116,7 +117,7 @@ def cmd_pack(out: str) -> int:
     return 0
 
 
-def cmd_publish(tag: str) -> int:
+def cmd_publish(tag: str, repo: str) -> int:
     cmd_manifest()
     if cmd_verify() != 0:
         return 1
@@ -127,14 +128,14 @@ def cmd_publish(tag: str) -> int:
         pack_tarball(tar_path)
 
         view = subprocess.run(
-            ["gh", "release", "view", tag, "--repo", REPO_SLUG],
+            ["gh", "release", "view", tag, "--repo", repo],
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
             check=False,
         )
         if view.returncode == 0:
             subprocess.run(
-                ["gh", "release", "upload", tag, str(tar_path), "--repo", REPO_SLUG, "--clobber"],
+                ["gh", "release", "upload", tag, str(tar_path), "--repo", repo, "--clobber"],
                 check=True,
             )
             print(f"Updated release asset {asset_name} on {tag}")
@@ -147,7 +148,7 @@ def cmd_publish(tag: str) -> int:
                     tag,
                     str(tar_path),
                     "--repo",
-                    REPO_SLUG,
+                    repo,
                     "--title",
                     f"Plant Media ({tag})",
                     "--notes",
@@ -165,23 +166,26 @@ def safe_extract(tar_path: Path) -> None:
         members = tf.getmembers()
         for member in members:
             target = (ROOT / member.name).resolve()
-            if not str(target).startswith(str(root_resolved) + "/") or not member.name.startswith("images/"):
+            if not target.is_relative_to(root_resolved) or not member.name.startswith("images/"):
                 raise RuntimeError(f"Refusing unsafe archive path: {member.name}")
         tf.extractall(ROOT, members=members, filter="data")
 
 
-def cmd_pull(tag: str) -> int:
+def cmd_pull(tag: str, repo: str) -> int:
     asset_name = f"{ASSET_PREFIX}-{tag}.tar.gz"
     with tempfile.TemporaryDirectory() as tmpdir:
         tar_path = Path(tmpdir) / asset_name
-        gh_res = subprocess.run(
-            ["gh", "release", "download", tag, "--repo", REPO_SLUG, "--pattern", asset_name, "--dir", tmpdir],
-            capture_output=True,
-            text=True,
-            check=False,
-        )
-        if gh_res.returncode != 0 or not tar_path.exists():
-            url = f"https://github.com/{REPO_SLUG}/releases/download/{tag}/{asset_name}"
+        try:
+            gh_ok = subprocess.run(
+                ["gh", "release", "download", tag, "--repo", repo, "--pattern", asset_name, "--dir", tmpdir],
+                capture_output=True,
+                text=True,
+                check=False,
+            ).returncode == 0
+        except FileNotFoundError:  # gh CLI not installed; fall back to direct download
+            gh_ok = False
+        if not gh_ok or not tar_path.exists():
+            url = f"https://github.com/{repo}/releases/download/{tag}/{asset_name}"
             print(f"Downloading {url} ...")
             urllib.request.urlretrieve(url, tar_path)
 
@@ -201,9 +205,15 @@ def main() -> int:
 
     p_pub = sub.add_parser("publish", help="Generate manifest, pack, and upload to GitHub Release")
     p_pub.add_argument("--tag", default="media-v1", help="Release tag (default: media-v1)")
+    p_pub.add_argument("--repo", default=DEFAULT_REPO, help=f"GitHub owner/repo (default: {DEFAULT_REPO})")
 
     p_pull = sub.add_parser("pull", help="Download and extract image bundle from GitHub Release")
     p_pull.add_argument("--tag", default="media-v1", help="Release tag (default: media-v1)")
+    p_pull.add_argument(
+        "--repo",
+        default=DEFAULT_REPO,
+        help=f"GitHub owner/repo (default: {DEFAULT_REPO}; original: {UPSTREAM_REPO})",
+    )
 
     args = parser.parse_args()
     if args.command == "manifest":
@@ -213,9 +223,9 @@ def main() -> int:
     if args.command == "pack":
         return cmd_pack(args.out)
     if args.command == "publish":
-        return cmd_publish(args.tag)
+        return cmd_publish(args.tag, args.repo)
     if args.command == "pull":
-        return cmd_pull(args.tag)
+        return cmd_pull(args.tag, args.repo)
     return 1
 
 
