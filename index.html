@@ -15,6 +15,11 @@
         <p class="site-subtitle">Sunny, Dry-Garden Plants for Colorado's Front Range · Core dataset: Lauren Springer, <em>The Undaunted Garden</em> (pp. 39, 42–43)</p>
       </div>
       <div class="header-actions">
+        <div class="list-switcher">
+          <label for="active-list-select" class="list-switcher-label">List</label>
+          <select id="active-list-select" class="list-select" aria-label="Active garden list"></select>
+          <button id="manage-lists-btn" class="btn btn-secondary" type="button" aria-haspopup="dialog" title="Create, rename, or delete garden lists">Manage lists</button>
+        </div>
         <button id="saved-only-toggle" class="btn btn-secondary" type="button" aria-pressed="false">
           Saved (<span id="saved-count">0</span>)
         </button>
@@ -172,6 +177,32 @@
         <button id="close-key" class="btn-icon" type="button" aria-label="Close">×</button>
       </div>
       <div id="key-content" class="key-content"></div>
+    </div>
+  </div>
+
+  <div id="lists-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="lists-modal-title">
+    <div class="modal-card lists-modal-card">
+      <div class="modal-header">
+        <h2 id="lists-modal-title">Garden Lists</h2>
+        <button id="close-lists" class="btn-icon" type="button" aria-label="Close">×</button>
+      </div>
+      <div class="lists-modal-body">
+        <p class="lists-intro">Save buttons (★) add plants to the active list. Lists are kept in this browser only.</p>
+        <p id="lists-storage-warning" class="lists-warning" hidden>This browser isn’t letting the site store data, so list changes will only last until you close this tab.</p>
+        <fieldset class="lists-fieldset">
+          <legend class="visually-hidden">Active list</legend>
+          <ul id="lists-manager" class="lists-manager"></ul>
+        </fieldset>
+        <form id="new-list-form" class="new-list-form" novalidate>
+          <label for="new-list-name" class="new-list-label">New list</label>
+          <div class="new-list-row">
+            <input id="new-list-name" class="list-name-input" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Front yard" aria-describedby="new-list-error">
+            <button type="submit" class="btn btn-primary">Create list</button>
+          </div>
+          <p id="new-list-error" class="field-error" role="alert" hidden></p>
+        </form>
+        <p id="lists-status" class="visually-hidden" role="status" aria-live="polite"></p>
+      </div>
     </div>
   </div>
 

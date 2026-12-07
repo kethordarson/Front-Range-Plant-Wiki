@@ -28,6 +28,21 @@ const INVASIVE_ORDER = {
   'Genus has listed spp.': 7,
 };
 
+/**
+ * Invasive-facet option value matching plants with no invasive/aggressive tag
+ * (`invasive` null, undefined, or empty). Also used as the URL query value.
+ */
+export const INVASIVE_NONE = 'None';
+
+/**
+ * Returns the invasive-facet value for a plant: its status, or `INVASIVE_NONE` when untagged.
+ * @param {object} plant
+ * @returns {string}
+ */
+export function getInvasiveFacetValue(plant) {
+  return plant.invasive || INVASIVE_NONE;
+}
+
 const TRAIT_MATCHERS = {
   D: (p) => p.veryDry !== null && p.veryDry !== undefined && p.veryDry !== '',
   GC: (p) => p.groundCover !== null && p.groundCover !== undefined && p.groundCover !== '',
@@ -146,7 +161,7 @@ export function matchesPlant(plant, state, savedIds) {
     return false;
   }
 
-  if (state.invasive.size > 0 && !state.invasive.has(plant.invasive ?? 'None')) {
+  if (state.invasive.size > 0 && !state.invasive.has(getInvasiveFacetValue(plant))) {
     return false;
   }
 
@@ -424,7 +439,7 @@ export function computeFacetCounts(allPlants, state, savedIds) {
     sizes: countMultiMatcherFacet(allPlants, state, savedIds, 'sizes', SIZE_MATCHERS),
     widths: countMultiMatcherFacet(allPlants, state, savedIds, 'widths', WIDTH_MATCHERS),
     winter: countSingleValueFacet(allPlants, state, savedIds, 'winter', (p) => p.winterInterest),
-    invasive: countSingleValueFacet(allPlants, state, savedIds, 'invasive', (p) => p.invasive),
+    invasive: countSingleValueFacet(allPlants, state, savedIds, 'invasive', getInvasiveFacetValue),
     pages: countSingleValueFacet(allPlants, state, savedIds, 'pages', (p) => p.bookPage),
   };
 }

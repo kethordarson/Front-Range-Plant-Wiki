@@ -5,6 +5,7 @@ import {
   computeFacetCounts,
   createDefaultState,
   getRelatedInGenus,
+  INVASIVE_NONE,
   matchesPlant,
   queryStringToState,
   sortPlants,
@@ -157,6 +158,69 @@ test('stateToQueryString and queryStringToState round-trip cleanly', () => {
   assert.equal(restored.savedOnly, true);
   assert.equal(restored.sort, 'width-asc');
   assert.equal(restored.view, 'cards');
+});
+
+test('invasive "No" option matches untagged plants and ORs with tagged statuses', () => {
+  const ids = (s, plants = SAMPLE_PLANTS) =>
+    plants.filter((p) => matchesPlant(p, s, new Set())).map((p) => p.id);
+
+  const sNone = createDefaultState();
+  sNone.invasive.add(INVASIVE_NONE);
+  assert.deepEqual(ids(sNone), ['artemisia']);
+
+  // Empty-string and missing statuses count as untagged too.
+  const extra = [
+    { id: 'empty-status', invasive: '' },
+    { id: 'missing-status' },
+  ];
+  assert.deepEqual(ids(sNone, extra), ['empty-status', 'missing-status']);
+
+  const sNoneOrAggressive = createDefaultState();
+  sNoneOrAggressive.invasive.add(INVASIVE_NONE);
+  sNoneOrAggressive.invasive.add('Aggressive');
+  assert.deepEqual(ids(sNoneOrAggressive), ['artemisia', 'centranthus-ruber']);
+
+  // Combines with hideNoxious without conflict: List A plants stay hidden, untagged remain.
+  const sNoneAll = createDefaultState();
+  sNoneAll.invasive.add(INVASIVE_NONE);
+  sNoneAll.invasive.add('CO List A');
+  sNoneAll.hideNoxious = true;
+  assert.deepEqual(ids(sNoneAll), ['artemisia']);
+});
+
+test('computeFacetCounts counts untagged plants under the invasive "No" option', () => {
+  const s = createDefaultState();
+  let counts = computeFacetCounts(SAMPLE_PLANTS, s, new Set());
+  assert.equal(counts.invasive[INVASIVE_NONE], 1);
+  assert.equal(counts.invasive.Aggressive, 1);
+  assert.equal(counts.invasive['CO List A'], 1);
+
+  // Own selection is relaxed (OR facet), other facets still apply.
+  s.invasive.add('Aggressive');
+  s.categories.add('Perennial');
+  counts = computeFacetCounts(SAMPLE_PLANTS, s, new Set());
+  assert.equal(counts.invasive[INVASIVE_NONE] ?? 0, 0);
+  assert.equal(counts.invasive.Aggressive, 1);
+
+  s.categories.clear();
+  s.hideNoxious = true;
+  counts = computeFacetCounts(SAMPLE_PLANTS, s, new Set());
+  assert.equal(counts.invasive[INVASIVE_NONE], 1);
+  assert.equal(counts.invasive['CO List A'] ?? 0, 0);
+});
+
+test('invasive "No" option round-trips through the URL query string', () => {
+  const s = createDefaultState();
+  s.invasive.add('Aggressive');
+  s.invasive.add(INVASIVE_NONE);
+  const qs = stateToQueryString(s);
+  assert.equal(new URLSearchParams(qs).get('invasive'), `Aggressive,${INVASIVE_NONE}`);
+  const restored = queryStringToState(`?${qs}`);
+  assert.deepEqual([...restored.invasive], ['Aggressive', INVASIVE_NONE]);
+  assert.deepEqual(
+    SAMPLE_PLANTS.filter((p) => matchesPlant(p, restored, new Set())).map((p) => p.id),
+    ['artemisia', 'centranthus-ruber']
+  );
 });
 
 test('getRelatedInGenus excludes the active plant', () => {
