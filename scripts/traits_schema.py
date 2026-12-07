@@ -5,6 +5,8 @@ Rules:
 - null means "unknown / not researched" — never a guess.
 - Every non-null research field must cite at least one entry in the record's `sources`
   via `fieldSources[<field>]`.
+- `notApplicable` lists fields that don't apply (e.g. bloom months for a conifer); those stay null.
+- `needsReview` holds free-text notes, each starting with the field name, for the owner to check.
 
 Usage as a script (e.g. to check a research batch before merging):
     python scripts/traits_schema.py research/traits/batch-01.json
@@ -45,7 +47,7 @@ RESEARCH_FIELDS = [
     "seasonsToEstablish",
 ]
 NOTE_FIELDS = ["fallColorNote", "birdsNote", "insectsNote"]
-META_FIELDS = ["researchScope", "sources", "fieldSources", "needsReview", "notes"]
+META_FIELDS = ["researchScope", "sources", "fieldSources", "needsReview", "notApplicable", "notes"]
 ALLOWED_KEYS = set(RESEARCH_FIELDS) | set(NOTE_FIELDS) | set(META_FIELDS)
 
 
@@ -163,16 +165,25 @@ def check_record(pid: str, rec: Any) -> list[str]:
         err("fieldSources must be an object")
         fs = {}
     for field, refs in fs.items():
-        if field not in RESEARCH_FIELDS:
+        if field not in RESEARCH_FIELDS and field not in NOTE_FIELDS:
             err(f"fieldSources has unknown field {field!r}")
         if not (isinstance(refs, list) and refs and all(r in src_ids for r in refs)):
             err(f"fieldSources[{field!r}] must list existing source ids")
     for field in RESEARCH_FIELDS:
         if not is_empty(rec.get(field)) and field not in fs:
             err(f"{field} has a value but no fieldSources citation")
+    # needsReview: free-text explanations, ideally starting with the field name ("bloomMonths: sources disagree…").
     nr = rec.get("needsReview") or []
-    if not (isinstance(nr, list) and all(f in RESEARCH_FIELDS for f in nr)):
-        err("needsReview must list research field names")
+    if not (isinstance(nr, list) and all(_is_str(x) for x in nr)):
+        err("needsReview must be a list of non-empty strings")
+    # notApplicable: fields that don't apply to this plant (e.g. firstSeasonBloom for a tree); they must be null.
+    na = rec.get("notApplicable") or []
+    if not (isinstance(na, list) and all(f in RESEARCH_FIELDS for f in na)):
+        err("notApplicable must list research field names")
+    else:
+        for f in na:
+            if not is_empty(rec.get(f)):
+                err(f"{f} is listed as notApplicable but has a value")
     return errs
 
 
