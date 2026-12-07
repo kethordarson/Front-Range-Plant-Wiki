@@ -10,6 +10,7 @@ import {
   computeFacetCounts,
   createDefaultState,
   getRelatedInGenus,
+  INVASIVE_NONE,
   matchesPlant,
   queryStringToState,
   sortPlants,
@@ -69,6 +70,7 @@ const INVASIVE_ORDER = [
   'Some spp. aggressive',
   'Genus has listed spp.',
 ];
+const INVASIVE_NONE_HINT = 'not invasive or aggressive';
 
 let allPlants = [];
 let plantById = new Map();
@@ -274,8 +276,9 @@ function toggleSaved(rawId) {
 
 /**
  * Builds the checkbox HTML for a single facet container.
+ * @param {string} containerId
  * @param {string} facetKey
- * @param {Array<{value: string, label: string}>} options
+ * @param {Array<{value: string, label: string, hint?: string}>} options
  */
 function buildFacetGroup(containerId, facetKey, options) {
   const container = $(containerId);
@@ -284,10 +287,12 @@ function buildFacetGroup(containerId, facetKey, options) {
   }
   container.innerHTML = options
     .map(
-      ({ value, label }) => `
+      ({ value, label, hint }) => `
       <label class="filter-option">
         <input type="checkbox" data-facet="${escapeHtml(facetKey)}" value="${escapeHtml(value)}" />
-        <span class="filter-label">${escapeHtml(label)}</span>
+        <span class="filter-label">${escapeHtml(label)}${
+          hint ? ` <span class="filter-hint">(${escapeHtml(hint)})</span>` : ''
+        }</span>
         <span class="filter-count" data-count-for="${escapeHtml(facetKey)}:${escapeHtml(value)}">0</span>
       </label>`
     )
@@ -314,6 +319,7 @@ function initFacetGroups() {
     value: v,
     label: v,
   }));
+  invasiveOpts.push({ value: INVASIVE_NONE, label: 'No', hint: INVASIVE_NONE_HINT });
   const pageOpts = collectOptions([], (p) => p.bookPage, true).map((v) => ({
     value: v,
     label: `Page ${v}`,
@@ -472,7 +478,11 @@ function renderActiveChips() {
     chips.push({ type: 'winter', value: val, label: `Winter: ${val}` });
   }
   for (const val of state.invasive) {
-    chips.push({ type: 'invasive', value: val, label: `Status: ${val}` });
+    chips.push({
+      type: 'invasive',
+      value: val,
+      label: val === INVASIVE_NONE ? 'Status: Not invasive or aggressive' : `Status: ${val}`,
+    });
   }
   for (const val of state.pages) {
     chips.push({ type: 'pages', value: val, label: `Page ${val}` });

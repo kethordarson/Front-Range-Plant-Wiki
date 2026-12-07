@@ -992,6 +992,11 @@ th.col-page {
   min-width: 0;
 }
 
+.filter-hint {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
 .chip-label {
   color: var(--text-primary);
 }
