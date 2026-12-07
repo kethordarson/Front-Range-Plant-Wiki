@@ -12,6 +12,8 @@ from typing import Any
 
 import openpyxl
 
+from traits_schema import check_file
+
 ROOT_DIR = Path(__file__).resolve().parent.parent
 WORKBOOK_PATH = ROOT_DIR / "The Undaunted Garden – Plants for Sunny, Dry Gardens.xlsx"
 OUTPUT_PATH = ROOT_DIR / "data" / "plants.json"
@@ -19,6 +21,7 @@ SIZES_PATH = ROOT_DIR / "data" / "sizes.json"
 PHOTOS_PATH = ROOT_DIR / "data" / "photos.json"
 GALLERY_PATH = ROOT_DIR / "data" / "gallery.json"
 SOME_SPP_PATH = ROOT_DIR / "data" / "some_spp.json"
+TRAITS_PATH = ROOT_DIR / "data" / "traits.json"
 
 def clean_str(value: Any) -> str | None:
     """Normalize a cell value to a trimmed string, or None if empty/NaN."""
@@ -224,6 +227,16 @@ def enrich_plants(plants: list[dict[str, Any]]) -> None:
         plant["gallery"] = gal
 
 
+def attach_traits(plants: list[dict[str, Any]]) -> None:
+    """Attach researched traits (data/traits.json, keyed by plant id) as plant['traits'] (null if none)."""
+    traits = json.loads(TRAITS_PATH.read_text(encoding="utf-8")) if TRAITS_PATH.exists() else {}
+    errs = check_file(traits, {p["id"] for p in plants})
+    if errs:
+        raise ValueError("data/traits.json has problems:\n  " + "\n  ".join(errs[:50]))
+    for plant in plants:
+        plant["traits"] = traits.get(plant["id"])
+
+
 def main() -> None:
     """Load the Excel workbook, build data/plants.json, and verify invariants."""
     wb = openpyxl.load_workbook(WORKBOOK_PATH, data_only=True)
@@ -231,6 +244,7 @@ def main() -> None:
     plants = parse_plant_sheet(wb["Plant list"])
     category_counts = validate_plants(plants)
     enrich_plants(plants)
+    attach_traits(plants)
 
     payload = {
         "meta": {

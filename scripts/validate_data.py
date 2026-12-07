@@ -14,6 +14,7 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from sync_images import cmd_verify  # noqa: E402
+from traits_schema import check_record  # noqa: E402
 
 ROOT = SCRIPTS_DIR.parent
 PLANTS_JSON = ROOT / "data" / "plants.json"
@@ -46,8 +47,12 @@ def main() -> int:
     assert len(set(ids)) == len(ids), "Duplicate slug IDs found"
     assert len(set(legacy_ids)) == len(legacy_ids), "Duplicate legacyIds found"
 
-    gilia = [p for p in plants if p["botanical"] == "Gilia/Ipomopsis"]
+    gilia = [p for p in plants if p["id"] == "gilia-ipomopsis"]
     assert len(gilia) == 1 and gilia[0]["isGenusOnly"] is True, "Gilia/Ipomopsis must have isGenusOnly=True"
+
+    trait_errors = [e for p in plants if p.get("traits") is not None for e in check_record(p["id"], p["traits"])]
+    assert not trait_errors, "Trait problems:\n  " + "\n  ".join(trait_errors[:50])
+    with_traits = sum(1 for p in plants if p.get("traits") is not None)
 
     referenced_paths: set[str] = set()
     total_gallery_items = 0
@@ -94,6 +99,7 @@ def main() -> int:
     assert verify_rc == 0, "image_manifest.json verification failed"
 
     total_mb = sum((ROOT / r).stat().st_size for r in referenced_paths) / 1e6
+    print(f"Researched traits: {with_traits}/{len(plants)} plants")
     print(f"Validated {len(plants)} plants, {len(referenced_paths)} WebP files ({total_mb:.1f} MB), 0 orphans.")
     print(
         f"Gallery metadata: {total_gallery_items} items, "

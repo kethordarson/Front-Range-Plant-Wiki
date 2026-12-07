@@ -127,7 +127,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/57286"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "erianthus-ravennae",
@@ -190,7 +191,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/534935"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "helianthus-maximiliani",
@@ -259,7 +261,8 @@
           "license": "cc-by-nc",
           "taxon": "Helianthus maximiliani"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "miscanthus",
@@ -322,7 +325,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/125625"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "thermopsis-rhombifolia",
@@ -391,7 +395,8 @@
           "license": "cc-by-nc",
           "taxon": "Thermopsis rhombifolia"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ornithogalum-umbellatum",
@@ -454,7 +459,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/56137"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "euonymus-europaeus",
@@ -520,7 +526,8 @@
           "license": "cc-by-nc",
           "taxon": "Euonymus europaeus"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "juniperus-virginiana",
@@ -579,7 +586,8 @@
           "license": "cc-by-nc",
           "taxon": "Juniperus virginiana"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "morus-alba-m-rubra",
@@ -642,7 +650,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/56090"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phellodendron-amurense",
@@ -705,7 +714,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/166636"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "robinia-neomexicana",
@@ -771,7 +781,8 @@
           "license": "cc-by",
           "taxon": "Robinia neomexicana"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "robinia-pseudoacacia-r-x-idaho",
@@ -827,7 +838,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/56088"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "berberis-thunbergii-atropurpurea-aurea",
@@ -900,7 +912,8 @@
           "license": "cc-by-nc",
           "taxon": "Berberis thunbergii"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "buddleia",
@@ -963,7 +976,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/64571"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "caragana",
@@ -1029,7 +1043,8 @@
           "license": "cc-by-nc",
           "taxon": "Caragana arborescens"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "hippophae-rhamnoides",
@@ -1092,7 +1107,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/157648"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rosa-eglanteria",
@@ -1161,7 +1177,8 @@
           "license": "cc-by-nc",
           "taxon": "Rosa rubiginosa"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rosa-rugosa",
@@ -1227,7 +1244,8 @@
           "license": "cc-by-nc",
           "taxon": "Rosa rugosa"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rosa-spinosissima",
@@ -1293,7 +1311,8 @@
           "license": "cc-by-nc",
           "taxon": "Rosa spinosissima"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "campsis-radicans",
@@ -1349,7 +1368,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/75995"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "humulus-lupulus",
@@ -1412,7 +1432,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/53779"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "polygonum-aubertii",
@@ -1478,7 +1499,8 @@
           "license": "cc-by-nc",
           "taxon": "Fallopia aubertii"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "wisteria-floribunda-w-sinensis",
@@ -1544,7 +1566,8 @@
           "license": "cc-by-nc",
           "taxon": "Wisteria floribunda"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "centaurea-cyanus",
@@ -1613,7 +1636,8 @@
           "license": "cc-by-nc-nd",
           "taxon": "Centaurea cyanus"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "daucus-carota",
@@ -1676,7 +1700,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/76610"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "echium",
@@ -1738,7 +1763,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "euphorbia-marginata",
@@ -1807,7 +1833,8 @@
           "license": "cc-by-nc",
           "taxon": "Euphorbia marginata"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "foeniculum-vulgare-purpureum",
@@ -1870,7 +1897,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/53053"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ipomoea-purpurea",
@@ -1942,7 +1970,8 @@
           "license": "cc-by-nc",
           "taxon": "Ipomoea purpurea"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "kochia-scoparia",
@@ -2008,7 +2037,8 @@
           "license": "cc-by",
           "taxon": "Bassia scoparia"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "perilla-frutescens",
@@ -2071,7 +2101,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/119137"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "salvia-sclarea",
@@ -2143,7 +2174,8 @@
           "license": "cc-by-nc",
           "taxon": "Salvia sclarea"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "silybum-marianum",
@@ -2209,7 +2241,8 @@
           "license": "cc-by-nc",
           "taxon": "Silybum marianum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "euphorbia-myrsinites",
@@ -2275,7 +2308,8 @@
           "license": "cc-by-nc",
           "taxon": "Euphorbia myrsinites"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "salvia-aethiopis",
@@ -2344,7 +2378,8 @@
           "license": "cc-by-nc",
           "taxon": "Salvia aethiopis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "elaeagnus-angustifolia",
@@ -2413,7 +2448,8 @@
           "license": "cc-by-nc",
           "taxon": "Elaeagnus angustifolia"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "tamarix-ramosissima",
@@ -2476,7 +2512,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/56015"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "clematis-ligusticifolia-c-orientalis-c-tangutica",
@@ -2539,7 +2576,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/58996"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "onopordum",
@@ -2602,7 +2640,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/72264"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ailanthus-altissima",
@@ -2665,7 +2704,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/57278"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "gypsophila",
@@ -2731,7 +2771,8 @@
           "license": "cc0",
           "taxon": "Gypsophila aretioides"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lathyrus-latifolius",
@@ -2798,7 +2839,8 @@
           "taxon": "Lathyrus latifolius",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "galega",
@@ -2864,7 +2906,8 @@
           "license": "cc-by-nc",
           "taxon": "Galega officinalis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "anthemis",
@@ -2933,7 +2976,8 @@
           "license": "cc-by-nc",
           "taxon": "Anthemis sterilis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "centaurea",
@@ -2996,7 +3040,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/48160"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "cirsium",
@@ -3057,7 +3102,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "convolvulus",
@@ -3120,7 +3166,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/53022"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "erodium",
@@ -3182,7 +3229,8 @@
           "height": 1051,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "hieracium-lanatum-h-waldsteinii",
@@ -3245,7 +3293,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/55910"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "hypericum",
@@ -3308,7 +3357,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/52761"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "linaria",
@@ -3370,7 +3420,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "potentilla-nevadensis",
@@ -3436,7 +3487,8 @@
           "license": "cc-by-nc",
           "taxon": "Potentilla nevadensis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "salvia-perennial",
@@ -3503,7 +3555,8 @@
           "taxon": "Salvia nemorosa",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "saponaria",
@@ -3569,7 +3622,8 @@
           "license": "cc-by-nc",
           "taxon": "Saponaria pumila"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "verbascum-perennial",
@@ -3630,7 +3684,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "artemisia",
@@ -3699,7 +3754,8 @@
           "license": "cc-by-nc",
           "taxon": "Artemisia vulgaris"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "cytisus",
@@ -3762,7 +3818,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/48539"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "verbascum-annual-biennial",
@@ -3823,7 +3880,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "achillea",
@@ -3887,7 +3945,8 @@
           "license": "cc-by-nc",
           "taxon": "Achillea millefolium"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "alyssum",
@@ -3948,7 +4007,8 @@
           "height": 1120,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "cerastium",
@@ -4011,7 +4071,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/50853"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "hemerocallis",
@@ -4072,7 +4133,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "malva",
@@ -4145,7 +4207,8 @@
           "license": "cc-by-nc",
           "taxon": "Malva cretica"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "marrubium",
@@ -4211,7 +4274,8 @@
           "license": "cc-by-nc",
           "taxon": "Marrubium vulgare"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "oenothera-perennial",
@@ -4274,7 +4338,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/48626"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "origanum",
@@ -4339,7 +4404,8 @@
           "taxon": "Origanum vulgare",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "sedum",
@@ -4402,7 +4468,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/55735"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "stachys",
@@ -4465,7 +4532,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/51229"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "muscari",
@@ -4527,7 +4595,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "scilla",
@@ -4587,7 +4656,8 @@
           "height": 683,
           "source": "iNaturalist"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lonicera-shrub",
@@ -4649,7 +4719,8 @@
           "height": 1120,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rhus-aromatica-r-glabra-r-trilobata-r-typhina",
@@ -4712,7 +4783,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/58738"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lonicera-vine",
@@ -4774,7 +4846,8 @@
           "height": 1120,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "aethionema",
@@ -4837,7 +4910,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/183245"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "agastache",
@@ -4900,7 +4974,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/52635"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "agave-parryi",
@@ -4963,7 +5038,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/119302"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "agave-utahensis",
@@ -5031,7 +5107,8 @@
           "license": "cc-by-nc",
           "taxon": "Agave utahensis eborispina"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "alcea",
@@ -5091,7 +5168,8 @@
           "height": 930,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "alyssoides-utriculata",
@@ -5157,7 +5235,8 @@
           "license": "cc-by",
           "taxon": "Alyssoides utriculata"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "amsonia-jonesii",
@@ -5223,7 +5302,8 @@
           "license": "cc-by-nc",
           "taxon": "Amsonia jonesii"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "anacyclus-depressus",
@@ -5288,7 +5368,8 @@
           "license": "cc-by",
           "taxon": "Anacyclus pyrethrum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "anchusa-azurea",
@@ -5351,7 +5432,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/75429"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "andryala-agardhii",
@@ -5414,7 +5496,8 @@
           "taxon": "Andryala agardhii",
           "qualityGrade": "needs_id"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "antennaria",
@@ -5481,7 +5564,8 @@
           "taxon": "Antennaria parvifolia",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "aquilegia-bertolonii-a-laramiensis-a-saximontana",
@@ -5547,7 +5631,8 @@
           "license": "cc-by-nc",
           "taxon": "Aquilegia bertolonii"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "arabis",
@@ -5608,7 +5693,8 @@
           "height": 1089,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "argemone",
@@ -5672,7 +5758,8 @@
           "license": "cc-by-nc",
           "taxon": "Argemone corymbosa"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "armeria",
@@ -5740,7 +5827,8 @@
           "license": "cc-by-nc",
           "taxon": "Armeria maritima"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "asclepias-tuberosa",
@@ -5803,7 +5891,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/47912"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "aster-ericoides",
@@ -5872,7 +5961,8 @@
           "license": "cc-by",
           "taxon": "Symphyotrichum ericoides"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "aster-kumleinii",
@@ -5933,7 +6023,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "aster-linariifolius",
@@ -5994,7 +6085,8 @@
           "height": 937,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "aster-porteri",
@@ -6055,7 +6147,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "aster-sericeus",
@@ -6114,7 +6207,8 @@
           "license": "cc-by",
           "taxon": "Symphyotrichum sericeum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "astragalus",
@@ -6176,7 +6270,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "aubrieta",
@@ -6238,7 +6333,8 @@
           "height": 933,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "aurinia-saxatilis",
@@ -6301,7 +6397,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/64616"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ballota",
@@ -6369,7 +6466,8 @@
           "license": "cc-by-nc",
           "taxon": "Ballota nigra"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "baptisia-australis",
@@ -6437,7 +6535,8 @@
           "license": "cc-by",
           "taxon": "Baptisia australis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "baptisia-leucantha",
@@ -6505,7 +6604,8 @@
           "license": "cc-by-nc",
           "taxon": "Baptisia alba"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "berlandiera-lyrata",
@@ -6571,7 +6671,8 @@
           "license": "cc-by-nc",
           "taxon": "Berlandiera lyrata"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "bouteloua-gracilis",
@@ -6640,7 +6741,8 @@
           "license": "cc0",
           "taxon": "Bouteloua gracilis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "buchloe-dactyloides",
@@ -6705,7 +6807,8 @@
           "license": "cc-by-nc",
           "taxon": "Bouteloua dactyloides"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "calamagrostis-x-acutiflora-stricta",
@@ -6771,7 +6874,8 @@
           "license": "cc0",
           "taxon": "Calamagrostis × acutiflora"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "calamintha",
@@ -6834,7 +6938,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/493202"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "callirhoe",
@@ -6897,7 +7002,8 @@
           "license": "cc-by",
           "taxon": "Callirhoe scabriuscula"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "campanula-aucheri-c-bellidifolia-c-sarmatica-c-thessala-c-tridentata",
@@ -6963,7 +7069,8 @@
           "license": "cc-by-nc",
           "taxon": "Campanula bellidifolia besenginica"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "carlina",
@@ -7026,7 +7133,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/56304"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "castilleja",
@@ -7087,7 +7195,8 @@
           "height": 927,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "catananche",
@@ -7148,7 +7257,8 @@
           "height": 480,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "cephalaria-alpina",
@@ -7214,7 +7324,8 @@
           "license": "cc-by",
           "taxon": "Cephalaria alpina"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ceratostigma-plumbaginoides",
@@ -7283,7 +7394,8 @@
           "license": "cc-by-nc",
           "taxon": "Ceratostigma plumbaginoides"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "chrysopsis",
@@ -7344,7 +7456,8 @@
           "height": 933,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "coreopsis-grandiflora",
@@ -7410,7 +7523,8 @@
           "license": "cc-by-nc",
           "taxon": "Coreopsis grandiflora harveyana"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "coreopsis-verticillata",
@@ -7471,7 +7585,8 @@
           "height": 932,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "coryphantha-vivipara",
@@ -7537,7 +7652,8 @@
           "taxon": "Escobaria vivipara",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "crambe",
@@ -7606,7 +7722,8 @@
           "license": "cc-by-nc",
           "taxon": "Crambe maritima"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "dalea-purpurea",
@@ -7672,7 +7789,8 @@
           "license": "cc0",
           "taxon": "Dalea purpurea"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "delosperma",
@@ -7732,7 +7850,8 @@
           "height": 1024,
           "source": "iNaturalist"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "dianthus",
@@ -7797,7 +7916,8 @@
           "license": "cc-by-nc",
           "taxon": "Dianthus palinensis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "dictamnus",
@@ -7857,7 +7977,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "digitalis-lanata",
@@ -7922,7 +8043,8 @@
           "license": "cc-by-nd",
           "taxon": "Digitalis lanata leucophaea"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "digitalis-obscura",
@@ -7985,7 +8107,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/358069"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "dracocephalum",
@@ -8043,7 +8166,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "echinacea",
@@ -8109,7 +8233,8 @@
           "license": "cc-by",
           "taxon": "Echinacea paradoxa paradoxa"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "echinocereus",
@@ -8172,7 +8297,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/68190"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "echinops",
@@ -8238,7 +8364,8 @@
           "license": "cc-by-nc",
           "taxon": "Echinops longisetus"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "enceliopsis",
@@ -8302,7 +8429,8 @@
           "license": "cc-by-nc",
           "taxon": "Enceliopsis covillei"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "erigeron",
@@ -8360,7 +8488,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "eriogonum",
@@ -8423,7 +8552,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/48939"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "eriophyllum-lanatum",
@@ -8486,7 +8616,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/77049"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "eryngium",
@@ -8551,7 +8682,8 @@
           "license": "cc-by",
           "taxon": "Eryngium leavenworthii"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "erysimum",
@@ -8618,7 +8750,8 @@
           "license": "cc-by-nc",
           "taxon": "Erysimum arenicola"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "euphorbia-epithymoides-aka-e-polychroma",
@@ -8687,7 +8820,8 @@
           "license": "cc-by",
           "taxon": "Euphorbia epithymoides"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "euphorbia-nicaeensis",
@@ -8764,7 +8898,8 @@
           "taxon": "Euphorbia nicaeensis",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "euphorbia-rigida",
@@ -8837,7 +8972,8 @@
           "license": "cc-by-nc",
           "taxon": "Euphorbia rigida"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ferula",
@@ -8898,7 +9034,8 @@
           "height": 933,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "festuca",
@@ -8963,7 +9100,8 @@
           "license": "cc-by",
           "taxon": "Festuca hawaiiensis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "gaillardia",
@@ -9023,7 +9161,8 @@
           "height": 901,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "gaura",
@@ -9083,7 +9222,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "geranium-cinereum-g-sanguineum-g-sessiliflorum-nigricans-g-subcaulescens",
@@ -9146,7 +9286,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/207815"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "goniolimon-tataricum",
@@ -9208,7 +9349,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "gutierrezia-sarothrae",
@@ -9274,7 +9416,8 @@
           "license": "cc-by-nc",
           "taxon": "Gutierrezia sarothrae"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "haplopappus",
@@ -9338,7 +9481,8 @@
           "license": "cc-by-nc",
           "taxon": "Haplopappus nahuelbutae"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "hedysarum-alpinum",
@@ -9403,7 +9547,8 @@
           "license": "cc-by-nc",
           "taxon": "Hedysarum alpinum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "helichrysum",
@@ -9467,7 +9612,8 @@
           "license": "cc-by-sa",
           "taxon": "Helichrysum roseoniveum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "helictotrichon-sempervirens",
@@ -9525,7 +9671,8 @@
           "height": 1168,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "heliopsis",
@@ -9587,7 +9734,8 @@
           "height": 933,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "hymenoxys",
@@ -9649,7 +9797,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iberis",
@@ -9709,7 +9858,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "incarvillea-olgae",
@@ -9769,7 +9919,8 @@
           "height": 933,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ipomoea-leptophylla",
@@ -9838,7 +9989,8 @@
           "license": "cc-by-nc",
           "taxon": "Ipomoea leptophylla"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris",
@@ -9899,7 +10051,8 @@
           "height": 953,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris-germanica",
@@ -9964,7 +10117,8 @@
           "taxon": "Iris × germanica",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris-orientalis",
@@ -10036,7 +10190,8 @@
           "license": "cc-by-nc",
           "taxon": "Iris orientalis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris-pallida",
@@ -10104,7 +10259,8 @@
           "license": "cc0",
           "taxon": "Iris pallida illyrica"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris-pumila",
@@ -10167,7 +10323,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/57646"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris-spuria",
@@ -10236,7 +10393,8 @@
           "license": "cc-by-nc",
           "taxon": "Iris spuria carthaliniae"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "jurinea",
@@ -10301,7 +10459,8 @@
           "license": "cc-by",
           "taxon": "Jurinea berardioides"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "jurinella",
@@ -10364,7 +10523,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/186345"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "knautia-macedonica",
@@ -10436,7 +10596,8 @@
           "license": "cc-by-nc",
           "taxon": "Knautia macedonica"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "kniphofia",
@@ -10499,7 +10660,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/56036"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "koeleria-cristata",
@@ -10564,7 +10726,8 @@
           "license": "cc-by-nc",
           "taxon": "Koeleria macrantha"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lamium-eriocephalum",
@@ -10625,7 +10788,8 @@
           "license": "cc-by",
           "taxon": "Lamium eriocephalum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lathyrus-polymorphos",
@@ -10687,7 +10851,8 @@
           "taxon": "Lathyrus decaphyllus incanus",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lavatera",
@@ -10760,7 +10925,8 @@
           "taxon": "Malva thuringiaca",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lesquerella",
@@ -10823,7 +10989,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/72299"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "leuzea-conifera",
@@ -10883,7 +11050,8 @@
           "height": 1024,
           "source": "iNaturalist"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "limonium",
@@ -10946,7 +11114,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/63366"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "linum",
@@ -11009,7 +11178,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/51309"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lithospermum-canescens-l-caroliniense-l-incisum",
@@ -11072,7 +11242,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/48595"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lupinus-argenteus",
@@ -11135,7 +11306,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/62691"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "manfreda-virginica-aka-agave-virginica",
@@ -11200,7 +11372,8 @@
           "taxon": "Manfreda virginica",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "melampodium-leucanthum",
@@ -11261,7 +11434,8 @@
           "height": 1030,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "mertensia-lanceolata",
@@ -11322,7 +11496,8 @@
           "license": "cc-by-nc",
           "taxon": "Mertensia lanceolata"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "mirabilis-multiflora",
@@ -11384,7 +11559,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "nepeta",
@@ -11450,7 +11626,8 @@
           "license": "cc-by-nc",
           "taxon": "Nepeta nuda"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "neobesseya-missouriensis",
@@ -11510,7 +11687,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "nolina-microcarpa",
@@ -11571,7 +11749,8 @@
           "height": 1054,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ononis",
@@ -11638,7 +11817,8 @@
           "taxon": "Ononis ramosissima",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "onosma",
@@ -11704,7 +11884,8 @@
           "license": "cc-by-nc",
           "taxon": "Onosma polyphylla"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "opuntia",
@@ -11764,7 +11945,8 @@
           "height": 768,
           "source": "iNaturalist"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "oryzopsis-hymenoides",
@@ -11825,7 +12007,8 @@
           "license": "cc-by-nc",
           "taxon": "Eriocoma hymenoides"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "oxytropis",
@@ -11885,7 +12068,8 @@
           "height": 1120,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "paeonia",
@@ -11947,7 +12131,8 @@
           "height": 989,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "papaver-perennial",
@@ -12007,7 +12192,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pardanthopsis-dichotoma",
@@ -12072,7 +12258,8 @@
           "license": "cc-by-nc",
           "taxon": "Iris dichotoma"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pediocactus-simpsonii",
@@ -12135,7 +12322,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/119306"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "penstemon",
@@ -12198,7 +12386,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/48367"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "petalostemon-purpureum",
@@ -12264,7 +12453,8 @@
           "license": "cc0",
           "taxon": "Dalea purpurea"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "petrorhagia-saxifraga-aka-tunica-saxifraga",
@@ -12330,7 +12520,8 @@
           "license": "cc-by-nc",
           "taxon": "Petrorhagia saxifraga"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlomis",
@@ -12391,7 +12582,8 @@
           "license": "cc-by",
           "taxon": "Phlomis cypria occidentalis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlox-andicola",
@@ -12454,7 +12646,8 @@
           "license": "cc-by-nc",
           "taxon": "Phlox andicola"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlox-bifida",
@@ -12517,7 +12710,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/52152"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlox-bryoides",
@@ -12579,7 +12773,8 @@
           "taxon": "Phlox muscoides",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlox-douglasii",
@@ -12642,7 +12837,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/78544"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlox-hoodii",
@@ -12707,7 +12903,8 @@
           "license": "cc-by-nc",
           "taxon": "Phlox hoodii"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlox-missoulensis",
@@ -12772,7 +12969,8 @@
           "taxon": "Phlox missoulensis",
           "qualityGrade": "needs_id"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlox-multiflora",
@@ -12834,7 +13032,8 @@
           "height": 683,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlox-nana",
@@ -12906,7 +13105,8 @@
           "license": "cc0",
           "taxon": "Phlox nana"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlox-subulata",
@@ -12972,7 +13172,8 @@
           "license": "cc-by-nc",
           "taxon": "Phlox subulata"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlox-tumulosa",
@@ -13044,7 +13245,8 @@
           "license": "cc-by-nc",
           "taxon": "Phlox griseola tumulosa"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlox-woodhousei",
@@ -13116,7 +13318,8 @@
           "license": "cc-by-nc",
           "taxon": "Phlox woodhousei"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "physaria",
@@ -13176,7 +13379,8 @@
           "height": 801,
           "source": "iNaturalist"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "psilostrophe",
@@ -13239,7 +13443,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/72324"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pterocephalus",
@@ -13302,7 +13507,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/55726"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ptilotrichum-spinosum",
@@ -13365,7 +13571,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/1069647"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pulsatilla",
@@ -13434,7 +13641,8 @@
           "taxon": "Pulsatilla patens",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ratibida",
@@ -13494,7 +13702,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rudbeckia",
@@ -13564,7 +13773,8 @@
           "taxon": "Rudbeckia fulgida spathulata",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ruellia",
@@ -13627,7 +13837,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/83892"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rumex-venosus",
@@ -13699,7 +13910,8 @@
           "license": "cc-by",
           "taxon": "Rumex venosus"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ruta-graveolens",
@@ -13764,7 +13976,8 @@
           "license": "cc-by-nc",
           "taxon": "Ruta graveolens"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "scabiosa-graminifolia",
@@ -13827,7 +14040,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/371411"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "scabiosa-ochroleuca",
@@ -13887,7 +14101,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "schivereckia-podolica",
@@ -13949,7 +14164,8 @@
           "height": 526,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "schizachyrium-scoparium",
@@ -14012,7 +14228,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/122603"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "sclerocactus-whipplei",
@@ -14077,7 +14294,8 @@
           "license": "cc-by",
           "taxon": "Sclerocactus whipplei"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "schrankia",
@@ -14149,7 +14367,8 @@
           "taxon": "Mimosa nuttallii",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "scutellaria",
@@ -14212,7 +14431,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/53914"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "sempervivum",
@@ -14281,7 +14501,8 @@
           "license": "cc-by",
           "taxon": "Sempervivum tectorum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "sidalcea",
@@ -14343,7 +14564,8 @@
           "height": 1381,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "sideritis",
@@ -14404,7 +14626,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "silene-laciniata",
@@ -14476,7 +14699,8 @@
           "license": "cc-by-nc",
           "taxon": "Silene laciniata"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "solidago-puberula-s-rugosa-s-sempervirens-s-spathulata",
@@ -14539,7 +14763,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/128551"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "sorghastrum-avenaceum",
@@ -14606,7 +14831,8 @@
           "taxon": "Sorghastrum nutans",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "sphaeralcea",
@@ -14668,7 +14894,8 @@
           "height": 933,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "sphaeromeria-capitata",
@@ -14728,7 +14955,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "spraguea-umbellata",
@@ -14789,7 +15017,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "stanleya",
@@ -14847,7 +15076,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "stipa-comata",
@@ -14910,7 +15140,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/157659"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "tanacetum-densum-var-amani",
@@ -14978,7 +15209,8 @@
           "license": "cc-by-nc",
           "taxon": "Tanacetum densum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "tanacetum-niveum",
@@ -15049,7 +15281,8 @@
           "attribution": "peganum from Small Dole, England (CC BY-SA 2.0)",
           "license": "CC BY-SA 2.0"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "teucrium",
@@ -15116,7 +15349,8 @@
           "taxon": "Teucrium chamaedrys",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "thermopsis-fabacea",
@@ -15191,7 +15425,8 @@
           "taxon": "Thermopsis lupinoides",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "thymus-perennial",
@@ -15256,7 +15491,8 @@
           "license": "cc-by-nc",
           "taxon": "Thymus vulgaris"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "townsendia",
@@ -15314,7 +15550,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "tradescantia-occidentalis",
@@ -15380,7 +15617,8 @@
           "license": "cc-by-nc",
           "taxon": "Tradescantia occidentalis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "vella-spinosa",
@@ -15440,7 +15678,8 @@
           "height": 933,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "verbena-perennial",
@@ -15511,7 +15750,8 @@
           "taxon": "Verbena stricta",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "veronica",
@@ -15569,7 +15809,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "viguiera-multiflora",
@@ -15635,7 +15876,8 @@
           "license": "cc-by",
           "taxon": "Heliomeris multiflora"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "zauschneria",
@@ -15693,7 +15935,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "zinnia-grandiflora",
@@ -15754,7 +15997,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "allium",
@@ -15828,7 +16072,8 @@
           "taxon": "Allium cernuum",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "anemone-blanda",
@@ -15900,7 +16145,8 @@
           "license": "cc-by-nc",
           "taxon": "Anemonoides blanda"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "asphodeline",
@@ -15960,7 +16206,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "calochortus",
@@ -16023,7 +16270,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/47327"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "colchicum",
@@ -16088,7 +16336,8 @@
           "license": "cc-by-nc",
           "taxon": "Colchicum bulbocodium versicolor"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "crocus",
@@ -16157,7 +16406,8 @@
           "license": "cc-by-nc",
           "taxon": "Crocus scardicus"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "eremurus",
@@ -16219,7 +16469,8 @@
           "height": 1092,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "fritillaria-persica",
@@ -16278,7 +16529,8 @@
           "license": "cc-by-nc",
           "taxon": "Fritillaria persica"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "gladiolus-byzantinus",
@@ -16347,7 +16599,8 @@
           "license": "cc-by",
           "taxon": "Gladiolus communis byzantinus"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris-aucheri",
@@ -16416,7 +16669,8 @@
           "license": "cc-by-nc",
           "taxon": "Iris aucheri"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris-bucharica",
@@ -16481,7 +16735,8 @@
           "license": "cc-by",
           "taxon": "Iris bucharica"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris-danfordiae",
@@ -16540,7 +16795,8 @@
           "license": "cc-by",
           "taxon": "Iris danfordiae"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris-graeberiana",
@@ -16617,7 +16873,8 @@
           "taxon": "Iris graeberiana",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris-histrioides",
@@ -16681,7 +16938,8 @@
           "license": "cc-by-nc",
           "taxon": "Iris histrioides"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris-oncocyclus-group",
@@ -16746,7 +17004,8 @@
           "license": "cc-by-nc",
           "taxon": "Iris bismarckiana"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iris-reticulata",
@@ -16815,7 +17074,8 @@
           "license": "cc-by-nc",
           "taxon": "Iris reticulata"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "leucocrinum-montanum",
@@ -16876,7 +17136,8 @@
           "height": 512,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lewisia-rediviva",
@@ -16939,7 +17200,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/47364"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "liatris-aspera-l-punctata-l-spicata",
@@ -17002,7 +17264,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/130380"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lycoris-squamigera",
@@ -17059,7 +17322,8 @@
           "license": "cc-by-nc-sa",
           "taxon": "Lycoris squamigera"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "nectaroscordum",
@@ -17132,7 +17396,8 @@
           "license": "cc-by-nc",
           "taxon": "Allium siculum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "nemastylis-acuta",
@@ -17194,7 +17459,8 @@
           "height": 957,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "sternbergia",
@@ -17254,7 +17520,8 @@
           "height": 951,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "tulipa",
@@ -17326,7 +17593,8 @@
           "license": "cc-by-nc",
           "taxon": "Tulipa sylvestris australis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "acanthopanax-sieboldianus",
@@ -17387,7 +17655,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "amelanchier-alnifolia",
@@ -17450,7 +17719,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/75415"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "catalpa-speciosa",
@@ -17509,7 +17779,8 @@
           "height": 933,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "celtis-occidentalis",
@@ -17572,7 +17843,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/54857"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "corylus-colurna",
@@ -17635,7 +17907,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/367960"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "crataegus-ambigua",
@@ -17698,7 +17971,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/51148"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "gleditsia-triacanthos",
@@ -17760,7 +18034,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/54797"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "gymnocladus-dioicus",
@@ -17819,7 +18094,8 @@
           "height": 928,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "juniperus-monosperma",
@@ -17891,7 +18167,8 @@
           "license": "cc-by-nc",
           "taxon": "Juniperus monosperma"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "juniperus-scopulorum",
@@ -17963,7 +18240,8 @@
           "license": "cc-by-nc",
           "taxon": "Juniperus scopulorum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "koelreuteria-paniculata",
@@ -18026,7 +18304,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/58320"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "maackia-amurensis",
@@ -18088,7 +18367,8 @@
           "height": 600,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "picea-omorika",
@@ -18148,7 +18428,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pinus-aristata",
@@ -18213,7 +18494,8 @@
           "license": "cc-by",
           "taxon": "Pinus aristata"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pinus-edulis",
@@ -18273,7 +18555,8 @@
           "height": 933,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pinus-flexilis",
@@ -18339,7 +18622,8 @@
           "license": "cc-by-nc",
           "taxon": "Pinus flexilis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pinus-leucodermis",
@@ -18395,7 +18679,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/135783"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pinus-mugo",
@@ -18458,7 +18743,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/135727"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pinus-nigra",
@@ -18521,7 +18807,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/135790"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pinus-parviflora",
@@ -18584,7 +18871,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/135791"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pinus-ponderosa",
@@ -18650,7 +18938,8 @@
           "license": "cc-by",
           "taxon": "Pinus ponderosa"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pinus-sylvestris",
@@ -18713,7 +19002,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/58722"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "prunus-americana",
@@ -18785,7 +19075,8 @@
           "license": "cc-by-nc",
           "taxon": "Prunus americana"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ptelea-trifoliata",
@@ -18848,7 +19139,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/50625"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pyrus-ussuriensis",
@@ -18911,7 +19203,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/58736"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "quercus-gambelii",
@@ -18974,7 +19267,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/116377"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "quercus-macrocarpa",
@@ -19037,7 +19331,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/54781"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "acantholimon",
@@ -19099,7 +19394,8 @@
           "height": 933,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "amorpha",
@@ -19167,7 +19463,8 @@
           "license": "cc-by-nc",
           "taxon": "Amorpha herbacea crenulata"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "arctostaphylos",
@@ -19230,7 +19527,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/47179"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "atriplex",
@@ -19292,7 +19590,8 @@
           "height": 1059,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "berberis-koreana",
@@ -19361,7 +19660,8 @@
           "license": "cc-by-nc",
           "taxon": "Berberis koreana"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "caryopteris-x-clandonensis",
@@ -19424,7 +19724,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/940371"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ceratoides-lanata",
@@ -19487,7 +19788,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/52113"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "cercocarpus",
@@ -19547,7 +19849,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "chamaebatiaria-millefolium",
@@ -19608,7 +19911,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "chamaecytisus",
@@ -19668,7 +19972,8 @@
           "height": 536,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "chrysothamnus",
@@ -19730,7 +20035,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "cotinus-coggygria-c-obovatus",
@@ -19792,7 +20098,8 @@
           "height": 1042,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "cowania-neomexicana",
@@ -19854,7 +20161,8 @@
           "height": 983,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "ephedra",
@@ -19915,7 +20223,8 @@
           "height": 933,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "fallugia-paradoxa",
@@ -19975,7 +20284,8 @@
           "height": 1006,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "fendlera-rupicola",
@@ -20041,7 +20351,8 @@
           "license": "cc-by-nc",
           "taxon": "Fendlera rupicola"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "forestiera-neomexicana",
@@ -20104,7 +20415,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/58211"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "genista",
@@ -20162,7 +20474,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "helianthemum",
@@ -20226,7 +20539,8 @@
           "license": "cc-by",
           "taxon": "Helianthemum nummularium"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "hibiscus-syriacus",
@@ -20295,7 +20609,8 @@
           "taxon": "Hibiscus syriacus",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "holodiscus-dumosus",
@@ -20358,7 +20673,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/53414"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "hypericum-kalmianum-h-kouytchense",
@@ -20421,7 +20737,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/52761"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "hyssopus",
@@ -20481,7 +20798,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "juniperus",
@@ -20543,7 +20861,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "kolkwitzia-amabilis",
@@ -20604,7 +20923,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lavandula",
@@ -20663,7 +20983,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lespedeza-thunbergii",
@@ -20724,7 +21045,8 @@
           "height": 933,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "mahonia-fremontii",
@@ -20785,7 +21107,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "mahonia-haematocarpa",
@@ -20854,7 +21177,8 @@
           "license": "cc-by-nc",
           "taxon": "Berberis haematocarpa"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "onobrychis",
@@ -20920,7 +21244,8 @@
           "license": "cc-by-nc",
           "taxon": "Onobrychis majorovii"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "peraphyllum-ramosissimum",
@@ -20981,7 +21306,8 @@
           "height": 726,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "perovskia",
@@ -21041,7 +21367,8 @@
           "height": 1024,
           "source": "iNaturalist"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "philadelphus",
@@ -21107,7 +21434,8 @@
           "license": "cc-by-nc",
           "taxon": "Philadelphus pubescens"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "prunus-besseyi",
@@ -21176,7 +21504,8 @@
           "license": "cc-by-nc",
           "taxon": "Prunus pumila besseyi"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "purshia-tridentata",
@@ -21242,7 +21571,8 @@
           "license": "cc-by-nc",
           "taxon": "Purshia tridentata"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rhamnus-smithii",
@@ -21299,7 +21629,8 @@
           "license": "cc-by-nc",
           "taxon": "Rhamnus smithii"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rosa-foetida",
@@ -21368,7 +21699,8 @@
           "license": "cc-by-nc",
           "taxon": "Rosa foetida"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rosa-glauca",
@@ -21437,7 +21769,8 @@
           "license": "cc-by-nc",
           "taxon": "Rosa glauca"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rosa-hugonis",
@@ -21502,7 +21835,8 @@
           "license": "cc-by-nc",
           "taxon": "Rosa hugonis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rosa-woodsii",
@@ -21564,7 +21898,8 @@
           "license": "cc-by-nc",
           "taxon": "Rosa woodsii"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rosa-x-alba",
@@ -21626,7 +21961,8 @@
           "taxon": "Rosa × alba",
           "qualityGrade": "needs_id"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rosa-x-harisonii",
@@ -21698,7 +22034,8 @@
           "license": "cc-by-nc",
           "taxon": "Rosa × harisonii"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rubus-deliciosus",
@@ -21764,7 +22101,8 @@
           "license": "cc-by-nc",
           "taxon": "Rubus deliciosus"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "salvia-dorrii",
@@ -21827,7 +22165,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/78967"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "salvia-lavandulifolia",
@@ -21893,7 +22232,8 @@
           "taxon": "Salvia officinalis lavandulifolia",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "salvia-officinalis",
@@ -21962,7 +22302,8 @@
           "license": "cc-by-nc",
           "taxon": "Salvia officinalis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "santolina",
@@ -22028,7 +22369,8 @@
           "license": "cc-by-nc",
           "taxon": "Santolina pinnata"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "senecio-longilobus",
@@ -22099,7 +22441,8 @@
           "taxon": "Senecio flaccidus",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "shepherdia-argentea-s-canadensis",
@@ -22162,7 +22505,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/79071"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "syringa",
@@ -22228,7 +22572,8 @@
           "license": "cc-by-nc",
           "taxon": "Syringa vulgaris"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "thymus-shrub",
@@ -22293,7 +22638,8 @@
           "license": "cc-by-nc",
           "taxon": "Thymus vulgaris"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "yucca",
@@ -22359,7 +22705,8 @@
           "license": "cc-by-nc",
           "taxon": "Yucca brevifolia"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "parthenocissus-quinquefolia",
@@ -22422,7 +22769,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/50278"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "abronia",
@@ -22491,7 +22839,8 @@
           "license": "cc-by",
           "taxon": "Abronia macrocarpa"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "aeoniopsis-cabulica",
@@ -22553,7 +22902,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "antirrhinum-majus",
@@ -22616,7 +22966,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/48969"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "arctotis",
@@ -22682,7 +23033,8 @@
           "license": "cc-by-nc",
           "taxon": "Arctotis fastuosa"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "baileya-multiradiata",
@@ -22745,7 +23097,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/68538"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "borago-officinalis",
@@ -22808,7 +23161,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/52288"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "brachycome-iberidifolia",
@@ -22879,7 +23233,8 @@
           "taxon": "Brachyscome iberidifolia",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "calandrinia-umbellata",
@@ -22946,7 +23301,8 @@
           "taxon": "Montiopsis umbellata",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "calendula-officinalis",
@@ -23008,7 +23364,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "catharanthus-roseus",
@@ -23071,7 +23428,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/62924"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "cheiranthus-allionii",
@@ -23139,7 +23497,8 @@
           "license": "cc-by-nc",
           "taxon": "Erysimum × marshallii"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "clarkia-amoena",
@@ -23202,7 +23561,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/61048"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "cleome",
@@ -23265,7 +23625,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/56751"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "consolida-ambigua",
@@ -23319,7 +23680,8 @@
           "height": 1024,
           "source": "iNaturalist"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "coreopsis-tinctoria",
@@ -23391,7 +23753,8 @@
           "license": "cc-by-nc",
           "taxon": "Coreopsis tinctoria"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "cosmos",
@@ -23459,7 +23822,8 @@
           "license": "cc-by-nc-sa",
           "taxon": "Cosmos atrosanguineus"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "crepis-rubra",
@@ -23528,7 +23892,8 @@
           "license": "cc-by-nc",
           "taxon": "Crepis rubra"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "datura-meteloides",
@@ -23589,7 +23954,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "dianthus-chinensis",
@@ -23658,7 +24024,8 @@
           "license": "cc-by-nc",
           "taxon": "Dianthus chinensis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "diascia",
@@ -23722,7 +24089,8 @@
           "license": "cc-by-nc",
           "taxon": "Diascia longicornis"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "dimorphotheca",
@@ -23784,7 +24152,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "dracocephalum-nutans",
@@ -23842,7 +24211,8 @@
           "taxon": "Dracocephalum nutans",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "dyssodia-tenuiloba",
@@ -23905,7 +24275,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/79360"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "emilia-javanica",
@@ -23966,7 +24337,8 @@
           "height": 1000,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "erigeron-karvinskianus",
@@ -24026,7 +24398,8 @@
           "height": 1365,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "eriogonum-annuum",
@@ -24094,7 +24467,8 @@
           "license": "cc-by-nc",
           "taxon": "Eriogonum annuum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "eryngium-giganteum",
@@ -24166,7 +24540,8 @@
           "license": "cc-by",
           "taxon": "Eryngium giganteum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "eschscholzia",
@@ -24229,7 +24604,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/48226"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "gaillardia-pulchella",
@@ -24292,7 +24668,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/51768"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "gazania-rigens",
@@ -24355,7 +24732,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/884843"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "gilia-ipomopsis",
@@ -24422,7 +24800,8 @@
           "taxon": "Ipomopsis aggregata",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "glaucium",
@@ -24485,7 +24864,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/72144"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "godetia",
@@ -24546,7 +24926,8 @@
           "license": "cc-by-nc",
           "taxon": "Clarkia purpurea"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "gomphrena-globosa",
@@ -24607,7 +24988,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "gypsophila-elegans",
@@ -24673,7 +25055,8 @@
           "license": "cc-by-nc",
           "taxon": "Gypsophila elegans"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "helipterum",
@@ -24736,7 +25119,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/119244"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "hunnemannia-fumariifolia",
@@ -24802,7 +25186,8 @@
           "license": "cc-by-nc",
           "taxon": "Hunnemannia fumariifolia"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "iberis-umbellata",
@@ -24863,7 +25248,8 @@
           "height": 768,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "kallstroemia-grandiflora",
@@ -24926,7 +25312,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/72202"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lavatera-trimestris",
@@ -24990,7 +25377,8 @@
           "license": "cc-by-nc",
           "taxon": "Malva trimestris"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "layia",
@@ -25052,7 +25440,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "limonium-sinuatum",
@@ -25115,7 +25504,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/77758"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "linaria-maroccana",
@@ -25180,7 +25570,8 @@
           "license": "cc-by-nc",
           "taxon": "Linaria maroccana"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "linum-grandiflorum",
@@ -25246,7 +25637,8 @@
           "license": "cc-by-nc",
           "taxon": "Linum grandiflorum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "linum-usitatissimum",
@@ -25316,7 +25708,8 @@
           "taxon": "Linum usitatissimum",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "lobularia-maritima",
@@ -25379,7 +25772,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/56992"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "machaeranthera",
@@ -25440,7 +25834,8 @@
           "height": 932,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "matricaria-recutita",
@@ -25507,7 +25902,8 @@
           "taxon": "Matricaria chamomilla",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "matthiola-bicornis",
@@ -25570,7 +25966,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/413933"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "mentzelia",
@@ -25632,7 +26029,8 @@
           "height": 1092,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "michauxia",
@@ -25697,7 +26095,8 @@
           "license": "cc-by-nc",
           "taxon": "Michauxia campanuloides"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "mirabilis-jalapa",
@@ -25758,7 +26157,8 @@
           "height": 998,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "nemophila",
@@ -25824,7 +26224,8 @@
           "license": "cc-by-sa",
           "taxon": "Nemophila maculata"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "nigella",
@@ -25890,7 +26291,8 @@
           "license": "cc-by-nc",
           "taxon": "Nigella papillosa"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "nolana-paradoxa",
@@ -25956,7 +26358,8 @@
           "license": "cc-by-nc",
           "taxon": "Nolana paradoxa"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "oenothera-annual-biennial",
@@ -26019,7 +26422,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/48626"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "orthocarpus-purpurascens",
@@ -26079,7 +26483,8 @@
           "height": 1400,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "papaver-annual-biennial",
@@ -26139,7 +26544,8 @@
           "height": 1050,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pelargonium-graveolens",
@@ -26208,7 +26614,8 @@
           "license": "cc-by-nc",
           "taxon": "Pelargonium graveolens"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "pennisetum",
@@ -26267,7 +26674,8 @@
           "taxon": "Cenchrus alopecuroides",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phacelia-campanularia",
@@ -26330,7 +26738,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/50171"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "phlox-drummondii",
@@ -26396,7 +26805,8 @@
           "license": "cc-by-sa",
           "taxon": "Phlox drummondii"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "portulaca-grandiflora",
@@ -26457,7 +26867,8 @@
           "height": 953,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rudbeckia-hirta",
@@ -26513,7 +26924,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/62742"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "rudbeckia-triloba",
@@ -26572,7 +26984,8 @@
           "license": "cc-by",
           "taxon": "Rudbeckia triloba"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "salvia-annual-biennial",
@@ -26639,7 +27052,8 @@
           "taxon": "Salvia nemorosa",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "salvia-coccinea",
@@ -26698,7 +27112,8 @@
           "license": "cc-by-nc",
           "taxon": "Salvia coccinea"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "salvia-columbariae",
@@ -26761,7 +27176,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/53200"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "salvia-farinacea",
@@ -26822,7 +27238,8 @@
           "license": "cc-by-nc",
           "taxon": "Salvia farinacea"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "sanvitalia-procumbens",
@@ -26885,7 +27302,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/147996"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "senecio-cineraria",
@@ -26954,7 +27372,8 @@
           "license": "cc-by-nc",
           "taxon": "Jacobaea maritima"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "silene-armeria",
@@ -27016,7 +27435,8 @@
           "license": "cc-by-nc",
           "taxon": "Atocion armeria"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "talinum",
@@ -27080,7 +27500,8 @@
           "license": "cc-by-nc",
           "taxon": "Talinum whitei"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "thelesperma",
@@ -27142,7 +27563,8 @@
           "height": 469,
           "source": "Wikimedia Commons"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "tropaeolum-majus",
@@ -27208,7 +27630,8 @@
           "license": "cc-by-nc",
           "taxon": "Tropaeolum majus"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "venidium-fastuosum",
@@ -27272,7 +27695,8 @@
           "license": "cc-by-nc",
           "taxon": "Arctotis fastuosa"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "verbena-annual-biennial",
@@ -27343,7 +27767,8 @@
           "taxon": "Verbena stricta",
           "qualityGrade": "research"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "verbesina-encelioides",
@@ -27415,7 +27840,8 @@
           "license": "cc-by-nc",
           "taxon": "Verbesina encelioides"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "viola-corsica",
@@ -27481,7 +27907,8 @@
           "license": "cc-by-sa",
           "taxon": "Viola corsica"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "xeranthemum-annuum",
@@ -27550,7 +27977,8 @@
           "license": "cc-by-nc",
           "taxon": "Xeranthemum annuum"
         }
-      ]
+      ],
+      "traits": null
     },
     {
       "id": "zinnia-angustifolia",
@@ -27606,7 +28034,8 @@
           "source": "iNaturalist",
           "sourceUrl": "https://www.inaturalist.org/taxa/170438"
         }
-      ]
+      ],
+      "traits": null
     }
   ]
 }
