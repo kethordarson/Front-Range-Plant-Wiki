@@ -1,19 +1,47 @@
 import {
   escapeHtml,
+  FERTILITY_LABELS,
+  FLOWERING_LABELS,
   formatBotanicalHtml,
+  formatJapaneseBeetle,
+  formatMissingStageCaption,
+  formatMonthRanges,
+  formatPhotoStageLabel,
+  formatSeasonsToEstablish,
   formatSourceShort,
+  formatYesNo,
   getInvasiveSeverity,
+  getNotApplicableFields,
   getReferenceSearchTerm,
+  getTraitReviewPaths,
+  GROWTH_RATE_LABELS,
+  labelFor,
+  MONTH_ABBR,
+  MONTH_NAMES,
+  parseTraitsReview,
+  PLANTING_METHOD_LABELS,
+  PLANTING_METHOD_SHORT_LABELS,
   plantsToCsv,
   plantsToPlainText,
+  shouldShowPhotoTaxon,
+  SOIL_TEXTURE_LABELS,
 } from './format.js';
 import {
+  BLOOM_MONTH_VALUES,
   computeFacetCounts,
   createDefaultState,
+  ECOLOGY_FACET_KEYS,
+  FLOWERING_VALUES,
+  getEcologyFacetValues,
+  getMissingPhotoStages,
+  getPlantTraits,
   getRelatedInGenus,
+  GROWTH_RATE_VALUES,
   INVASIVE_NONE,
   matchesPlant,
+  PLANTING_METHOD_VALUES,
   queryStringToState,
+  SOIL_TEXTURE_VALUES,
   sortPlants,
   stateToQueryString,
 } from './filter.js';
@@ -90,6 +118,97 @@ const INVASIVE_ORDER = [
   'Genus has listed spp.',
 ];
 const INVASIVE_NONE_HINT = 'not invasive or aggressive';
+
+/** Image shown for growth stages that still need a verified photo (served from the repo, not media). */
+const PHOTO_PLACEHOLDER_SRC = 'assets/photo-placeholder.svg';
+
+/**
+ * Builds facet options for a researched-trait facet from its values (defined in filter.js).
+ * @param {string} facetKey
+ * @param {Record<string, {label: string, hint?: string}>} labels
+ * @returns {Array<{value: string, label: string, hint?: string}>}
+ */
+function ecologyOptions(facetKey, labels) {
+  return getEcologyFacetValues(facetKey).map((value) => ({ value, ...(labels[value] || { label: value }) }));
+}
+
+/**
+ * Sidebar groups for the researched-trait ("Growing & ecology") facets. `chip` builds the
+ * active-filter chip label from an option label; option values come from filter.js.
+ * @type {Array<{key: string, containerId: string, options: Array<{value: string, label: string, hint?: string, chipLabel?: string}>, chip: (label: string) => string}>}
+ */
+const ECOLOGY_FILTER_GROUPS = [
+  {
+    key: 'flowering',
+    containerId: 'flowering-filters',
+    options: FLOWERING_VALUES.map((v) => ({ value: v, label: FLOWERING_LABELS[v] })),
+    chip: (label) => `Flowering: ${label}`,
+  },
+  {
+    key: 'bloomMonths',
+    containerId: 'bloom-month-filters',
+    options: BLOOM_MONTH_VALUES.map((v) => ({
+      value: v,
+      label: MONTH_ABBR[Number(v) - 1],
+      chipLabel: MONTH_NAMES[Number(v) - 1],
+    })),
+    chip: (label) => `Blooms in: ${label}`,
+  },
+  {
+    key: 'features',
+    containerId: 'feature-filters',
+    options: ecologyOptions('features', {
+      grass: { label: 'Grass' },
+      fallColor: { label: 'Fall color' },
+    }),
+    chip: (label) => label,
+  },
+  {
+    key: 'wildlife',
+    containerId: 'wildlife-filters',
+    options: ecologyOptions('wildlife', {
+      birds: { label: 'Hosts birds' },
+      insects: { label: 'Hosts beneficial insects' },
+    }),
+    chip: (label) => label,
+  },
+  {
+    key: 'beetle',
+    containerId: 'beetle-filters',
+    options: ecologyOptions('beetle', {
+      resistant: { label: 'Resistant' },
+      attracts: { label: 'Attracts beetles' },
+    }),
+    chip: (label) => `Japanese beetle: ${label}`,
+  },
+  {
+    key: 'growthRate',
+    containerId: 'growth-rate-filters',
+    options: GROWTH_RATE_VALUES.map((v) => ({ value: v, label: GROWTH_RATE_LABELS[v] })),
+    chip: (label) => `Growth: ${label}`,
+  },
+  {
+    key: 'plantingMethods',
+    containerId: 'planting-method-filters',
+    options: PLANTING_METHOD_VALUES.map((v) => ({ value: v, ...PLANTING_METHOD_SHORT_LABELS[v] })),
+    chip: (label) => `Planting: ${label}`,
+  },
+  {
+    key: 'soilTexture',
+    containerId: 'soil-texture-filters',
+    options: SOIL_TEXTURE_VALUES.map((v) => ({ value: v, label: SOIL_TEXTURE_LABELS[v] })),
+    chip: (label) => `Soil: ${label}`,
+  },
+  {
+    key: 'review',
+    containerId: 'review-filters',
+    options: ecologyOptions('review', {
+      researched: { label: 'Traits researched' },
+      needsPhotos: { label: 'Needs photo review', hint: 'missing growth-stage photos' },
+    }),
+    chip: (label) => label,
+  },
+];
 
 let allPlants = [];
 let plantById = new Map();
@@ -487,6 +606,40 @@ function initFacetGroups() {
   buildFacetGroup('winter-filters', 'winter', winterOpts);
   buildFacetGroup('invasive-filters', 'invasive', invasiveOpts);
   buildFacetGroup('source-filters', 'sources', sourceOpts);
+
+  for (const group of ECOLOGY_FILTER_GROUPS) {
+    buildFacetGroup(group.containerId, group.key, group.options);
+  }
+
+  const note = $('ecology-filters-note');
+  if (note) {
+    const researched = allPlants.filter((p) => getPlantTraits(p) !== null).length;
+    note.textContent =
+      researched === 0
+        ? 'No plants have researched traits yet, so these filters match nothing for now.'
+        : `Researched so far: ${researched} of ${allPlants.length} plants. Plants with an unknown value never match.`;
+  }
+}
+
+/**
+ * Counts selected options across the researched-trait ("Growing & ecology") facets.
+ * @returns {number}
+ */
+function countActiveEcologyFilters() {
+  return ECOLOGY_FACET_KEYS.reduce((sum, key) => sum + (state[key] instanceof Set ? state[key].size : 0), 0);
+}
+
+/**
+ * Updates the "Growing & ecology" summary badge with the number of active filters inside it.
+ */
+function updateEcologySummary() {
+  const countEl = $('ecology-active-count');
+  if (!countEl) {
+    return;
+  }
+  const active = countActiveEcologyFilters();
+  countEl.hidden = active === 0;
+  countEl.textContent = active === 0 ? '' : `${active} active`;
 }
 
 /**
@@ -521,6 +674,8 @@ function updateFacetControls(counts) {
   if (hideNoxious) {
     hideNoxious.checked = state.hideNoxious;
   }
+
+  updateEcologySummary();
 }
 
 /**
@@ -679,6 +834,16 @@ function renderActiveChips() {
   for (const val of state.sources) {
     chips.push({ type: 'sources', value: val, label: `Source: ${val}` });
   }
+  for (const group of ECOLOGY_FILTER_GROUPS) {
+    for (const val of state[group.key] ?? []) {
+      const option = group.options.find((o) => o.value === val);
+      chips.push({
+        type: group.key,
+        value: val,
+        label: group.chip(option ? option.chipLabel || option.label : val),
+      });
+    }
+  }
 
   if (chips.length === 0) {
     container.innerHTML = '';
@@ -758,6 +923,41 @@ function renderTraitBadges(plant) {
     );
   }
   return badges.join(' ');
+}
+
+/**
+ * Renders small badges for high-value researched traits (grass, fall color,
+ * Japanese-beetle resistant). Unknown values show nothing.
+ * @param {object} plant
+ * @returns {string}
+ */
+function renderEcologyBadges(plant) {
+  const traits = getPlantTraits(plant);
+  if (!traits) {
+    return '';
+  }
+  const badges = [];
+  if (traits.grass === true) {
+    badges.push('<span class="badge eco-badge eco-badge-grass" title="Grass (researched trait)">Grass</span>');
+  }
+  if (traits.fallColor === true) {
+    badges.push('<span class="badge eco-badge eco-badge-fall" title="Fall color (researched trait)">Fall color</span>');
+  }
+  if (traits.japaneseBeetle && traits.japaneseBeetle.resistant === true) {
+    badges.push(
+      '<span class="badge eco-badge eco-badge-beetle" title="Resistant to Japanese beetle (researched trait)">Beetle-resistant</span>'
+    );
+  }
+  return badges.join(' ');
+}
+
+/**
+ * Renders the table "Traits" cell content: book-code badges plus researched-trait badges.
+ * @param {object} plant
+ * @returns {string}
+ */
+function renderAllTraitBadges(plant) {
+  return [renderTraitBadges(plant), renderEcologyBadges(plant)].filter(Boolean).join(' ');
 }
 
 /**
@@ -859,7 +1059,7 @@ function renderResults() {
             <td class="col-category">${escapeHtml(plant.category || '—')}</td>
             <td class="col-size">${escapeHtml(plant.matureHeight)} × ${escapeHtml(plant.matureWidth)}</td>
             <td class="col-native">${renderCoNativeBadge(plant, false)}</td>
-            <td class="col-traits"><div class="traits-wrap">${renderTraitBadges(plant) || '<span class="muted">—</span>'}</div></td>
+            <td class="col-traits"><div class="traits-wrap">${renderAllTraitBadges(plant) || '<span class="muted">—</span>'}</div></td>
             <td class="col-winter">${escapeHtml(plant.winterInterest || '—')}</td>
             <td class="col-invasive">${renderInvasiveBadge(plant)}</td>
             <td class="col-source"${plant.source ? ` title="${escapeHtml(plant.source)}"` : ''}>${
@@ -916,7 +1116,7 @@ function renderResults() {
                 }
               </div>
               <div class="card-traits">
-                ${renderTraitBadges(plant)}
+                ${renderAllTraitBadges(plant)}
                 ${plant.invasive ? renderInvasiveBadge(plant) : ''}
               </div>
               ${
@@ -971,6 +1171,7 @@ function isPresetActive(preset) {
     ['winter', preset.winter || []],
     ['invasive', preset.invasive || []],
     ['sources', preset.sources || []],
+    ...ECOLOGY_FACET_KEYS.map((key) => [key, preset[key] || []]),
   ];
   return (
     !state.search.trim() &&
@@ -1091,6 +1292,132 @@ function getPlantGallery(plant) {
 }
 
 /**
+ * Returns the gallery tiles for a plant: its photos, then one placeholder tile per growth
+ * stage listed in `missingStages`. Photos always come first, so photo N is at index N - 1.
+ * @param {object} plant
+ * @returns {Array<object>} Photo items, plus `{placeholder: true, stage}` items.
+ */
+function getGalleryEntries(plant) {
+  const placeholders = getMissingPhotoStages(plant).map((stage) => ({ placeholder: true, stage }));
+  return [...getPlantGallery(plant), ...placeholders];
+}
+
+/**
+ * Returns the number of real photos (not placeholders) among gallery tiles.
+ * @param {Array<object>} entries
+ * @returns {number}
+ */
+function countGalleryPhotos(entries) {
+  return entries.filter((entry) => !entry.placeholder).length;
+}
+
+/**
+ * Returns the image URL for a gallery tile (placeholders use the bundled placeholder image).
+ * @param {object|undefined} entry
+ * @returns {string}
+ */
+function galleryEntrySrc(entry) {
+  if (!entry) {
+    return '';
+  }
+  return entry.placeholder ? PHOTO_PLACEHOLDER_SRC : mediaUrl(entry.path);
+}
+
+/**
+ * Returns the stage label of a missing-stage placeholder in lower case, e.g. "seedling".
+ * @param {{stage: string}} entry
+ * @returns {string}
+ */
+function placeholderStageText(entry) {
+  return (formatPhotoStageLabel({ stage: entry.stage }) || 'growth-stage').toLowerCase();
+}
+
+/**
+ * Returns alt text for the gallery tile at `idx`. Photos are numbered among photos only,
+ * so placeholders never change "photo N of M".
+ * @param {object} plant
+ * @param {Array<object>} entries From `getGalleryEntries`.
+ * @param {number} idx
+ * @returns {string}
+ */
+function galleryEntryAlt(plant, entries, idx) {
+  const entry = entries[idx];
+  if (!entry) {
+    return '';
+  }
+  if (entry.placeholder) {
+    return `Placeholder: ${placeholderStageText(entry)} photo of ${plant.botanical} needed`;
+  }
+  const stage = formatPhotoStageLabel(entry);
+  const taxon = shouldShowPhotoTaxon(plant, entry) ? ` (${entry.taxon.trim()})` : '';
+  return `${plant.botanical}${taxon}${stage ? ` — ${stage.toLowerCase()}` : ''} — photo ${idx + 1} of ${countGalleryPhotos(entries)}`;
+}
+
+/**
+ * Returns the stage-view counter for the tile at `idx`: "N / M" among real photos, or
+ * "Photo needed" on a placeholder tile.
+ * @param {Array<object>} entries From `getGalleryEntries`.
+ * @param {number} idx
+ * @returns {string}
+ */
+function galleryCounterText(entries, idx) {
+  const entry = entries[idx];
+  if (!entry) {
+    return '';
+  }
+  return entry.placeholder ? 'Photo needed' : `${idx + 1} / ${countGalleryPhotos(entries)}`;
+}
+
+/**
+ * Returns the accessible name of the stage-view "open fullscreen" button for a tile.
+ * @param {object|undefined} entry
+ * @returns {string}
+ */
+function galleryStageTriggerLabel(entry) {
+  return entry && entry.placeholder
+    ? `Open ${placeholderStageText(entry)} photo placeholder in fullscreen lightbox`
+    : 'Open photo in fullscreen lightbox';
+}
+
+/**
+ * Returns plain-text caption for a gallery photo (stage and differing taxon), for accessible names.
+ * @param {object} plant
+ * @param {object} entry
+ * @returns {string}
+ */
+function galleryCaptionText(plant, entry) {
+  return [formatPhotoStageLabel(entry), shouldShowPhotoTaxon(plant, entry) ? entry.taxon.trim() : '']
+    .filter(Boolean)
+    .join(', ');
+}
+
+/**
+ * Returns caption HTML for a gallery tile: the growth stage and framing ("Flowering · close-up")
+ * plus the exact taxon pictured when it differs from the entry; placeholder tiles say which photo
+ * is needed.
+ * @param {object} plant
+ * @param {object|undefined} entry
+ * @returns {string}
+ */
+function galleryCaptionHtml(plant, entry) {
+  if (!entry) {
+    return '';
+  }
+  if (entry.placeholder) {
+    return escapeHtml(formatMissingStageCaption(entry.stage));
+  }
+  const parts = [];
+  const stage = formatPhotoStageLabel(entry);
+  if (stage) {
+    parts.push(escapeHtml(stage));
+  }
+  if (shouldShowPhotoTaxon(plant, entry)) {
+    parts.push(`<span class="photo-taxon">${formatBotanicalHtml(entry.taxon.trim())}</span>`);
+  }
+  return parts.join(' · ');
+}
+
+/**
  * Returns whether the fullscreen gallery lightbox is currently open.
  * @returns {boolean}
  */
@@ -1108,17 +1435,18 @@ function updateLightboxDisplay(plant) {
   if (!lightbox) {
     return;
   }
-  const gallery = getPlantGallery(plant);
-  if (gallery.length === 0) {
+  const entries = getGalleryEntries(plant);
+  if (entries.length === 0) {
     return;
   }
-  activeGalleryIndex = Math.max(0, Math.min(activeGalleryIndex, gallery.length - 1));
-  const activeItem = gallery[activeGalleryIndex];
+  activeGalleryIndex = Math.max(0, Math.min(activeGalleryIndex, entries.length - 1));
+  const activeItem = entries[activeGalleryIndex];
 
   const img = $('lightbox-img');
   if (img) {
-    img.src = mediaUrl(activeItem.path);
-    img.alt = `${plant.botanical} — photo ${activeGalleryIndex + 1} of ${gallery.length}`;
+    img.src = galleryEntrySrc(activeItem);
+    img.alt = galleryEntryAlt(plant, entries, activeGalleryIndex);
+    img.classList.toggle('is-placeholder', Boolean(activeItem.placeholder));
   }
 
   const titleEl = $('lightbox-title');
@@ -1128,15 +1456,24 @@ function updateLightboxDisplay(plant) {
 
   const metaEl = $('lightbox-meta');
   if (metaEl) {
-    const credit = galleryCreditHtml(activeItem);
-    metaEl.innerHTML = `Photo ${activeGalleryIndex + 1} of ${gallery.length}${
-      credit ? ` · ${credit}` : ''
-    }`;
+    const caption = galleryCaptionHtml(plant, activeItem);
+    if (activeItem.placeholder) {
+      metaEl.innerHTML = `<span class="lightbox-placeholder-note">${caption}</span>`;
+    } else {
+      const credit = galleryCreditHtml(activeItem);
+      metaEl.innerHTML = [
+        `Photo ${activeGalleryIndex + 1} of ${countGalleryPhotos(entries)}`,
+        caption,
+        credit,
+      ]
+        .filter(Boolean)
+        .join(' · ');
+    }
   }
 
   const prevBtn = $('lightbox-prev');
   const nextBtn = $('lightbox-next');
-  const disableNav = gallery.length <= 1;
+  const disableNav = entries.length <= 1;
   if (prevBtn) prevBtn.disabled = disableNav;
   if (nextBtn) nextBtn.disabled = disableNav;
 }
@@ -1233,12 +1570,12 @@ function openLightbox(index) {
   if (!plant) {
     return;
   }
-  const gallery = getPlantGallery(plant);
-  if (gallery.length === 0) {
+  const entries = getGalleryEntries(plant);
+  if (entries.length === 0) {
     return;
   }
   if (typeof index === 'number' && Number.isInteger(index)) {
-    activeGalleryIndex = Math.max(0, Math.min(index, gallery.length - 1));
+    activeGalleryIndex = Math.max(0, Math.min(index, entries.length - 1));
     updateGalleryDisplay(plant);
   }
 
@@ -1266,31 +1603,46 @@ function updateGalleryDisplay(plant) {
   if (!container) {
     return;
   }
-  const gallery = getPlantGallery(plant);
-  if (gallery.length === 0) {
+  const entries = getGalleryEntries(plant);
+  if (entries.length === 0) {
     return;
   }
-  activeGalleryIndex = Math.max(0, Math.min(activeGalleryIndex, gallery.length - 1));
-  const activeItem = gallery[activeGalleryIndex];
+  activeGalleryIndex = Math.max(0, Math.min(activeGalleryIndex, entries.length - 1));
+  const activeItem = entries[activeGalleryIndex];
 
   const stageImg = container.querySelector('.gallery-stage img');
-  if (stageImg && stageImg.getAttribute('src') !== mediaUrl(activeItem.path)) {
-    stageImg.classList.add('is-transitioning');
-    stageImg.src = mediaUrl(activeItem.path);
-    stageImg.alt = `${plant.botanical} — photo ${activeGalleryIndex + 1} of ${gallery.length}`;
-    requestAnimationFrame(() => {
-      stageImg.classList.remove('is-transitioning');
-    });
+  if (stageImg) {
+    const src = galleryEntrySrc(activeItem);
+    if (stageImg.getAttribute('src') !== src) {
+      stageImg.classList.add('is-transitioning');
+      stageImg.src = src;
+      requestAnimationFrame(() => {
+        stageImg.classList.remove('is-transitioning');
+      });
+    }
+    // Several placeholders share one image, so alt and styling update even when src doesn't change.
+    stageImg.alt = galleryEntryAlt(plant, entries, activeGalleryIndex);
+    stageImg.classList.toggle('is-placeholder', Boolean(activeItem.placeholder));
   }
 
   const counterEl = container.querySelector('.gallery-counter');
   if (counterEl) {
-    counterEl.textContent = `${activeGalleryIndex + 1} / ${gallery.length}`;
+    counterEl.textContent = galleryCounterText(entries, activeGalleryIndex);
+  }
+
+  const stageTrigger = container.querySelector('.gallery-stage-trigger');
+  if (stageTrigger) {
+    stageTrigger.setAttribute('aria-label', galleryStageTriggerLabel(activeItem));
+  }
+
+  const captionEl = container.querySelector('.gallery-caption');
+  if (captionEl) {
+    captionEl.innerHTML = galleryCaptionHtml(plant, activeItem);
   }
 
   const creditEl = container.querySelector('.gallery-credit');
   if (creditEl) {
-    creditEl.innerHTML = galleryCreditHtml(activeItem);
+    creditEl.innerHTML = activeItem.placeholder ? '' : galleryCreditHtml(activeItem);
   }
 
   const thumbs = container.querySelectorAll('.gallery-thumb');
@@ -1310,9 +1662,11 @@ function updateGalleryDisplay(plant) {
  * @returns {string}
  */
 function renderSpeciesGallery(plant) {
-  const gallery = getPlantGallery(plant);
-  activeGalleryIndex = Math.max(0, Math.min(activeGalleryIndex, Math.max(0, gallery.length - 1)));
-  const activeItem = gallery[activeGalleryIndex] || { path: plant.photo || '', source: '' };
+  const entries = getGalleryEntries(plant);
+  const photoCount = countGalleryPhotos(entries);
+  activeGalleryIndex = Math.max(0, Math.min(activeGalleryIndex, Math.max(0, entries.length - 1)));
+  const activeItem = entries[activeGalleryIndex] || { path: plant.photo || '', source: '' };
+  const activeSrc = galleryEntrySrc(activeItem);
   const isGrid = activeGalleryMode === 'grid';
 
   return `
@@ -1338,31 +1692,51 @@ function renderSpeciesGallery(plant) {
           type="button"
           class="btn btn-secondary gallery-expand-btn"
           data-action="open-lightbox"
-          ${gallery.length === 0 ? 'disabled' : ''}
+          ${entries.length === 0 ? 'disabled' : ''}
         >Expand</button>
       </div>
 
       ${
-        gallery.length === 0
+        entries.length === 0
           ? '<div class="gallery-empty">No photos available</div>'
           : isGrid
             ? `<div class="gallery-grid-2x2">
-                ${gallery
-                  .map(
-                    (item, idx) => `
+                ${entries
+                  .map((item, idx) => {
+                    const caption = galleryCaptionHtml(plant, item);
+                    if (item.placeholder) {
+                      return `
+                    <button
+                      type="button"
+                      class="gallery-grid-item is-placeholder"
+                      data-action="open-lightbox"
+                      data-gallery-index="${idx}"
+                      aria-label="Open placeholder: ${escapeHtml(placeholderStageText(item))} photo needed"
+                    >
+                      <img src="${escapeHtml(galleryEntrySrc(item))}" alt="${escapeHtml(galleryEntryAlt(plant, entries, idx))}" loading="lazy">
+                      <span class="gallery-grid-badge gallery-grid-badge-placeholder">${caption}</span>
+                    </button>`;
+                    }
+                    return `
                     <button
                       type="button"
                       class="gallery-grid-item"
                       data-action="open-lightbox"
                       data-gallery-index="${idx}"
-                      aria-label="Open photo ${idx + 1} of ${gallery.length} in fullscreen"
+                      aria-label="${escapeHtml(
+                        `Open photo ${idx + 1} of ${photoCount}${
+                          galleryCaptionText(plant, item) ? ` (${galleryCaptionText(plant, item)})` : ''
+                        } in fullscreen`
+                      )}"
                     >
-                      <img src="${escapeHtml(mediaUrl(item.path))}" alt="${escapeHtml(plant.botanical)} — photo ${idx + 1}" loading="lazy">
-                      <span class="gallery-grid-badge">${idx + 1} / ${gallery.length}${
+                      <img src="${escapeHtml(galleryEntrySrc(item))}" alt="${escapeHtml(galleryEntryAlt(plant, entries, idx))}" loading="lazy">
+                      <span class="gallery-grid-badge">${
+                        caption ? `<span class="gallery-grid-caption">${caption}</span>` : ''
+                      }<span class="gallery-grid-count">${idx + 1} / ${photoCount}${
                         item.source ? ` · ${escapeHtml(item.source)}` : ''
-                      }</span>
-                    </button>`
-                  )
+                      }</span></span>
+                    </button>`;
+                  })
                   .join('')}
               </div>`
             : `<div class="gallery-stage">
@@ -1370,11 +1744,13 @@ function renderSpeciesGallery(plant) {
                   type="button"
                   class="gallery-stage-trigger"
                   data-action="open-lightbox"
-                  aria-label="Open photo in fullscreen lightbox"
+                  aria-label="${escapeHtml(galleryStageTriggerLabel(activeItem))}"
                 >
                   ${
-                    activeItem.path
-                      ? `<img src="${escapeHtml(mediaUrl(activeItem.path))}" alt="${escapeHtml(plant.botanical)} — photo ${activeGalleryIndex + 1} of ${gallery.length}">`
+                    activeSrc
+                      ? `<img src="${escapeHtml(activeSrc)}" alt="${escapeHtml(galleryEntryAlt(plant, entries, activeGalleryIndex))}"${
+                          activeItem.placeholder ? ' class="is-placeholder"' : ''
+                        }>`
                       : ''
                   }
                 </button>
@@ -1383,34 +1759,39 @@ function renderSpeciesGallery(plant) {
                   class="gallery-nav gallery-prev"
                   data-action="gallery-prev"
                   aria-label="Previous photo"
-                  ${gallery.length <= 1 ? 'disabled' : ''}
+                  ${entries.length <= 1 ? 'disabled' : ''}
                 >‹</button>
                 <button
                   type="button"
                   class="gallery-nav gallery-next"
                   data-action="gallery-next"
                   aria-label="Next photo"
-                  ${gallery.length <= 1 ? 'disabled' : ''}
+                  ${entries.length <= 1 ? 'disabled' : ''}
                 >›</button>
               </div>
               <div class="gallery-meta-bar">
-                <span class="gallery-counter">${activeGalleryIndex + 1} / ${gallery.length}</span>
-                <span class="gallery-credit">${galleryCreditHtml(activeItem)}</span>
+                <span class="gallery-counter">${escapeHtml(galleryCounterText(entries, activeGalleryIndex))}</span>
+                <span class="gallery-caption">${galleryCaptionHtml(plant, activeItem)}</span>
+                <span class="gallery-credit">${activeItem.placeholder ? '' : galleryCreditHtml(activeItem)}</span>
               </div>
               <div class="gallery-thumbs">
-                ${gallery
-                  .map(
-                    (item, idx) => `
+                ${entries
+                  .map((item, idx) => {
+                    const stage = formatPhotoStageLabel(item);
+                    const label = item.placeholder
+                      ? `View placeholder: ${placeholderStageText(item)} photo needed`
+                      : `View photo ${idx + 1}${stage ? ` (${stage})` : ''}`;
+                    return `
                     <button
                       type="button"
-                      class="gallery-thumb ${idx === activeGalleryIndex ? 'is-active' : ''}"
+                      class="gallery-thumb ${idx === activeGalleryIndex ? 'is-active' : ''}${item.placeholder ? ' is-placeholder' : ''}"
                       data-action="gallery-select"
                       data-gallery-index="${idx}"
-                      aria-label="View photo ${idx + 1}"
+                      aria-label="${escapeHtml(label)}"
                     >
-                      <img src="${escapeHtml(mediaUrl(item.path))}" alt="" loading="lazy">
-                    </button>`
-                  )
+                      <img src="${escapeHtml(galleryEntrySrc(item))}" alt="" loading="lazy">
+                    </button>`;
+                  })
                   .join('')}
               </div>`
       }
@@ -1429,11 +1810,11 @@ function stepGallery(delta) {
   if (!plant) {
     return;
   }
-  const gallery = getPlantGallery(plant);
-  if (gallery.length <= 1) {
+  const entries = getGalleryEntries(plant);
+  if (entries.length <= 1) {
     return;
   }
-  activeGalleryIndex = (activeGalleryIndex + delta + gallery.length) % gallery.length;
+  activeGalleryIndex = (activeGalleryIndex + delta + entries.length) % entries.length;
   updateGalleryDisplay(plant);
 }
 
@@ -1583,6 +1964,8 @@ function renderSpeciesPage(plant) {
         }
       </section>
 
+      ${renderEcologySection(plant)}
+
       ${
         plant.statusNotes || plant.bookNotes
           ? `<section class="species-section species-section-full">
@@ -1631,6 +2014,333 @@ function renderSpeciesPage(plant) {
       ${renderExternalReferencesSection(plant)}
     </div>
   `;
+}
+
+/**
+ * Returns escaped text, or '' for null/empty values.
+ * @param {unknown} value
+ * @returns {string}
+ */
+function ecoText(value) {
+  return value === null || value === undefined || value === '' ? '' : escapeHtml(value);
+}
+
+/**
+ * Returns an escaped `<ul>`/`<ol>` of non-empty strings, or '' when there are none.
+ * @param {unknown} list
+ * @param {boolean} [ordered=false]
+ * @param {(v: string) => string} [label]
+ * @returns {string}
+ */
+function ecoList(list, ordered = false, label = (v) => v) {
+  const items = Array.isArray(list) ? list.filter((v) => typeof v === 'string' && v.trim()) : [];
+  if (items.length === 0) {
+    return '';
+  }
+  const tag = ordered ? 'ol' : 'ul';
+  return `<${tag} class="eco-list">${items.map((v) => `<li>${escapeHtml(label(v))}</li>`).join('')}</${tag}>`;
+}
+
+/** Labels for traits objects whose parts are shown as separate rows. */
+const ECO_PARENT_LABELS = { soilPreferences: 'Soil preferences', planting: 'Planting details' };
+
+/**
+ * Rows of the plant page "Growing & Ecology" section. `value` returns HTML ('' = unknown);
+ * `sub` names the part of an object field (`soilPreferences`, `planting`) the row shows;
+ * `note` names the free-text note field shown under the value.
+ * @type {Array<{title: string, rows: Array<{field: string, sub?: string, note?: string, label: string, value: (t: object) => string}>}>}
+ */
+const ECO_SECTION_GROUPS = [
+  {
+    title: 'Origin & habitat',
+    rows: [
+      { field: 'nativeRange', label: 'Native range', value: (t) => ecoText(t.nativeRange) },
+      { field: 'habitat', label: 'Habitat', value: (t) => ecoList(t.habitat) },
+    ],
+  },
+  {
+    title: 'Flowers & foliage',
+    rows: [
+      { field: 'flowering', label: 'Flowering', value: (t) => ecoText(labelFor(FLOWERING_LABELS, t.flowering) || t.flowering) },
+      { field: 'bloomMonths', label: 'Bloom time', value: (t) => ecoText(formatMonthRanges(t.bloomMonths)) },
+      { field: 'firstSeasonBloom', label: 'Blooms first season', value: (t) => formatYesNo(t.firstSeasonBloom) },
+      { field: 'grass', label: 'Grass', value: (t) => formatYesNo(t.grass) },
+      { field: 'fallColor', note: 'fallColorNote', label: 'Fall color', value: (t) => formatYesNo(t.fallColor) },
+    ],
+  },
+  {
+    title: 'Wildlife & pests',
+    rows: [
+      { field: 'hostsBirds', note: 'birdsNote', label: 'Hosts birds', value: (t) => formatYesNo(t.hostsBirds) },
+      {
+        field: 'beneficialInsects',
+        note: 'insectsNote',
+        label: 'Hosts beneficial insects',
+        value: (t) => formatYesNo(t.beneficialInsects),
+      },
+      { field: 'japaneseBeetle', label: 'Japanese beetle', value: (t) => ecoText(formatJapaneseBeetle(t.japaneseBeetle)) },
+    ],
+  },
+  {
+    title: 'Soil',
+    rows: [
+      {
+        field: 'soilPreferences',
+        sub: 'texture',
+        label: 'Soil texture',
+        value: (t) => {
+          const tex = t.soilPreferences?.texture;
+          return Array.isArray(tex) ? ecoText(tex.map((v) => labelFor(SOIL_TEXTURE_LABELS, v) || v).join(', ')) : '';
+        },
+      },
+      { field: 'soilPreferences', sub: 'drainage', label: 'Drainage', value: (t) => ecoText(t.soilPreferences?.drainage) },
+      { field: 'soilPreferences', sub: 'pH', label: 'Soil pH', value: (t) => ecoText(t.soilPreferences?.pH) },
+      {
+        field: 'soilPreferences',
+        sub: 'fertility',
+        label: 'Fertility',
+        value: (t) => ecoText(labelFor(FERTILITY_LABELS, t.soilPreferences?.fertility) || t.soilPreferences?.fertility),
+      },
+      { field: 'soilHealth', label: 'Soil health benefits', value: (t) => ecoText(t.soilHealth) },
+    ],
+  },
+  {
+    title: 'Planting & growth',
+    rows: [
+      {
+        field: 'plantingMethods',
+        label: 'Planting methods (best first)',
+        value: (t) => ecoList(t.plantingMethods, true, (m) => labelFor(PLANTING_METHOD_LABELS, m) || m),
+      },
+      { field: 'planting', sub: 'season', label: 'Planting season', value: (t) => ecoText(t.planting?.season) },
+      { field: 'planting', sub: 'depth', label: 'Planting depth', value: (t) => ecoText(t.planting?.depth) },
+      { field: 'planting', sub: 'amendment', label: 'Soil amendment', value: (t) => ecoText(t.planting?.amendment) },
+      { field: 'planting', sub: 'watering', label: 'Watering after planting', value: (t) => ecoText(t.planting?.watering) },
+      { field: 'growthRate', label: 'Growth rate', value: (t) => ecoText(labelFor(GROWTH_RATE_LABELS, t.growthRate) || t.growthRate) },
+      {
+        field: 'seasonsToEstablish',
+        label: 'Time to establish',
+        value: (t) => ecoText(formatSeasonsToEstablish(t.seasonsToEstablish)),
+      },
+    ],
+  },
+];
+
+/**
+ * Indexes a traits record's valid sources (id, title, http(s) or no URL) and numbers them 1..n
+ * in record order, matching the section's "Sources" list.
+ * @param {object} traits
+ * @returns {Map<string, {n: number, title: string, url: string}>}
+ */
+function indexTraitSources(traits) {
+  const index = new Map();
+  for (const source of Array.isArray(traits.sources) ? traits.sources : []) {
+    if (!source || typeof source.id !== 'string' || index.has(source.id) || !(source.title || source.url)) {
+      continue;
+    }
+    const url = typeof source.url === 'string' && /^https?:\/\//i.test(source.url) ? source.url : '';
+    index.set(source.id, { n: index.size + 1, title: String(source.title || source.url), url });
+  }
+  return index;
+}
+
+/**
+ * Renders superscript citation links ("[1, 3]") for the given source ids.
+ * @param {unknown} ids
+ * @param {Map<string, {n: number, title: string, url: string}>} sourceIndex
+ * @returns {string}
+ */
+function ecoCitationsHtml(ids, sourceIndex) {
+  if (!Array.isArray(ids)) {
+    return '';
+  }
+  const seen = new Set();
+  const links = [];
+  for (const id of ids) {
+    const source = sourceIndex.get(id);
+    if (!source || seen.has(id)) {
+      continue;
+    }
+    seen.add(id);
+    const label = `Source ${source.n}: ${source.title}`;
+    links.push(
+      source.url
+        ? `<a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(
+            source.title
+          )}" aria-label="${escapeHtml(`${label} (opens in a new tab)`)}">${source.n}</a>`
+        : `<span title="${escapeHtml(source.title)}"><span class="visually-hidden">Source </span>${source.n}<span class="visually-hidden">: ${escapeHtml(
+            source.title
+          )}</span></span>`
+    );
+  }
+  return links.length ? ` <sup class="eco-cites">[${links.join(', ')}]</sup>` : '';
+}
+
+/**
+ * Renders the plant page "Growing & Ecology" section from `plant.traits`: every known value with
+ * citations, "Not applicable" fields, review flags and notes, unknown fields listed compactly,
+ * and the numbered source list. Shows a short note when the plant hasn't been researched.
+ * @param {object} plant
+ * @returns {string}
+ */
+function renderEcologySection(plant) {
+  const traits = getPlantTraits(plant);
+  if (!traits) {
+    return `
+      <section class="species-section species-section-full eco-section">
+        <h3>Growing &amp; Ecology</h3>
+        <p class="eco-empty">Not researched yet.</p>
+      </section>`;
+  }
+
+  const sourceIndex = indexTraitSources(traits);
+  const fieldSources = traits.fieldSources && typeof traits.fieldSources === 'object' ? traits.fieldSources : {};
+  const notApplicable = getNotApplicableFields(traits);
+  const { byPath: reviewByPath, general: generalReview } = parseTraitsReview(traits);
+  const shownReviewPaths = new Set();
+  const unknownLabels = [];
+  const naParentsShown = new Set();
+
+  /**
+   * Returns the review flag and note HTML for a row, showing each note only once.
+   * @param {string} field
+   * @param {string} [sub]
+   * @returns {{flag: string, notes: string}}
+   */
+  const reviewFor = (field, sub) => {
+    const paths = getTraitReviewPaths(reviewByPath, field, sub);
+    const notes = [];
+    for (const path of paths) {
+      if (!shownReviewPaths.has(path)) {
+        shownReviewPaths.add(path);
+        notes.push(...reviewByPath.get(path));
+      }
+    }
+    return {
+      flag: paths.length ? ' <span class="eco-review-flag">needs review</span>' : '',
+      notes: notes
+        .map((text) => `<p class="eco-review-note"><span class="visually-hidden">Review note: </span>${escapeHtml(text)}</p>`)
+        .join(''),
+    };
+  };
+
+  const groupsHtml = ECO_SECTION_GROUPS.map((group) => {
+    const rowsHtml = group.rows
+      .map((row) => {
+        const parentLabel = row.sub ? ECO_PARENT_LABELS[row.field] : null;
+        if (notApplicable.has(row.field)) {
+          if (row.sub && naParentsShown.has(row.field)) {
+            return '';
+          }
+          naParentsShown.add(row.field);
+          const review = reviewFor(row.field);
+          return `
+            <div class="eco-fact">
+              <dt>${escapeHtml(parentLabel || row.label)}${review.flag}</dt>
+              <dd><span class="eco-na">Not applicable</span>${review.notes}</dd>
+            </div>`;
+        }
+        const valueHtml = row.value(traits);
+        const noteText = row.note ? traits[row.note] : null;
+        const hasNote = typeof noteText === 'string' && noteText.trim() !== '';
+        if (!valueHtml && !hasNote) {
+          // A null (or all-null) object field is listed once under its own label.
+          const parent = row.sub ? traits[row.field] : null;
+          const parentEmpty =
+            row.sub &&
+            !(
+              parent &&
+              typeof parent === 'object' &&
+              Object.values(parent).some((v) => v !== null && v !== '' && !(Array.isArray(v) && v.length === 0))
+            );
+          const label = parentEmpty ? parentLabel : row.label;
+          if (!unknownLabels.includes(label)) {
+            unknownLabels.push(label);
+          }
+          return '';
+        }
+        const review = reviewFor(row.field, row.sub);
+        const cites = ecoCitationsHtml(fieldSources[row.field], sourceIndex);
+        const noteCites = hasNote ? ecoCitationsHtml(fieldSources[row.note], sourceIndex) : '';
+        const isBlock = valueHtml.startsWith('<ul') || valueHtml.startsWith('<ol');
+        return `
+          <div class="eco-fact">
+            <dt>${escapeHtml(row.label)}${review.flag}</dt>
+            <dd>${
+              valueHtml
+                ? isBlock
+                  ? `${valueHtml}${cites ? `<div class="eco-block-cites">${cites}</div>` : ''}`
+                  : `<span class="eco-value">${valueHtml}</span>${cites}`
+                : ''
+            }${hasNote ? `<p class="eco-note">${escapeHtml(noteText)}${noteCites || (valueHtml ? '' : cites)}</p>` : ''}${
+              review.notes
+            }</dd>
+          </div>`;
+      })
+      .join('');
+    return rowsHtml
+      ? `<div class="eco-group"><h4>${escapeHtml(group.title)}</h4><dl class="eco-facts">${rowsHtml}</dl></div>`
+      : '';
+  }).join('');
+
+  // Review notes for fields with no row shown (e.g. a value left unknown) join the general notes.
+  const otherReview = [
+    ...generalReview,
+    ...[...reviewByPath.entries()]
+      .filter(([path]) => !shownReviewPaths.has(path))
+      .flatMap(([path, notes]) => (notes.length ? notes : [`${path}: flagged for review`])),
+  ];
+  const genus = plant.genus || String(plant.botanical || '').split(/\s+/)[0];
+  const sources = [...sourceIndex.values()];
+
+  return `
+    <section class="species-section species-section-full eco-section">
+      <h3>Growing &amp; Ecology</h3>
+      ${
+        traits.researchScope === 'genus'
+          ? `<p class="eco-scope-note">Researched at the genus level: these values describe <i>${escapeHtml(
+              genus
+            )}</i> in general, not one particular species.</p>`
+          : ''
+      }
+      ${groupsHtml ? `<div class="eco-groups">${groupsHtml}</div>` : ''}
+      ${
+        unknownLabels.length
+          ? `<p class="eco-unknown"><span class="eco-unknown-label">Not yet known:</span> ${escapeHtml(
+              unknownLabels.join(', ')
+            )}</p>`
+          : ''
+      }
+      ${
+        typeof traits.notes === 'string' && traits.notes.trim()
+          ? `<details class="eco-details"><summary>Research notes</summary><p>${escapeHtml(traits.notes)}</p></details>`
+          : ''
+      }
+      ${
+        otherReview.length
+          ? `<details class="eco-details eco-details-review"><summary>Other review notes (${otherReview.length})</summary><ul>${otherReview
+              .map((text) => `<li>${escapeHtml(text)}</li>`)
+              .join('')}</ul></details>`
+          : ''
+      }
+      ${
+        sources.length
+          ? `<div class="eco-sources-wrap">
+              <h4>Sources</h4>
+              <ol class="eco-sources">${sources
+                .map(
+                  (s) =>
+                    `<li>${
+                      s.url
+                        ? `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.title)}</a>`
+                        : escapeHtml(s.title)
+                    }</li>`
+                )
+                .join('')}</ol>
+            </div>`
+          : ''
+      }
+    </section>`;
 }
 
 /**
@@ -2781,6 +3491,10 @@ async function init() {
     isHydrated = true;
 
     initFacetGroups();
+    const ecologyFilters = $('ecology-filters');
+    if (ecologyFilters && countActiveEcologyFilters() > 0) {
+      ecologyFilters.open = true;
+    }
     renderKeyModal();
     renderAll();
     handleHashChange();
