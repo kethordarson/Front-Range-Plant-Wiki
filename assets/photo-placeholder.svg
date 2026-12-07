@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+  <title id="t">Photo needed</title>
+  <desc id="d">Placeholder: no verified photo for this growth stage yet. A manual image search may be needed.</desc>
+  <rect width="800" height="600" fill="#f1eee7"/>
+  <rect x="24" y="24" width="752" height="552" rx="12" fill="none" stroke="#d4cec2" stroke-width="3" stroke-dasharray="14 10"/>
+  <g transform="translate(400 238)" fill="none" stroke="#7b837c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-92" y="-58" width="184" height="128" rx="18"/>
+    <path d="M-40 -58 l14 -26 h52 l14 26"/>
+    <circle cx="0" cy="6" r="36"/>
+    <path d="M58 -34 h12" />
+  </g>
+  <g transform="translate(470 300)" fill="#2f5d3a">
+    <circle r="34" fill="#eef5ef" stroke="#2f5d3a" stroke-width="6"/>
+    <path d="M-4 -18 h8 v16 h16 v8 h-16 v16 h-8 v-16 h-16 v-8 h16z"/>
+  </g>
+  <text x="400" y="420" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#1d241e">Photo needed</text>
+  <text x="400" y="468" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" fill="#5a635b">A manual image search may be needed</text>
+</svg>
