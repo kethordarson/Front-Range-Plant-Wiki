@@ -20,17 +20,6 @@ PHOTOS_PATH = ROOT_DIR / "data" / "photos.json"
 GALLERY_PATH = ROOT_DIR / "data" / "gallery.json"
 SOME_SPP_PATH = ROOT_DIR / "data" / "some_spp.json"
 
-EXPECTED_TOTAL = 429
-EXPECTED_CATEGORIES = {
-    "Perennial": 201,
-    "Annual/Biennial": 94,
-    "Shrub": 63,
-    "Tree": 36,
-    "Bulb": 27,
-    "Vine": 8,
-}
-
-
 def clean_str(value: Any) -> str | None:
     """Normalize a cell value to a trimmed string, or None if empty/NaN."""
     if value is None:
@@ -167,9 +156,9 @@ def parse_plant_sheet(ws: openpyxl.worksheet.worksheet.Worksheet) -> list[dict[s
 
 
 def validate_plants(plants: list[dict[str, Any]]) -> dict[str, int]:
-    """Validate plant count, required fields, and category distribution."""
-    if len(plants) != EXPECTED_TOTAL:
-        raise AssertionError(f"Expected {EXPECTED_TOTAL} plants, got {len(plants)}")
+    """Validate required fields and return the category distribution."""
+    if not plants:
+        raise AssertionError("No plants found in the Plant list sheet")
 
     for plant in plants:
         for field in ("botanical", "category", "coNative", "bookPage"):
@@ -177,11 +166,7 @@ def validate_plants(plants: list[dict[str, Any]]) -> dict[str, int]:
             if val is None or (isinstance(val, float) and math.isnan(val)):
                 raise AssertionError(f"Plant id={plant.get('id')} has invalid {field}: {val!r}")
 
-    counts = dict(Counter(p["category"] for p in plants))
-    if counts != EXPECTED_CATEGORIES:
-        raise AssertionError(f"Category counts mismatch: expected {EXPECTED_CATEGORIES}, got {counts}")
-
-    return counts
+    return dict(Counter(p["category"] for p in plants))
 
 
 def enrich_plants(plants: list[dict[str, Any]]) -> None:

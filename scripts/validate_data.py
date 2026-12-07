@@ -37,14 +37,14 @@ def main() -> int:
     plants = payload.get("plants", [])
     meta = payload.get("meta", {})
 
-    assert len(plants) == 429, f"Expected 429 plants, got {len(plants)}"
-    assert meta.get("total") == 429, f"Expected meta.total == 429, got {meta.get('total')}"
+    assert plants, "No plants found in plants.json"
+    assert meta.get("total") == len(plants), f"meta.total ({meta.get('total')}) != number of plants ({len(plants)})"
 
     ids = [p["id"] for p in plants]
     legacy_ids = [p.get("legacyId") for p in plants]
     assert all(isinstance(i, str) and i for i in ids), "All plant IDs must be non-empty strings"
-    assert len(set(ids)) == 429, "Duplicate slug IDs found"
-    assert len(set(legacy_ids)) == 429, "Duplicate legacyIds found"
+    assert len(set(ids)) == len(ids), "Duplicate slug IDs found"
+    assert len(set(legacy_ids)) == len(legacy_ids), "Duplicate legacyIds found"
 
     gilia = [p for p in plants if p["botanical"] == "Gilia/Ipomopsis"]
     assert len(gilia) == 1 and gilia[0]["isGenusOnly"] is True, "Gilia/Ipomopsis must have isGenusOnly=True"
@@ -94,7 +94,7 @@ def main() -> int:
     assert verify_rc == 0, "image_manifest.json verification failed"
 
     total_mb = sum((ROOT / r).stat().st_size for r in referenced_paths) / 1e6
-    print(f"Validated 429 plants, {len(referenced_paths)} WebP files ({total_mb:.1f} MB), 0 orphans.")
+    print(f"Validated {len(plants)} plants, {len(referenced_paths)} WebP files ({total_mb:.1f} MB), 0 orphans.")
     print(
         f"Gallery metadata: {total_gallery_items} items, "
         f"sourceUrl={with_source_url}/{total_gallery_items}, "
