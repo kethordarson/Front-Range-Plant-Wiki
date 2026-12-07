@@ -235,6 +235,14 @@ test('loadListsState prefers the versioned key, then legacy migration, then a de
 
   const corruptCurrent = loadListsState({ current: '{bad', legacy: '["artemisia"]' }, resolveId);
   assert.equal(corruptCurrent.source, 'legacy');
+  assert.equal(corruptCurrent.needsPersist, false, 'unreadable current value is not overwritten on load');
+
+  const futureCurrent = loadListsState(
+    { current: '{"version":2,"lists":[{"id":"list-1","name":"A","plantIds":[]}]}', legacy: '["artemisia"]' },
+    resolveId
+  );
+  assert.equal(futureCurrent.source, 'legacy');
+  assert.equal(futureCurrent.needsPersist, false);
 
   const fresh = loadListsState({}, resolveId);
   assert.equal(fresh.source, 'default');

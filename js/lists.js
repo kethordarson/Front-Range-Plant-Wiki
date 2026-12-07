@@ -388,6 +388,8 @@ export function migrateLegacySavedIds(raw, resolveId = identityResolve) {
  * @param {(rawId: string|number) => string|null} [resolveId]
  * @returns {{state: ListsState, source: 'current'|'legacy'|'default', needsPersist: boolean}}
  *   `needsPersist` is true when the result should be written back (legacy migration or ID rewrite).
+ *   An existing but unreadable versioned value (corrupt, or written by a newer format) is never
+ *   flagged for overwrite on load.
  */
 export function loadListsState({ current = null, legacy = null } = {}, resolveId = identityResolve) {
   const parsed = parseListsState(current, resolveId);
@@ -396,7 +398,7 @@ export function loadListsState({ current = null, legacy = null } = {}, resolveId
   }
   const migratedState = migrateLegacySavedIds(legacy, resolveId);
   if (migratedState) {
-    return { state: migratedState, source: 'legacy', needsPersist: true };
+    return { state: migratedState, source: 'legacy', needsPersist: !current };
   }
   return { state: createListsState(), source: 'default', needsPersist: false };
 }

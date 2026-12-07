@@ -96,6 +96,8 @@ let plantByLegacyId = new Map();
 let metaData = { source: '', total: 0, key: [] };
 let state = createDefaultState();
 let listsState = createListsState();
+// False until stored lists are loaded; blocks writes so a placeholder can't overwrite real lists.
+let listsLoaded = false;
 let listsStorageWritable = true;
 /** @type {{type: 'rename'|'delete', listId: string}|null} Row being renamed or confirmed for deletion. */
 let listsModalMode = null;
@@ -269,6 +271,7 @@ function loadLists() {
     resolveStoredPlantId
   );
   listsState = loaded;
+  listsLoaded = true;
   if (needsPersist && listsStorageWritable) {
     persistLists();
   }
@@ -277,11 +280,12 @@ function loadLists() {
 
 /**
  * Replaces the lists state, persisting and re-deriving `savedIds` when it actually changed.
+ * Ignored until stored lists have been loaded.
  * @param {object} nextListsState
  * @returns {boolean} Whether anything changed.
  */
 function commitLists(nextListsState) {
-  if (nextListsState === listsState) {
+  if (!listsLoaded || nextListsState === listsState) {
     return false;
   }
   listsState = nextListsState;
@@ -2013,7 +2017,7 @@ function renderListsManager(focusSelector = null) {
  */
 function openListsModal() {
   const modal = $('lists-modal');
-  if (!modal) {
+  if (!modal || !listsLoaded) {
     return;
   }
   listsModalMode = null;
@@ -2066,6 +2070,12 @@ function handleListsManagerClick(e) {
     return;
   }
   const { listAction } = btn.dataset;
+  if (!getList(listsState, listId)) {
+    // Row is stale (list deleted in another tab): redraw and keep focus in the dialog.
+    listsModalMode = null;
+    renderListsManager('input[name="active-list-choice"]:checked');
+    return;
+  }
   if (listAction === 'rename' || listAction === 'delete') {
     setListsModalMode({ type: listAction, listId });
     return;
@@ -2081,7 +2091,7 @@ function handleListsManagerClick(e) {
       announceListsStatus(`Deleted “${list.name}”. “${activeListName()}” is the active list.`);
       refreshAfterListsChange();
     }
-    renderListsManager('#lists-modal-title');
+    renderListsManager('input[name="active-list-choice"]:checked');
   }
 }
 
@@ -2181,6 +2191,9 @@ function handleListsStorageEvent(e) {
     ? setActiveList(parsed.state, previousActiveId)
     : parsed.state;
   syncSavedIds();
+  if (listsModalMode && !getList(listsState, listsModalMode.listId)) {
+    listsModalMode = null;
+  }
   if (isModalShown('lists-modal') && !listsModalMode) {
     const hadFocus = Boolean($('lists-manager')?.contains(document.activeElement));
     renderListsManager(hadFocus ? 'input[name="active-list-choice"]:checked' : null);
