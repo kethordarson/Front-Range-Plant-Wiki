@@ -13,8 +13,8 @@ jobs:
     name: JavaScript unit tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: lts/*
       - run: node --test tests/*.test.js
@@ -23,8 +23,8 @@ jobs:
     name: Data build & validation
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
           cache: pip
@@ -43,7 +43,7 @@ jobs:
       # the ~245 MB download only happens when the image set changes.
       - name: Cache plant images
         id: images
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: images
           key: images-${{ hashFiles('data/image_manifest.json') }}
