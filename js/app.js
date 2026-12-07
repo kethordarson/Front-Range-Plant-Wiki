@@ -1,6 +1,7 @@
 import {
   escapeHtml,
   formatBotanicalHtml,
+  formatSourceShort,
   getInvasiveSeverity,
   getReferenceSearchTerm,
   plantsToCsv,
@@ -146,7 +147,7 @@ const TABLE_SORT_COLUMN_MAP = {
   'height-desc': { col: 'height', dir: 'descending' },
   'co-native': { col: 'co-native', dir: 'ascending' },
   invasive: { col: 'invasive', dir: 'ascending' },
-  page: { col: 'page', dir: 'ascending' },
+  source: { col: 'source', dir: 'ascending' },
 };
 
 /**
@@ -173,7 +174,9 @@ function collectOptions(preferred, getter, numeric = false) {
   }
   const ordered = preferred.filter((v) => present.has(v));
   const rest = [...present].filter((v) => !preferred.includes(v));
-  rest.sort((a, b) => (numeric ? Number(a) - Number(b) : a.localeCompare(b)));
+  rest.sort((a, b) =>
+    numeric ? Number(a) - Number(b) : a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' })
+  );
   return [...ordered, ...rest];
 }
 
@@ -471,9 +474,9 @@ function initFacetGroups() {
     label: v,
   }));
   invasiveOpts.push({ value: INVASIVE_NONE, label: 'No', hint: INVASIVE_NONE_HINT });
-  const pageOpts = collectOptions([], (p) => p.bookPage, true).map((v) => ({
+  const sourceOpts = collectOptions([], (p) => p.source).map((v) => ({
     value: v,
-    label: `Page ${v}`,
+    label: v,
   }));
 
   buildFacetGroup('category-filters', 'categories', categoryOpts);
@@ -483,7 +486,7 @@ function initFacetGroups() {
   buildFacetGroup('trait-filters', 'traits', TRAIT_OPTIONS);
   buildFacetGroup('winter-filters', 'winter', winterOpts);
   buildFacetGroup('invasive-filters', 'invasive', invasiveOpts);
-  buildFacetGroup('page-filters', 'pages', pageOpts);
+  buildFacetGroup('source-filters', 'sources', sourceOpts);
 }
 
 /**
@@ -673,8 +676,8 @@ function renderActiveChips() {
       label: val === INVASIVE_NONE ? 'Status: Not invasive or aggressive' : `Status: ${val}`,
     });
   }
-  for (const val of state.pages) {
-    chips.push({ type: 'pages', value: val, label: `Page ${val}` });
+  for (const val of state.sources) {
+    chips.push({ type: 'sources', value: val, label: `Source: ${val}` });
   }
 
   if (chips.length === 0) {
@@ -859,7 +862,9 @@ function renderResults() {
             <td class="col-traits"><div class="traits-wrap">${renderTraitBadges(plant) || '<span class="muted">—</span>'}</div></td>
             <td class="col-winter">${escapeHtml(plant.winterInterest || '—')}</td>
             <td class="col-invasive">${renderInvasiveBadge(plant)}</td>
-            <td class="col-page">${plant.bookPage != null ? escapeHtml(plant.bookPage) : '—'}</td>
+            <td class="col-source"${plant.source ? ` title="${escapeHtml(plant.source)}"` : ''}>${
+              plant.source ? escapeHtml(formatSourceShort(plant.source)) : '—'
+            }</td>
             <td class="col-save">${renderSaveButton(plant)}</td>
           </tr>`;
       })
@@ -902,7 +907,13 @@ function renderResults() {
                 <span class="badge category-badge">${escapeHtml(plant.category || '')}</span>
                 ${plant.coNative ? renderCoNativeBadge(plant, true) : ''}
                 ${plant.winterInterest ? `<span class="badge winter-badge">${escapeHtml(plant.winterInterest)}</span>` : ''}
-                ${plant.bookPage != null ? `<span class="badge page-badge">p. ${escapeHtml(plant.bookPage)}</span>` : ''}
+                ${
+                  plant.source
+                    ? `<span class="badge source-badge" title="${escapeHtml(plant.source)}">${escapeHtml(
+                        formatSourceShort(plant.source)
+                      )}</span>`
+                    : ''
+                }
               </div>
               <div class="card-traits">
                 ${renderTraitBadges(plant)}
@@ -959,7 +970,7 @@ function isPresetActive(preset) {
     ['traits', preset.traits || []],
     ['winter', preset.winter || []],
     ['invasive', preset.invasive || []],
-    ['pages', preset.pages || []],
+    ['sources', preset.sources || []],
   ];
   return (
     !state.search.trim() &&
@@ -1499,7 +1510,7 @@ function renderSpeciesPage(plant) {
         <p class="species-common">${escapeHtml(plant.common || 'No common name listed')}</p>
         <div class="species-badges">
           <span class="badge category-badge">${escapeHtml(plant.category || 'Uncategorized')}</span>
-          ${plant.bookPage != null ? `<span class="badge page-badge">Book page ${escapeHtml(plant.bookPage)}</span>` : ''}
+          ${plant.source ? `<span class="badge source-badge">Source: ${escapeHtml(plant.source)}</span>` : ''}
           ${plant.isGenusOnly ? '<span class="badge genus-badge">Genus-only entry</span>' : ''}
         </div>
         <p id="species-lists-note" class="species-lists-note">${speciesListsNoteHtml(plant)}</p>

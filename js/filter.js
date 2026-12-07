@@ -85,7 +85,7 @@ export function createDefaultState() {
     widths: new Set(),
     winter: new Set(),
     invasive: new Set(),
-    pages: new Set(),
+    sources: new Set(),
     hideNoxious: false,
     savedOnly: false,
     sort: 'botanical-asc',
@@ -165,7 +165,7 @@ export function matchesPlant(plant, state, savedIds) {
     return false;
   }
 
-  if (state.pages.size > 0 && !state.pages.has(String(plant.bookPage ?? ''))) {
+  if (state.sources.size > 0 && !state.sources.has(plant.source ?? '')) {
     return false;
   }
 
@@ -274,12 +274,16 @@ export function sortPlants(plants, sortKey) {
         return rankA !== rankB ? rankA - rankB : compareBotanical(a, b);
       });
 
-    case 'page':
+    case 'source':
       return copy.sort((a, b) => {
-        const pageA = a.bookPage != null ? Number(a.bookPage) : Infinity;
-        const pageB = b.bookPage != null ? Number(b.bookPage) : Infinity;
-        if (pageA !== pageB) {
-          return pageA - pageB;
+        // Natural order so "p. 9" sorts before "p. 39"; plants without a source go last.
+        const srcA = a.source || '';
+        const srcB = b.source || '';
+        if (srcA !== srcB) {
+          if (!srcA || !srcB) {
+            return srcA ? -1 : 1;
+          }
+          return srcA.localeCompare(srcB, undefined, { numeric: true, sensitivity: 'base' });
         }
         if (a.row !== b.row) {
           return (a.row ?? 0) - (b.row ?? 0);
@@ -440,7 +444,7 @@ export function computeFacetCounts(allPlants, state, savedIds) {
     widths: countMultiMatcherFacet(allPlants, state, savedIds, 'widths', WIDTH_MATCHERS),
     winter: countSingleValueFacet(allPlants, state, savedIds, 'winter', (p) => p.winterInterest),
     invasive: countSingleValueFacet(allPlants, state, savedIds, 'invasive', getInvasiveFacetValue),
-    pages: countSingleValueFacet(allPlants, state, savedIds, 'pages', (p) => p.bookPage),
+    sources: countSingleValueFacet(allPlants, state, savedIds, 'sources', (p) => p.source),
   };
 }
 
@@ -452,8 +456,13 @@ const QUERY_SET_KEYS = [
   ['trait', 'traits'],
   ['winter', 'winter'],
   ['invasive', 'invasive'],
-  ['page', 'pages'],
 ];
+
+/** Facets whose values may contain commas: one repeated URL parameter per value (`source=a&source=b`). */
+const QUERY_REPEATED_KEYS = [['source', 'sources']];
+
+/** Book used by the original dataset; old `?page=N` links map to its citation. */
+const LEGACY_BOOK_SOURCE = 'The Undaunted Garden, p. ';
 
 /**
  * Serializes non-default filter, sort, and view fields into a URL query string (without leading `?`).
@@ -468,6 +477,11 @@ export function stateToQueryString(state) {
   for (const [paramKey, stateKey] of QUERY_SET_KEYS) {
     if (state[stateKey] instanceof Set && state[stateKey].size > 0) {
       params.set(paramKey, [...state[stateKey]].join(','));
+    }
+  }
+  for (const [paramKey, stateKey] of QUERY_REPEATED_KEYS) {
+    for (const value of state[stateKey] ?? []) {
+      params.append(paramKey, value);
     }
   }
   if (state.hideNoxious) {
@@ -511,6 +525,23 @@ export function queryStringToState(searchStr) {
       }
     }
   }
+  for (const [paramKey, stateKey] of QUERY_REPEATED_KEYS) {
+    for (const value of params.getAll(paramKey)) {
+      if (value.trim()) {
+        state[stateKey].add(value.trim());
+      }
+    }
+  }
+  // Backwards compatibility: `page=39` (from before the Source field) -> that book page's source.
+  const legacyPages = params.get('page');
+  if (legacyPages) {
+    for (const item of legacyPages.split(',')) {
+      const n = item.trim();
+      if (/^\d+$/.test(n)) {
+        state.sources.add(`${LEGACY_BOOK_SOURCE}${n}`);
+      }
+    }
+  }
   if (params.get('hideNoxious') === '1') {
     state.hideNoxious = true;
   }
@@ -519,7 +550,7 @@ export function queryStringToState(searchStr) {
   }
   const sort = params.get('sort');
   if (sort) {
-    state.sort = sort;
+    state.sort = sort === 'page' ? 'source' : sort;
   }
   const view = params.get('view');
   if (view === 'cards' || view === 'table') {

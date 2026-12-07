@@ -38,7 +38,7 @@ const CSV_COLUMNS = [
   { header: 'Invasive / aggressive', get: (p) => p.invasive },
   { header: 'Status notes', get: (p) => p.statusNotes },
   { header: 'Book notes', get: (p) => p.bookNotes },
-  { header: 'Book page', get: (p) => p.bookPage },
+  { header: 'Source', get: (p) => p.source },
   { header: 'Mature height', get: (p) => p.matureHeight },
   { header: 'Mature width', get: (p) => p.matureWidth },
   { header: 'Size notes', get: (p) => p.sizeNote },
@@ -47,6 +47,23 @@ const CSV_COLUMNS = [
 ];
 
 const NON_ITALIC_RANKS = new Set(['var.', 'subsp.', 'ssp.', 'f.', 'cv.', 'spp.', 'sp.']);
+
+/**
+ * Returns a compact label for a source citation, for narrow table cells and badges:
+ * "The Undaunted Garden, p. 42" -> "p. 42"; other sources are shortened to 24 characters.
+ * @param {string|null|undefined} source
+ * @returns {string}
+ */
+export function formatSourceShort(source) {
+  if (!source) {
+    return '';
+  }
+  const text = String(source).trim();
+  if (/^The Undaunted Garden, p\. ?\d+/i.test(text)) {
+    return text.replace(/^The Undaunted Garden, /i, '');
+  }
+  return text.length > 24 ? `${text.slice(0, 23).trimEnd()}…` : text;
+}
 
 /**
  * Escapes HTML special characters so untrusted strings render safely as text.

@@ -92,9 +92,9 @@ h1, h2, h3 {
 .tabular-nums,
 .result-count,
 .filter-count,
-.col-page,
-td.col-page,
-th.col-page {
+.col-source,
+td.col-source,
+th.col-source {
   font-variant-numeric: tabular-nums;
 }
 
@@ -1270,7 +1270,7 @@ th.col-page {
 .category-badge,
 .native-badge,
 .winter-badge,
-.page-badge,
+.source-badge,
 .genus-badge,
 .invasive-badge {
   display: inline-flex;

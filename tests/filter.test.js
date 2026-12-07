@@ -28,7 +28,7 @@ const SAMPLE_PLANTS = [
     coNative: 'Some spp.',
     winterInterest: 'Evergreen',
     invasive: null,
-    bookPage: 43,
+    source: 'The Undaunted Garden, p. 43',
     heightMinIn: 12,
     heightMaxIn: 36,
     widthMinIn: 24,
@@ -50,7 +50,7 @@ const SAMPLE_PLANTS = [
     coNative: 'No',
     winterInterest: null,
     invasive: 'Aggressive',
-    bookPage: 39,
+    source: 'The Undaunted Garden, p. 39',
     heightMinIn: 24,
     heightMaxIn: 36,
     widthMinIn: 18,
@@ -71,7 +71,7 @@ const SAMPLE_PLANTS = [
     coNative: 'No',
     winterInterest: 'Evergreen',
     invasive: 'CO List A',
-    bookPage: 42,
+    source: 'The Undaunted Garden, p. 42',
     heightMinIn: 4,
     heightMaxIn: 8,
     widthMinIn: 12,
@@ -234,4 +234,33 @@ test('getRelatedInGenus excludes the active plant', () => {
     rel.map((p) => p.id),
     ['salvia-annual-biennial', 'salvia-aethiopis']
   );
+});
+
+test('source facet filters, counts, and round-trips through the URL', () => {
+  const s = createDefaultState();
+  s.sources.add('The Undaunted Garden, p. 39');
+  assert.deepEqual(
+    SAMPLE_PLANTS.filter((p) => matchesPlant(p, s, new Set())).map((p) => p.id),
+    ['centranthus-ruber']
+  );
+  const counts = computeFacetCounts(SAMPLE_PLANTS, createDefaultState(), new Set());
+  assert.equal(counts.sources['The Undaunted Garden, p. 42'], 1);
+  s.sources.add('Some other source, 2nd ed.');
+  const back = queryStringToState(stateToQueryString(s));
+  assert.deepEqual([...back.sources], ['The Undaunted Garden, p. 39', 'Some other source, 2nd ed.']);
+});
+
+test('legacy page= links and sort=page map to the Source field', () => {
+  const s = queryStringToState('?page=39,43&sort=page');
+  assert.deepEqual([...s.sources].sort(), ['The Undaunted Garden, p. 39', 'The Undaunted Garden, p. 43']);
+  assert.equal(s.sort, 'source');
+});
+
+test('sortPlants source sorts naturally and puts missing sources last', () => {
+  const plants = [
+    { id: 'b', botanical: 'B', source: 'The Undaunted Garden, p. 39', row: 2 },
+    { id: 'none', botanical: 'A', row: 1 },
+    { id: 'c', botanical: 'C', source: 'The Undaunted Garden, p. 9', row: 3 },
+  ];
+  assert.deepEqual(sortPlants(plants, 'source').map((p) => p.id), ['c', 'b', 'none']);
 });

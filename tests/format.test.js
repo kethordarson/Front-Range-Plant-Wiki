@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import {
   escapeHtml,
   formatBotanicalHtml,
+  formatSourceShort,
   getInvasiveSeverity,
   getReferenceSearchTerm,
   plantsToCsv,
@@ -61,7 +62,7 @@ test('plantsToCsv and plantsToPlainText format plant records cleanly', () => {
       coNative: 'No',
       invasive: 'Aggressive',
       plantPortrait: true,
-      bookPage: 39,
+      source: 'The Undaunted Garden, p. 39',
     },
   ];
   const csv = plantsToCsv(sample);
@@ -73,4 +74,17 @@ test('plantsToCsv and plantsToPlainText format plant records cleanly', () => {
     txt,
     'Centranthus ruber (red valerian, "Jupiter") | 2–3 ft × 1.5–3 ft | Perennial | CO Native: No | Status: Aggressive'
   );
+});
+
+test('formatSourceShort shortens book citations and long sources', () => {
+  assert.equal(formatSourceShort('The Undaunted Garden, p. 42'), 'p. 42');
+  assert.equal(formatSourceShort('CSU Extension'), 'CSU Extension');
+  assert.equal(formatSourceShort('Colorado State University Extension fact sheet 7.242'), 'Colorado State Universi…');
+  assert.equal(formatSourceShort(null), '');
+});
+
+test('plantsToCsv exports the Source column', () => {
+  const csv = plantsToCsv([{ botanical: 'Centranthus ruber', source: 'The Undaunted Garden, p. 39' }]);
+  assert.ok(csv.split(/\r?\n/)[0].includes('Source'));
+  assert.ok(csv.includes('The Undaunted Garden, p. 39'));
 });
