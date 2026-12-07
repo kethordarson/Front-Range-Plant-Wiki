@@ -1,0 +1,730 @@
+{
+  "centranthus-ruber": {
+    "botanical": "Centranthus ruber",
+    "coNative": "No",
+    "stageScheme": "flowering",
+    "requiredStages": [
+      "seedling",
+      "flowering",
+      "foliage"
+    ],
+    "items": [
+      {
+        "path": "images/gallery/centranthus-ruber--flowering-1.webp",
+        "thumb": "images/thumbs/centranthus-ruber--flowering-1.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "flowering",
+        "framing": "wide",
+        "taxon": "Centranthus ruber",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/215762760",
+        "attribution": "(c) karstenvisser, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 381504438,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/centranthus-ruber--flowering-2.webp",
+        "thumb": "images/thumbs/centranthus-ruber--flowering-2.webp",
+        "width": 1054,
+        "height": 1400,
+        "stage": "flowering",
+        "framing": "close",
+        "taxon": "Centranthus ruber",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/207004022",
+        "attribution": "(c) Johnny Roger Pedersen, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 366104884,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/centranthus-ruber--foliage-1.webp",
+        "thumb": "images/thumbs/centranthus-ruber--foliage-1.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "foliage",
+        "framing": "wide",
+        "taxon": "Centranthus ruber",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/204903043",
+        "attribution": "(c) quantobasta, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 362234519,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/centranthus-ruber--foliage-2.webp",
+        "thumb": "images/thumbs/centranthus-ruber--foliage-2.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "foliage",
+        "framing": "close",
+        "taxon": "Centranthus ruber",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/165765127",
+        "attribution": "(c) Jacek Pietruszewski, some rights reserved (CC BY)",
+        "license": "cc-by",
+        "photoId": 286977580,
+        "qualityGrade": "research"
+      }
+    ],
+    "missingStages": [
+      "seedling"
+    ],
+    "missingFraming": []
+  },
+  "helianthus-maximiliani": {
+    "botanical": "Helianthus maximiliani",
+    "coNative": "Yes",
+    "stageScheme": "flowering",
+    "requiredStages": [
+      "seedling",
+      "flowering",
+      "foliage"
+    ],
+    "items": [
+      {
+        "path": "images/gallery/helianthus-maximiliani--flowering-1.webp",
+        "thumb": "images/thumbs/helianthus-maximiliani--flowering-1.webp",
+        "width": 1400,
+        "height": 1278,
+        "stage": "flowering",
+        "framing": "wide",
+        "taxon": "Helianthus maximiliani",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/141626767",
+        "attribution": "(c) Ann M Grant, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 242672902,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/helianthus-maximiliani--flowering-2.webp",
+        "thumb": "images/thumbs/helianthus-maximiliani--flowering-2.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "flowering",
+        "framing": "close",
+        "taxon": "Helianthus maximiliani",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/135625802",
+        "attribution": "(c) Anders Hastings, some rights reserved (CC BY)",
+        "license": "cc-by",
+        "photoId": 231351328,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/helianthus-maximiliani--foliage-1.webp",
+        "thumb": "images/thumbs/helianthus-maximiliani--foliage-1.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "foliage",
+        "framing": "wide",
+        "taxon": "Helianthus maximiliani",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/299992527",
+        "attribution": "(c) sls42, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 540488112,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/helianthus-maximiliani--foliage-2.webp",
+        "thumb": "images/thumbs/helianthus-maximiliani--foliage-2.webp",
+        "width": 1400,
+        "height": 1050,
+        "stage": "foliage",
+        "framing": "close",
+        "taxon": "Helianthus maximiliani",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/319833221",
+        "attribution": "(c) sls42, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 578188280,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/helianthus-maximiliani--fruit-1.webp",
+        "thumb": "images/thumbs/helianthus-maximiliani--fruit-1.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "fruit",
+        "framing": "close",
+        "taxon": "Helianthus maximiliani",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/97437738",
+        "attribution": "(c) Austin Phillippe, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 162050494,
+        "qualityGrade": "research"
+      }
+    ],
+    "missingStages": [
+      "seedling"
+    ],
+    "missingFraming": []
+  },
+  "erianthus-ravennae": {
+    "botanical": "Erianthus ravennae",
+    "coNative": "No",
+    "stageScheme": "grass",
+    "requiredStages": [
+      "seedling",
+      "flowering",
+      "foliage"
+    ],
+    "items": [
+      {
+        "path": "images/gallery/erianthus-ravennae--flowering-1.webp",
+        "thumb": "images/thumbs/erianthus-ravennae--flowering-1.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "flowering",
+        "framing": "wide",
+        "taxon": "Tripidium ravennae",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/139812139",
+        "attribution": "(c) Barbara L. Wilson, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 239204169,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/erianthus-ravennae--flowering-2.webp",
+        "thumb": "images/thumbs/erianthus-ravennae--flowering-2.webp",
+        "width": 787,
+        "height": 1400,
+        "stage": "flowering",
+        "framing": "wide",
+        "taxon": "Tripidium ravennae",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/323496013",
+        "attribution": "(c) Juliana Quant, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 585351251,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/erianthus-ravennae--flowering-3.webp",
+        "thumb": "images/thumbs/erianthus-ravennae--flowering-3.webp",
+        "width": 1390,
+        "height": 1400,
+        "stage": "flowering",
+        "framing": "close",
+        "taxon": "Tripidium ravennae",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/137288219",
+        "attribution": "(c) Lyrae, some rights reserved (CC BY)",
+        "license": "cc-by",
+        "photoId": 234440377,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/erianthus-ravennae--flowering-4.webp",
+        "thumb": "images/thumbs/erianthus-ravennae--flowering-4.webp",
+        "width": 1400,
+        "height": 1050,
+        "stage": "flowering",
+        "framing": "close",
+        "taxon": "Tripidium ravennae",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/18481176",
+        "attribution": "(c) Barbara L. Wilson, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 28260226,
+        "qualityGrade": "research"
+      }
+    ],
+    "missingStages": [
+      "seedling",
+      "foliage"
+    ],
+    "missingFraming": []
+  },
+  "juniperus-virginiana": {
+    "botanical": "Juniperus virginiana",
+    "coNative": "No",
+    "stageScheme": "conifer",
+    "requiredStages": [
+      "seedling",
+      "foliage",
+      "cones"
+    ],
+    "items": [
+      {
+        "path": "images/gallery/juniperus-virginiana--foliage-1.webp",
+        "thumb": "images/thumbs/juniperus-virginiana--foliage-1.webp",
+        "width": 1400,
+        "height": 1050,
+        "stage": "foliage",
+        "framing": "wide",
+        "taxon": "Juniperus virginiana",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/5000178",
+        "attribution": "(c) Rachel H., some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 6112055,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/juniperus-virginiana--foliage-2.webp",
+        "thumb": "images/thumbs/juniperus-virginiana--foliage-2.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "foliage",
+        "framing": "close",
+        "taxon": "Juniperus virginiana",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/96689604",
+        "attribution": "(c) i-am-tommy, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 160667512,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/juniperus-virginiana--cones-1.webp",
+        "thumb": "images/thumbs/juniperus-virginiana--cones-1.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "cones",
+        "framing": "close",
+        "taxon": "Juniperus virginiana",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/186280119",
+        "attribution": "(c) SebFdez, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 325507807,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/juniperus-virginiana--cones-2.webp",
+        "thumb": "images/thumbs/juniperus-virginiana--cones-2.webp",
+        "width": 1400,
+        "height": 934,
+        "stage": "cones",
+        "framing": "close",
+        "taxon": "Juniperus virginiana",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/327978035",
+        "attribution": "(c) Thomas Shahan, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 594235504,
+        "qualityGrade": "research"
+      }
+    ],
+    "missingStages": [
+      "seedling"
+    ],
+    "missingFraming": []
+  },
+  "ornithogalum-umbellatum": {
+    "botanical": "Ornithogalum umbellatum",
+    "coNative": "No",
+    "stageScheme": "flowering",
+    "requiredStages": [
+      "seedling",
+      "flowering",
+      "foliage"
+    ],
+    "items": [
+      {
+        "path": "images/gallery/ornithogalum-umbellatum--flowering-1.webp",
+        "thumb": "images/thumbs/ornithogalum-umbellatum--flowering-1.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "flowering",
+        "framing": "wide",
+        "taxon": "Ornithogalum umbellatum",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/12274036",
+        "attribution": "(c) louzee, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 17651569,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/ornithogalum-umbellatum--flowering-2.webp",
+        "thumb": "images/thumbs/ornithogalum-umbellatum--flowering-2.webp",
+        "width": 1400,
+        "height": 933,
+        "stage": "flowering",
+        "framing": "close",
+        "taxon": "Ornithogalum umbellatum",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/265969831",
+        "attribution": "(c) Σάββας Ζαφειρίου (Savvas Zafeiriou), some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 477825558,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/ornithogalum-umbellatum--foliage-1.webp",
+        "thumb": "images/thumbs/ornithogalum-umbellatum--foliage-1.webp",
+        "width": 960,
+        "height": 720,
+        "stage": "foliage",
+        "framing": "wide",
+        "taxon": "Ornithogalum umbellatum",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/629331",
+        "attribution": "(c) Christopher Tracey, some rights reserved (CC BY-NC-SA)",
+        "license": "cc-by-nc-sa",
+        "photoId": 791966,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/ornithogalum-umbellatum--foliage-2.webp",
+        "thumb": "images/thumbs/ornithogalum-umbellatum--foliage-2.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "foliage",
+        "framing": "close",
+        "taxon": "Ornithogalum umbellatum",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/198746887",
+        "attribution": "(c) Cameron Martin J., some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 350360106,
+        "qualityGrade": "research"
+      }
+    ],
+    "missingStages": [
+      "seedling"
+    ],
+    "missingFraming": []
+  },
+  "centaurea-cyanus": {
+    "botanical": "Centaurea cyanus",
+    "coNative": "No",
+    "stageScheme": "flowering",
+    "requiredStages": [
+      "seedling",
+      "flowering",
+      "foliage"
+    ],
+    "items": [
+      {
+        "path": "images/gallery/centaurea-cyanus--flowering-1.webp",
+        "thumb": "images/thumbs/centaurea-cyanus--flowering-1.webp",
+        "width": 1400,
+        "height": 933,
+        "stage": "flowering",
+        "framing": "wide",
+        "taxon": "Centaurea cyanus",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/257941932",
+        "attribution": "(c) macres78, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 462742497,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/centaurea-cyanus--flowering-2.webp",
+        "thumb": "images/thumbs/centaurea-cyanus--flowering-2.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "flowering",
+        "framing": "close",
+        "taxon": "Centaurea cyanus",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/272445727",
+        "attribution": "(c) AndreaSim, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 490157111,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/centaurea-cyanus--foliage-1.webp",
+        "thumb": "images/thumbs/centaurea-cyanus--foliage-1.webp",
+        "width": 787,
+        "height": 1400,
+        "stage": "foliage",
+        "framing": "wide",
+        "taxon": "Centaurea cyanus",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/349703911",
+        "attribution": "(c) Jeff Ward, some rights reserved (CC BY-NC-SA)",
+        "license": "cc-by-nc-sa",
+        "photoId": 637969157,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/centaurea-cyanus--foliage-2.webp",
+        "thumb": "images/thumbs/centaurea-cyanus--foliage-2.webp",
+        "width": 1400,
+        "height": 1400,
+        "stage": "foliage",
+        "framing": "close",
+        "taxon": "Centaurea cyanus",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/349703911",
+        "attribution": "(c) Jeff Ward, some rights reserved (CC BY-NC-SA)",
+        "license": "cc-by-nc-sa",
+        "photoId": 637969175,
+        "qualityGrade": "research"
+      }
+    ],
+    "missingStages": [
+      "seedling"
+    ],
+    "missingFraming": []
+  },
+  "rosa-rugosa": {
+    "botanical": "Rosa rugosa",
+    "coNative": "No",
+    "stageScheme": "flowering",
+    "requiredStages": [
+      "seedling",
+      "flowering",
+      "foliage"
+    ],
+    "items": [
+      {
+        "path": "images/gallery/rosa-rugosa--flowering-1.webp",
+        "thumb": "images/thumbs/rosa-rugosa--flowering-1.webp",
+        "width": 1400,
+        "height": 1050,
+        "stage": "flowering",
+        "framing": "wide",
+        "taxon": "Rosa rugosa",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/90479528",
+        "attribution": "(c) l_bateman, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 149545073,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/rosa-rugosa--flowering-2.webp",
+        "thumb": "images/thumbs/rosa-rugosa--flowering-2.webp",
+        "width": 1400,
+        "height": 1050,
+        "stage": "flowering",
+        "framing": "close",
+        "taxon": "Rosa rugosa",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/161246092",
+        "attribution": "(c) guyrufray, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 278697175,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/rosa-rugosa--foliage-1.webp",
+        "thumb": "images/thumbs/rosa-rugosa--foliage-1.webp",
+        "width": 787,
+        "height": 1400,
+        "stage": "foliage",
+        "framing": "close",
+        "taxon": "Rosa rugosa",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/81318973",
+        "attribution": "(c) rosephotoscotland, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 133369785,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/rosa-rugosa--fruit-1.webp",
+        "thumb": "images/thumbs/rosa-rugosa--fruit-1.webp",
+        "width": 1300,
+        "height": 912,
+        "stage": "fruit",
+        "framing": "close",
+        "taxon": "Rosa rugosa",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/36181926",
+        "attribution": "(c) Данилова Валерия, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 57162567,
+        "qualityGrade": "research"
+      }
+    ],
+    "missingStages": [
+      "seedling"
+    ],
+    "missingFraming": []
+  },
+  "artemisia": {
+    "botanical": "Artemisia",
+    "coNative": "Some spp.",
+    "stageScheme": "flowering",
+    "requiredStages": [
+      "seedling",
+      "flowering",
+      "foliage"
+    ],
+    "items": [
+      {
+        "path": "images/gallery/artemisia--seedling-1.webp",
+        "thumb": "images/thumbs/artemisia--seedling-1.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "seedling",
+        "framing": "wide",
+        "taxon": "Artemisia tridentata",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/338138871",
+        "attribution": "(c) Will Pearce, some rights reserved (CC BY)",
+        "license": "cc-by",
+        "photoId": 614855993,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/artemisia--flowering-1.webp",
+        "thumb": "images/thumbs/artemisia--flowering-1.webp",
+        "width": 630,
+        "height": 1400,
+        "stage": "flowering",
+        "framing": "wide",
+        "taxon": "Artemisia frigida",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/132583648",
+        "attribution": "(c) bjclark, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 225776814,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/artemisia--flowering-2.webp",
+        "thumb": "images/thumbs/artemisia--flowering-2.webp",
+        "width": 647,
+        "height": 1400,
+        "stage": "flowering",
+        "framing": "close",
+        "taxon": "Artemisia ludoviciana",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/132962160",
+        "attribution": "no rights reserved",
+        "license": "cc0",
+        "photoId": 226407568,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/artemisia--foliage-1.webp",
+        "thumb": "images/thumbs/artemisia--foliage-1.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "foliage",
+        "framing": "wide",
+        "taxon": "Artemisia frigida",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/355940031",
+        "attribution": "(c) Rupert Clayton, some rights reserved (CC BY)",
+        "license": "cc-by",
+        "photoId": 649100236,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/artemisia--foliage-2.webp",
+        "thumb": "images/thumbs/artemisia--foliage-2.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "foliage",
+        "framing": "close",
+        "taxon": "Artemisia frigida",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/23559830",
+        "attribution": "(c) Matt Webb, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 36480453,
+        "qualityGrade": "research"
+      }
+    ],
+    "missingStages": [],
+    "missingFraming": []
+  },
+  "cirsium": {
+    "botanical": "Cirsium",
+    "coNative": "Some spp.",
+    "stageScheme": "flowering",
+    "requiredStages": [
+      "seedling",
+      "flowering",
+      "foliage"
+    ],
+    "items": [
+      {
+        "path": "images/gallery/cirsium--flowering-1.webp",
+        "thumb": "images/thumbs/cirsium--flowering-1.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "flowering",
+        "framing": "wide",
+        "taxon": "Cirsium undulatum",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/121046863",
+        "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+        "license": "cc-by",
+        "photoId": 204796942,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/cirsium--flowering-2.webp",
+        "thumb": "images/thumbs/cirsium--flowering-2.webp",
+        "width": 1400,
+        "height": 932,
+        "stage": "flowering",
+        "framing": "close",
+        "taxon": "Cirsium ochrocentrum",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/143098726",
+        "attribution": "(c) James Bailey, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 245383243,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/cirsium--foliage-1.webp",
+        "thumb": "images/thumbs/cirsium--foliage-1.webp",
+        "width": 1400,
+        "height": 933,
+        "stage": "foliage",
+        "framing": "wide",
+        "taxon": "Cirsium scopulorum",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/85031514",
+        "attribution": "(c) Barbra Schuessler Sobhani, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 139829825,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/cirsium--foliage-2.webp",
+        "thumb": "images/thumbs/cirsium--foliage-2.webp",
+        "width": 1400,
+        "height": 1050,
+        "stage": "foliage",
+        "framing": "close",
+        "taxon": "Cirsium undulatum",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/162048582",
+        "attribution": "(c) gardenarchitect, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 280157110,
+        "qualityGrade": "research"
+      },
+      {
+        "path": "images/gallery/cirsium--fruit-1.webp",
+        "thumb": "images/thumbs/cirsium--fruit-1.webp",
+        "width": 1050,
+        "height": 1400,
+        "stage": "fruit",
+        "framing": "close",
+        "taxon": "Cirsium scariosum americanum",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/observations/177432622",
+        "attribution": "(c) oly19, some rights reserved (CC BY-NC)",
+        "license": "cc-by-nc",
+        "photoId": 308593970,
+        "qualityGrade": "research"
+      }
+    ],
+    "missingStages": [
+      "seedling"
+    ],
+    "missingFraming": []
+  }
+}

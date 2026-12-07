@@ -1,0 +1,1019 @@
+{
+  "reviews": {
+    "artemisia:226407568": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "sharp close-up of A. ludoviciana flower heads; tiny fingertip in corner",
+      "reviewer": "agent-A"
+    },
+    "artemisia:226407603": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: hand dominates lower third",
+      "reviewer": "agent-A"
+    },
+    "artemisia:84042222": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole young A. frigida clump, finely divided silvery leaves",
+      "reviewer": "agent-A"
+    },
+    "artemisia:414800889": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "silvery lanceolate leaves of A. ludoviciana; only unopened buds",
+      "reviewer": "agent-A"
+    },
+    "artemisia:96677932": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "sharp close-up of finely divided silvery A. frigida foliage",
+      "reviewer": "agent-A"
+    },
+    "artemisia:96678012": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "flowering stems with yellow nodding heads, adequately sharp",
+      "reviewer": "agent-A"
+    },
+    "artemisia:736722097": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: held stem, heads mostly buds; stage ambiguous",
+      "reviewer": "agent-A"
+    },
+    "artemisia:736722099": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "basal foliage close-up of A. frigida",
+      "reviewer": "agent-A"
+    },
+    "artemisia:524793095": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: plant low-contrast, partly obscured by grass",
+      "reviewer": "agent-A"
+    },
+    "artemisia:649100141": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "sharp close-up of silvery A. frigida shoots",
+      "reviewer": "agent-A"
+    },
+    "artemisia:649100236": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole A. frigida plant in dry grassland",
+      "reviewer": "agent-A"
+    },
+    "artemisia:310918888": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole upright silvery clump, clear habit",
+      "reviewer": "agent-A"
+    },
+    "artemisia:310918887": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: soft focus",
+      "reviewer": "agent-A"
+    },
+    "artemisia:375424466": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: leaves lack clear 3-toothed tips; ID/stage ambiguous",
+      "reviewer": "agent-A"
+    },
+    "artemisia:265191046": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: small plant, low prominence",
+      "reviewer": "agent-A"
+    },
+    "artemisia:440800415": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: stage ambiguous, low contrast tangle",
+      "reviewer": "agent-A"
+    },
+    "artemisia:525425117": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: subject unclear among grasses; no fruit visible",
+      "reviewer": "agent-A"
+    },
+    "artemisia:762475341": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: stage ambiguous (old heads); keep stricter alternatives",
+      "reviewer": "agent-A"
+    },
+    "artemisia:225776814": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": true,
+      "reason": "stand of A. frigida in bloom in setting",
+      "reviewer": "agent-A"
+    },
+    "artemisia:36480453": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "sharp finely divided A. frigida foliage",
+      "reviewer": "agent-A"
+    },
+    "artemisia:36480502": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole A. frigida plant among grass",
+      "reviewer": "agent-A"
+    },
+    "artemisia:99259489": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole A. ludoviciana plant, lobed silvery leaves",
+      "reviewer": "agent-A"
+    },
+    "artemisia:520335734": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole silvery A. frigida plant, clear habit",
+      "reviewer": "agent-A"
+    },
+    "artemisia:614855993": {
+      "stage": "seedling",
+      "framing": "wide",
+      "ok": true,
+      "reason": "small young A. tridentata with 3-toothed leaves on bare soil; obs says seedling",
+      "reviewer": "agent-A"
+    },
+    "artemisia:614856015": {
+      "stage": null,
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: landscape, seedlings not visible",
+      "reviewer": "agent-A"
+    },
+    "artemisia:475307010": {
+      "stage": "seedling",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: juvenile but leaves narrow, species features unclear",
+      "reviewer": "agent-A"
+    },
+    "artemisia:475324252": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: sapling not seedling; observer notes atypical leaves",
+      "reviewer": "agent-A"
+    },
+    "artemisia:475324274": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: sapling not seedling; observer notes atypical leaves",
+      "reviewer": "agent-A"
+    },
+    "artemisia:313802009": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: thin juvenile stem in litter, weak subject",
+      "reviewer": "agent-A"
+    },
+    "artemisia:728000074": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: yellow flowers are rabbitbrush mixed in",
+      "reviewer": "agent-A"
+    },
+    "artemisia:156503727": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: hand dominates",
+      "reviewer": "agent-A"
+    },
+    "artemisia:156507478": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: another plant's seed head obscures subject",
+      "reviewer": "agent-A"
+    },
+    "artemisia:618873892": {
+      "stage": null,
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: inflorescence stage ambiguous (flowering vs fruit)",
+      "reviewer": "agent-A"
+    },
+    "artemisia:618873908": {
+      "stage": "seedling",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: finely divided leaves do not look like A. tridentata",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:235932444": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: burned-in date stamp",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:235932450": {
+      "stage": null,
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: dog and mixed vegetation, plant not subject",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:477825558": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "sharp close-up of two star flowers, green-striped tepal backs",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:489830962": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: flowers small, leaves mixed with grass",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:173518564": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "three flowers with buds and white-striped leaves",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:480847530": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "sharp close-up of flower cluster",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:350360106": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "leaf clump with bulbils at base, no flowers",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:350360124": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: hand dominates",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:480583984": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: odd curled leaf tips, soft focus",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:353869482": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: pulled plants in a trash bag",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:791966": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole leafy clump on bare soil",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:331527324": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: leaves not diagnostic; observer unsure of ID",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:331527353": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: tiny emerging shoots, not diagnostic",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:648908121": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": true,
+      "reason": "flowering clump in ivy; annotated fruit but shows flowers",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:73496514": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole flowering plant with leaves in leaf litter",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:744602749": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole flowering plant in gravel, clear habit",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:64705466": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "sharp flower cluster close-up",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:64705481": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: blurry leaf close-up",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:199570829": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "single flower close-up, sharp",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:199570846": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "single flower close-up, sharp",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:17651569": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole clump in full bloom, excellent habit",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:476240533": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: leaves mixed with grass",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:7345009": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": true,
+      "reason": "flowering plant in raised bed setting",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:7345003": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "close-up of channelled leaves, no flowers",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:130508825": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "three flowers, sharp",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:130508839": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "single flower, sharp",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:266681173": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "flower cluster close-up, sharp",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:516254239": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: blue colour cast, mixed vegetation",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:378165276": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: another plant's leaf dominates",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:511009773": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": true,
+      "reason": "flowering clump in woodland setting",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:188153884": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "excellent sharp single-flower close-up",
+      "reviewer": "agent-A"
+    },
+    "ornithogalum-umbellatum:188153919": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "several flowers among clover, sharp",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:278697175": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "magenta flowers with rugose leaves",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:278697549": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "magenta flowers with rugose leaves",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:41089644": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "white-flowered form, strongly rugose leaves",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:41089653": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: hand dominates",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:149545073": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": true,
+      "reason": "flowering thicket on beach dune, classic habit",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:73444429": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: leaves not clearly rugose; duplicate of 72437218",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:72437218": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: leaves not clearly rugose; duplicate of 73444429",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:42581323": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "flowers with rugose leaves, sharp",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:133369785": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "pinnate rugose leaves, no flowers",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:448256805": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: smooth leaflets, doesn't look like R. rugosa",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:448256806": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: smooth leaflets, doesn't look like R. rugosa",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:198102010": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "new rugose leaves on bristly stems",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:234417534": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: small autumn suckers in grass, ID features unclear",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:376266083": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "sharp rugose foliage close-up",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:57162567": {
+      "stage": "fruit",
+      "framing": "close",
+      "ok": true,
+      "reason": "many large hips with persistent sepals",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:63061886": {
+      "stage": "fruit",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: hand, dead hip",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:53742341": {
+      "stage": "fruit",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: withered hip, not representative",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:41978838": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "flower with bee, rugose leaves",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:573725235": {
+      "stage": "fruit",
+      "framing": "close",
+      "ok": true,
+      "reason": "frosted hips on bristly stem (winter)",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:256979386": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: flower small, leaves not clearly rugose",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:388836760": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "flower and rugose leaves, sharp",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:155745167": {
+      "stage": "fruit",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: hips mostly withered",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:155745238": {
+      "stage": "fruit",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: busy, low contrast",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:95812761": {
+      "stage": "fruit",
+      "framing": "close",
+      "ok": true,
+      "reason": "single red hip with rugose leaves, sharp",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:417150090": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: leaves not clearly rugose",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:525593353": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: small smooth leaflets, unlike R. rugosa",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:310188227": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "rugose foliage with spent flower",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:310188250": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: double-flowered cultivar",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:268658246": {
+      "stage": null,
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: winter stem, stage not a target stage",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:268659676": {
+      "stage": null,
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: winter buds on stems, stage not a target stage",
+      "reviewer": "agent-A"
+    },
+    "rosa-rugosa:422021499": {
+      "stage": "fruit",
+      "framing": "close",
+      "ok": true,
+      "reason": "large hips with rugose leaves",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:179770245": {
+      "stage": null,
+      "framing": null,
+      "ok": false,
+      "reason": "rejected: pollen micrograph",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:179769080": {
+      "stage": null,
+      "framing": null,
+      "ok": false,
+      "reason": "rejected: pollen micrograph",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:325507807": {
+      "stage": "cones",
+      "framing": "close",
+      "ok": true,
+      "reason": "branchlets with bluish berry-like cones",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:325507826": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: cluttered trunk among palms",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:353060673": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: tree burning in prescribed fire",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:353060687": {
+      "stage": null,
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: sign dominates, smoke",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:610089785": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: small trees on bridge piers, not clear",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:594235504": {
+      "stage": "cones",
+      "framing": "close",
+      "ok": true,
+      "reason": "sharp close-up of blue cones; small photographer signature",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:618777313": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: sapling on railway, not seedling, small",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:618777348": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: sapling on railway, not seedling, small",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:6112055": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "classic dense columnar tree in prairie",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:187393367": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "old twisted tree on bluff, crown and trunk",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:187393399": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: graffiti on trunk",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:160667498": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: soft focus",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:160667512": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "scale and awl foliage on branchlets, acceptably sharp",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:111971488": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: backlit sunset silhouette",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:221567087": {
+      "stage": null,
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: trunk with backpack",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:221568458": {
+      "stage": null,
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: trunk with backpack",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:255865444": {
+      "stage": "seedling",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: tiny dormant seedlings, can't verify",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:255865459": {
+      "stage": "seedling",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: tiny dormant seedlings, can't verify",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:619729471": {
+      "stage": null,
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: seedling not visible in litter",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:416281487": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: hand dominates",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:416281512": {
+      "stage": "seedling",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: hand dominates",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:62525461": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: young sapling, not clearly a seedling",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:167192871": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: cluttered young tree in brush",
+      "reviewer": "agent-A"
+    },
+    "juniperus-virginiana:167145962": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: hand dominates",
+      "reviewer": "agent-A"
+    },
+    "cirsium:245383243": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "pale flower head with spiny bracts, C. ochrocentrum",
+      "reviewer": "agent-A"
+    },
+    "cirsium:245383324": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "flower head with spiny leaves, sharp",
+      "reviewer": "agent-A"
+    },
+    "cirsium:294692440": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "purple head, gray-woolly stems",
+      "reviewer": "agent-A"
+    },
+    "cirsium:294692506": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "top-down purple flower head",
+      "reviewer": "agent-A"
+    },
+    "cirsium:204796920": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "purple heads with glandular involucre, sharp",
+      "reviewer": "agent-A"
+    },
+    "cirsium:204796942": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole flowering plant in grassland",
+      "reviewer": "agent-A"
+    },
+    "cirsium:204172302": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "flower head with buds, sharp",
+      "reviewer": "agent-A"
+    },
+    "cirsium:204172365": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: flower tiny, yucca dominates",
+      "reviewer": "agent-A"
+    },
+    "cirsium:207441728": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole flowering plant in grass",
+      "reviewer": "agent-A"
+    },
+    "cirsium:531038681": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: unnatural colour processing",
+      "reviewer": "agent-A"
+    },
+    "cirsium:280157110": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": true,
+      "reason": "basal rosette, lobed spiny gray leaves",
+      "reviewer": "agent-A"
+    },
+    "cirsium:280157136": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole basal rosette",
+      "reviewer": "agent-A"
+    },
+    "cirsium:131832637": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole leafy plant; small copyright line",
+      "reviewer": "agent-A"
+    },
+    "cirsium:571907651": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole spiny basal rosette",
+      "reviewer": "agent-A"
+    },
+    "cirsium:233695587": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole basal rosette in dry grass",
+      "reviewer": "agent-A"
+    },
+    "cirsium:308593970": {
+      "stage": "fruit",
+      "framing": "close",
+      "ok": true,
+      "reason": "stemless rosette with dried seed heads (elk thistle)",
+      "reviewer": "agent-A"
+    },
+    "cirsium:221633514": {
+      "stage": "fruit",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole plant with fluffy seed heads",
+      "reviewer": "agent-A"
+    },
+    "cirsium:208601518": {
+      "stage": "foliage",
+      "framing": "close",
+      "ok": false,
+      "reason": "rejected: bud stage ambiguous",
+      "reviewer": "agent-A"
+    },
+    "cirsium:404360657": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": true,
+      "reason": "flowering plant in grass",
+      "reviewer": "agent-A"
+    },
+    "cirsium:139829825": {
+      "stage": "foliage",
+      "framing": "wide",
+      "ok": true,
+      "reason": "whole young spiny plant in setting",
+      "reviewer": "agent-A"
+    },
+    "cirsium:214277954": {
+      "stage": "flowering",
+      "framing": "wide",
+      "ok": false,
+      "reason": "rejected: woolly heads, unclear if open",
+      "reviewer": "agent-A"
+    },
+    "cirsium:61298610": {
+      "stage": "flowering",
+      "framing": "close",
+      "ok": true,
+      "reason": "woolly head with cream florets",
+      "reviewer": "agent-A"
+    }
+  }
+}

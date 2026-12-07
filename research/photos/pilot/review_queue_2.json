@@ -1,0 +1,1813 @@
+{
+  "items": [
+    {
+      "key": "artemisia:226407568",
+      "image": "research/photos/_scratch/artemisia/226407568.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia ludoviciana",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": "Olive Ridge Campground, 8350 ft elev"
+    },
+    {
+      "key": "artemisia:226407603",
+      "image": "research/photos/_scratch/artemisia/226407603.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia ludoviciana",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": "Olive Ridge Campground, 8350 ft elev"
+    },
+    {
+      "key": "artemisia:84042222",
+      "image": "research/photos/_scratch/artemisia/84042222.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": "Growing in my pasture"
+    },
+    {
+      "key": "artemisia:414800889",
+      "image": "research/photos/_scratch/artemisia/414800889.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia ludoviciana",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Flower Buds",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:96677932",
+      "image": "research/photos/_scratch/artemisia/96677932.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:96678012",
+      "image": "research/photos/_scratch/artemisia/96678012.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:736722097",
+      "image": "research/photos/_scratch/artemisia/736722097.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Flower Buds",
+        "Leaves: Green Leaves"
+      ],
+      "description": "Alissa Iversen collection"
+    },
+    {
+      "key": "artemisia:736722099",
+      "image": "research/photos/_scratch/artemisia/736722099.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Flower Buds",
+        "Leaves: Green Leaves"
+      ],
+      "description": "Alissa Iversen collection"
+    },
+    {
+      "key": "artemisia:524793095",
+      "image": "research/photos/_scratch/artemisia/524793095.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia ludoviciana",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:649100141",
+      "image": "research/photos/_scratch/artemisia/649100141.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:649100236",
+      "image": "research/photos/_scratch/artemisia/649100236.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:310918888",
+      "image": "research/photos/_scratch/artemisia/310918888.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:310918887",
+      "image": "research/photos/_scratch/artemisia/310918887.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:375424466",
+      "image": "research/photos/_scratch/artemisia/375424466.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia tridentata",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:265191046",
+      "image": "research/photos/_scratch/artemisia/265191046.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:440800415",
+      "image": "research/photos/_scratch/artemisia/440800415.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia ludoviciana",
+      "pool": "fruit",
+      "annotations": [
+        "Flowers and Fruits: Fruits or Seeds",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:525425117",
+      "image": "research/photos/_scratch/artemisia/525425117.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia ludoviciana",
+      "pool": "fruit",
+      "annotations": [
+        "Flowers and Fruits: Fruits or Seeds",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:762475341",
+      "image": "research/photos/_scratch/artemisia/762475341.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "fruit",
+      "annotations": [
+        "Flowers and Fruits: Fruits or Seeds",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "artemisia:225776814",
+      "image": "research/photos/_scratch/artemisia/225776814.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "general",
+      "annotations": [],
+      "description": "Fringed Sage Stop#4"
+    },
+    {
+      "key": "artemisia:36480453",
+      "image": "research/photos/_scratch/artemisia/36480453.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "artemisia:36480502",
+      "image": "research/photos/_scratch/artemisia/36480502.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "artemisia:99259489",
+      "image": "research/photos/_scratch/artemisia/99259489.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia ludoviciana",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "artemisia:520335734",
+      "image": "research/photos/_scratch/artemisia/520335734.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "artemisia:614855993",
+      "image": "research/photos/_scratch/artemisia/614855993.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia tridentata",
+      "pool": "seedling",
+      "annotations": [
+        "Leaves: Green Leaves"
+      ],
+      "description": "Quite a few little seedlings coming up on disturbed soil strip along road."
+    },
+    {
+      "key": "artemisia:614856015",
+      "image": "research/photos/_scratch/artemisia/614856015.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia tridentata",
+      "pool": "seedling",
+      "annotations": [
+        "Leaves: Green Leaves"
+      ],
+      "description": "Quite a few little seedlings coming up on disturbed soil strip along road."
+    },
+    {
+      "key": "artemisia:475307010",
+      "image": "research/photos/_scratch/artemisia/475307010.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia tridentata",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Seedling growing on heavy traffic dirt road; gravel-like soil"
+    },
+    {
+      "key": "artemisia:475324252",
+      "image": "research/photos/_scratch/artemisia/475324252.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia tridentata",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Cool sapling. Artemisia tridentata but some leaves have 5 notches instead of typical 3 😁"
+    },
+    {
+      "key": "artemisia:475324274",
+      "image": "research/photos/_scratch/artemisia/475324274.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia tridentata",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Cool sapling. Artemisia tridentata but some leaves have 5 notches instead of typical 3 😁"
+    },
+    {
+      "key": "artemisia:313802009",
+      "image": "research/photos/_scratch/artemisia/313802009.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia ludoviciana",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "18 inches tall, is most likely still in the juvenile state. Seek said it was in the Dicot class, and is most likely a subsect of Sunflower. I believe it is a Silver Wormwood that has yet to bloom again. (With help from Dr. Baxter-Slye)"
+    },
+    {
+      "key": "artemisia:728000074",
+      "image": "research/photos/_scratch/artemisia/728000074.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia tridentata",
+      "pool": "seedling",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "artemisia:156503727",
+      "image": "research/photos/_scratch/artemisia/156503727.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Collector: Kelsey Sonius Collection Number: 9 Name: Artemisia frigida Corolla Color: light yellow disk flowers in clusters, with small grey/green leaves curled around the flowers. The leaves are small and linear with many heads of flowers s"
+    },
+    {
+      "key": "artemisia:156507478",
+      "image": "research/photos/_scratch/artemisia/156507478.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia frigida",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Collector: Kelsey Sonius Collection Number: 9 Name: Artemisia frigida Corolla Color: light yellow disk flowers in clusters, with small grey/green leaves curled around the flowers. The leaves are small and linear with many heads of flowers s"
+    },
+    {
+      "key": "artemisia:618873892",
+      "image": "research/photos/_scratch/artemisia/618873892.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia tridentata",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Abundant shrub throughout the area, particularly drier areas. Open, mostly flat, exposed semi-arid desert scrub-chaparral transition zone"
+    },
+    {
+      "key": "artemisia:618873908",
+      "image": "research/photos/_scratch/artemisia/618873908.jpg",
+      "plantId": "artemisia",
+      "botanical": "Artemisia",
+      "stageScheme": "flowering",
+      "taxon": "Artemisia tridentata",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Abundant shrub throughout the area, particularly drier areas. Open, mostly flat, exposed semi-arid desert scrub-chaparral transition zone"
+    },
+    {
+      "key": "ornithogalum-umbellatum:235932444",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/235932444.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:235932450",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/235932450.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:477825558",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/477825558.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:489830962",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/489830962.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:173518564",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/173518564.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Flower Buds",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:480847530",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/480847530.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:350360106",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/350360106.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:350360124",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/350360124.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:480583984",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/480583984.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits",
+        "Leaves: Green Leaves"
+      ],
+      "description": "Several along trail"
+    },
+    {
+      "key": "ornithogalum-umbellatum:353869482",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/353869482.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits",
+        "Leaves: Green Leaves"
+      ],
+      "description": "Removed from a woodland area near Trails End Lodge."
+    },
+    {
+      "key": "ornithogalum-umbellatum:791966",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/791966.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:331527324",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/331527324.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": "I know star-of-Bethlehem grows all over the place in our area, but if that's it then I won't have floral confirmation until the spring, and it's taking over my garden now."
+    },
+    {
+      "key": "ornithogalum-umbellatum:331527353",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/331527353.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": "I know star-of-Bethlehem grows all over the place in our area, but if that's it then I won't have floral confirmation until the spring, and it's taking over my garden now."
+    },
+    {
+      "key": "ornithogalum-umbellatum:648908121",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/648908121.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "fruit",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Fruits or Seeds",
+        "Leaves: Green Leaves"
+      ],
+      "description": "Grassy roadside. 4 plants between here and the roundabout."
+    },
+    {
+      "key": "ornithogalum-umbellatum:73496514",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/73496514.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "fruit",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Fruits or Seeds"
+      ],
+      "description": "Included are an example of the plant's bulb and seed pod, one cut open to expose the seed. Enthusiastically invasive. Native to Europe that escaped ornamental cultivation in North American. For more info, see: https://weedid.missouri.edu/we"
+    },
+    {
+      "key": "ornithogalum-umbellatum:744602749",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/744602749.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "fruit",
+      "annotations": [
+        "Flowers and Fruits: Fruits or Seeds",
+        "Flowers and Fruits: Flower Buds",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:64705466",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/64705466.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "general",
+      "annotations": [],
+      "description": "Not sure of the difference between Star of Bethlehem and Crow Poison. Am also noticing horizontal structures on the concave side of the leaf (see second photo). Not sure what those are for. @sambiology can you enlighten me? 8-)"
+    },
+    {
+      "key": "ornithogalum-umbellatum:64705481",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/64705481.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "general",
+      "annotations": [],
+      "description": "Not sure of the difference between Star of Bethlehem and Crow Poison. Am also noticing horizontal structures on the concave side of the leaf (see second photo). Not sure what those are for. @sambiology can you enlighten me? 8-)"
+    },
+    {
+      "key": "ornithogalum-umbellatum:199570829",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/199570829.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:199570846",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/199570846.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:17651569",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/17651569.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:476240533",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/476240533.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "general",
+      "annotations": [
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:7345009",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/7345009.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "This plant comes up annually without me ever having planted it. The base is a white bulb like an onion. It seems to germinate in the air and plant itself as it appears different places annually in flower beds and in the lawn."
+    },
+    {
+      "key": "ornithogalum-umbellatum:7345003",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/7345003.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "This plant comes up annually without me ever having planted it. The base is a white bulb like an onion. It seems to germinate in the air and plant itself as it appears different places annually in flower beds and in the lawn."
+    },
+    {
+      "key": "ornithogalum-umbellatum:130508825",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/130508825.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Species: Family: Common name: Native or introduced status (later, check USDA plant database) Conservation status (later, check USDA plant database) Location of collection, words and coordinates: Brief habitat description: partly cloudy semi"
+    },
+    {
+      "key": "ornithogalum-umbellatum:130508839",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/130508839.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Species: Family: Common name: Native or introduced status (later, check USDA plant database) Conservation status (later, check USDA plant database) Location of collection, words and coordinates: Brief habitat description: partly cloudy semi"
+    },
+    {
+      "key": "ornithogalum-umbellatum:266681173",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/266681173.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "seedling",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:516254239",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/516254239.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "seedling",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:378165276",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/378165276.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "seedling",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:511009773",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/511009773.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "seedling",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ornithogalum-umbellatum:188153884",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/188153884.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Young bloom"
+    },
+    {
+      "key": "ornithogalum-umbellatum:188153919",
+      "image": "research/photos/_scratch/ornithogalum-umbellatum/188153919.jpg",
+      "plantId": "ornithogalum-umbellatum",
+      "botanical": "Ornithogalum umbellatum",
+      "stageScheme": "flowering",
+      "taxon": "Ornithogalum umbellatum",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Young bloom"
+    },
+    {
+      "key": "rosa-rugosa:278697175",
+      "image": "research/photos/_scratch/rosa-rugosa/278697175.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:278697549",
+      "image": "research/photos/_scratch/rosa-rugosa/278697549.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:41089644",
+      "image": "research/photos/_scratch/rosa-rugosa/41089644.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:41089653",
+      "image": "research/photos/_scratch/rosa-rugosa/41089653.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:149545073",
+      "image": "research/photos/_scratch/rosa-rugosa/149545073.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": "Îlets Boisés"
+    },
+    {
+      "key": "rosa-rugosa:73444429",
+      "image": "research/photos/_scratch/rosa-rugosa/73444429.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:72437218",
+      "image": "research/photos/_scratch/rosa-rugosa/72437218.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:42581323",
+      "image": "research/photos/_scratch/rosa-rugosa/42581323.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:133369785",
+      "image": "research/photos/_scratch/rosa-rugosa/133369785.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:448256805",
+      "image": "research/photos/_scratch/rosa-rugosa/448256805.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:448256806",
+      "image": "research/photos/_scratch/rosa-rugosa/448256806.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:198102010",
+      "image": "research/photos/_scratch/rosa-rugosa/198102010.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:234417534",
+      "image": "research/photos/_scratch/rosa-rugosa/234417534.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits",
+        "Leaves: Colored Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:376266083",
+      "image": "research/photos/_scratch/rosa-rugosa/376266083.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:57162567",
+      "image": "research/photos/_scratch/rosa-rugosa/57162567.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "fruit",
+      "annotations": [
+        "Flowers and Fruits: Fruits or Seeds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:63061886",
+      "image": "research/photos/_scratch/rosa-rugosa/63061886.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "fruit",
+      "annotations": [
+        "Flowers and Fruits: Fruits or Seeds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:53742341",
+      "image": "research/photos/_scratch/rosa-rugosa/53742341.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "fruit",
+      "annotations": [
+        "Flowers and Fruits: Fruits or Seeds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:41978838",
+      "image": "research/photos/_scratch/rosa-rugosa/41978838.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:573725235",
+      "image": "research/photos/_scratch/rosa-rugosa/573725235.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:256979386",
+      "image": "research/photos/_scratch/rosa-rugosa/256979386.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:388836760",
+      "image": "research/photos/_scratch/rosa-rugosa/388836760.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:155745167",
+      "image": "research/photos/_scratch/rosa-rugosa/155745167.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "seedling",
+      "annotations": [
+        "Flowers and Fruits: Fruits or Seeds"
+      ],
+      "description": "Semi naturalized spreading hedge?"
+    },
+    {
+      "key": "rosa-rugosa:155745238",
+      "image": "research/photos/_scratch/rosa-rugosa/155745238.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "seedling",
+      "annotations": [
+        "Flowers and Fruits: Fruits or Seeds"
+      ],
+      "description": "Semi naturalized spreading hedge?"
+    },
+    {
+      "key": "rosa-rugosa:95812761",
+      "image": "research/photos/_scratch/rosa-rugosa/95812761.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Has pinkish purple flowers Fine thorns on the outside of the branches Small symmetrical leaves The plant was bush shaped, about 3-4 feet tall Leaves were semi glossy with distinct divisions along the stem Flower seems to turn into a fruit a"
+    },
+    {
+      "key": "rosa-rugosa:417150090",
+      "image": "research/photos/_scratch/rosa-rugosa/417150090.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "seedling",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:525593353",
+      "image": "research/photos/_scratch/rosa-rugosa/525593353.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "seedling",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:310188227",
+      "image": "research/photos/_scratch/rosa-rugosa/310188227.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "seedling",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:310188250",
+      "image": "research/photos/_scratch/rosa-rugosa/310188250.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "seedling",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "rosa-rugosa:268658246",
+      "image": "research/photos/_scratch/rosa-rugosa/268658246.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "\"Stems covered with sharp prickles, the young stems densely hairy...fleshy hip persisting into winter.\""
+    },
+    {
+      "key": "rosa-rugosa:268659676",
+      "image": "research/photos/_scratch/rosa-rugosa/268659676.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "\"Stems covered with sharp prickles, the young stems densely hairy...fleshy hip persisting into winter.\""
+    },
+    {
+      "key": "rosa-rugosa:422021499",
+      "image": "research/photos/_scratch/rosa-rugosa/422021499.jpg",
+      "plantId": "rosa-rugosa",
+      "botanical": "Rosa rugosa",
+      "stageScheme": "flowering",
+      "taxon": "Rosa rugosa",
+      "pool": "seedling",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "juniperus-virginiana:179770245",
+      "image": "research/photos/_scratch/juniperus-virginiana/179770245.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "general",
+      "annotations": [
+        "Sex: Male",
+        "Leaves: Green Leaves"
+      ],
+      "description": "I managed to catch the moment where two *Juniperus virginiana* pollen grains' intines expanded and ruptured their exines. I think the first probably helped trigger the second. Check out [this paper](https://www.tandfonline.com/doi/pdf/10.10"
+    },
+    {
+      "key": "juniperus-virginiana:179769080",
+      "image": "research/photos/_scratch/juniperus-virginiana/179769080.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "general",
+      "annotations": [
+        "Sex: Male",
+        "Leaves: Green Leaves"
+      ],
+      "description": "I managed to catch the moment where two *Juniperus virginiana* pollen grains' intines expanded and ruptured their exines. I think the first probably helped trigger the second. Check out [this paper](https://www.tandfonline.com/doi/pdf/10.10"
+    },
+    {
+      "key": "juniperus-virginiana:325507807",
+      "image": "research/photos/_scratch/juniperus-virginiana/325507807.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "general",
+      "annotations": [
+        "Sex: Female"
+      ],
+      "description": "Tree with blueish green arils, scale like stacked leaves, scaled woody branches. Found in coastal hammock specifically adjacent to classroom. Sustained wind damage"
+    },
+    {
+      "key": "juniperus-virginiana:325507826",
+      "image": "research/photos/_scratch/juniperus-virginiana/325507826.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "general",
+      "annotations": [
+        "Sex: Female"
+      ],
+      "description": "Tree with blueish green arils, scale like stacked leaves, scaled woody branches. Found in coastal hammock specifically adjacent to classroom. Sustained wind damage"
+    },
+    {
+      "key": "juniperus-virginiana:353060673",
+      "image": "research/photos/_scratch/juniperus-virginiana/353060673.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana virginiana",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "juniperus-virginiana:353060687",
+      "image": "research/photos/_scratch/juniperus-virginiana/353060687.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana virginiana",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "juniperus-virginiana:610089785",
+      "image": "research/photos/_scratch/juniperus-virginiana/610089785.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "juniperus-virginiana:594235504",
+      "image": "research/photos/_scratch/juniperus-virginiana/594235504.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "juniperus-virginiana:618777313",
+      "image": "research/photos/_scratch/juniperus-virginiana/618777313.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana virginiana",
+      "pool": "general",
+      "annotations": [
+        "Leaves: Green Leaves"
+      ],
+      "description": "Great bird-dispersed pioneer species"
+    },
+    {
+      "key": "juniperus-virginiana:618777348",
+      "image": "research/photos/_scratch/juniperus-virginiana/618777348.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana virginiana",
+      "pool": "general",
+      "annotations": [
+        "Leaves: Green Leaves"
+      ],
+      "description": "Great bird-dispersed pioneer species"
+    },
+    {
+      "key": "juniperus-virginiana:6112055",
+      "image": "research/photos/_scratch/juniperus-virginiana/6112055.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "juniperus-virginiana:187393367",
+      "image": "research/photos/_scratch/juniperus-virginiana/187393367.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "general",
+      "annotations": [],
+      "description": "Ancient juniper recently defaced."
+    },
+    {
+      "key": "juniperus-virginiana:187393399",
+      "image": "research/photos/_scratch/juniperus-virginiana/187393399.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "general",
+      "annotations": [],
+      "description": "Ancient juniper recently defaced."
+    },
+    {
+      "key": "juniperus-virginiana:160667498",
+      "image": "research/photos/_scratch/juniperus-virginiana/160667498.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "juniperus-virginiana:160667512",
+      "image": "research/photos/_scratch/juniperus-virginiana/160667512.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "juniperus-virginiana:111971488",
+      "image": "research/photos/_scratch/juniperus-virginiana/111971488.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana silicicola",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "juniperus-virginiana:221567087",
+      "image": "research/photos/_scratch/juniperus-virginiana/221567087.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana silicicola",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "A couple of fat trees and their seedlings."
+    },
+    {
+      "key": "juniperus-virginiana:221568458",
+      "image": "research/photos/_scratch/juniperus-virginiana/221568458.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana silicicola",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "A couple of fat trees and their seedlings."
+    },
+    {
+      "key": "juniperus-virginiana:255865444",
+      "image": "research/photos/_scratch/juniperus-virginiana/255865444.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "There were many, many tiny, J. virginiana seedlings here along the railroad tracks!"
+    },
+    {
+      "key": "juniperus-virginiana:255865459",
+      "image": "research/photos/_scratch/juniperus-virginiana/255865459.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "There were many, many tiny, J. virginiana seedlings here along the railroad tracks!"
+    },
+    {
+      "key": "juniperus-virginiana:619729471",
+      "image": "research/photos/_scratch/juniperus-virginiana/619729471.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Moss Rock Trace Square Meter Project One of several small seedlings growing within the square meter."
+    },
+    {
+      "key": "juniperus-virginiana:416281487",
+      "image": "research/photos/_scratch/juniperus-virginiana/416281487.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Two foliage types on a single seedling"
+    },
+    {
+      "key": "juniperus-virginiana:416281512",
+      "image": "research/photos/_scratch/juniperus-virginiana/416281512.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Two foliage types on a single seedling"
+    },
+    {
+      "key": "juniperus-virginiana:62525461",
+      "image": "research/photos/_scratch/juniperus-virginiana/62525461.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "seedling",
+      "annotations": [],
+      "description": "Seedling found in shelterbelt"
+    },
+    {
+      "key": "juniperus-virginiana:167192871",
+      "image": "research/photos/_scratch/juniperus-virginiana/167192871.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "seedling",
+      "annotations": [
+        "Leaves: Green Leaves"
+      ],
+      "description": "In a deciduous forest amongst oaks and other tree species. It seems to be a seedling and the needles have small indentations with a linear shape."
+    },
+    {
+      "key": "juniperus-virginiana:167145962",
+      "image": "research/photos/_scratch/juniperus-virginiana/167145962.jpg",
+      "plantId": "juniperus-virginiana",
+      "botanical": "Juniperus virginiana",
+      "stageScheme": "conifer",
+      "taxon": "Juniperus virginiana",
+      "pool": "seedling",
+      "annotations": [
+        "Leaves: Green Leaves"
+      ],
+      "description": "In a deciduous forest amongst oaks and other tree species. It seems to be a seedling and the needles have small indentations with a linear shape."
+    },
+    {
+      "key": "cirsium:245383243",
+      "image": "research/photos/_scratch/cirsium/245383243.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium ochrocentrum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Fruits or Seeds",
+        "Flowers and Fruits: Flower Buds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:245383324",
+      "image": "research/photos/_scratch/cirsium/245383324.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium ochrocentrum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Fruits or Seeds",
+        "Flowers and Fruits: Flower Buds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:294692440",
+      "image": "research/photos/_scratch/cirsium/294692440.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:294692506",
+      "image": "research/photos/_scratch/cirsium/294692506.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:204796920",
+      "image": "research/photos/_scratch/cirsium/204796920.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Fruits or Seeds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:204796942",
+      "image": "research/photos/_scratch/cirsium/204796942.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Fruits or Seeds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:204172302",
+      "image": "research/photos/_scratch/cirsium/204172302.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Flower Buds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:204172365",
+      "image": "research/photos/_scratch/cirsium/204172365.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Flower Buds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:207441728",
+      "image": "research/photos/_scratch/cirsium/207441728.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "flowering",
+      "annotations": [
+        "Flowers and Fruits: Flowers",
+        "Flowers and Fruits: Flower Buds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:531038681",
+      "image": "research/photos/_scratch/cirsium/531038681.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium scopulorum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:280157110",
+      "image": "research/photos/_scratch/cirsium/280157110.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:280157136",
+      "image": "research/photos/_scratch/cirsium/280157136.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:131832637",
+      "image": "research/photos/_scratch/cirsium/131832637.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:571907651",
+      "image": "research/photos/_scratch/cirsium/571907651.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium ochrocentrum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits",
+        "Leaves: Green Leaves"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:233695587",
+      "image": "research/photos/_scratch/cirsium/233695587.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "foliage",
+      "annotations": [
+        "Flowers and Fruits: No Flowers or Fruits"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:308593970",
+      "image": "research/photos/_scratch/cirsium/308593970.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium scariosum americanum",
+      "pool": "fruit",
+      "annotations": [
+        "Flowers and Fruits: Fruits or Seeds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:221633514",
+      "image": "research/photos/_scratch/cirsium/221633514.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium ochrocentrum",
+      "pool": "fruit",
+      "annotations": [
+        "Flowers and Fruits: Fruits or Seeds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:208601518",
+      "image": "research/photos/_scratch/cirsium/208601518.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "fruit",
+      "annotations": [
+        "Flowers and Fruits: Fruits or Seeds",
+        "Flowers and Fruits: Flower Buds"
+      ],
+      "description": ""
+    },
+    {
+      "key": "cirsium:404360657",
+      "image": "research/photos/_scratch/cirsium/404360657.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium undulatum",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "cirsium:139829825",
+      "image": "research/photos/_scratch/cirsium/139829825.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium scopulorum",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    },
+    {
+      "key": "cirsium:214277954",
+      "image": "research/photos/_scratch/cirsium/214277954.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium scopulorum",
+      "pool": "general",
+      "annotations": [],
+      "description": "Chief Mountain"
+    },
+    {
+      "key": "cirsium:61298610",
+      "image": "research/photos/_scratch/cirsium/61298610.jpg",
+      "plantId": "cirsium",
+      "botanical": "Cirsium",
+      "stageScheme": "flowering",
+      "taxon": "Cirsium scopulorum",
+      "pool": "general",
+      "annotations": [],
+      "description": ""
+    }
+  ]
+}
