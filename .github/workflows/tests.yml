@@ -1,0 +1,56 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  js-tests:
+    name: JavaScript unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+      - run: node --test tests/*.test.js
+
+  data:
+    name: Data build & validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      # plants.json is generated; fail if it doesn't match the spreadsheet + JSON sources.
+      - name: Check data/plants.json is up to date
+        run: |
+          python scripts/build_data.py
+          git diff --exit-code data/plants.json || {
+            echo "::error::data/plants.json is out of date. Run 'python scripts/build_data.py' and commit the result."
+            exit 1
+          }
+
+      # Images live in a GitHub Release, not git. Cache them by manifest hash so
+      # the ~245 MB download only happens when the image set changes.
+      - name: Cache plant images
+        id: images
+        uses: actions/cache@v4
+        with:
+          path: images
+          key: images-${{ hashFiles('data/image_manifest.json') }}
+      - name: Download plant images
+        if: steps.images.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/sync_images.py pull
+
+      - run: python scripts/validate_data.py
