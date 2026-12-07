@@ -85,7 +85,7 @@ def parse_plant_sheet(ws: openpyxl.worksheet.worksheet.Worksheet) -> list[dict[s
         "Invasive / aggressive",
         "Status notes",
         "Book notes",
-        "Book page",
+        "Source",
     ]
     missing = [h for h in required_headers if h not in col_index]
     if missing:
@@ -103,7 +103,8 @@ def parse_plant_sheet(ws: openpyxl.worksheet.worksheet.Worksheet) -> list[dict[s
         botanical = get_str("Botanical name")
         category = get_str("Category")
         co_native = get_str("CO native")
-        book_page_raw = row_values[col_index["Book page"]]
+        source = get_str("Source")
+        explicit_id = clean_str(row_values[col_index["ID"]]) if "ID" in col_index else None
 
         if not botanical:
             raise ValueError(f"Row {row_idx}: missing Botanical name")
@@ -111,14 +112,12 @@ def parse_plant_sheet(ws: openpyxl.worksheet.worksheet.Worksheet) -> list[dict[s
             raise ValueError(f"Row {row_idx}: missing Category")
         if not co_native:
             raise ValueError(f"Row {row_idx}: missing CO native")
-        if book_page_raw is None or (isinstance(book_page_raw, float) and math.isnan(book_page_raw)):
-            raise ValueError(f"Row {row_idx}: missing Book page")
-
-        book_page = int(book_page_raw)
+        if not source:
+            raise ValueError(f"Row {row_idx}: missing Source")
 
         plants.append(
             {
-                "id": "",
+                "id": explicit_id or "",
                 "legacyId": len(plants) + 1,
                 "row": row_idx,
                 "botanical": botanical,
@@ -135,13 +134,24 @@ def parse_plant_sheet(ws: openpyxl.worksheet.worksheet.Worksheet) -> list[dict[s
                 "invasive": get_str("Invasive / aggressive"),
                 "statusNotes": get_str("Status notes"),
                 "bookNotes": get_str("Book notes"),
-                "bookPage": book_page,
+                "source": source,
             }
         )
 
+    # IDs come from the spreadsheet's "ID" column and never change when a plant is renamed,
+    # so saved lists, URLs, and the id-keyed data files keep working. Rows with a blank ID
+    # (new plants) get a slug of the botanical name; copy it into the ID column to freeze it.
     bot_counts = Counter(p["botanical"] for p in plants)
-    seen_ids: set[str] = set()
+    seen_ids: set[str] = {p["id"] for p in plants if p["id"]}
+    explicit = [p["id"] for p in plants if p["id"]]
+    dupes = sorted({i for i in explicit if explicit.count(i) > 1})
+    if dupes:
+        raise ValueError(f"Duplicate IDs in the ID column: {dupes}")
     for plant in plants:
+        if plant["id"]:
+            if plant["id"] != slugify(plant["id"]):
+                raise ValueError(f"Row {plant['row']}: ID {plant['id']!r} must be lowercase letters, digits, and hyphens")
+            continue
         base_slug = slugify(plant["botanical"])
         if bot_counts[plant["botanical"]] > 1:
             slug_id = f"{base_slug}-{slugify(plant['category'])}"
@@ -151,6 +161,7 @@ def parse_plant_sheet(ws: openpyxl.worksheet.worksheet.Worksheet) -> list[dict[s
             raise ValueError(f"Slug ID collision or empty slug for {plant['botanical']!r}: {slug_id!r}")
         seen_ids.add(slug_id)
         plant["id"] = slug_id
+        print(f"Note: row {plant['row']} ({plant['botanical']}) has no ID; using {slug_id!r}. Add it to the ID column.")
 
     return plants
 
@@ -161,7 +172,7 @@ def validate_plants(plants: list[dict[str, Any]]) -> dict[str, int]:
         raise AssertionError("No plants found in the Plant list sheet")
 
     for plant in plants:
-        for field in ("botanical", "category", "coNative", "bookPage"):
+        for field in ("botanical", "category", "coNative", "source"):
             val = plant.get(field)
             if val is None or (isinstance(val, float) and math.isnan(val)):
                 raise AssertionError(f"Plant id={plant.get('id')} has invalid {field}: {val!r}")
@@ -170,20 +181,15 @@ def validate_plants(plants: list[dict[str, Any]]) -> dict[str, int]:
 
 
 def enrich_plants(plants: list[dict[str, Any]]) -> None:
-    """Attach mature sizes, primary photo, and gallery photos from auxiliary JSON files."""
+    """Attach mature sizes, primary photo, and gallery photos from auxiliary JSON files (keyed by plant id)."""
     sizes = json.loads(SIZES_PATH.read_text(encoding="utf-8")) if SIZES_PATH.exists() else {}
     photos = json.loads(PHOTOS_PATH.read_text(encoding="utf-8")) if PHOTOS_PATH.exists() else {}
     gallery = json.loads(GALLERY_PATH.read_text(encoding="utf-8")) if GALLERY_PATH.exists() else {}
     some_spp = json.loads(SOME_SPP_PATH.read_text(encoding="utf-8")) if SOME_SPP_PATH.exists() else {}
 
     for plant in plants:
-        bot = plant["botanical"]
-        # "#<id>" or "#<legacyId>" keys override botanical-name keys for names listed twice
-        sz = (
-            sizes.get(f"#{plant['id']}")
-            or sizes.get(f"#{plant['legacyId']}")
-            or sizes.get(bot, {})
-        )
+        pid = plant["id"]
+        sz = sizes.get(pid, {})
         plant["matureHeight"] = sz.get("matureHeight")
         plant["matureWidth"] = sz.get("matureWidth")
         plant["heightMinIn"] = sz.get("heightMinIn")
@@ -192,14 +198,14 @@ def enrich_plants(plants: list[dict[str, Any]]) -> None:
         plant["widthMaxIn"] = sz.get("widthMaxIn")
         plant["sizeNote"] = sz.get("sizeNote")
 
-        spp = some_spp.get(str(plant["id"])) or some_spp.get(str(plant["legacyId"]), {})
+        spp = some_spp.get(pid, {})
         plant["nativeSpp"] = spp.get("nativeSpp")
         plant["nonNativeSpp"] = spp.get("nonNativeSpp")
 
-        ph = photos.get(bot)
+        ph = photos.get(pid)
         plant["photo"] = ph["path"] if ph else None
         plant["thumb"] = (ph.get("thumb") or ph["path"]) if ph else None
-        gal = [dict(item) for item in gallery.get(bot, [])]
+        gal = [dict(item) for item in gallery.get(pid, [])]
         if not gal and ph:
             primary = {
                 "path": ph["path"],

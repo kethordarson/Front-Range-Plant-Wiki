@@ -494,7 +494,10 @@ def main() -> int:
     existing: dict[str, dict[str, Any]] = {}
     if PHOTOS_JSON.exists() and not args.force:
         try:
-            existing = json.loads(PHOTOS_JSON.read_text(encoding="utf-8"))
+            # photos.json is keyed by plant id; work internally by botanical name.
+            bot_by_id = {p["id"]: p["botanical"] for p in plants}
+            by_id = json.loads(PHOTOS_JSON.read_text(encoding="utf-8"))
+            existing = {bot_by_id[i]: v for i, v in by_id.items() if i in bot_by_id}
         except Exception:
             existing = {}
 
@@ -543,9 +546,10 @@ def main() -> int:
                         if completed % 25 == 0 or completed == len(todo):
                             print(f"[{completed}/{len(todo)}] OK {bot} -> {entry['source']} ({dims[0]}x{dims[1]})")
 
-    # Sort output deterministically by botanical name
+    # Sort deterministically by botanical name; write keyed by plant id (names listed twice share a photo)
     ordered_results = {k: results[k] for k in sorted(results)}
-    PHOTOS_JSON.write_text(json.dumps(ordered_results, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    by_id_out = {p["id"]: ordered_results[p["botanical"]] for p in plants if p["botanical"] in ordered_results}
+    PHOTOS_JSON.write_text(json.dumps(by_id_out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     # Final verification pass over all 422 taxa
     widths = [v["width"] for v in ordered_results.values()]

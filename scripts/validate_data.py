@@ -55,7 +55,7 @@ def main() -> int:
     with_attribution = 0
 
     for p in plants:
-        assert p.get("botanical") and p.get("category") and p.get("coNative") and p.get("bookPage") is not None
+        assert p.get("botanical") and p.get("category") and p.get("coNative") and p.get("source")
         assert p["heightMinIn"] is not None and p["heightMaxIn"] is not None
         assert p["widthMinIn"] is not None and p["widthMaxIn"] is not None
         assert p["heightMinIn"] <= p["heightMaxIn"], f"Inverted height for {p['id']}"

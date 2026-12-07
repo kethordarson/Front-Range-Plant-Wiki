@@ -84,7 +84,7 @@ def convert_to_webp(src_rel: str, force: bool = False) -> tuple[str, str, int, i
 
 
 def build_thumb(botanical: str, src_rel: str, force: bool = False) -> tuple[str, str]:
-    """Generate a 400px-max WebP thumbnail for `botanical` from `src_rel`."""
+    """Generate a 400px-max WebP thumbnail for `botanical` (a photos.json key, i.e. plant id) from `src_rel`."""
     slug = slugify(botanical)
     thumb_rel = f"images/thumbs/{slug}.webp"
     thumb_path = ROOT / thumb_rel

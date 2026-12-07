@@ -191,7 +191,9 @@ def main() -> int:
     photos: dict[str, dict[str, Any]] = json.loads(PHOTOS_JSON.read_text(encoding="utf-8"))
     gallery: dict[str, list[dict[str, Any]]] = json.loads(GALLERY_JSON.read_text(encoding="utf-8"))
 
-    genus_by_bot = {p["botanical"]: p.get("genus") for p in plants_data["plants"]}
+    # photos.json / gallery.json are keyed by plant id; `bot` below holds that id.
+    genus_by_bot = {p["id"]: p.get("genus") for p in plants_data["plants"]}
+    name_by_id = {p["id"]: p["botanical"] for p in plants_data["plants"]}
 
     def count_coverage() -> tuple[int, int, int]:
         total = sum(len(items) for items in gallery.values())
@@ -217,7 +219,7 @@ def main() -> int:
     wiki_titles: dict[str, str] = {}
     for bot, ph in photos.items():
         if ph.get("source") == "Wikipedia" and (not ph.get("sourceUrl") or not ph.get("attribution")):
-            title = ph.get("matchedTaxon") or bot
+            title = ph.get("matchedTaxon") or name_by_id.get(bot, bot)
             wiki_titles[bot] = title
 
     if wiki_titles:
@@ -251,7 +253,7 @@ def main() -> int:
         needs_primary = ph.get("source") == "iNaturalist" and (not ph.get("sourceUrl") or not ph.get("attribution"))
         needs_gallery = any(it.get("source") == "iNaturalist" and not it.get("sourceUrl") for it in items)
         if needs_primary or needs_gallery:
-            query = ph.get("matchedTaxon") or bot
+            query = ph.get("matchedTaxon") or name_by_id.get(bot, bot)
             inat_bots.append((bot, query))
 
     print(f"Querying iNaturalist metadata for {len(inat_bots)} taxa...")

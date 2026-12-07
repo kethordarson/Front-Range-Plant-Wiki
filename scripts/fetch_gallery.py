@@ -316,7 +316,10 @@ def main() -> int:
     GALLERY_DIR.mkdir(parents=True, exist_ok=True)
 
     plants_data = json.loads(PLANTS_JSON.read_text(encoding="utf-8"))
-    photos_data: dict[str, dict[str, Any]] = json.loads(PHOTOS_JSON.read_text(encoding="utf-8"))
+    # photos.json / gallery.json are keyed by plant id; work internally by botanical name.
+    bot_by_id = {p["id"]: p["botanical"] for p in plants_data["plants"]}
+    photos_by_id: dict[str, dict[str, Any]] = json.loads(PHOTOS_JSON.read_text(encoding="utf-8"))
+    photos_data = {bot_by_id[i]: v for i, v in photos_by_id.items() if i in bot_by_id}
 
     taxa: dict[str, str | None] = {}
     for p in plants_data["plants"]:
@@ -327,7 +330,8 @@ def main() -> int:
     existing_gallery: dict[str, list[dict[str, Any]]] = {}
     if GALLERY_JSON.exists() and not args.force:
         try:
-            existing_gallery = json.loads(GALLERY_JSON.read_text(encoding="utf-8"))
+            gallery_by_id = json.loads(GALLERY_JSON.read_text(encoding="utf-8"))
+            existing_gallery = {bot_by_id[i]: v for i, v in gallery_by_id.items() if i in bot_by_id}
         except Exception:
             existing_gallery = {}
 
@@ -383,7 +387,12 @@ def main() -> int:
                     print(f"[{completed}/{len(todo)}] {bot}: {len(results[bot])} total photos")
 
     ordered_results = {k: results[k] for k in sorted(results)}
-    GALLERY_JSON.write_text(json.dumps(ordered_results, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    by_id_out = {
+        p["id"]: ordered_results[p["botanical"]]
+        for p in plants_data["plants"]
+        if p["botanical"] in ordered_results
+    }
+    GALLERY_JSON.write_text(json.dumps(by_id_out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     # Verification pass over all gallery images
     corrupt_count = 0
