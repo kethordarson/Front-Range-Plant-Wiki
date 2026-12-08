@@ -1,0 +1,3945 @@
+{
+  "description": "Japanese beetle (Popillia japonica) host-preference reference compiled from extension/USDA plant lists, for reuse across the Front Range plant database. Keyed by taxon (genus or species).",
+  "usageRules": [
+    "Look up the exact species first; if present, use its summary (species beats genus).",
+    "Else look up the genus; use genus entries only when rank == 'genus' (source said 'spp.' or a common name that maps to a whole genus, e.g. 'rose', 'lilac'). Record the match as genus-level in notes.",
+    "A species-level entry (e.g. 'Helianthus annuus', 'Centaurea cineraria') must NOT be applied to other species of the genus.",
+    "summary.attracts=true means at least one list names it as preferred/susceptible/most commonly damaged; summary.resistant=true means at least one list names it resistant/seldom/usually not damaged and none names it susceptible.",
+    "summary.resistant=true implies attracts=false only by inference (no list says 'does not attract') - flag in needsReview if used.",
+    "conflict=true: lists disagree (e.g. Malus, Tilia americana, Clematis, Quercus genus vs Q. palustris) -> leave both null and record the conflict.",
+    "Taxa absent from this file -> attracts=null, resistant=null (absence from a list is not evidence).",
+    "mappedFromCommonName=true: the source gave only a common name; the botanical mapping was made by the compiler and should be spot-checked."
+  ],
+  "sources": {
+    "aphis": {
+      "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (APHIS 81-25-003), inset 'Keeping Japanese Beetles at Bay: Best and Worst Plants to Have in Your Yard', pp. 12-15",
+      "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf",
+      "region": "national (eastern US experience)",
+      "botanicalNames": true
+    },
+    "csu5601": {
+      "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle - Table 1 'Some plants that are most commonly damaged by Japanese beetle adults'",
+      "url": "https://extension.colostate.edu/resource/japanese-beetle/",
+      "altUrl": "https://extension.colostate.edu/topic-areas/insects/japanese-beetle-5-601/",
+      "region": "Colorado",
+      "botanicalNames": false
+    },
+    "csu2018": {
+      "title": "W. Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides - 'Uber-host Plants Favored by Japanese Beetle Adults in CO' / 'Other Plants Commonly Grown in CO that are Highly Favored'",
+      "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf",
+      "region": "Colorado (Front Range observations)",
+      "botanicalNames": false
+    },
+    "unl": {
+      "title": "Nebraska Extension in Lancaster County (S. Browning, 2023), Japanese Beetles - Turn off the Welcome Sign: 'Eliminate Problem Plants' / 'Plant for Resistance (little to no feeding damage)'",
+      "url": "https://lancaster.unl.edu/japanese-beetle-resistant-plants",
+      "region": "Nebraska (Great Plains)",
+      "botanicalNames": false
+    },
+    "umn": {
+      "title": "University of Minnesota Extension, Japanese beetles in yards and gardens: 'Plants preferred by Japanese beetles' / 'Plants usually not damaged by Japanese beetles'",
+      "url": "https://extension.umn.edu/yard-and-garden-insects/japanese-beetles",
+      "region": "Minnesota",
+      "botanicalNames": false
+    }
+  },
+  "notConsulted": [
+    {
+      "title": "Japanese Beetle Management in Colorado - Plant Lists (Google Sites, From Resistant to Extensive Feeding)",
+      "url": "https://sites.google.com/site/japanesebeetlemanagementco/plant-lists",
+      "reason": "Lists published only as images; not machine-readable. Likely the most Colorado-specific resource - worth reading manually."
+    },
+    {
+      "title": "Douglas County (CSU Extension) Japanese Beetle Plant Damage Lists, 2021-2023 gardener observations",
+      "url": "https://douglas.extension.colostate.edu/?p=117",
+      "reason": "URL now 301-redirects to the generic county page; content not found."
+    }
+  ],
+  "entries": {
+    "Acer rubrum": {
+      "taxon": "Acer rubrum",
+      "rank": "species",
+      "common": "red maple",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "red maple Acer rubrum"
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "red maple",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "red maple",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Buxus": {
+      "taxon": "Buxus",
+      "rank": "genus",
+      "common": "boxwood",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "boxwood Buxus spp."
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "boxwood",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "boxwood",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Carya": {
+      "taxon": "Carya",
+      "rank": "genus",
+      "common": "hickory",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "hickory Carya spp."
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "hickories (pignut, shagbark)",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Cercis": {
+      "taxon": "Cercis",
+      "rank": "genus",
+      "common": "redbud",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "redbud Cercis spp."
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "redbud",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "redbud",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Liriodendron tulipifera": {
+      "taxon": "Liriodendron tulipifera",
+      "rank": "species",
+      "common": "tulip poplar",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "tulip poplar Liriodendron tulipifera"
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "tulip poplar",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Cornus": {
+      "taxon": "Cornus",
+      "rank": "genus",
+      "common": "dogwood",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "dogwood Cornus spp."
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Euonymus": {
+      "taxon": "Euonymus",
+      "rank": "genus",
+      "common": "burning-bush",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "burning-bush Euonymus spp."
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Forsythia": {
+      "taxon": "Forsythia",
+      "rank": "genus",
+      "common": "forsythia",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "forsythia Forsythia spp."
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "forsythia",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "forsythia",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Fraxinus": {
+      "taxon": "Fraxinus",
+      "rank": "genus",
+      "common": "ash",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "ash Fraxinus spp."
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Ilex": {
+      "taxon": "Ilex",
+      "rank": "genus",
+      "common": "holly",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "holly Ilex spp."
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Juniperus": {
+      "taxon": "Juniperus",
+      "rank": "genus",
+      "common": "juniper",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "juniper Juniperus spp."
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "juniper",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Liquidambar styraciflua": {
+      "taxon": "Liquidambar styraciflua",
+      "rank": "species",
+      "common": "sweetgum",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "sweetgum Liquidambar styraciflua"
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "American sweetgum",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Magnolia": {
+      "taxon": "Magnolia",
+      "rank": "genus",
+      "common": "magnolia",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "magnolia Magnolia spp."
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "magnolia",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn"
+      ],
+      "coloradoSource": false
+    },
+    "Picea": {
+      "taxon": "Picea",
+      "rank": "genus",
+      "common": "spruce",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "spruce Picea spp."
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "spruce",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "spruce (conifers)",
+          "mappedFromCommonName": true,
+          "note": "UMN lists 'Conifers (e.g., arborvitae, spruce, fir, pine)' - broader than these genera; Juniperus not named."
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Pinus": {
+      "taxon": "Pinus",
+      "rank": "genus",
+      "common": "pine",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "pine Pinus spp."
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "pine (conifers)",
+          "mappedFromCommonName": true,
+          "note": "UMN lists 'Conifers (e.g., arborvitae, spruce, fir, pine)' - broader than these genera; Juniperus not named."
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn"
+      ],
+      "coloradoSource": false
+    },
+    "Quercus rubra": {
+      "taxon": "Quercus rubra",
+      "rank": "species",
+      "common": "northern red oak",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "northern red oak Quercus rubra",
+          "note": "Source spells it 'Quercus rubrum'."
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "red oak",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Syringa": {
+      "taxon": "Syringa",
+      "rank": "genus",
+      "common": "lilac",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "lilac Syringa spp."
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "lilacs (common, Japanese tree, Persian)",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Taxus": {
+      "taxon": "Taxus",
+      "rank": "genus",
+      "common": "yew",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "yew Taxus spp."
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "yew",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "yew",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Thuja": {
+      "taxon": "Thuja",
+      "rank": "genus",
+      "common": "arborvitae",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "arborvitae Thuja spp."
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "arborvitae (conifers)",
+          "mappedFromCommonName": true,
+          "note": "UMN lists 'Conifers (e.g., arborvitae, spruce, fir, pine)' - broader than these genera; Juniperus not named."
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn"
+      ],
+      "coloradoSource": false
+    },
+    "Tsuga": {
+      "taxon": "Tsuga",
+      "rank": "genus",
+      "common": "hemlock",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Woody Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "hemlock Tsuga spp."
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Acer palmatum": {
+      "taxon": "Acer palmatum",
+      "rank": "species",
+      "common": "Japanese maple",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "Japanese maple Acer palmatum",
+          "note": "primary"
+        },
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Other Plants Commonly Grown in CO that are Highly Favored by Japanese Beetle",
+          "listedAs": "Japanese maple",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "Japanese maple",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "csu2018",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Acer platanoides": {
+      "taxon": "Acer platanoides",
+      "rank": "species",
+      "common": "Norway maple",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "Norway maple Acer platanoides",
+          "note": "primary"
+        },
+        {
+          "status": "attracts",
+          "source": "csu5601",
+          "list": "Table 1. Some plants that are most commonly damaged by Japanese beetle adults",
+          "listedAs": "Norway maple",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "Norway maple",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "csu5601",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Lagerstroemia indica": {
+      "taxon": "Lagerstroemia indica",
+      "rank": "species",
+      "common": "crape-myrtle",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "crape-myrtle Lagerstroemia indica",
+          "note": "primary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Malus": {
+      "taxon": "Malus",
+      "rank": "genus",
+      "common": "apple, crabapple",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "apple, crabapple Malus spp.",
+          "note": "primary"
+        },
+        {
+          "status": "attracts",
+          "source": "csu5601",
+          "list": "Table 1. Some plants that are most commonly damaged by Japanese beetle adults",
+          "listedAs": "crabapple, apple",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Other Plants Commonly Grown in CO that are Highly Favored by Japanese Beetle",
+          "listedAs": "crabapple",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "apple & crabapple",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "crabapple",
+          "mappedFromCommonName": true,
+          "note": "Also on the 'prefer' list; susceptibility varies by cultivar."
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "apple, crabapple",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": null,
+        "resistant": null,
+        "conflict": true
+      },
+      "sources": [
+        "aphis",
+        "csu2018",
+        "csu5601",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Parthenocissus quinquefolia": {
+      "taxon": "Parthenocissus quinquefolia",
+      "rank": "species",
+      "common": "Virginia creeper",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "Virginia creeper Parthenocissus quinquefolia",
+          "note": "primary"
+        },
+        {
+          "status": "attracts",
+          "source": "csu5601",
+          "list": "Table 1. Some plants that are most commonly damaged by Japanese beetle adults",
+          "listedAs": "Virginia creeper",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Uber-host Plants Favored by Japanese Beetle Adults in CO",
+          "listedAs": "Virginia creeper",
+          "mappedFromCommonName": true,
+          "note": "uber-host"
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "Virginia creeper",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "Virginia creeper",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "csu2018",
+        "csu5601",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Prunus": {
+      "taxon": "Prunus",
+      "rank": "genus",
+      "common": "plum, apricot, cherry, peach",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "plum, apricot, cherry, peach Prunus spp.",
+          "note": "primary"
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "cherry, peach, plum",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "cherry, plum and related trees",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Quercus palustris": {
+      "taxon": "Quercus palustris",
+      "rank": "species",
+      "common": "pin oak",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "pin oak Quercus palustris",
+          "note": "primary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false,
+      "genusLevelNote": "Genus entry 'Quercus' has summary {'attracts': False, 'resistant': True, 'conflict': False}; species-level entry takes precedence for this species."
+    },
+    "Sassafras albidum": {
+      "taxon": "Sassafras albidum",
+      "rank": "species",
+      "common": "sassafras",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "sassafras Sassafras albidum",
+          "note": "primary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Sorbus americana": {
+      "taxon": "Sorbus americana",
+      "rank": "species",
+      "common": "American mountain-ash",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "American mountain-ash Sorbus americana",
+          "note": "primary"
+        },
+        {
+          "status": "attracts",
+          "source": "csu5601",
+          "list": "Table 1. Some plants that are most commonly damaged by Japanese beetle adults",
+          "listedAs": "American mountain-ash",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "American mountain ash",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "csu5601",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Tilia": {
+      "taxon": "Tilia",
+      "rank": "genus",
+      "common": "linden (American, European)",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "linden (American, European) Tilia spp.",
+          "note": "primary"
+        },
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Uber-host Plants Favored by Japanese Beetle Adults in CO",
+          "listedAs": "linden",
+          "mappedFromCommonName": true,
+          "note": "uber-host"
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "linden",
+          "mappedFromCommonName": true,
+          "note": "'Greenspire and Olympic are among the worst' (T. cordata / T. tomentosa cultivars)"
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "linden",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "csu2018",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Aesculus hippocastanum": {
+      "taxon": "Aesculus hippocastanum",
+      "rank": "species",
+      "common": "horse-chestnut",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "horse-chestnut",
+          "note": "secondary"
+        },
+        {
+          "status": "attracts",
+          "source": "csu5601",
+          "list": "Table 1. Some plants that are most commonly damaged by Japanese beetle adults",
+          "listedAs": "horsechestnut",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "horsechestnut",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "csu5601",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Hibiscus syriacus": {
+      "taxon": "Hibiscus syriacus",
+      "rank": "species",
+      "common": "althaea (rose-of-Sharon)",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "althaea (rose-of-Sharon)",
+          "note": "secondary; Source lists 'Althaea spp.' (old name for shrub althaea/rose-of-Sharon); mapped to Hibiscus syriacus."
+        },
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Other Plants Commonly Grown in CO that are Highly Favored by Japanese Beetle",
+          "listedAs": "rose-of-Sharon",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "Rose of Sharon",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "csu2018",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Betula": {
+      "taxon": "Betula",
+      "rank": "genus",
+      "common": "birch",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "birch",
+          "note": "secondary"
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "birch",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn"
+      ],
+      "coloradoSource": false
+    },
+    "Clethra": {
+      "taxon": "Clethra",
+      "rank": "genus",
+      "common": "summer-sweet",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "summer-sweet",
+          "note": "secondary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Crataegus": {
+      "taxon": "Crataegus",
+      "rank": "genus",
+      "common": "hawthorn",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "hawthorn",
+          "note": "secondary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Fagus grandifolia": {
+      "taxon": "Fagus grandifolia",
+      "rank": "species",
+      "common": "American beech",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "American beech",
+          "note": "secondary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Juglans nigra": {
+      "taxon": "Juglans nigra",
+      "rank": "species",
+      "common": "black walnut",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "black walnut",
+          "note": "secondary"
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "black walnut",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Larix laricina": {
+      "taxon": "Larix laricina",
+      "rank": "species",
+      "common": "larch",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "larch",
+          "note": "secondary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Populus nigra 'Italica'": {
+      "taxon": "Populus nigra 'Italica'",
+      "rank": "cultivar",
+      "common": "Lombardy poplar",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "Lombardy poplar",
+          "note": "secondary; Source: 'Populus nigra var.'"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Salix": {
+      "taxon": "Salix",
+      "rank": "genus",
+      "common": "willow",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Woody Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "willow",
+          "note": "secondary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Ageratum": {
+      "taxon": "Ageratum",
+      "rank": "genus",
+      "common": "ageratum",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "ageratum"
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "ageratum",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Aquilegia": {
+      "taxon": "Aquilegia",
+      "rank": "genus",
+      "common": "columbine",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "columbine"
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "columbine",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Centaurea cineraria": {
+      "taxon": "Centaurea cineraria",
+      "rank": "species",
+      "common": "dusty-miller",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "dusty-miller"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Lychnis coronaria": {
+      "taxon": "Lychnis coronaria",
+      "rank": "species",
+      "common": "dusty-miller (rose campion)",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "dusty-miller (rose campion)"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Begonia": {
+      "taxon": "Begonia",
+      "rank": "genus",
+      "common": "begonia",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "begonia"
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "begonia",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Convallaria majalis": {
+      "taxon": "Convallaria majalis",
+      "rank": "species",
+      "common": "lily-of-the-valley",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "lily-of-the-valley"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Coreopsis": {
+      "taxon": "Coreopsis",
+      "rank": "genus",
+      "common": "coreopsis",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "coreopsis"
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "coreopsis",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Delphinium": {
+      "taxon": "Delphinium",
+      "rank": "genus",
+      "common": "larkspur",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "larkspur"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Digitalis": {
+      "taxon": "Digitalis",
+      "rank": "genus",
+      "common": "foxglove",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "foxglove"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Eschscholzia californica": {
+      "taxon": "Eschscholzia californica",
+      "rank": "species",
+      "common": "California poppy",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "California poppy"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Heuchera sanguinea": {
+      "taxon": "Heuchera sanguinea",
+      "rank": "species",
+      "common": "coral-bells",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "coral-bells"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Hosta": {
+      "taxon": "Hosta",
+      "rank": "genus",
+      "common": "hosta",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "hosta"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Impatiens": {
+      "taxon": "Impatiens",
+      "rank": "genus",
+      "common": "impatiens",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "impatiens"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Lantana camara": {
+      "taxon": "Lantana camara",
+      "rank": "species",
+      "common": "lantana",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "lantana"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Myosotis": {
+      "taxon": "Myosotis",
+      "rank": "genus",
+      "common": "forget-me-not",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "forget-me-not"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Pachysandra": {
+      "taxon": "Pachysandra",
+      "rank": "genus",
+      "common": "pachysandra",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "pachysandra"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Papaver": {
+      "taxon": "Papaver",
+      "rank": "genus",
+      "common": "poppy",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "poppy"
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "poppy",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Portulaca grandiflora": {
+      "taxon": "Portulaca grandiflora",
+      "rank": "species",
+      "common": "moss-rose",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "moss-rose"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Hylotelephium spectabile": {
+      "taxon": "Hylotelephium spectabile",
+      "rank": "species",
+      "common": "showy sedum",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "showy sedum",
+          "note": "Source: 'Sedum spectabile'."
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Tropaeolum majus": {
+      "taxon": "Tropaeolum majus",
+      "rank": "species",
+      "common": "nasturtium",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "nasturtium"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Viola": {
+      "taxon": "Viola",
+      "rank": "genus",
+      "common": "violet, pansy",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "aphis",
+          "list": "20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding",
+          "listedAs": "violet, pansy"
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Alcea rosea": {
+      "taxon": "Alcea rosea",
+      "rank": "species",
+      "common": "hollyhock",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "hollyhock",
+          "note": "primary"
+        },
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Other Plants Commonly Grown in CO that are Highly Favored by Japanese Beetle",
+          "listedAs": "hollyhock",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "hollyhock",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "hollyhock",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "csu2018",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Dahlia": {
+      "taxon": "Dahlia",
+      "rank": "genus",
+      "common": "dahlia",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "dahlia",
+          "note": "primary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Hibiscus moscheutos": {
+      "taxon": "Hibiscus moscheutos",
+      "rank": "species",
+      "common": "rose-mallow hibiscus",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "rose-mallow hibiscus",
+          "note": "primary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Malva rotundifolia": {
+      "taxon": "Malva rotundifolia",
+      "rank": "species",
+      "common": "common mallow",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "common mallow",
+          "note": "primary; Source spells it 'rotundiflora'."
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Oenothera biennis": {
+      "taxon": "Oenothera biennis",
+      "rank": "species",
+      "common": "evening-primrose",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "evening-primrose",
+          "note": "primary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Glycine max": {
+      "taxon": "Glycine max",
+      "rank": "species",
+      "common": "soybean",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "soybean",
+          "note": "primary"
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "soybean",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn"
+      ],
+      "coloradoSource": false
+    },
+    "Persicaria pensylvanica": {
+      "taxon": "Persicaria pensylvanica",
+      "rank": "species",
+      "common": "Pennsylvania smartweed",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "Pennsylvania smartweed",
+          "note": "primary; Source: 'Polygonum pensylvanicum'."
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Rosa": {
+      "taxon": "Rosa",
+      "rank": "genus",
+      "common": "rose",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "rose",
+          "note": "primary"
+        },
+        {
+          "status": "attracts",
+          "source": "csu5601",
+          "list": "Table 1. Some plants that are most commonly damaged by Japanese beetle adults",
+          "listedAs": "rose",
+          "mappedFromCommonName": true,
+          "note": "Text adds: rose blossoms are one of the most highly favored foods."
+        },
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Uber-host Plants Favored by Japanese Beetle Adults in CO",
+          "listedAs": "roses",
+          "mappedFromCommonName": true,
+          "note": "uber-host"
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "rose",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "rose",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "csu2018",
+        "csu5601",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Vitis": {
+      "taxon": "Vitis",
+      "rank": "genus",
+      "common": "grape",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "grape",
+          "note": "primary"
+        },
+        {
+          "status": "attracts",
+          "source": "csu5601",
+          "list": "Table 1. Some plants that are most commonly damaged by Japanese beetle adults",
+          "listedAs": "grape",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Other Plants Commonly Grown in CO that are Highly Favored by Japanese Beetle",
+          "listedAs": "grape",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "grape",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "grape",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "csu2018",
+        "csu5601",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Zea mays": {
+      "taxon": "Zea mays",
+      "rank": "species",
+      "common": "sweet corn",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Primary",
+          "listedAs": "sweet corn",
+          "note": "primary"
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "sweet corn silks",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "corn silks",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Clematis": {
+      "taxon": "Clematis",
+      "rank": "genus",
+      "common": "clematis",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "clematis",
+          "note": "secondary"
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "clematis",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": null,
+        "resistant": null,
+        "conflict": true
+      },
+      "sources": [
+        "aphis",
+        "umn"
+      ],
+      "coloradoSource": false
+    },
+    "Gladiolus": {
+      "taxon": "Gladiolus",
+      "rank": "genus",
+      "common": "gladiolus",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "gladiolus",
+          "note": "secondary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Helianthus annuus": {
+      "taxon": "Helianthus annuus",
+      "rank": "species",
+      "common": "sunflower",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "sunflower",
+          "note": "secondary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Ipomoea purpurea": {
+      "taxon": "Ipomoea purpurea",
+      "rank": "species",
+      "common": "morning-glory",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "morning-glory",
+          "note": "secondary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Lobelia cardinalis": {
+      "taxon": "Lobelia cardinalis",
+      "rank": "species",
+      "common": "cardinal flower",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "cardinal flower",
+          "note": "secondary; Source spells it 'Labelia'."
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Paeonia": {
+      "taxon": "Paeonia",
+      "rank": "genus",
+      "common": "peony",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "peony",
+          "note": "secondary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Asparagus officinalis": {
+      "taxon": "Asparagus officinalis",
+      "rank": "species",
+      "common": "asparagus",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "asparagus",
+          "note": "secondary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Rheum rhabarbarum": {
+      "taxon": "Rheum rhabarbarum",
+      "rank": "species",
+      "common": "rhubarb",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "rhubarb",
+          "note": "secondary; Source: 'Rheum rhabarbum'."
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Rubus idaeus": {
+      "taxon": "Rubus idaeus",
+      "rank": "species",
+      "common": "red raspberry",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "red raspberry",
+          "note": "secondary"
+        },
+        {
+          "status": "attracts",
+          "source": "csu5601",
+          "list": "Table 1. Some plants that are most commonly damaged by Japanese beetle adults",
+          "listedAs": "raspberry",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Other Plants Commonly Grown in CO that are Highly Favored by Japanese Beetle",
+          "listedAs": "raspberry",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "raspberry",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis",
+        "csu2018",
+        "csu5601",
+        "umn"
+      ],
+      "coloradoSource": true
+    },
+    "Zinnia": {
+      "taxon": "Zinnia",
+      "rank": "genus",
+      "common": "zinnia",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "aphis",
+          "list": "Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Secondary",
+          "listedAs": "zinnia",
+          "note": "secondary"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "aphis"
+      ],
+      "coloradoSource": false
+    },
+    "Tilia americana": {
+      "taxon": "Tilia americana",
+      "rank": "species",
+      "common": "American linden",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "csu5601",
+          "list": "Table 1. Some plants that are most commonly damaged by Japanese beetle adults",
+          "listedAs": "American linden",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "linden (Tilia americana)",
+          "mappedFromCommonName": true,
+          "note": "Linden genus also on the 'prefer' list."
+        }
+      ],
+      "summary": {
+        "attracts": null,
+        "resistant": null,
+        "conflict": true
+      },
+      "sources": [
+        "csu5601",
+        "unl"
+      ],
+      "coloradoSource": true,
+      "genusLevelNote": "Genus entry 'Tilia' has summary {'attracts': True, 'resistant': False, 'conflict': False}; species-level entry takes precedence for this species."
+    },
+    "Ulmus americana": {
+      "taxon": "Ulmus americana",
+      "rank": "species",
+      "common": "American elm",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "csu5601",
+          "list": "Table 1. Some plants that are most commonly damaged by Japanese beetle adults",
+          "listedAs": "American elm",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "csu5601"
+      ],
+      "coloradoSource": true
+    },
+    "Phaseolus vulgaris": {
+      "taxon": "Phaseolus vulgaris",
+      "rank": "species",
+      "common": "green beans",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "csu5601",
+          "list": "Table 1. Some plants that are most commonly damaged by Japanese beetle adults",
+          "listedAs": "green beans",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Other Plants Commonly Grown in CO that are Highly Favored by Japanese Beetle",
+          "listedAs": "beans (green, edamame)",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "beans",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "csu2018",
+        "csu5601",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Fallopia baldschuanica": {
+      "taxon": "Fallopia baldschuanica",
+      "rank": "species",
+      "common": "silver lace vine",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Uber-host Plants Favored by Japanese Beetle Adults in CO",
+          "listedAs": "silver lace vine",
+          "mappedFromCommonName": true,
+          "note": "uber-host"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "csu2018"
+      ],
+      "coloradoSource": true
+    },
+    "Oenothera lindheimeri": {
+      "taxon": "Oenothera lindheimeri",
+      "rank": "species",
+      "common": "gaura",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Other Plants Commonly Grown in CO that are Highly Favored by Japanese Beetle",
+          "listedAs": "gaura",
+          "mappedFromCommonName": true,
+          "note": "Listed as 'Gaura' (now Oenothera lindheimeri; genus-level mapping uncertain)."
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "csu2018"
+      ],
+      "coloradoSource": true
+    },
+    "Cotoneaster acutifolius": {
+      "taxon": "Cotoneaster acutifolius",
+      "rank": "species",
+      "common": "Peking cotoneaster",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Other Plants Commonly Grown in CO that are Highly Favored by Japanese Beetle",
+          "listedAs": "Peking cotoneaster",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "Peking cotoneaster",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "csu2018",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Ocimum basilicum": {
+      "taxon": "Ocimum basilicum",
+      "rank": "species",
+      "common": "basil",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "csu2018",
+          "list": "Other Plants Commonly Grown in CO that are Highly Favored by Japanese Beetle",
+          "listedAs": "basil",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "basil",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "basil",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "csu2018",
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": true
+    },
+    "Rubus": {
+      "taxon": "Rubus",
+      "rank": "genus",
+      "common": "brambles (raspberry, blackberry)",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "brambles (raspberry, blackberry)",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Ribes": {
+      "taxon": "Ribes",
+      "rank": "genus",
+      "common": "currant",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "currant",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "currant",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Fragaria": {
+      "taxon": "Fragaria",
+      "rank": "genus",
+      "common": "strawberry",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "strawberry",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Hibiscus": {
+      "taxon": "Hibiscus",
+      "rank": "genus",
+      "common": "hibiscus",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "hibiscus",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Tagetes": {
+      "taxon": "Tagetes",
+      "rank": "genus",
+      "common": "marigold",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "marigold",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "marigold",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Cephalanthus occidentalis": {
+      "taxon": "Cephalanthus occidentalis",
+      "rank": "species",
+      "common": "buttonbush",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "buttonbush",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Prunus x cistena": {
+      "taxon": "Prunus x cistena",
+      "rank": "species",
+      "common": "purpleleaf sandcherry",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "purpleleaf sandcherry",
+          "mappedFromCommonName": true,
+          "note": "'and most other ornamental or fruiting cherries'"
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Salix discolor": {
+      "taxon": "Salix discolor",
+      "rank": "species",
+      "common": "pussy willow",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "pussy willow",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Clethra alnifolia": {
+      "taxon": "Clethra alnifolia",
+      "rank": "species",
+      "common": "summersweet clethra",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "summersweet clethra",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Ulmus": {
+      "taxon": "Ulmus",
+      "rank": "genus",
+      "common": "American elm and many other elms",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "American elm and many other elms",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "attracts",
+          "source": "umn",
+          "list": "Plants preferred by Japanese beetles",
+          "listedAs": "elm",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Platanus": {
+      "taxon": "Platanus",
+      "rank": "genus",
+      "common": "sycamore",
+      "assessments": [
+        {
+          "status": "attracts",
+          "source": "unl",
+          "list": "Eliminate Problem Plants (plants Japanese beetles prefer)",
+          "listedAs": "sycamore",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": true,
+        "resistant": false,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Pyrus communis": {
+      "taxon": "Pyrus communis",
+      "rank": "species",
+      "common": "common pear",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "common pear",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Celosia": {
+      "taxon": "Celosia",
+      "rank": "genus",
+      "common": "celosia",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "celosia",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Chrysanthemum": {
+      "taxon": "Chrysanthemum",
+      "rank": "genus",
+      "common": "chrysanthemum",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "chrysanthemum",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "chrysanthemum",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Dianthus": {
+      "taxon": "Dianthus",
+      "rank": "genus",
+      "common": "dianthus",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "dianthus",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Hemerocallis": {
+      "taxon": "Hemerocallis",
+      "rank": "genus",
+      "common": "daylily",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "daylily",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "daylily",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Geranium": {
+      "taxon": "Geranium",
+      "rank": "genus",
+      "common": "geranium",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "geranium",
+          "mappedFromCommonName": true,
+          "note": "Ambiguous: may mean Pelargonium (bedding geranium)."
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "geranium",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Heuchera": {
+      "taxon": "Heuchera",
+      "rank": "genus",
+      "common": "heuchera",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "heuchera",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Hydrangea arborescens": {
+      "taxon": "Hydrangea arborescens",
+      "rank": "species",
+      "common": "smooth hydrangea",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "smooth hydrangea",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Hydrangea paniculata": {
+      "taxon": "Hydrangea paniculata",
+      "rank": "species",
+      "common": "panicle hydrangea",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "panicle hydrangea",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Lantana": {
+      "taxon": "Lantana",
+      "rank": "genus",
+      "common": "lantana",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "lantana",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Lilium": {
+      "taxon": "Lilium",
+      "rank": "genus",
+      "common": "lily",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "lily",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Tropaeolum": {
+      "taxon": "Tropaeolum",
+      "rank": "genus",
+      "common": "nasturtium",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "nasturtium",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Antirrhinum": {
+      "taxon": "Antirrhinum",
+      "rank": "genus",
+      "common": "snapdragon",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "snapdragon",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Lathyrus odoratus": {
+      "taxon": "Lathyrus odoratus",
+      "rank": "species",
+      "common": "sweet pea",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "sweet pea",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Veronica": {
+      "taxon": "Veronica",
+      "rank": "genus",
+      "common": "veronica",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "veronica",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Euonymus fortunei": {
+      "taxon": "Euonymus fortunei",
+      "rank": "species",
+      "common": "wintercreeper euonymus",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "wintercreeper euonymus",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Berberis": {
+      "taxon": "Berberis",
+      "rank": "genus",
+      "common": "barberry",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "barberry",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Euonymus alatus": {
+      "taxon": "Euonymus alatus",
+      "rank": "species",
+      "common": "burning bush",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "burning bush",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Viburnum opulus": {
+      "taxon": "Viburnum opulus",
+      "rank": "species",
+      "common": "European cranberry bush viburnum",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "European cranberry bush viburnum",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Philadelphus": {
+      "taxon": "Philadelphus",
+      "rank": "genus",
+      "common": "mockorange",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "mockorange",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Ligustrum": {
+      "taxon": "Ligustrum",
+      "rank": "genus",
+      "common": "privet",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "privet",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Callicarpa dichotoma": {
+      "taxon": "Callicarpa dichotoma",
+      "rank": "species",
+      "common": "purple beautyberry",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "purple beautyberry",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Symphoricarpos": {
+      "taxon": "Symphoricarpos",
+      "rank": "genus",
+      "common": "snowberry",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "snowberry",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Spiraea": {
+      "taxon": "Spiraea",
+      "rank": "genus",
+      "common": "spiraea",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "spiraea",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Weigela": {
+      "taxon": "Weigela",
+      "rank": "genus",
+      "common": "weigela",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "weigela",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Ilex verticillata": {
+      "taxon": "Ilex verticillata",
+      "rank": "species",
+      "common": "winterberry holly",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "winterberry holly",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Hamamelis": {
+      "taxon": "Hamamelis",
+      "rank": "genus",
+      "common": "witch hazel",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "witch hazel",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Corylus americana": {
+      "taxon": "Corylus americana",
+      "rank": "species",
+      "common": "American filbert",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "American filbert",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Pseudotsuga menziesii": {
+      "taxon": "Pseudotsuga menziesii",
+      "rank": "species",
+      "common": "Douglas fir",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "Douglas fir",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Ginkgo biloba": {
+      "taxon": "Ginkgo biloba",
+      "rank": "species",
+      "common": "ginkgo",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "ginkgo",
+          "mappedFromCommonName": true
+        },
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "ginkgo",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "umn",
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Juglans cinerea": {
+      "taxon": "Juglans cinerea",
+      "rank": "species",
+      "common": "butternut",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "butternut",
+          "mappedFromCommonName": true,
+          "note": "Listed under hickories."
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Styphnolobium japonicum": {
+      "taxon": "Styphnolobium japonicum",
+      "rank": "species",
+      "common": "Japanese pagoda tree",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "Japanese pagoda tree",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Quercus alba": {
+      "taxon": "Quercus alba",
+      "rank": "species",
+      "common": "white oak",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "white oak",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Quercus coccinea": {
+      "taxon": "Quercus coccinea",
+      "rank": "species",
+      "common": "scarlet oak",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "scarlet oak",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Quercus velutina": {
+      "taxon": "Quercus velutina",
+      "rank": "species",
+      "common": "black oak",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "unl",
+          "list": "Plant for Resistance (plants with little to no feeding damage)",
+          "listedAs": "black oak",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "unl"
+      ],
+      "coloradoSource": false
+    },
+    "Abies": {
+      "taxon": "Abies",
+      "rank": "genus",
+      "common": "fir (conifers)",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "fir (conifers)",
+          "mappedFromCommonName": true,
+          "note": "UMN lists 'Conifers (e.g., arborvitae, spruce, fir, pine)' - broader than these genera; Juniperus not named."
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "umn"
+      ],
+      "coloradoSource": false
+    },
+    "Syringa reticulata": {
+      "taxon": "Syringa reticulata",
+      "rank": "species",
+      "common": "Japanese tree lilac",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "Japanese tree lilac",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "umn"
+      ],
+      "coloradoSource": false
+    },
+    "Syringa vulgaris": {
+      "taxon": "Syringa vulgaris",
+      "rank": "species",
+      "common": "common lilac",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "common lilac",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "umn"
+      ],
+      "coloradoSource": false
+    },
+    "Acer saccharinum": {
+      "taxon": "Acer saccharinum",
+      "rank": "species",
+      "common": "silver maple",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "silver maple",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "umn"
+      ],
+      "coloradoSource": false
+    },
+    "Quercus": {
+      "taxon": "Quercus",
+      "rank": "genus",
+      "common": "oak",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "oak",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "umn"
+      ],
+      "coloradoSource": false
+    },
+    "Populus alba": {
+      "taxon": "Populus alba",
+      "rank": "species",
+      "common": "white poplar",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "white poplar",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "umn"
+      ],
+      "coloradoSource": false
+    },
+    "Rhododendron": {
+      "taxon": "Rhododendron",
+      "rank": "genus",
+      "common": "rhododendron",
+      "assessments": [
+        {
+          "status": "resistant",
+          "source": "umn",
+          "list": "Plants usually not damaged by Japanese beetles",
+          "listedAs": "rhododendron",
+          "mappedFromCommonName": true
+        }
+      ],
+      "summary": {
+        "attracts": false,
+        "resistant": true,
+        "conflict": false
+      },
+      "sources": [
+        "umn"
+      ],
+      "coloradoSource": false
+    }
+  }
+}

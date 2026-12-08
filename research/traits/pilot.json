@@ -1,0 +1,1458 @@
+{
+  "centranthus-ruber": {
+    "researchScope": "species",
+    "nativeRange": "Mediterranean Europe, NW Africa and the Azores; naturalized in the western US (CA, OR, WA, UT, AZ, HI).",
+    "habitat": [
+      "chalky cliffs & limestone rock",
+      "old stone walls",
+      "stony/coastal sites"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Hummingbirds (nectar) listed by UNL Backyard Farmer; no seed/fruit or cover value documented.",
+    "beneficialInsects": true,
+    "insectsNote": "Nectar for bees, butterflies and other insects (NCSU, UNL); RHS 'Plants for Pollinators' listing; NCSU notes some Lepidoptera larvae feed on it (species not named); Gardeners' World notes hummingbird hawk-moth.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "rocky/gravelly",
+        "loamy"
+      ],
+      "drainage": "Sharply well-drained, dry; continuously wet soil causes crown rot (NCSU); 'prefers well-drained soil' (CSU 7.405).",
+      "pH": "Neutral to alkaline (NCSU: neutral 6-8 and alkaline >8; RHS: alkaline or neutral; ideally chalky).",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": "Transplants at the same depth as in the pot; seed only lightly covered (Gardeners' World).",
+      "amendment": "None - RHS: 'poor to moderately fertile, ideally a chalky or stony soil'. Front Range xeric guidance: avoid organic matter; optionally work ~3 in. inorganic 'squeegee' into the top 6 in. or use 50% squeegee in backfill (Plant Select/DBG, general).",
+      "watering": "Water regularly for the first few weeks after planting, then little or none once established (Gardeners' World; UNL 'drought-tolerant once established'). Front Range dry/xeric establishment ~1 in. per month (Plant Select/DBG, general).",
+      "season": "Spring: sow seed in spring (RHS); set out transplants from late spring after frost (Gardeners' World, UK timing)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Valeriana rubra (syn. Centranthus ruber)",
+        "url": "https://plants.ces.ncsu.edu/plants/centranthus-ruber/"
+      },
+      {
+        "id": "s2",
+        "title": "RHS Plants: Centranthus ruber (red valerian)",
+        "url": "https://www.rhs.org.uk/plants/93739/centranthus-ruber/details"
+      },
+      {
+        "id": "s3",
+        "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+        "url": "https://extension.colostate.edu/resource/herbaceous-perennials"
+      },
+      {
+        "id": "s4",
+        "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+      },
+      {
+        "id": "s5",
+        "title": "Univ. of Nebraska-Lincoln Backyard Farmer: Red Valerian (Centranthus ruber)",
+        "url": "https://byf.unl.edu/red-valerian-centranthus-ruber/"
+      },
+      {
+        "id": "s6",
+        "title": "BBC Gardeners' World: How to grow red valerian (magazine, not extension)",
+        "url": "https://www.gardenersworld.com/how-to/grow-plants/red-valerian/"
+      },
+      {
+        "id": "s7",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (plant lists pp. 12-15)",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s9",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle (Table 1)",
+        "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "habitat": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s3",
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "japaneseBeetle": [
+        "s8",
+        "s9"
+      ],
+      "hostsBirds": [
+        "s5"
+      ],
+      "birdsNote": [
+        "s5"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2",
+        "s5",
+        "s6"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "planting": [
+        "s2",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "growthRate": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: CSU 7.405 (Colorado) says May-September; CSU 7.231 says June-August for 'Albus'. Used the wider CSU 7.405 range.",
+      "hostsBirds=true rests only on UNL Backyard Farmer's 'hummingbirds' tag (nectar). Owner should decide whether hummingbird nectar counts as 'hosts birds'.",
+      "firstSeasonBloom left null: only seed sellers (Southern Harvest) claim first-year bloom from early-spring sowing; RHS just says 'propagate by seed sown in spring'.",
+      "planting.depth/season rest on BBC Gardeners' World (UK magazine) - no extension source with planting specifics found.",
+      "fallColor=false follows the convention 'herbaceous plant; NCSU structured attributes list no fall color'."
+    ],
+    "notes": "Accepted name now Valeriana rubra (NCSU; GBIF backbone still lists Centranthus ruber as accepted; family Caprifoliaceae/Valerianaceae). Self-seeds heavily; NCSU: deadheading necessary to prevent spread, flagged invasive in some counties. Japanese beetle: genus not on APHIS, CSU 5.601, CSU 2018, UNL or UMN lists -> null. seasonsToEstablish null (CSU 7.405 only says perennials establish 'in a few growing seasons'; RHS time-to-maturity 2-5 yr is not establishment). Missouri Botanical Garden Plant Finder unreachable (TLS certificate error). Self-check: re-fetched NCSU (s1) - confirmed Growth Rate 'Medium', Soil Texture 'Sand', pH 'Alkaline (>8.0)'/'Neutral (6.0-8.0)', drainage 'Good Drainage'/'Occasionally Dry', and no Fall Color attribute."
+  },
+  "helianthus-maximiliani": {
+    "researchScope": "species",
+    "nativeRange": "Central North America: Ontario-Michigan-Ohio west to Alberta, Montana, Wyoming and Colorado, south to Texas; native in eastern Colorado to ~6,000 ft.",
+    "habitat": [
+      "rocky upland & loess-hill prairies (mixed- and tallgrass)",
+      "plains, moist prairie & ditches",
+      "roadsides, railways & other disturbed ground",
+      "streamsides in drier regions"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      8,
+      9
+    ],
+    "grass": false,
+    "fallColor": true,
+    "fallColorNote": "Leaves may turn purple in fall (NCSU); minor feature.",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Heavy seed crop eaten by upland game birds, small songbirds and some waterfowl; dense clumps/colonies give cover to birds and small mammals (USDA NRCS, NPIN).",
+    "beneficialInsects": true,
+    "insectsNote": "Nectar/pollen for long- and short-tongued bees (Xerces: special value to native bees, via NPIN), butterflies and beetles; larval host of silvery checkerspot (NCSU); butterfly caterpillars feed on foliage, moth larvae bore stems (USDA).",
+    "soilHealth": "Stout rhizomatous root system binds soil; used for erosion control and critical-area reseeding (USDA NRCS).",
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Medium-moist to dry, well-drained (NCSU); prefers moist clay-like soils >50 cm deep; poor growth on gravel, dense clay or saline soils (USDA).",
+      "pH": "Neutral, 6.0-8.0 (NCSU); tolerates limestone-based soils (NPIN).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-fall",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Seed: rake into loose soil and cover 1/4-1/2 in. (USDA); 'cover lightly' (Wild Ones Front Range).",
+      "amendment": "None - rich, fertile soil makes tall, weak stems that flop (USDA, NPIN). Front Range: no organic matter for native/xeric plantings (Plant Select/DBG, general).",
+      "watering": "Seeded areas: keep consistently moist ~2 weeks until emergence, then water 1-2x/week through the first season, less after (Plant Select/DBG Front Range seeding guide, general). Water in drought for best appearance (NPIN).",
+      "season": "Seed in early winter (USDA; optimal Nov-May in the central Great Plains) - needs a long cold period; or cold-stratify ~6 weeks (56 days moist per USDA) and sow warm. Divide/transplant Feb-Mar (USDA) or early spring (NPIN)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": "2",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "USDA NRCS Plant Guide: Maximilian Sunflower (Helianthus maximiliani)",
+        "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_hema2.pdf"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Helianthus maximiliani",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=HEMA2"
+      },
+      {
+        "id": "s3",
+        "title": "NC State Extension Plant Toolbox: Helianthus maximiliani",
+        "url": "https://plants.ces.ncsu.edu/plants/helianthus-maximiliani/"
+      },
+      {
+        "id": "s4",
+        "title": "Wild Ones Front Range (CO chapter) plant sheet: Helianthus maximiliani (2024)",
+        "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Helianthus-maximiliani-full-page-Reduced-File-Size.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+        "url": "https://extension.colostate.edu/resource/herbaceous-perennials"
+      },
+      {
+        "id": "s6",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (plant lists pp. 12-15)",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle (Table 1)",
+        "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "habitat": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "flowering": [
+        "s2",
+        "s3"
+      ],
+      "bloomMonths": [
+        "s3",
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s3"
+      ],
+      "fallColorNote": [
+        "s3"
+      ],
+      "japaneseBeetle": [
+        "s7",
+        "s8"
+      ],
+      "hostsBirds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "birdsNote": [
+        "s1",
+        "s2"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "soilHealth": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "planting": [
+        "s1",
+        "s2",
+        "s4",
+        "s6"
+      ],
+      "growthRate": [
+        "s3"
+      ],
+      "firstSeasonBloom": [
+        "s1"
+      ],
+      "seasonsToEstablish": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: Wild Ones Front Range 'late summer to early fall' and NCSU 'August to September' used; CSU 7.405 says July-August, USDA September-early October, NPIN August-November.",
+      "fallColor=true rests on a single NCSU attribute ('Purple/Lavender'; 'leaves may turn purple during fall') - minor, may not merit the tag.",
+      "fertility null: USDA says it 'prefers moist clay-like soils' yet both USDA and NPIN warn fertile soil causes weak, floppy stems (garden advice favors leaner soil).",
+      "plantingMethods order is a judgment: USDA is written for conservation seeding; for a home garden a division/potted plant may be simpler.",
+      "Japanese beetle: APHIS lists 'Sunflower Helianthus annuus' as secondary susceptible - a different species, not applied."
+    ],
+    "notes": "firstSeasonBloom: from seed - USDA 'some flowering by the end of the first season'; 'most plants are not fully developed until the second season' (basis for seasonsToEstablish '2'). Spreads by rhizomes and self-seeds (Wild Ones: needs lots of room). Allelopathic (USDA). Self-check: re-fetched NCSU (s3) for fallColor/growthRate/pH - confirmed 'Purple/Lavender', 'Rapid', 'Neutral (6.0-8.0)'; re-read USDA text for establishment - confirmed 0.25-0.5 in. cover and 'some flowering by the end of the first season'."
+  },
+  "erianthus-ravennae": {
+    "researchScope": "species",
+    "nativeRange": "Mediterranean Europe and North Africa east through SW & Central Asia to Myanmar; Sahara to Arabian Peninsula. Escaped/invasive in parts of the western US.",
+    "habitat": [
+      "riparian areas, ditches & marshes (introduced range)",
+      "disturbed ground (introduced range)"
+    ],
+    "flowering": "inconspicuous",
+    "bloomMonths": [
+      8,
+      9
+    ],
+    "grass": true,
+    "fallColor": true,
+    "fallColorNote": "Foliage turns orange, bronze and purple; plumes persist for winter interest (NCSU).",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained, dry to medium moisture; drought tolerant (NCSU); low water requirement (TTU).",
+      "pH": null,
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None - does poorly in moist or fertile soils, where it flops and needs support (NCSU). Front Range: no organic matter for dry/xeric plantings (Plant Select/DBG, general).",
+      "watering": "Low water once established (TTU). Front Range dry/xeric establishment ~1 in. per month (Plant Select/DBG, general).",
+      "season": "Divide/transplant in early summer as growth emerges (WA NWCB)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Tripidium ravennae (syn. Saccharum/Erianthus ravennae)",
+        "url": "https://plants.ces.ncsu.edu/plants/saccharum-ravennae/"
+      },
+      {
+        "id": "s2",
+        "title": "Washington State Noxious Weed Control Board: Ravenna grass",
+        "url": "https://www.nwcb.wa.gov/weeds/ravenna-grass"
+      },
+      {
+        "id": "s3",
+        "title": "Cal-IPC Plant Profile: Saccharum ravennae",
+        "url": "https://www.cal-ipc.org/plants/profile/saccharum-ravennae-profile/"
+      },
+      {
+        "id": "s4",
+        "title": "RHS Plants: Saccharum ravennae",
+        "url": "https://rhs.org.uk/plants/73512/saccharum-ravennae/details"
+      },
+      {
+        "id": "s5",
+        "title": "Texas Tech Univ. Plant Resources landscape info sheet: Ravenna Grass",
+        "url": "https://www.depts.ttu.edu/plantresources/Pages/directories/landscape-info-sheets/herbaceous-info/Saccharum_ravennae.php"
+      },
+      {
+        "id": "s6",
+        "title": "Chicago Botanic Garden Plant Finder (archived pre-2022): Saccharum ravennae",
+        "url": "https://www.chicagobotanic.org/plant-information/plant-finder/saccharum-ravennae-ravenna-grass"
+      },
+      {
+        "id": "s7",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (plant lists pp. 12-15)",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s9",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle (Table 1)",
+        "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+      },
+      {
+        "id": "s10",
+        "title": "GBIF Backbone species match: Erianthus ravennae (family Poaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Erianthus%20ravennae"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "habitat": [
+        "s2",
+        "s3"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s6"
+      ],
+      "grass": [
+        "s1",
+        "s4",
+        "s10"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "fallColorNote": [
+        "s1"
+      ],
+      "japaneseBeetle": [
+        "s8",
+        "s9"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s5"
+      ],
+      "plantingMethods": [
+        "s2"
+      ],
+      "planting": [
+        "s1",
+        "s2",
+        "s5",
+        "s7"
+      ],
+      "growthRate": [
+        "s1",
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "Taxonomy: accepted name now Tripidium ravennae (NCSU, USDA); GBIF lists Erianthus ravennae as a synonym. Record id/botanical uses Erianthus.",
+      "flowering='showy': NCSU rates the plumes 'showy'; botanically the florets are wind-pollinated and individually inconspicuous. Owner should decide how ornamental grasses are tagged.",
+      "bloomMonths: NCSU 'late summer' (plumes persist fall-winter); Chicago Botanic lists July-October. No Colorado source.",
+      "growthRate: NCSU 'Medium' vs Texas Tech 'rapid growth rate'.",
+      "habitat describes the introduced (US) range only; native-range habitat not found in sources read (Kew GrassBase 403, POWO behind a bot check).",
+      "plantingMethods: only WA NWCB mentions propagation (division). Seeding not recommended given invasiveness (self-seeds; WA recommends not planting it at all)."
+    ],
+    "notes": "Invasive context: WA NWCB recommends not planting it ornamentally; Cal-IPC 'moderate'; spreads by wind/water-dispersed seed; WA notes plants 'may not bloom in colder climates' (so firstSeasonBloom left null). hostsBirds/beneficialInsects: no source documents wildlife value -> null. Japanese beetle: not on any list -> null. Self-check: re-fetched NCSU (s1) - confirmed Fall Color 'Brown/Copper','Orange','Purple/Lavender' ('leaves which turn orange, bronze, and purple in fall'), Growth Rate 'Medium', Bloom Time 'Summer','Fall','Winter'. [Orchestrator 2026-12-08: flowering set to inconspicuous per owner rule for grasses (botanically wind-pollinated florets); the large silvery plumes are ornamental.]"
+  },
+  "juniperus-virginiana": {
+    "researchScope": "species",
+    "nativeRange": "Eastern & central North America: Nova Scotia to South Dakota, south to northern Florida and central Texas, extending into the northern/eastern Great Plains. Not native to Colorado's Front Range; spreads into Great Plains grasslands where fire is suppressed.",
+    "habitat": [
+      "prairies, plains & savannas (invades with fire suppression)",
+      "old fields, pastures, fence rows & woodland edges",
+      "dry rocky bluffs and limestone/sandstone outcrops"
+    ],
+    "flowering": "none",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Evergreen; blue-green foliage often turns red-brown to purplish in winter (USU) - not true fall color.",
+    "japaneseBeetle": {
+      "attracts": false,
+      "resistant": true
+    },
+    "hostsBirds": true,
+    "birdsNote": "Berry-like cones eaten by many birds, especially in winter (cedar waxwing, bobwhite, ruffed grouse); evergreen crown gives nesting, roosting and winter cover; birds disperse the seed.",
+    "beneficialInsects": true,
+    "insectsNote": "Larval host of the olive (juniper) hairstreak butterfly (LBJ). No pollinator/nectar value documented in sources read.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay",
+        "rocky/gravelly"
+      ],
+      "drainage": "Dry, well-drained; low tolerance of poor drainage (USU), not flood tolerant (FEIS).",
+      "pH": "Adaptable, pH ~4.7-7.8 (FEIS); high alkalinity tolerance (USU); common on limestone soils.",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "transplant-mature",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": "Set the root flare at or just above grade: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper; don't mistake a graft union for the flare (CSU GN #636; general tree guidance, not species-specific).",
+      "amendment": "Generally not needed: amending backfill to ~5% organic matter by volume is acceptable, but heavy (25-50%) amendment is a common mistake; amending matters little compared with other planting practices (CSU GN #633/#636, general).",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper per irrigation); in dry winters water monthly on days above 40 F when ground is unfrozen (CSU GN #635, general).",
+      "season": "Container stock spring, summer or fall; balled-and-burlapped best in cool spring or fall weather; bare-root early spring before leaf-out (CSU GN #633, general)."
+    },
+    "growthRate": "slow",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Juniperus virginiana",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=JUVI"
+      },
+      {
+        "id": "s2",
+        "title": "USFS Fire Effects Information System (FEIS): Juniperus virginiana",
+        "url": "https://www.fs.usda.gov/database/feis/plants/tree/junvir/all.html"
+      },
+      {
+        "id": "s3",
+        "title": "Utah State Univ. Extension Tree Browser: Redcedar, Eastern",
+        "url": "https://extension.usu.edu/treebrowser/catalog/redcedar-eastern"
+      },
+      {
+        "id": "s4",
+        "title": "CSFS/CSU Extension, Seedling Tree Program: Selecting the right plant for your site (slides)",
+        "url": "https://csfs.colostate.edu/wp-content/uploads/2022/05/Seedling_Plant_Selection_Final.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s8",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (APHIS 81-25-003)",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s9",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle",
+        "url": "https://extension.colostate.edu/topic-areas/insects/japanese-beetle-5-601/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "habitat": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s2",
+        "s3"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s3"
+      ],
+      "fallColorNote": [
+        "s3"
+      ],
+      "japaneseBeetle": [
+        "s8",
+        "s9"
+      ],
+      "hostsBirds": [
+        "s1",
+        "s2"
+      ],
+      "birdsNote": [
+        "s1",
+        "s2"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "planting": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "growthRate": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "seasonsToEstablish": [
+        "s7"
+      ]
+    },
+    "needsReview": [
+      "growthRate: FEIS 'relatively slow' and CSFS 'grow slowly' vs USU table 'Medium' (text 'medium to slow'); chose slow.",
+      "japaneseBeetle.attracts=false is inferred from the APHIS resistant-list entry (genus level, 'Juniper Juniperus spp.'); no list explicitly says 'does not attract'.",
+      "plantingMethods order: seedlings (CSFS windbreak program; LBJ says seed germination is often poor) ranked before container/B&B stock using CSU GN #635 logic that smaller stock establishes faster - judgment call.",
+      "seasonsToEstablish and planting.* come from CSU general tree guidance (1-1.5 yr per inch of caliper), not species-specific sources.",
+      "fertility left null: no source states a fertility preference (FEIS notes shallow soils and abandoned farmland)."
+    ],
+    "notes": "Gymnosperm (Cupressaceae): flowering='none'; LBJ lists 'bloom' Mar-May, which is pollen-cone season (FEIS: pollination Feb in the south/east to May in the north/west). Japanese beetle: APHIS handbook, '20 Woody Plants Resistant to Adult Japanese Beetle Feeding' lists 'Juniper Juniperus spp.' (genus-level match); CSU 5.601 does not mention juniper. soilHealth null: FEIS says soils under redcedar stands trend neutral to slightly alkaline from foliar calcium - not a benefit on already-alkaline Front Range soils. Invasive context: FEIS attributes prairie invasion mainly to fire exclusion and heavy grazing. Dioecious (USU): only female trees bear the bird-eaten cones. Self-check: re-read s3 (USU) for growthRate/drainage/winter color - confirmed 'Medium' table value and 'Medium to slow growth' text, low poor-drainage tolerance, red-brown to purple winter color; growthRate kept 'slow' with needsReview."
+  },
+  "ornithogalum-umbellatum": {
+    "researchScope": "species",
+    "nativeRange": "Europe, North Africa and the Middle East (Mediterranean region); naturalized and weedy in eastern North America.",
+    "habitat": [
+      "meadows & fields",
+      "forest edges & openings",
+      "lawns, old gardens, roadsides & disturbed ground (introduced range)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Summer-dormant: foliage dies back to the bulb by midsummer (USU).",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Attracts bees (NCSU attribute only).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "loamy"
+      ],
+      "drainage": "Moist in spring but well-drained; tolerates summer drought once established; dislikes late-summer rain while dormant (NCSU).",
+      "pH": null,
+      "fertility": "rich"
+    },
+    "plantingMethods": [
+      "plant-bulb"
+    ],
+    "planting": {
+      "depth": "About 4x bulb height from soil surface to bulb tip, 1-2 in. shallower in heavy soils (CSU 7.410, general); NCSU: base of bulb ~5 in. deep, 2-3 in. apart.",
+      "amendment": "CSU general bulb advice: mix organic matter (compost/peat) up to 1/3 of the soil volume, more in heavy clay; phosphorus (0-46-0) at planting; bone meal not effective in Colorado's alkaline soils.",
+      "watering": "Water after planting to settle soil around bulbs (CSU 7.410).",
+      "season": "September-October; late September preferred so bulbs root before the ground freezes (CSU 7.410)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Ornithogalum umbellatum",
+        "url": "https://plants.ces.ncsu.edu/plants/ornithogalum-umbellatum/"
+      },
+      {
+        "id": "s2",
+        "title": "Native Plant Trust Go Botany: Ornithogalum umbellatum",
+        "url": "https://gobotany.nativeplanttrust.org/species/ornithogalum/umbellatum/"
+      },
+      {
+        "id": "s3",
+        "title": "Utah State Univ. Extension IPM Ornamental Pest Guide: Star-of-Bethlehem",
+        "url": "https://extension.usu.edu/planthealth/ipm/ornamental-pest-guide/weeds/w_star-of-bethlehem.php"
+      },
+      {
+        "id": "s4",
+        "title": "Univ. of Maryland Extension: Star of Bethlehem",
+        "url": "https://extension.umd.edu/resource/star-bethlehem"
+      },
+      {
+        "id": "s5",
+        "title": "CSU Extension Fact Sheet 7.410, Fall-Planted Bulbs and Corms",
+        "url": "https://extension.colostate.edu/resource/fall-planted-bulbs-and-corms/"
+      },
+      {
+        "id": "s6",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (plant lists pp. 12-15)",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle (Table 1)",
+        "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "habitat": [
+        "s2",
+        "s4"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s3"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s3"
+      ],
+      "fallColorNote": [
+        "s3"
+      ],
+      "japaneseBeetle": [
+        "s6",
+        "s7"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1"
+      ],
+      "planting": [
+        "s1",
+        "s5"
+      ],
+      "growthRate": [
+        "s1"
+      ],
+      "firstSeasonBloom": [
+        "s5"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "plantingMethods null: planted as dormant bulbs in fall, which fits none of the four allowed values. Owner decision: add e.g. 'bulb-fall' or map bulbs to 'transplant-mature'.",
+      "bloomMonths: NCSU 'May through June'; USU 'late spring'. No Colorado source; on the Front Range likely late April-May.",
+      "planting.depth: NCSU (base ~5 in.) vs CSU's general 4x-bulb-height rule; other non-extension sources say 3-6 in.",
+      "planting.amendment is CSU's general bulb-bed advice (organic matter up to 1/3) - conflicts with the lean-soil approach for xeric plants, and this bulb naturalizes in unamended lawns anyway.",
+      "soilPreferences.fertility 'rich' from NCSU ('moist, fertile, well-drained soil') although it naturalizes widely in lawns.",
+      "firstSeasonBloom=true is inferred from CSU 7.410 (fall-planted bulbs flower the following spring); not stated for this species specifically.",
+      "beneficialInsects rests on a single NCSU 'attracts bees' attribute."
+    ],
+    "notes": "Toxic (NCSU: saponin, medium severity; bulbs/flowers cause gastric upset; poisonous to livestock). Spreads by abundant bulblets (Go Botany, UMD) and seed; Class C noxious weed in Alabama (NCSU). Japanese beetle: not on any list -> null. hostsBirds: none documented. seasonsToEstablish: none found. Self-check: re-fetched CSU 7.410 (s5) - confirmed 'Late September is the preferred time to plant bulbs...' and that late-planted bulbs 'may not flower uniformly in the spring' (basis for firstSeasonBloom). [Orchestrator 2026-12-08: plantingMethods set to plant-bulb per owner decision (bulbs get their own method); planting sources s1/s5 describe bulb planting.]"
+  },
+  "centaurea-cyanus": {
+    "researchScope": "species",
+    "nativeRange": "Europe and western Asia; naturalized throughout the US and southern Canada.",
+    "habitat": [
+      "grain fields & cultivated ground (weed)",
+      "roadsides & railroads",
+      "meadows / naturalized areas"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Seeds eaten by birds - NCSU: 'Birds and butterflies use the flowers and fruit as a food source' (tagged songbirds). Single general source.",
+    "beneficialInsects": true,
+    "insectsNote": "Visited by butterflies/pollinators (NCSU). Produces extrafloral nectar before flowering; attracts and benefits the parasitoid wasp Microplitis mediator, and cornflower companion strips increased larval parasitism and egg predation of cabbage moth in field trials (Balmer et al. 2013).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained; medium to dry moisture (CSU 7.233 rates it 'D' = dry).",
+      "pH": null,
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "direct-seed-fall",
+      "direct-seed-spring",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "About 1/4 in. deep, sown thinly and covered lightly (Johnny's Seeds).",
+      "amendment": "None needed - tolerates poor soil and no fertilizer (NCSU). On compacted/heavy clay, CSU suggests working ~1 in. of compost into the top 6 in. before sowing wildflowers.",
+      "watering": "Fall-sown: water in spring if winter moisture is insufficient; spring/summer-sown: water to germinate if rain is insufficient (CSU 7.233).",
+      "season": "Mid to late fall (CSU 7.233; Penn State: ~6 weeks before first frost), or as soon as soil can be worked in spring (Johnny's)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": "1",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Centaurea cyanus",
+        "url": "https://plants.ces.ncsu.edu/plants/centaurea-cyanus/"
+      },
+      {
+        "id": "s2",
+        "title": "Univ. of Illinois Extension, Flowers: Bachelor's Button",
+        "url": "https://extension.illinois.edu/flowers/bachelors-button"
+      },
+      {
+        "id": "s3",
+        "title": "CSU Extension Fact Sheet 7.233, Wildflowers in Colorado (rev. 10/2014)",
+        "url": "https://boulder.extension.colostate.edu/wp-content/uploads/sites/7/2020/05/07233.pdf"
+      },
+      {
+        "id": "s4",
+        "title": "Penn State Extension, How Hardy Are Your Annuals?",
+        "url": "https://extension.psu.edu/how-hardy-are-your-annuals"
+      },
+      {
+        "id": "s5",
+        "title": "Johnny's Selected Seeds, Centaurea (Bachelor's Button) Key Growing Information (commercial seed company)",
+        "url": "https://www.johnnyseeds.com/growers-library/flowers/centaurea-bachelors-button/centaurea-key-growing-information.html"
+      },
+      {
+        "id": "s6",
+        "title": "Balmer et al. 2013, Noncrop flowering plants restore top-down herbivore control in agricultural fields, Ecology and Evolution 3(8)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3930038"
+      },
+      {
+        "id": "s7",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (APHIS 81-25-003)",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1"
+      ],
+      "habitat": [
+        "s1"
+      ],
+      "flowering": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "bloomMonths": [
+        "s2",
+        "s3"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "hostsBirds": [
+        "s1"
+      ],
+      "birdsNote": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s6"
+      ],
+      "insectsNote": [
+        "s1",
+        "s6"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "planting": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "growthRate": [
+        "s1"
+      ],
+      "firstSeasonBloom": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "seasonsToEstablish": [
+        "s1",
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "plantingMethods: 'direct-seed-fall' is defined as needing cold stratification; cornflower does not need it, but fall sowing is CSU's recommended Front Range timing for wildflower seed and Penn State's for hardy annuals. Ranked first on that basis.",
+      "bloomMonths: Illinois 'June - October'; CSU 7.233 'SU/F' (summer/fall). Fall-sown plants may begin in late May/June; no CO source gives months.",
+      "growthRate: NCSU lists 'Medium' even though it is a quick annual.",
+      "hostsBirds rests on a single general NCSU statement.",
+      "planting.depth from a commercial seed-company grower sheet (Johnny's) - no extension source with a depth found."
+    ],
+    "notes": "Hardy annual (Illinois; Penn State; CSU 7.233 type 'A'): blooms the same season from spring sowing; fall-sown seed blooms the following summer. NCSU: 'reseeds and naturalizes easily so dead-heading is necessary', tagged weedy; CSU 7.233 Table 3 (non-native wildflowers common in seed mixes) footnotes cornflower 'Very aggressive, may eventually dominate planting' - matches statusNotes. Not in CSU 7.233's Table 4 noxious-weed list. Texture and pH: no source states a preference -> null. Japanese beetle: not on CSU 5.601 or APHIS lists; note APHIS '20 Herbaceous Plants Resistant' includes 'Dusty-miller Centaurea cineraria' - a different species, so not applied (species-level match only). fallColor false: annual with no autumn foliage display noted. Self-check: re-read s2 (Illinois) for bloomMonths - confirmed 'Bloom Season: June - October' and 'Hardy Annual'."
+  },
+  "rosa-rugosa": {
+    "researchScope": "species",
+    "nativeRange": "Eastern Asia: northeastern China, Korea, Japan and southeastern Russia (Siberia). Introduced to North America in the 1770s; naturalized/invasive along northeastern coasts.",
+    "habitat": [
+      "coastal sand dunes",
+      "sea beaches",
+      "disturbed/roadside ground (introduced range)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "grass": false,
+    "fallColor": true,
+    "fallColorNote": "Yellow to orange-red foliage; red-orange hips persist and are showy into winter.",
+    "japaneseBeetle": {
+      "attracts": true,
+      "resistant": false
+    },
+    "hostsBirds": true,
+    "birdsNote": "Birds eat the hips (NCSU); offers some food and cover to small birds and mammals (USDA NRCS); dense thorny suckering thickets.",
+    "beneficialInsects": true,
+    "insectsNote": "Attracts pollinating insects and butterflies (NCSU); open single flowers with 200-250 stamens.",
+    "soilHealth": "Suckering colonies used for erosion control and sand-dune stabilization (USDA NRCS).",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Well-drained; will not tolerate poorly drained sites.",
+      "pH": "Prefers acidic to neutral (NCSU).",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-mature",
+      "transplant-seedling",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": "Own-root roses: crown 1-2 in. below soil line; grafted: bud union 2-4 in. below (CSU 7.404, roses generally).",
+      "amendment": "CSU advises good or improved soil; in compacted soil dig up to 36 in. wide x 18 in. deep and set roots over a small mound of amended soil (CSU 7.404, roses generally).",
+      "watering": "Settle soil by watering rather than packing; water deeply at planting (CSU 7.404). Established shrub roses handle dry conditions (CSU PlantTalk 1745).",
+      "season": "Bare-root: spring, finished by mid-April at lower elevations; potted: any time after the last killing frost (CSU 7.404)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Rosa rugosa",
+        "url": "https://plants.ces.ncsu.edu/plants/rosa-rugosa/"
+      },
+      {
+        "id": "s2",
+        "title": "USDA NRCS Plant Fact Sheet: Rugosa Rose (Rosa rugosa)",
+        "url": "https://plants.usda.gov/DocumentLibrary/factsheet/pdf/fs_roru.pdf"
+      },
+      {
+        "id": "s3",
+        "title": "Native Plant Trust Go Botany: Rosa rugosa",
+        "url": "https://gobotany.nativeplanttrust.org/species/rosa/rugosa/"
+      },
+      {
+        "id": "s4",
+        "title": "CSU Extension Fact Sheet 7.404, Selecting and Planting Roses",
+        "url": "https://extension.colostate.edu/resource/selecting-and-planting-roses/"
+      },
+      {
+        "id": "s5",
+        "title": "CSU PlantTalk Colorado 1745, Rose - Shrub Roses",
+        "url": "https://planttalk.colostate.edu/topics/trees-shrubs-vines/1745-rose-shrub-roses/"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle",
+        "url": "https://extension.colostate.edu/topic-areas/insects/japanese-beetle-5-601/"
+      },
+      {
+        "id": "s7",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (APHIS 81-25-003)",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides",
+        "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "habitat": [
+        "s2",
+        "s3"
+      ],
+      "flowering": [
+        "s1",
+        "s4"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s4"
+      ],
+      "japaneseBeetle": [
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "hostsBirds": [
+        "s1",
+        "s2"
+      ],
+      "birdsNote": [
+        "s1",
+        "s2"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilHealth": [
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "plantingMethods": [
+        "s2",
+        "s4"
+      ],
+      "planting": [
+        "s4",
+        "s5"
+      ],
+      "growthRate": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: NCSU 'late May to July with intermittent blooming until frost'; CSU PlantTalk 'fragrant blooms throughout the summer'; USDA 'single blooms emerge all summer long'. Used [6,7,8,9] for the Front Range (no CO source gives months); could start in late May.",
+      "soilPreferences.pH: NCSU says acidic-to-neutral; no source read addresses iron chlorosis of rugosa on alkaline Front Range clay - worth confirming.",
+      "soilPreferences.fertility 'lean': NCSU 'poor soil tolerant' and CSU 7.404 'can perform in poor soil and drought' (hybrid rugosas), but CSU's general rose planting advice calls for good/improved soil.",
+      "japaneseBeetle is a genus-level match (all lists say 'Rose'/'Rosa spp.'); no list names R. rugosa specifically.",
+      "planting.* is CSU guidance for roses generally (mostly grafted hybrids), not rugosa-specific."
+    ],
+    "notes": "Japanese beetle: CSU 5.601 Table 1 'Some plants that are most commonly damaged by Japanese beetle adults' includes 'Rose' and notes rose flowers are particularly susceptible; APHIS handbook 'Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Primary' includes 'Rose Rosa spp.'; Cranshaw/CSU 2018 lists 'Roses' as an 'Uber-host Plant Favored by Japanese Beetle Adults in CO'. All genus-level. Hips: USDA says heavy fruiting usually begins the second year after establishment (not bloom, so firstSeasonBloom left null). seasonsToEstablish null: no source gives a figure (USDA only says colonies form from underground stems 'after a few years'). Invasiveness: NCSU says the species has become invasive in New England, VA and parts of Canada and recommends better-behaved cultivars; USDA says use with discretion where native roses occur (relevant: CO has native Rosa woodsii). CSU 7.404 recommends hybrid rugosas 'Hansa', 'Linda Campbell', 'Therese Bugnet'; PlantTalk suggests 'Purple Pavement', 'Blanc Double de Coubert'. Self-check: re-read s1 (NCSU) for bloom time, fall color and growth rate - confirmed 'late May to July with intermittent blooming until frost', 'fall color of yellow to orange-red', 'Growth Rate: Rapid'."
+  },
+  "celtis-occidentalis": {
+    "researchScope": "species",
+    "nativeRange": "Central & eastern North America: New Hampshire to Wyoming, south to Georgia, Arkansas and NW Texas; most common in the Midwest. Colorado occurrence is limited/peripheral per FEIS, though Colorado Tree Coalition and Wild Ones Front Range treat it as native in CO (approx. 3,500-7,200 ft).",
+    "habitat": [
+      "stream banks & floodplains",
+      "rocky hillsides, slopes & canyons",
+      "open woodlands & wooded draws",
+      "limestone outcrops & sand barrens"
+    ],
+    "flowering": "inconspicuous",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "grass": false,
+    "fallColor": true,
+    "fallColorNote": "Yellow, but mild/undistinguished (NCSU 'undistinguished yellow'; LBJ 'not impressive').",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Fruit (drupes ripen Sep-Oct and persist into winter) eaten by ~20+ bird species incl. cedar waxwing, robin, bluebird; trees used for foraging and nesting; snags used by cavity nesters; CSFS lists it for songbirds.",
+    "beneficialInsects": true,
+    "insectsNote": "Larval host for hackberry emperor, tawny emperor, question mark, mourning cloak and American snout butterflies (Wild Ones: host for six butterfly species). Leaf nipple galls and mite witches'-brooms are common but cosmetic.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Best in moist, well-drained soil; tolerates dry and moderately wet sites.",
+      "pH": "Adaptable; tolerates high-pH/alkaline soils (FEIS calls it an indicator of high-pH soils in PA).",
+      "fertility": "rich"
+    },
+    "plantingMethods": [
+      "transplant-mature",
+      "transplant-seedling",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": "Set the root flare at or just above grade: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper; don't mistake a graft union for the flare (CSU GN #636; general tree guidance, not species-specific). From seed: cover 0.5 in. or less (FEIS).",
+      "amendment": "Generally not needed: amending backfill to ~5% organic matter by volume is acceptable, but heavy (25-50%) amendment is a common mistake; amending matters little compared with other planting practices (CSU GN #633/#636, general).",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper per irrigation); in dry winters water monthly on days above 40 F when ground is unfrozen (CSU GN #635, general).",
+      "season": "Container stock spring, summer or fall; balled-and-burlapped best in cool spring or fall weather; bare-root early spring before leaf-out (CSU GN #633, general)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Celtis occidentalis",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=CEOC"
+      },
+      {
+        "id": "s2",
+        "title": "USFS Fire Effects Information System (FEIS): Celtis occidentalis",
+        "url": "https://www.fs.usda.gov/database/feis/plants/tree/celocc/all.html"
+      },
+      {
+        "id": "s3",
+        "title": "Utah State Univ. Extension Tree Browser: Hackberry or Common Hackberry",
+        "url": "https://extension.usu.edu/treebrowser/catalog/hackberry-common.php"
+      },
+      {
+        "id": "s4",
+        "title": "NC State Extension Plant Toolbox: Celtis occidentalis",
+        "url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/"
+      },
+      {
+        "id": "s5",
+        "title": "Univ. of Illinois Extension Tree Selector: Common Hackberry",
+        "url": "https://selectors.extension.illinois.edu/node/4053"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Tree Coalition: Hackberry",
+        "url": "https://www.coloradotrees.org/find/hackberrycommmon"
+      },
+      {
+        "id": "s7",
+        "title": "Wild Ones Front Range (CO chapter) plant sheet: Celtis occidentalis (2024)",
+        "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Celtis-occidentalis-Full-Page-Reduced-File-Size.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      },
+      {
+        "id": "s9",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s10",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s11",
+        "title": "CSFS/CSU Extension, Seedling Tree Program: Selecting the right plant for your site (slides)",
+        "url": "https://csfs.colostate.edu/wp-content/uploads/2022/05/Seedling_Plant_Selection_Final.pdf"
+      },
+      {
+        "id": "s12",
+        "title": "Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides",
+        "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf"
+      },
+      {
+        "id": "s13",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (APHIS 81-25-003)",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s14",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle",
+        "url": "https://extension.colostate.edu/topic-areas/insects/japanese-beetle-5-601/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s6",
+        "s7"
+      ],
+      "habitat": [
+        "s1",
+        "s2",
+        "s6",
+        "s7"
+      ],
+      "flowering": [
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s2",
+        "s4",
+        "s12"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "hostsBirds": [
+        "s1",
+        "s2",
+        "s3",
+        "s11"
+      ],
+      "birdsNote": [
+        "s1",
+        "s2",
+        "s3",
+        "s11"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s4",
+        "s7"
+      ],
+      "insectsNote": [
+        "s1",
+        "s4",
+        "s6",
+        "s7"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s3",
+        "s4",
+        "s7",
+        "s11"
+      ],
+      "planting": [
+        "s2",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "growthRate": [
+        "s2",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "seasonsToEstablish": [
+        "s10"
+      ]
+    },
+    "needsReview": [
+      "nativeRange: CO nativity conflicts - FEIS says CO distribution is 'very limited'; Colorado Tree Coalition calls it a Colorado native at 4,000-7,200 ft; Wild Ones Front Range lists CO in native region. Record's coNative 'Borderline' seems right; some CO sources may be lumping C. reticulata.",
+      "growthRate: NCSU 'Rapid', USU 'medium-fast' (table High), CTC 'medium to fast' (~30 ft in 20 yr), FEIS 4 of 5; chose medium for semi-arid Front Range - could be 'fast'.",
+      "fallColor: true but mild yellow; may not merit a fall-color tag.",
+      "soilPreferences.fertility 'rich' reflects preference (LBJ 'Rich, moist soils', FEIS 'fertile, moist but well-drained'); tree tolerates poor dry sites.",
+      "seasonsToEstablish and planting.* are CSU general tree guidance, not species-specific."
+    ],
+    "notes": "bloomMonths: April-May per LBJ/FEIS/NCSU; CSU 2018 slides (s12) list hackberry among primary flowering plants during green-ash bloom in Boulder (spring pollen-trap study, April), consistent with Front Range April bloom. Japanese beetle: not on APHIS handbook resistant/susceptible lists or CSU 5.601 Table 1 -> null. firstSeasonBloom not applicable (tree). Transplant: USU rates transplanting tolerance High; NCSU 'can be transplanted easily'. Seed: LBJ 'stratified seed sown in spring or untreated seed sown in fall'; Wild Ones: cold-stratify 90-120 days, can sow in situ. Self-check: re-read s10 (CSU GN #635) Table 1 for seasonsToEstablish - confirmed 1 in. caliper 1-1.5 yr, 2 in. 2-3 yr; '1-3' covers typical 1-2 in. nursery stock."
+  },
+  "artemisia": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "inconspicuous",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained to dry; will not tolerate wet soils or wet winters (rot) (NCSU genus page).",
+      "pH": null,
+      "fertility": "lean"
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Artemisia (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/artemisia/"
+      },
+      {
+        "id": "s2",
+        "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+        "url": "https://extension.colostate.edu/resource/herbaceous-perennials"
+      },
+      {
+        "id": "s3",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (plant lists pp. 12-15)",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s4",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle (Table 1)",
+        "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF Backbone species match: Artemisia (Artemisia L., genus, family Asteraceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Artemisia&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1"
+      ],
+      "grass": [
+        "s1",
+        "s5"
+      ],
+      "japaneseBeetle": [
+        "s3",
+        "s4"
+      ],
+      "soilPreferences": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Species listed in the record (A. tridentata, A. frigida, A. ludoviciana natives; A. absinthium, A. vulgaris, A. schmidtiana non-natives) differ in native range, habitat, size/growth, bloom timing (summer vs. Aug-Oct for sagebrush), wildlife value and planting method.",
+      "fertility 'lean' and drainage come from NCSU's genus description ('sunny, dry, infertile soils'; intolerant of wet soils) - generally true for dry-garden species but not checked species by species.",
+      "japaneseBeetle null: Artemisia not on APHIS, CSU 5.601, CSU 2018, UNL or UMN lists (Japanese beetle reference has no entry)."
+    ],
+    "notes": "NCSU genus page: ~300 species; 'small inconspicuous yellow-white flowers'. Grass=false: Asteraceae (GBIF; note: GBIF name-match on bare 'Artemisia' returns a bogus 'Artemisia spec' species record; add kingdom=Plantae+rank=GENUS or the author 'Artemisia L.'). Owner decision pending on genus-only handling; species-variable fields deliberately null. Self-check: re-fetched NCSU genus page (s1) - confirmed verbatim: flowers 'small inconspicuous', soils 'sunny, dry, infertile', 'will not tolerate wet soils'."
+  }
+}
