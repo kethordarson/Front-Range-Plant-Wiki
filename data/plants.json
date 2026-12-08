@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Lauren Springer, The Undaunted Garden — \"Plants for Sunny, Dry Gardens\" (pp. 39, 42–43)",
-    "total": 429,
+    "total": 425,
     "key": [
       {
         "term": "Source",
@@ -63,7 +63,17 @@
         "term": "Corrections",
         "description": "Changed from the printed list (Nov 2026). Botanical: Euonymus europaeas → europaeus; Salvia aethiopsis → aethiopis; Aster linearifolius → linariifolius; Campanula thessela → thessala; Euphorbia nicaensis → nicaeensis; Lithospermum carolinianum → caroliniense; Iris graeberana → graeberiana. Common: Centranthus ruber \"Greek valerian\" (a Polemonium name) → red valerian; Cephalaria alpina \"giant pincushion flower\" (C. gigantea) → yellow scabious; Astragalus \"pea vetch\" → milkvetch; \"Englemann ivy\" → Engelmann ivy; Convolvulus \"several noninvasive species\" moved out of the common-name column (kept in Book notes)."
       }
-    ]
+    ],
+    "redirects": {
+      "petalostemon-purpureum": "dalea-purpurea",
+      "lesquerella": "physaria",
+      "jurinella": "jurinea",
+      "gaura": "oenothera-perennial",
+      "190": "dalea-purpurea",
+      "167": "physaria",
+      "160": "jurinea",
+      "140": "oenothera-perennial"
+    }
   },
   "plants": [
     {
@@ -5822,7 +5832,7 @@
       "coNative": "Some spp.",
       "winterInterest": null,
       "invasive": "Some spp. aggressive",
-      "statusNotes": "Many native species; O. speciosa spreads hard",
+      "statusNotes": "Many native species; O. speciosa spreads hard; also listed in the book as Gaura (p. 39)",
       "bookNotes": "All species except O. biennis and O. tetragona",
       "source": "The Undaunted Garden, p. 39",
       "matureHeight": "0.5–4 ft",
@@ -10361,7 +10371,7 @@
       "coNative": "Yes",
       "winterInterest": null,
       "invasive": null,
-      "statusNotes": null,
+      "statusNotes": "Also listed in the book as Petalostemon purpureum (p. 42)",
       "bookNotes": null,
       "source": "The Undaunted Garden, p. 39",
       "matureHeight": "1.5–2.5 ft",
@@ -11940,70 +11950,9 @@
       "traits": null
     },
     {
-      "id": "gaura",
-      "legacyId": 140,
-      "row": 141,
-      "botanical": "Gaura",
-      "genus": "Gaura",
-      "isGenusOnly": true,
-      "common": null,
-      "category": "Perennial",
-      "veryDry": null,
-      "groundCover": null,
-      "biennial": null,
-      "plantPortrait": false,
-      "coNative": "Some spp.",
-      "winterInterest": null,
-      "invasive": null,
-      "statusNotes": "Scarlet gaura (now Oenothera suffrutescens) is native; G. lindheimeri is not",
-      "bookNotes": null,
-      "source": "The Undaunted Garden, p. 39",
-      "matureHeight": "2–4 ft",
-      "matureWidth": "2–3 ft",
-      "heightMinIn": 24,
-      "heightMaxIn": 48,
-      "widthMinIn": 24,
-      "widthMaxIn": 36,
-      "sizeNote": "Genus range (syn. Oenothera lindheimeri)",
-      "nativeSpp": "Oenothera suffrutescens (scarlet gaura; formerly G. coccinea)",
-      "nonNativeSpp": "G. lindheimeri (white gaura; now Oenothera lindheimeri)",
-      "photo": "images/plants/gaura.webp",
-      "thumb": "images/thumbs/gaura.webp",
-      "gallery": [
-        {
-          "path": "images/plants/gaura.webp",
-          "width": 946,
-          "height": 1400,
-          "source": "Wikipedia",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Gaura",
-          "attribution": "Didier Descouens (CC BY-SA 4.0)",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "path": "images/gallery/gaura-2.webp",
-          "width": 933,
-          "height": 1400,
-          "source": "Wikimedia Commons"
-        },
-        {
-          "path": "images/gallery/gaura-3.webp",
-          "width": 1400,
-          "height": 1400,
-          "source": "Wikimedia Commons"
-        },
-        {
-          "path": "images/gallery/gaura-4.webp",
-          "width": 1040,
-          "height": 1400,
-          "source": "Wikimedia Commons"
-        }
-      ],
-      "traits": null
-    },
-    {
       "id": "geranium-cinereum-g-sanguineum-g-sessiliflorum-nigricans-g-subcaulescens",
       "legacyId": 141,
-      "row": 142,
+      "row": 141,
       "botanical": "Geranium cinereum, G. sanguineum, G. sessiliflorum 'Nigricans', G. subcaulescens",
       "genus": "Geranium",
       "isGenusOnly": false,
@@ -12067,7 +12016,7 @@
     {
       "id": "goniolimon-tataricum",
       "legacyId": 142,
-      "row": 143,
+      "row": 142,
       "botanical": "Goniolimon tataricum",
       "genus": "Goniolimon",
       "isGenusOnly": false,
@@ -12130,7 +12079,7 @@
     {
       "id": "gutierrezia-sarothrae",
       "legacyId": 143,
-      "row": 144,
+      "row": 143,
       "botanical": "Gutierrezia sarothrae",
       "genus": "Gutierrezia",
       "isGenusOnly": false,
@@ -12348,7 +12297,7 @@
     {
       "id": "haplopappus",
       "legacyId": 144,
-      "row": 145,
+      "row": 144,
       "botanical": "Haplopappus",
       "genus": "Haplopappus",
       "isGenusOnly": true,
@@ -12413,7 +12362,7 @@
     {
       "id": "hedysarum-alpinum",
       "legacyId": 145,
-      "row": 146,
+      "row": 145,
       "botanical": "Hedysarum alpinum",
       "genus": "Hedysarum",
       "isGenusOnly": false,
@@ -12479,7 +12428,7 @@
     {
       "id": "helichrysum",
       "legacyId": 146,
-      "row": 147,
+      "row": 146,
       "botanical": "Helichrysum",
       "genus": "Helichrysum",
       "isGenusOnly": true,
@@ -12544,7 +12493,7 @@
     {
       "id": "helictotrichon-sempervirens",
       "legacyId": 147,
-      "row": 148,
+      "row": 147,
       "botanical": "Helictotrichon sempervirens",
       "genus": "Helictotrichon",
       "isGenusOnly": false,
@@ -12603,7 +12552,7 @@
     {
       "id": "heliopsis",
       "legacyId": 148,
-      "row": 149,
+      "row": 148,
       "botanical": "Heliopsis",
       "genus": "Heliopsis",
       "isGenusOnly": true,
@@ -12666,7 +12615,7 @@
     {
       "id": "hymenoxys",
       "legacyId": 149,
-      "row": 150,
+      "row": 149,
       "botanical": "Hymenoxys",
       "genus": "Hymenoxys",
       "isGenusOnly": true,
@@ -12729,7 +12678,7 @@
     {
       "id": "iberis",
       "legacyId": 150,
-      "row": 151,
+      "row": 150,
       "botanical": "Iberis",
       "genus": "Iberis",
       "isGenusOnly": true,
@@ -12790,7 +12739,7 @@
     {
       "id": "incarvillea-olgae",
       "legacyId": 151,
-      "row": 152,
+      "row": 151,
       "botanical": "Incarvillea olgae",
       "genus": "Incarvillea",
       "isGenusOnly": false,
@@ -12851,7 +12800,7 @@
     {
       "id": "ipomoea-leptophylla",
       "legacyId": 152,
-      "row": 153,
+      "row": 152,
       "botanical": "Ipomoea leptophylla",
       "genus": "Ipomoea",
       "isGenusOnly": false,
@@ -13060,7 +13009,7 @@
     {
       "id": "iris",
       "legacyId": 153,
-      "row": 154,
+      "row": 153,
       "botanical": "Iris",
       "genus": "Iris",
       "isGenusOnly": true,
@@ -13122,7 +13071,7 @@
     {
       "id": "iris-germanica",
       "legacyId": 154,
-      "row": 155,
+      "row": 154,
       "botanical": "Iris germanica",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -13188,7 +13137,7 @@
     {
       "id": "iris-orientalis",
       "legacyId": 155,
-      "row": 156,
+      "row": 155,
       "botanical": "Iris orientalis",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -13261,7 +13210,7 @@
     {
       "id": "iris-pallida",
       "legacyId": 156,
-      "row": 157,
+      "row": 156,
       "botanical": "Iris pallida",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -13330,7 +13279,7 @@
     {
       "id": "iris-pumila",
       "legacyId": 157,
-      "row": 158,
+      "row": 157,
       "botanical": "Iris pumila",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -13394,7 +13343,7 @@
     {
       "id": "iris-spuria",
       "legacyId": 158,
-      "row": 159,
+      "row": 158,
       "botanical": "Iris spuria",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -13464,7 +13413,7 @@
     {
       "id": "jurinea",
       "legacyId": 159,
-      "row": 160,
+      "row": 159,
       "botanical": "Jurinea",
       "genus": "Jurinea",
       "isGenusOnly": true,
@@ -13477,7 +13426,7 @@
       "coNative": "No",
       "winterInterest": null,
       "invasive": null,
-      "statusNotes": null,
+      "statusNotes": "Also listed in the book as Jurinella (p. 39)",
       "bookNotes": null,
       "source": "The Undaunted Garden, p. 39",
       "matureHeight": "8–24 in",
@@ -13528,73 +13477,9 @@
       "traits": null
     },
     {
-      "id": "jurinella",
-      "legacyId": 160,
-      "row": 161,
-      "botanical": "Jurinella",
-      "genus": "Jurinella",
-      "isGenusOnly": true,
-      "common": null,
-      "category": "Perennial",
-      "veryDry": null,
-      "groundCover": null,
-      "biennial": null,
-      "plantPortrait": false,
-      "coNative": "No",
-      "winterInterest": null,
-      "invasive": null,
-      "statusNotes": null,
-      "bookNotes": null,
-      "source": "The Undaunted Garden, p. 39",
-      "matureHeight": "6–24 in",
-      "matureWidth": "12–20 in",
-      "heightMinIn": 6,
-      "heightMaxIn": 24,
-      "widthMinIn": 12,
-      "widthMaxIn": 20,
-      "sizeNote": "Genus range across alpine cushion/rosette species",
-      "nativeSpp": null,
-      "nonNativeSpp": null,
-      "photo": "images/plants/jurinella.webp",
-      "thumb": "images/thumbs/jurinella.webp",
-      "gallery": [
-        {
-          "path": "images/plants/jurinella.webp",
-          "width": 1400,
-          "height": 1050,
-          "source": "Wikipedia",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Jurinea",
-          "attribution": "xulescu_g (CC BY-SA 2.0)",
-          "license": "CC BY-SA 2.0"
-        },
-        {
-          "path": "images/gallery/jurinella-2.webp",
-          "width": 1000,
-          "height": 664,
-          "source": "iNaturalist",
-          "sourceUrl": "https://www.inaturalist.org/taxa/186345"
-        },
-        {
-          "path": "images/gallery/jurinella-3.webp",
-          "width": 1024,
-          "height": 1024,
-          "source": "iNaturalist",
-          "sourceUrl": "https://www.inaturalist.org/taxa/186345"
-        },
-        {
-          "path": "images/gallery/jurinella-4.webp",
-          "width": 1024,
-          "height": 768,
-          "source": "iNaturalist",
-          "sourceUrl": "https://www.inaturalist.org/taxa/186345"
-        }
-      ],
-      "traits": null
-    },
-    {
       "id": "knautia-macedonica",
       "legacyId": 161,
-      "row": 162,
+      "row": 160,
       "botanical": "Knautia macedonica",
       "genus": "Knautia",
       "isGenusOnly": false,
@@ -13667,7 +13552,7 @@
     {
       "id": "kniphofia",
       "legacyId": 162,
-      "row": 163,
+      "row": 161,
       "botanical": "Kniphofia",
       "genus": "Kniphofia",
       "isGenusOnly": true,
@@ -13731,7 +13616,7 @@
     {
       "id": "koeleria-cristata",
       "legacyId": 163,
-      "row": 164,
+      "row": 162,
       "botanical": "Koeleria cristata",
       "genus": "Koeleria",
       "isGenusOnly": false,
@@ -13945,7 +13830,7 @@
     {
       "id": "lamium-eriocephalum",
       "legacyId": 164,
-      "row": 165,
+      "row": 163,
       "botanical": "Lamium eriocephalum",
       "genus": "Lamium",
       "isGenusOnly": false,
@@ -14007,7 +13892,7 @@
     {
       "id": "lathyrus-polymorphos",
       "legacyId": 165,
-      "row": 166,
+      "row": 164,
       "botanical": "Lathyrus polymorphos",
       "genus": "Lathyrus",
       "isGenusOnly": false,
@@ -14128,7 +14013,7 @@
     {
       "id": "lavatera",
       "legacyId": 166,
-      "row": 167,
+      "row": 165,
       "botanical": "Lavatera",
       "genus": "Lavatera",
       "isGenusOnly": true,
@@ -14200,73 +14085,9 @@
       "traits": null
     },
     {
-      "id": "lesquerella",
-      "legacyId": 167,
-      "row": 168,
-      "botanical": "Lesquerella",
-      "genus": "Lesquerella",
-      "isGenusOnly": true,
-      "common": "bladderpod",
-      "category": "Perennial",
-      "veryDry": "Yes",
-      "groundCover": null,
-      "biennial": null,
-      "plantPortrait": false,
-      "coNative": "Some spp.",
-      "winterInterest": null,
-      "invasive": null,
-      "statusNotes": "Now merged into Physaria",
-      "bookNotes": null,
-      "source": "The Undaunted Garden, p. 39",
-      "matureHeight": "4–12 in",
-      "matureWidth": "6–12 in",
-      "heightMinIn": 4,
-      "heightMaxIn": 12,
-      "widthMinIn": 6,
-      "widthMaxIn": 12,
-      "sizeNote": "Genus range across dryland bladderpods",
-      "nativeSpp": "Physaria montana (mountain bladderpod), P. fendleri (Fendler's bladderpod), P. bellii (Bell's twinpod)",
-      "nonNativeSpp": "P. gordonii (SW desert), P. gracilis (TX/OK)",
-      "photo": "images/plants/lesquerella.webp",
-      "thumb": "images/thumbs/lesquerella.webp",
-      "gallery": [
-        {
-          "path": "images/plants/lesquerella.webp",
-          "width": 900,
-          "height": 1128,
-          "source": "Wikipedia",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Lesquerella",
-          "attribution": "Stan Shebs (CC BY-SA 3.0)",
-          "license": "CC BY-SA 3.0"
-        },
-        {
-          "path": "images/gallery/lesquerella-2.webp",
-          "width": 1024,
-          "height": 768,
-          "source": "iNaturalist",
-          "sourceUrl": "https://www.inaturalist.org/taxa/72299"
-        },
-        {
-          "path": "images/gallery/lesquerella-3.webp",
-          "width": 1024,
-          "height": 768,
-          "source": "iNaturalist",
-          "sourceUrl": "https://www.inaturalist.org/taxa/72299"
-        },
-        {
-          "path": "images/gallery/lesquerella-4.webp",
-          "width": 1024,
-          "height": 801,
-          "source": "iNaturalist",
-          "sourceUrl": "https://www.inaturalist.org/taxa/72299"
-        }
-      ],
-      "traits": null
-    },
-    {
       "id": "leuzea-conifera",
       "legacyId": 168,
-      "row": 169,
+      "row": 166,
       "botanical": "Leuzea conifera",
       "genus": "Leuzea",
       "isGenusOnly": false,
@@ -14327,7 +14148,7 @@
     {
       "id": "limonium",
       "legacyId": 169,
-      "row": 170,
+      "row": 167,
       "botanical": "Limonium",
       "genus": "Limonium",
       "isGenusOnly": true,
@@ -14391,7 +14212,7 @@
     {
       "id": "linum",
       "legacyId": 170,
-      "row": 171,
+      "row": 168,
       "botanical": "Linum",
       "genus": "Linum",
       "isGenusOnly": true,
@@ -14455,7 +14276,7 @@
     {
       "id": "lithospermum-canescens-l-caroliniense-l-incisum",
       "legacyId": 171,
-      "row": 172,
+      "row": 169,
       "botanical": "Lithospermum canescens, L. caroliniense, L. incisum",
       "genus": "Lithospermum",
       "isGenusOnly": false,
@@ -14519,7 +14340,7 @@
     {
       "id": "lupinus-argenteus",
       "legacyId": 172,
-      "row": 173,
+      "row": 170,
       "botanical": "Lupinus argenteus",
       "genus": "Lupinus",
       "isGenusOnly": false,
@@ -14771,7 +14592,7 @@
     {
       "id": "manfreda-virginica-aka-agave-virginica",
       "legacyId": 173,
-      "row": 174,
+      "row": 171,
       "botanical": "Manfreda virginica (aka Agave virginica)",
       "genus": "Manfreda",
       "isGenusOnly": false,
@@ -14837,7 +14658,7 @@
     {
       "id": "melampodium-leucanthum",
       "legacyId": 174,
-      "row": 175,
+      "row": 172,
       "botanical": "Melampodium leucanthum",
       "genus": "Melampodium",
       "isGenusOnly": false,
@@ -15074,7 +14895,7 @@
     {
       "id": "mertensia-lanceolata",
       "legacyId": 175,
-      "row": 176,
+      "row": 173,
       "botanical": "Mertensia lanceolata",
       "genus": "Mertensia",
       "isGenusOnly": false,
@@ -15256,7 +15077,7 @@
     {
       "id": "mirabilis-multiflora",
       "legacyId": 176,
-      "row": 177,
+      "row": 174,
       "botanical": "Mirabilis multiflora",
       "genus": "Mirabilis",
       "isGenusOnly": false,
@@ -15496,7 +15317,7 @@
     {
       "id": "nepeta",
       "legacyId": 177,
-      "row": 178,
+      "row": 175,
       "botanical": "Nepeta",
       "genus": "Nepeta",
       "isGenusOnly": true,
@@ -15563,7 +15384,7 @@
     {
       "id": "neobesseya-missouriensis",
       "legacyId": 178,
-      "row": 179,
+      "row": 176,
       "botanical": "Neobesseya missouriensis",
       "genus": "Neobesseya",
       "isGenusOnly": false,
@@ -15759,7 +15580,7 @@
     {
       "id": "nolina-microcarpa",
       "legacyId": 179,
-      "row": 180,
+      "row": 177,
       "botanical": "Nolina microcarpa",
       "genus": "Nolina",
       "isGenusOnly": false,
@@ -15821,7 +15642,7 @@
     {
       "id": "ononis",
       "legacyId": 180,
-      "row": 181,
+      "row": 178,
       "botanical": "Ononis",
       "genus": "Ononis",
       "isGenusOnly": true,
@@ -15889,7 +15710,7 @@
     {
       "id": "onosma",
       "legacyId": 181,
-      "row": 182,
+      "row": 179,
       "botanical": "Onosma",
       "genus": "Onosma",
       "isGenusOnly": true,
@@ -15956,7 +15777,7 @@
     {
       "id": "opuntia",
       "legacyId": 182,
-      "row": 183,
+      "row": 180,
       "botanical": "Opuntia",
       "genus": "Opuntia",
       "isGenusOnly": true,
@@ -16017,7 +15838,7 @@
     {
       "id": "oryzopsis-hymenoides",
       "legacyId": 183,
-      "row": 184,
+      "row": 181,
       "botanical": "Oryzopsis hymenoides",
       "genus": "Oryzopsis",
       "isGenusOnly": false,
@@ -16248,7 +16069,7 @@
     {
       "id": "oxytropis",
       "legacyId": 184,
-      "row": 185,
+      "row": 182,
       "botanical": "Oxytropis",
       "genus": "Oxytropis",
       "isGenusOnly": true,
@@ -16309,7 +16130,7 @@
     {
       "id": "paeonia",
       "legacyId": 185,
-      "row": 186,
+      "row": 183,
       "botanical": "Paeonia",
       "genus": "Paeonia",
       "isGenusOnly": true,
@@ -16372,7 +16193,7 @@
     {
       "id": "papaver-perennial",
       "legacyId": 186,
-      "row": 187,
+      "row": 184,
       "botanical": "Papaver",
       "genus": "Papaver",
       "isGenusOnly": true,
@@ -16433,7 +16254,7 @@
     {
       "id": "pardanthopsis-dichotoma",
       "legacyId": 187,
-      "row": 188,
+      "row": 185,
       "botanical": "Iris dichotoma",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -16499,7 +16320,7 @@
     {
       "id": "pediocactus-simpsonii",
       "legacyId": 188,
-      "row": 189,
+      "row": 186,
       "botanical": "Pediocactus simpsonii",
       "genus": "Pediocactus",
       "isGenusOnly": false,
@@ -16711,7 +16532,7 @@
     {
       "id": "penstemon",
       "legacyId": 189,
-      "row": 190,
+      "row": 187,
       "botanical": "Penstemon",
       "genus": "Penstemon",
       "isGenusOnly": true,
@@ -16773,232 +16594,9 @@
       "traits": null
     },
     {
-      "id": "petalostemon-purpureum",
-      "legacyId": 190,
-      "row": 191,
-      "botanical": "Petalostemon purpureum",
-      "genus": "Petalostemon",
-      "isGenusOnly": false,
-      "common": "prairie clover",
-      "category": "Perennial",
-      "veryDry": null,
-      "groundCover": null,
-      "biennial": null,
-      "plantPortrait": false,
-      "coNative": "Yes",
-      "winterInterest": null,
-      "invasive": null,
-      "statusNotes": "Same plant as Dalea purpurea",
-      "bookNotes": null,
-      "source": "The Undaunted Garden, p. 42",
-      "matureHeight": "1.5–2.5 ft",
-      "matureWidth": "12–18 in",
-      "heightMinIn": 18,
-      "heightMaxIn": 30,
-      "widthMinIn": 12,
-      "widthMaxIn": 18,
-      "sizeNote": "Syn. Dalea purpurea",
-      "nativeSpp": null,
-      "nonNativeSpp": null,
-      "photo": "images/plants/petalostemon-purpureum.webp",
-      "thumb": "images/thumbs/petalostemon-purpureum.webp",
-      "gallery": [
-        {
-          "path": "images/plants/petalostemon-purpureum.webp",
-          "width": 1400,
-          "height": 1400,
-          "source": "Wikipedia",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Dalea_purpurea",
-          "attribution": "Eric Hunt (CC BY-SA 4.0)",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "path": "images/gallery/petalostemon-purpureum-2.webp",
-          "width": 1024,
-          "height": 768,
-          "source": "iNaturalist",
-          "sourceUrl": "https://www.inaturalist.org/taxa/63547"
-        },
-        {
-          "path": "images/gallery/petalostemon-purpureum-4.webp",
-          "width": 678,
-          "height": 1024,
-          "source": "iNaturalist",
-          "sourceUrl": "https://www.inaturalist.org/taxa/63547"
-        },
-        {
-          "path": "images/gallery/petalostemon-purpureum-r2.webp",
-          "width": 768,
-          "height": 1024,
-          "source": "iNaturalist",
-          "sourceUrl": "https://www.inaturalist.org/observations/33444218",
-          "attribution": "no rights reserved",
-          "license": "cc0",
-          "taxon": "Dalea purpurea"
-        }
-      ],
-      "traits": {
-        "researchScope": "species",
-        "nativeRange": "Central North America: Indiana and western Tennessee to Saskatchewan and Montana, south to Arkansas, Texas and New Mexico; introduced in New York (USDA NRCS, NPIN). Native in Colorado: listed in CSU 7.242 (landscape use to 7,500 ft) and the CoNPS Prairie & Plains and Front Range & Foothills guides; found up to about 2,200 m (7,200 ft) in the Rockies (USDA).",
-        "habitat": [
-          "prairies, plains and dry hills",
-          "rocky open glades and rocky or open woods",
-          "railroad rights-of-way"
-        ],
-        "flowering": "showy",
-        "bloomMonths": [
-          6,
-          7,
-          8
-        ],
-        "grass": false,
-        "fallColor": null,
-        "fallColorNote": null,
-        "japaneseBeetle": {
-          "attracts": null,
-          "resistant": null
-        },
-        "hostsBirds": null,
-        "birdsNote": null,
-        "beneficialInsects": true,
-        "insectsNote": "Xerces Society: special value to native bees, bumble bees and honey bees; nectar source for butterflies (via NPIN). Pollinated by insects from bumblebees to beetles (USDA). Nectar and pollen for bees and butterflies (CoNPS). Larval host of Dogface Sulphur and Reakirt's Blue (NCSU); NCSU also tags it for specialized bees.",
-        "soilHealth": "Nitrogen-fixing legume - 'an important legume in native grasslands because of nitrogen fixation' (USDA); 'fixes nitrogen' (CSU 7.242). Deep-rooted, with a ~2 m (6.5 ft) taproot (USDA).",
-        "soilPreferences": {
-          "texture": [
-            "clay",
-            "loamy",
-            "sandy"
-          ],
-          "drainage": "Well-drained (CSU 7.242; NCSU); grows more vigorously on well-drained sites, in clay loams to loamy sands (USDA).",
-          "pH": "Favors moderately alkaline, calcareous soils (USDA); NCSU lists acid to alkaline.",
-          "fertility": null
-        },
-        "plantingMethods": [
-          "direct-seed-spring",
-          "transplant-seedling"
-        ],
-        "planting": {
-          "depth": "Seed 6-12 mm (1/4-1/2 in.) in a firm seedbed (USDA); 1/8 in. in cells, or press into a prepared surface outdoors (Wild Ones FR). Scarify the seed (sandpaper, then hot-water soaks) and inoculate with Rhizobium (USDA, Wild Ones FR).",
-          "amendment": "Usually none: native perennials grow in unamended soil and can get overgrown or short-lived in rich soil; for clay add 10% compost + 15% pea gravel by volume or plant on a small berm (CSU 7.242, general native perennials).",
-          "watering": "Water for at least the first season, most critically the first 3 weeks after planting, then taper (CoNPS, general); low water once established (CSU 7.242, CoNPS).",
-          "season": "Seed in early spring after the last frost - no cold stratification needed (Wild Ones FR). Transplants in spring or early fall (CSU 7.242, general)."
-        },
-        "growthRate": "medium",
-        "firstSeasonBloom": null,
-        "seasonsToEstablish": null,
-        "sources": [
-          {
-            "id": "s1",
-            "title": "Lady Bird Johnson Wildflower Center NPIN: Dalea purpurea",
-            "url": "https://www.wildflower.org/plants/result.php?id_plant=DAPU5"
-          },
-          {
-            "id": "s2",
-            "title": "USDA NRCS Plant Guide: Purple Prairie Clover (Dalea purpurea), Manhattan PMC / East Texas PMC",
-            "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_dapu5.pdf"
-          },
-          {
-            "id": "s3",
-            "title": "NC State Extension Plant Toolbox: Dalea purpurea",
-            "url": "https://plants.ces.ncsu.edu/plants/dalea-purpurea/"
-          },
-          {
-            "id": "s4",
-            "title": "CSU Extension Fact Sheet 7.242, Native Herbaceous Perennials for Colorado Landscapes (text + Table 1)",
-            "url": "https://clearcreek.extension.colostate.edu/wp-content/uploads/sites/5/2020/03/FS-7.242-Native-Herbaceous-Perennials.pdf"
-          },
-          {
-            "id": "s5",
-            "title": "Wild Ones Front Range, Germination Guide for CO Native Seeds (J. Midgley, 10/4/26)",
-            "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2026/10/Germination-Guide-10326.pdf"
-          },
-          {
-            "id": "s6",
-            "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Prairie and Plains (plant chart)",
-            "url": "https://conps.org/wp-content/uploads/2017/02/Native-Plant-Guide-Prairie.pdf"
-          },
-          {
-            "id": "s7",
-            "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Front Range & Foothills (plant list + watering text)",
-            "url": "https://conps.org/wp-content/uploads/2017/02/Native-Plant-Guide-Front-Range.pdf"
-          }
-        ],
-        "fieldSources": {
-          "nativeRange": [
-            "s1",
-            "s2",
-            "s4",
-            "s6",
-            "s7"
-          ],
-          "habitat": [
-            "s1",
-            "s2"
-          ],
-          "flowering": [
-            "s3",
-            "s2"
-          ],
-          "bloomMonths": [
-            "s4",
-            "s6"
-          ],
-          "grass": [
-            "s2"
-          ],
-          "beneficialInsects": [
-            "s1",
-            "s2",
-            "s3",
-            "s6"
-          ],
-          "insectsNote": [
-            "s1",
-            "s2",
-            "s3",
-            "s6"
-          ],
-          "soilHealth": [
-            "s2",
-            "s4"
-          ],
-          "soilPreferences": [
-            "s2",
-            "s3",
-            "s4"
-          ],
-          "plantingMethods": [
-            "s1",
-            "s2",
-            "s4",
-            "s5"
-          ],
-          "planting": [
-            "s2",
-            "s4",
-            "s5",
-            "s7"
-          ],
-          "growthRate": [
-            "s3"
-          ]
-        },
-        "needsReview": [
-          "Duplicate entry: same species as dalea-purpurea (batch-02). Values here were re-confirmed from the same sources and match that record; the owner may want to merge or cross-link the two entries.",
-          "bloomMonths: used CSU 7.242 'M' (June through mid-August) and CoNPS Prairie 'S'; NPIN says Jun-Sep; USDA says late May-September in the central Great Plains and July-August in the northern Great Plains.",
-          "plantingMethods: NPIN says division is tricky (deep taproot) and recommends seed; Wild Ones FR prefers early-spring sowing to fall and says no cold stratification is needed (scarification instead).",
-          "hostsBirds: no bird food or cover documented in the sources read - left null.",
-          "growthRate: single source (NCSU 'Medium').",
-          "soilPreferences.pH: NCSU's acid-to-alkaline range is broader than USDA's moderately alkaline, calcareous preference."
-        ],
-        "notApplicable": [],
-        "notes": "Book name Petalostemon purpureum (correctly Petalostemon purpureus) is a synonym of Dalea purpurea - POWO, WFO, USDA, ITIS and GBIF accept Dalea purpurea. Legume; high-protein forage that may cause bloat in livestock (USDA). Does not spread aggressively by seed or vegetatively (USDA). Deer resistant (NPIN). Not on any Japanese beetle reference list. batch-02's dalea-purpurea record was used only as leads; every value here was re-read from the sources cited. Self-check: re-read CSU 7.242 Table 1 row ('To 7,500' M Sun l Purple ... fixes nitrogen; well-drained soils'), USDA text ('6 to 12 mm depth', '2.0 meter tap root', 'important legume in native grasslands because of nitrogen fixation') and NPIN (Xerces special value to native bees/bumble bees/honey bees; 'Scarify seedcoat with sandpaper') - all match."
-      }
-    },
-    {
       "id": "petrorhagia-saxifraga-aka-tunica-saxifraga",
       "legacyId": 191,
-      "row": 192,
+      "row": 188,
       "botanical": "Petrorhagia saxifraga (aka Tunica saxifraga)",
       "genus": "Petrorhagia",
       "isGenusOnly": false,
@@ -17065,7 +16663,7 @@
     {
       "id": "phlomis",
       "legacyId": 192,
-      "row": 193,
+      "row": 189,
       "botanical": "Phlomis",
       "genus": "Phlomis",
       "isGenusOnly": true,
@@ -17127,7 +16725,7 @@
     {
       "id": "phlox-andicola",
       "legacyId": 193,
-      "row": 194,
+      "row": 190,
       "botanical": "Phlox andicola",
       "genus": "Phlox",
       "isGenusOnly": false,
@@ -17328,7 +16926,7 @@
     {
       "id": "phlox-bifida",
       "legacyId": 194,
-      "row": 195,
+      "row": 191,
       "botanical": "Phlox bifida",
       "genus": "Phlox",
       "isGenusOnly": false,
@@ -17392,7 +16990,7 @@
     {
       "id": "phlox-bryoides",
       "legacyId": 195,
-      "row": 196,
+      "row": 192,
       "botanical": "Phlox bryoides",
       "genus": "Phlox",
       "isGenusOnly": false,
@@ -17455,7 +17053,7 @@
     {
       "id": "phlox-douglasii",
       "legacyId": 196,
-      "row": 197,
+      "row": 193,
       "botanical": "Phlox douglasii",
       "genus": "Phlox",
       "isGenusOnly": false,
@@ -17519,7 +17117,7 @@
     {
       "id": "phlox-hoodii",
       "legacyId": 197,
-      "row": 198,
+      "row": 194,
       "botanical": "Phlox hoodii",
       "genus": "Phlox",
       "isGenusOnly": false,
@@ -17721,7 +17319,7 @@
     {
       "id": "phlox-missoulensis",
       "legacyId": 198,
-      "row": 199,
+      "row": 195,
       "botanical": "Phlox missoulensis",
       "genus": "Phlox",
       "isGenusOnly": false,
@@ -17787,7 +17385,7 @@
     {
       "id": "phlox-multiflora",
       "legacyId": 199,
-      "row": 200,
+      "row": 196,
       "botanical": "Phlox multiflora",
       "genus": "Phlox",
       "isGenusOnly": false,
@@ -17964,7 +17562,7 @@
     {
       "id": "phlox-nana",
       "legacyId": 200,
-      "row": 201,
+      "row": 197,
       "botanical": "Phlox nana",
       "genus": "Phlox",
       "isGenusOnly": false,
@@ -18037,7 +17635,7 @@
     {
       "id": "phlox-subulata",
       "legacyId": 201,
-      "row": 202,
+      "row": 198,
       "botanical": "Phlox subulata",
       "genus": "Phlox",
       "isGenusOnly": false,
@@ -18104,7 +17702,7 @@
     {
       "id": "phlox-tumulosa",
       "legacyId": 202,
-      "row": 203,
+      "row": 199,
       "botanical": "Phlox griseola subsp. tumulosa",
       "genus": "Phlox",
       "isGenusOnly": false,
@@ -18177,7 +17775,7 @@
     {
       "id": "phlox-woodhousei",
       "legacyId": 203,
-      "row": 204,
+      "row": 200,
       "botanical": "Phlox woodhousei",
       "genus": "Phlox",
       "isGenusOnly": false,
@@ -18250,7 +17848,7 @@
     {
       "id": "physaria",
       "legacyId": 204,
-      "row": 205,
+      "row": 201,
       "botanical": "Physaria",
       "genus": "Physaria",
       "isGenusOnly": true,
@@ -18263,7 +17861,7 @@
       "coNative": "Some spp.",
       "winterInterest": "Semi-evergreen",
       "invasive": null,
-      "statusNotes": null,
+      "statusNotes": "Also listed in the book as Lesquerella (p. 39)",
       "bookNotes": null,
       "source": "The Undaunted Garden, p. 42",
       "matureHeight": "4–12 in",
@@ -18273,8 +17871,8 @@
       "widthMinIn": 6,
       "widthMaxIn": 12,
       "sizeNote": "Genus range across tufted dryland bladderpods",
-      "nativeSpp": "P. acutifolia, P. bellii (Front Range endemic), P. montana, P. vitulifera",
-      "nonNativeSpp": "P. gordonii (SW desert), P. engelmannii (TX/OK), P. pallida",
+      "nativeSpp": "P. acutifolia, P. bellii (Front Range endemic), P. montana, P. vitulifera, P. fendleri (Fendler's bladderpod)",
+      "nonNativeSpp": "P. gordonii (SW desert), P. engelmannii (TX/OK), P. pallida, P. gracilis (TX/OK)",
       "photo": "images/plants/physaria.webp",
       "thumb": "images/thumbs/physaria.webp",
       "gallery": [
@@ -18311,7 +17909,7 @@
     {
       "id": "psilostrophe",
       "legacyId": 205,
-      "row": 206,
+      "row": 202,
       "botanical": "Psilostrophe",
       "genus": "Psilostrophe",
       "isGenusOnly": true,
@@ -18375,7 +17973,7 @@
     {
       "id": "pterocephalus",
       "legacyId": 206,
-      "row": 207,
+      "row": 203,
       "botanical": "Pterocephalus",
       "genus": "Pterocephalus",
       "isGenusOnly": true,
@@ -18439,7 +18037,7 @@
     {
       "id": "ptilotrichum-spinosum",
       "legacyId": 207,
-      "row": 208,
+      "row": 204,
       "botanical": "Hormathophylla spinosa",
       "genus": "Hormathophylla",
       "isGenusOnly": false,
@@ -18503,7 +18101,7 @@
     {
       "id": "pulsatilla",
       "legacyId": 208,
-      "row": 209,
+      "row": 205,
       "botanical": "Pulsatilla",
       "genus": "Pulsatilla",
       "isGenusOnly": true,
@@ -18573,7 +18171,7 @@
     {
       "id": "ratibida",
       "legacyId": 209,
-      "row": 210,
+      "row": 206,
       "botanical": "Ratibida",
       "genus": "Ratibida",
       "isGenusOnly": true,
@@ -18634,7 +18232,7 @@
     {
       "id": "rudbeckia",
       "legacyId": 210,
-      "row": 211,
+      "row": 207,
       "botanical": "Rudbeckia",
       "genus": "Rudbeckia",
       "isGenusOnly": true,
@@ -18705,7 +18303,7 @@
     {
       "id": "ruellia",
       "legacyId": 211,
-      "row": 212,
+      "row": 208,
       "botanical": "Ruellia",
       "genus": "Ruellia",
       "isGenusOnly": true,
@@ -18769,7 +18367,7 @@
     {
       "id": "rumex-venosus",
       "legacyId": 212,
-      "row": 213,
+      "row": 209,
       "botanical": "Rumex venosus",
       "genus": "Rumex",
       "isGenusOnly": false,
@@ -18982,7 +18580,7 @@
     {
       "id": "ruta-graveolens",
       "legacyId": 213,
-      "row": 214,
+      "row": 210,
       "botanical": "Ruta graveolens",
       "genus": "Ruta",
       "isGenusOnly": false,
@@ -19048,7 +18646,7 @@
     {
       "id": "scabiosa-graminifolia",
       "legacyId": 214,
-      "row": 215,
+      "row": 211,
       "botanical": "Lomelosia graminifolia",
       "genus": "Lomelosia",
       "isGenusOnly": false,
@@ -19112,7 +18710,7 @@
     {
       "id": "scabiosa-ochroleuca",
       "legacyId": 215,
-      "row": 216,
+      "row": 212,
       "botanical": "Scabiosa ochroleuca",
       "genus": "Scabiosa",
       "isGenusOnly": false,
@@ -19173,7 +18771,7 @@
     {
       "id": "schivereckia-podolica",
       "legacyId": 216,
-      "row": 217,
+      "row": 213,
       "botanical": "Schivereckia podolica",
       "genus": "Schivereckia",
       "isGenusOnly": false,
@@ -19236,7 +18834,7 @@
     {
       "id": "schizachyrium-scoparium",
       "legacyId": 217,
-      "row": 218,
+      "row": 214,
       "botanical": "Schizachyrium scoparium",
       "genus": "Schizachyrium",
       "isGenusOnly": false,
@@ -19487,7 +19085,7 @@
     {
       "id": "sclerocactus-whipplei",
       "legacyId": 218,
-      "row": 219,
+      "row": 215,
       "botanical": "Sclerocactus whipplei",
       "genus": "Sclerocactus",
       "isGenusOnly": false,
@@ -19553,7 +19151,7 @@
     {
       "id": "schrankia",
       "legacyId": 219,
-      "row": 220,
+      "row": 216,
       "botanical": "Mimosa",
       "genus": "Mimosa",
       "isGenusOnly": true,
@@ -19626,7 +19224,7 @@
     {
       "id": "scutellaria",
       "legacyId": 220,
-      "row": 221,
+      "row": 217,
       "botanical": "Scutellaria",
       "genus": "Scutellaria",
       "isGenusOnly": true,
@@ -19690,7 +19288,7 @@
     {
       "id": "sempervivum",
       "legacyId": 221,
-      "row": 222,
+      "row": 218,
       "botanical": "Sempervivum",
       "genus": "Sempervivum",
       "isGenusOnly": true,
@@ -19760,7 +19358,7 @@
     {
       "id": "sidalcea",
       "legacyId": 222,
-      "row": 223,
+      "row": 219,
       "botanical": "Sidalcea",
       "genus": "Sidalcea",
       "isGenusOnly": true,
@@ -19823,7 +19421,7 @@
     {
       "id": "sideritis",
       "legacyId": 223,
-      "row": 224,
+      "row": 220,
       "botanical": "Sideritis",
       "genus": "Sideritis",
       "isGenusOnly": true,
@@ -19885,7 +19483,7 @@
     {
       "id": "silene-laciniata",
       "legacyId": 224,
-      "row": 225,
+      "row": 221,
       "botanical": "Silene laciniata",
       "genus": "Silene",
       "isGenusOnly": false,
@@ -19958,7 +19556,7 @@
     {
       "id": "solidago-puberula-s-rugosa-s-sempervirens-s-spathulata",
       "legacyId": 225,
-      "row": 226,
+      "row": 222,
       "botanical": "Solidago puberula, S. rugosa, S. sempervirens, S. spathulata",
       "genus": "Solidago",
       "isGenusOnly": false,
@@ -20022,7 +19620,7 @@
     {
       "id": "sorghastrum-avenaceum",
       "legacyId": 226,
-      "row": 227,
+      "row": 223,
       "botanical": "Sorghastrum nutans",
       "genus": "Sorghastrum",
       "isGenusOnly": false,
@@ -20262,7 +19860,7 @@
     {
       "id": "sphaeralcea",
       "legacyId": 227,
-      "row": 228,
+      "row": 224,
       "botanical": "Sphaeralcea",
       "genus": "Sphaeralcea",
       "isGenusOnly": true,
@@ -20325,7 +19923,7 @@
     {
       "id": "sphaeromeria-capitata",
       "legacyId": 228,
-      "row": 229,
+      "row": 225,
       "botanical": "Sphaeromeria capitata",
       "genus": "Sphaeromeria",
       "isGenusOnly": false,
@@ -20386,7 +19984,7 @@
     {
       "id": "spraguea-umbellata",
       "legacyId": 229,
-      "row": 230,
+      "row": 226,
       "botanical": "Cistanthe umbellata",
       "genus": "Cistanthe",
       "isGenusOnly": false,
@@ -20448,7 +20046,7 @@
     {
       "id": "stanleya",
       "legacyId": 230,
-      "row": 231,
+      "row": 227,
       "botanical": "Stanleya",
       "genus": "Stanleya",
       "isGenusOnly": true,
@@ -20507,7 +20105,7 @@
     {
       "id": "stipa-comata",
       "legacyId": 231,
-      "row": 232,
+      "row": 228,
       "botanical": "Hesperostipa comata",
       "genus": "Hesperostipa",
       "isGenusOnly": false,
@@ -20704,7 +20302,7 @@
     {
       "id": "tanacetum-densum-var-amani",
       "legacyId": 232,
-      "row": 233,
+      "row": 229,
       "botanical": "Tanacetum densum subsp. amani",
       "genus": "Tanacetum",
       "isGenusOnly": false,
@@ -20773,7 +20371,7 @@
     {
       "id": "tanacetum-niveum",
       "legacyId": 233,
-      "row": 234,
+      "row": 230,
       "botanical": "Tanacetum niveum",
       "genus": "Tanacetum",
       "isGenusOnly": false,
@@ -20845,7 +20443,7 @@
     {
       "id": "teucrium",
       "legacyId": 234,
-      "row": 235,
+      "row": 231,
       "botanical": "Teucrium",
       "genus": "Teucrium",
       "isGenusOnly": true,
@@ -20913,7 +20511,7 @@
     {
       "id": "thermopsis-fabacea",
       "legacyId": 235,
-      "row": 236,
+      "row": 232,
       "botanical": "Thermopsis fabacea",
       "genus": "Thermopsis",
       "isGenusOnly": false,
@@ -20989,7 +20587,7 @@
     {
       "id": "thymus-perennial",
       "legacyId": 236,
-      "row": 237,
+      "row": 233,
       "botanical": "Thymus",
       "genus": "Thymus",
       "isGenusOnly": true,
@@ -21055,7 +20653,7 @@
     {
       "id": "townsendia",
       "legacyId": 237,
-      "row": 238,
+      "row": 234,
       "botanical": "Townsendia",
       "genus": "Townsendia",
       "isGenusOnly": true,
@@ -21114,7 +20712,7 @@
     {
       "id": "tradescantia-occidentalis",
       "legacyId": 238,
-      "row": 239,
+      "row": 235,
       "botanical": "Tradescantia occidentalis",
       "genus": "Tradescantia",
       "isGenusOnly": false,
@@ -21333,7 +20931,7 @@
     {
       "id": "vella-spinosa",
       "legacyId": 239,
-      "row": 240,
+      "row": 236,
       "botanical": "Vella spinosa",
       "genus": "Vella",
       "isGenusOnly": false,
@@ -21394,7 +20992,7 @@
     {
       "id": "verbena-perennial",
       "legacyId": 240,
-      "row": 241,
+      "row": 237,
       "botanical": "Verbena",
       "genus": "Verbena",
       "isGenusOnly": true,
@@ -21466,7 +21064,7 @@
     {
       "id": "veronica",
       "legacyId": 241,
-      "row": 242,
+      "row": 238,
       "botanical": "Veronica",
       "genus": "Veronica",
       "isGenusOnly": true,
@@ -21525,7 +21123,7 @@
     {
       "id": "viguiera-multiflora",
       "legacyId": 242,
-      "row": 243,
+      "row": 239,
       "botanical": "Heliomeris multiflora",
       "genus": "Heliomeris",
       "isGenusOnly": false,
@@ -21753,7 +21351,7 @@
     {
       "id": "zauschneria",
       "legacyId": 243,
-      "row": 244,
+      "row": 240,
       "botanical": "Epilobium",
       "genus": "Epilobium",
       "isGenusOnly": true,
@@ -21812,7 +21410,7 @@
     {
       "id": "zinnia-grandiflora",
       "legacyId": 244,
-      "row": 245,
+      "row": 241,
       "botanical": "Zinnia grandiflora",
       "genus": "Zinnia",
       "isGenusOnly": false,
@@ -22048,7 +21646,7 @@
     {
       "id": "allium",
       "legacyId": 245,
-      "row": 246,
+      "row": 242,
       "botanical": "Allium",
       "genus": "Allium",
       "isGenusOnly": true,
@@ -22123,7 +21721,7 @@
     {
       "id": "anemone-blanda",
       "legacyId": 246,
-      "row": 247,
+      "row": 243,
       "botanical": "Anemone blanda",
       "genus": "Anemone",
       "isGenusOnly": false,
@@ -22196,7 +21794,7 @@
     {
       "id": "asphodeline",
       "legacyId": 247,
-      "row": 248,
+      "row": 244,
       "botanical": "Asphodeline",
       "genus": "Asphodeline",
       "isGenusOnly": true,
@@ -22257,7 +21855,7 @@
     {
       "id": "calochortus",
       "legacyId": 248,
-      "row": 249,
+      "row": 245,
       "botanical": "Calochortus",
       "genus": "Calochortus",
       "isGenusOnly": true,
@@ -22321,7 +21919,7 @@
     {
       "id": "colchicum",
       "legacyId": 249,
-      "row": 250,
+      "row": 246,
       "botanical": "Colchicum",
       "genus": "Colchicum",
       "isGenusOnly": true,
@@ -22387,7 +21985,7 @@
     {
       "id": "crocus",
       "legacyId": 250,
-      "row": 251,
+      "row": 247,
       "botanical": "Crocus",
       "genus": "Crocus",
       "isGenusOnly": true,
@@ -22457,7 +22055,7 @@
     {
       "id": "eremurus",
       "legacyId": 251,
-      "row": 252,
+      "row": 248,
       "botanical": "Eremurus",
       "genus": "Eremurus",
       "isGenusOnly": true,
@@ -22520,7 +22118,7 @@
     {
       "id": "fritillaria-persica",
       "legacyId": 252,
-      "row": 253,
+      "row": 249,
       "botanical": "Fritillaria persica",
       "genus": "Fritillaria",
       "isGenusOnly": false,
@@ -22580,7 +22178,7 @@
     {
       "id": "gladiolus-byzantinus",
       "legacyId": 253,
-      "row": 254,
+      "row": 250,
       "botanical": "Gladiolus byzantinus",
       "genus": "Gladiolus",
       "isGenusOnly": false,
@@ -22650,7 +22248,7 @@
     {
       "id": "iris-aucheri",
       "legacyId": 254,
-      "row": 255,
+      "row": 251,
       "botanical": "Iris aucheri",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -22720,7 +22318,7 @@
     {
       "id": "iris-bucharica",
       "legacyId": 255,
-      "row": 256,
+      "row": 252,
       "botanical": "Iris bucharica",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -22786,7 +22384,7 @@
     {
       "id": "iris-danfordiae",
       "legacyId": 256,
-      "row": 257,
+      "row": 253,
       "botanical": "Iris danfordiae",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -22846,7 +22444,7 @@
     {
       "id": "iris-graeberiana",
       "legacyId": 257,
-      "row": 258,
+      "row": 254,
       "botanical": "Iris graeberiana",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -22924,7 +22522,7 @@
     {
       "id": "iris-histrioides",
       "legacyId": 258,
-      "row": 259,
+      "row": 255,
       "botanical": "Iris histrioides",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -22989,7 +22587,7 @@
     {
       "id": "iris-oncocyclus-group",
       "legacyId": 259,
-      "row": 260,
+      "row": 256,
       "botanical": "Iris oncocyclus group",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -23055,7 +22653,7 @@
     {
       "id": "iris-reticulata",
       "legacyId": 260,
-      "row": 261,
+      "row": 257,
       "botanical": "Iris reticulata",
       "genus": "Iris",
       "isGenusOnly": false,
@@ -23125,7 +22723,7 @@
     {
       "id": "leucocrinum-montanum",
       "legacyId": 261,
-      "row": 262,
+      "row": 258,
       "botanical": "Leucocrinum montanum",
       "genus": "Leucocrinum",
       "isGenusOnly": false,
@@ -23302,7 +22900,7 @@
     {
       "id": "lewisia-rediviva",
       "legacyId": 262,
-      "row": 263,
+      "row": 259,
       "botanical": "Lewisia rediviva",
       "genus": "Lewisia",
       "isGenusOnly": false,
@@ -23508,7 +23106,7 @@
     {
       "id": "liatris-aspera-l-punctata-l-spicata",
       "legacyId": 263,
-      "row": 264,
+      "row": 260,
       "botanical": "Liatris aspera, L. punctata, L. spicata",
       "genus": "Liatris",
       "isGenusOnly": false,
@@ -23572,7 +23170,7 @@
     {
       "id": "lycoris-squamigera",
       "legacyId": 264,
-      "row": 265,
+      "row": 261,
       "botanical": "Lycoris squamigera",
       "genus": "Lycoris",
       "isGenusOnly": false,
@@ -23630,11 +23228,11 @@
     {
       "id": "nectaroscordum",
       "legacyId": 265,
-      "row": 266,
-      "botanical": "Nectaroscordum",
-      "genus": "Nectaroscordum",
-      "isGenusOnly": true,
-      "common": null,
+      "row": 262,
+      "botanical": "Allium siculum",
+      "genus": "Allium",
+      "isGenusOnly": false,
+      "common": "Sicilian honey garlic",
       "category": "Bulb",
       "veryDry": null,
       "groundCover": null,
@@ -23643,7 +23241,7 @@
       "coNative": "No",
       "winterInterest": null,
       "invasive": null,
-      "statusNotes": null,
+      "statusNotes": "Book name: Nectaroscordum",
       "bookNotes": null,
       "source": "The Undaunted Garden, p. 42",
       "matureHeight": "2.5–4 ft",
@@ -23704,7 +23302,7 @@
     {
       "id": "nemastylis-acuta",
       "legacyId": 266,
-      "row": 267,
+      "row": 263,
       "botanical": "Nemastylis geminiflora",
       "genus": "Nemastylis",
       "isGenusOnly": false,
@@ -23767,7 +23365,7 @@
     {
       "id": "sternbergia",
       "legacyId": 267,
-      "row": 268,
+      "row": 264,
       "botanical": "Sternbergia",
       "genus": "Sternbergia",
       "isGenusOnly": true,
@@ -23828,7 +23426,7 @@
     {
       "id": "tulipa",
       "legacyId": 268,
-      "row": 269,
+      "row": 265,
       "botanical": "Tulipa",
       "genus": "Tulipa",
       "isGenusOnly": true,
@@ -23901,7 +23499,7 @@
     {
       "id": "acanthopanax-sieboldianus",
       "legacyId": 269,
-      "row": 270,
+      "row": 266,
       "botanical": "Eleutherococcus sieboldianus",
       "genus": "Eleutherococcus",
       "isGenusOnly": false,
@@ -23963,7 +23561,7 @@
     {
       "id": "amelanchier-alnifolia",
       "legacyId": 270,
-      "row": 271,
+      "row": 267,
       "botanical": "Amelanchier alnifolia",
       "genus": "Amelanchier",
       "isGenusOnly": false,
@@ -24027,7 +23625,7 @@
     {
       "id": "catalpa-speciosa",
       "legacyId": 271,
-      "row": 272,
+      "row": 268,
       "botanical": "Catalpa speciosa",
       "genus": "Catalpa",
       "isGenusOnly": false,
@@ -24087,7 +23685,7 @@
     {
       "id": "celtis-occidentalis",
       "legacyId": 272,
-      "row": 273,
+      "row": 269,
       "botanical": "Celtis occidentalis",
       "genus": "Celtis",
       "isGenusOnly": false,
@@ -24373,7 +23971,7 @@
     {
       "id": "corylus-colurna",
       "legacyId": 273,
-      "row": 274,
+      "row": 270,
       "botanical": "Corylus colurna",
       "genus": "Corylus",
       "isGenusOnly": false,
@@ -24437,7 +24035,7 @@
     {
       "id": "crataegus-ambigua",
       "legacyId": 274,
-      "row": 275,
+      "row": 271,
       "botanical": "Crataegus ambigua",
       "genus": "Crataegus",
       "isGenusOnly": false,
@@ -24501,7 +24099,7 @@
     {
       "id": "gleditsia-triacanthos",
       "legacyId": 275,
-      "row": 276,
+      "row": 272,
       "botanical": "Gleditsia triacanthos",
       "genus": "Gleditsia",
       "isGenusOnly": false,
@@ -24564,7 +24162,7 @@
     {
       "id": "gymnocladus-dioicus",
       "legacyId": 276,
-      "row": 277,
+      "row": 273,
       "botanical": "Gymnocladus dioicus",
       "genus": "Gymnocladus",
       "isGenusOnly": false,
@@ -24624,7 +24222,7 @@
     {
       "id": "juniperus-monosperma",
       "legacyId": 277,
-      "row": 278,
+      "row": 274,
       "botanical": "Juniperus monosperma",
       "genus": "Juniperus",
       "isGenusOnly": false,
@@ -24697,7 +24295,7 @@
     {
       "id": "juniperus-scopulorum",
       "legacyId": 278,
-      "row": 279,
+      "row": 275,
       "botanical": "Juniperus scopulorum",
       "genus": "Juniperus",
       "isGenusOnly": false,
@@ -24770,7 +24368,7 @@
     {
       "id": "koelreuteria-paniculata",
       "legacyId": 279,
-      "row": 280,
+      "row": 276,
       "botanical": "Koelreuteria paniculata",
       "genus": "Koelreuteria",
       "isGenusOnly": false,
@@ -24834,7 +24432,7 @@
     {
       "id": "maackia-amurensis",
       "legacyId": 280,
-      "row": 281,
+      "row": 277,
       "botanical": "Maackia amurensis",
       "genus": "Maackia",
       "isGenusOnly": false,
@@ -24897,7 +24495,7 @@
     {
       "id": "picea-omorika",
       "legacyId": 281,
-      "row": 282,
+      "row": 278,
       "botanical": "Picea omorika",
       "genus": "Picea",
       "isGenusOnly": false,
@@ -24958,7 +24556,7 @@
     {
       "id": "pinus-aristata",
       "legacyId": 282,
-      "row": 283,
+      "row": 279,
       "botanical": "Pinus aristata",
       "genus": "Pinus",
       "isGenusOnly": false,
@@ -25024,7 +24622,7 @@
     {
       "id": "pinus-edulis",
       "legacyId": 283,
-      "row": 284,
+      "row": 280,
       "botanical": "Pinus edulis",
       "genus": "Pinus",
       "isGenusOnly": false,
@@ -25085,7 +24683,7 @@
     {
       "id": "pinus-flexilis",
       "legacyId": 284,
-      "row": 285,
+      "row": 281,
       "botanical": "Pinus flexilis",
       "genus": "Pinus",
       "isGenusOnly": false,
@@ -25152,7 +24750,7 @@
     {
       "id": "pinus-leucodermis",
       "legacyId": 285,
-      "row": 286,
+      "row": 282,
       "botanical": "Pinus heldreichii",
       "genus": "Pinus",
       "isGenusOnly": false,
@@ -25209,7 +24807,7 @@
     {
       "id": "pinus-mugo",
       "legacyId": 286,
-      "row": 287,
+      "row": 283,
       "botanical": "Pinus mugo",
       "genus": "Pinus",
       "isGenusOnly": false,
@@ -25273,7 +24871,7 @@
     {
       "id": "pinus-nigra",
       "legacyId": 287,
-      "row": 288,
+      "row": 284,
       "botanical": "Pinus nigra",
       "genus": "Pinus",
       "isGenusOnly": false,
@@ -25337,7 +24935,7 @@
     {
       "id": "pinus-parviflora",
       "legacyId": 288,
-      "row": 289,
+      "row": 285,
       "botanical": "Pinus parviflora",
       "genus": "Pinus",
       "isGenusOnly": false,
@@ -25401,7 +24999,7 @@
     {
       "id": "pinus-ponderosa",
       "legacyId": 289,
-      "row": 290,
+      "row": 286,
       "botanical": "Pinus ponderosa",
       "genus": "Pinus",
       "isGenusOnly": false,
@@ -25468,7 +25066,7 @@
     {
       "id": "pinus-sylvestris",
       "legacyId": 290,
-      "row": 291,
+      "row": 287,
       "botanical": "Pinus sylvestris",
       "genus": "Pinus",
       "isGenusOnly": false,
@@ -25532,7 +25130,7 @@
     {
       "id": "prunus-americana",
       "legacyId": 291,
-      "row": 292,
+      "row": 288,
       "botanical": "Prunus americana",
       "genus": "Prunus",
       "isGenusOnly": false,
@@ -25605,7 +25203,7 @@
     {
       "id": "ptelea-trifoliata",
       "legacyId": 292,
-      "row": 293,
+      "row": 289,
       "botanical": "Ptelea trifoliata",
       "genus": "Ptelea",
       "isGenusOnly": false,
@@ -25669,7 +25267,7 @@
     {
       "id": "pyrus-ussuriensis",
       "legacyId": 293,
-      "row": 294,
+      "row": 290,
       "botanical": "Pyrus ussuriensis",
       "genus": "Pyrus",
       "isGenusOnly": false,
@@ -25733,7 +25331,7 @@
     {
       "id": "quercus-gambelii",
       "legacyId": 294,
-      "row": 295,
+      "row": 291,
       "botanical": "Quercus gambelii",
       "genus": "Quercus",
       "isGenusOnly": false,
@@ -25797,7 +25395,7 @@
     {
       "id": "quercus-macrocarpa",
       "legacyId": 295,
-      "row": 296,
+      "row": 292,
       "botanical": "Quercus macrocarpa",
       "genus": "Quercus",
       "isGenusOnly": false,
@@ -25861,7 +25459,7 @@
     {
       "id": "acantholimon",
       "legacyId": 296,
-      "row": 297,
+      "row": 293,
       "botanical": "Acantholimon",
       "genus": "Acantholimon",
       "isGenusOnly": true,
@@ -25924,7 +25522,7 @@
     {
       "id": "amorpha",
       "legacyId": 297,
-      "row": 298,
+      "row": 294,
       "botanical": "Amorpha",
       "genus": "Amorpha",
       "isGenusOnly": true,
@@ -25993,7 +25591,7 @@
     {
       "id": "arctostaphylos",
       "legacyId": 298,
-      "row": 299,
+      "row": 295,
       "botanical": "Arctostaphylos",
       "genus": "Arctostaphylos",
       "isGenusOnly": true,
@@ -26057,7 +25655,7 @@
     {
       "id": "atriplex",
       "legacyId": 299,
-      "row": 300,
+      "row": 296,
       "botanical": "Atriplex",
       "genus": "Atriplex",
       "isGenusOnly": true,
@@ -26120,7 +25718,7 @@
     {
       "id": "berberis-koreana",
       "legacyId": 300,
-      "row": 301,
+      "row": 297,
       "botanical": "Berberis koreana",
       "genus": "Berberis",
       "isGenusOnly": false,
@@ -26190,7 +25788,7 @@
     {
       "id": "caryopteris-x-clandonensis",
       "legacyId": 301,
-      "row": 302,
+      "row": 298,
       "botanical": "Caryopteris x clandonensis",
       "genus": "Caryopteris",
       "isGenusOnly": false,
@@ -26254,7 +25852,7 @@
     {
       "id": "ceratoides-lanata",
       "legacyId": 302,
-      "row": 303,
+      "row": 299,
       "botanical": "Krascheninnikovia lanata",
       "genus": "Krascheninnikovia",
       "isGenusOnly": false,
@@ -26490,7 +26088,7 @@
     {
       "id": "cercocarpus",
       "legacyId": 303,
-      "row": 304,
+      "row": 300,
       "botanical": "Cercocarpus",
       "genus": "Cercocarpus",
       "isGenusOnly": true,
@@ -26551,7 +26149,7 @@
     {
       "id": "chamaebatiaria-millefolium",
       "legacyId": 304,
-      "row": 305,
+      "row": 301,
       "botanical": "Chamaebatiaria millefolium",
       "genus": "Chamaebatiaria",
       "isGenusOnly": false,
@@ -26613,7 +26211,7 @@
     {
       "id": "chamaecytisus",
       "legacyId": 305,
-      "row": 306,
+      "row": 302,
       "botanical": "Chamaecytisus",
       "genus": "Chamaecytisus",
       "isGenusOnly": true,
@@ -26674,7 +26272,7 @@
     {
       "id": "chrysothamnus",
       "legacyId": 306,
-      "row": 307,
+      "row": 303,
       "botanical": "Chrysothamnus",
       "genus": "Chrysothamnus",
       "isGenusOnly": true,
@@ -26737,7 +26335,7 @@
     {
       "id": "cotinus-coggygria-c-obovatus",
       "legacyId": 307,
-      "row": 308,
+      "row": 304,
       "botanical": "Cotinus coggygria, C. obovatus",
       "genus": "Cotinus",
       "isGenusOnly": false,
@@ -26800,7 +26398,7 @@
     {
       "id": "cowania-neomexicana",
       "legacyId": 308,
-      "row": 309,
+      "row": 305,
       "botanical": "Cowania neomexicana",
       "genus": "Cowania",
       "isGenusOnly": false,
@@ -27052,7 +26650,7 @@
     {
       "id": "ephedra",
       "legacyId": 309,
-      "row": 310,
+      "row": 306,
       "botanical": "Ephedra",
       "genus": "Ephedra",
       "isGenusOnly": true,
@@ -27114,7 +26712,7 @@
     {
       "id": "fallugia-paradoxa",
       "legacyId": 310,
-      "row": 311,
+      "row": 307,
       "botanical": "Fallugia paradoxa",
       "genus": "Fallugia",
       "isGenusOnly": false,
@@ -27393,7 +26991,7 @@
     {
       "id": "fendlera-rupicola",
       "legacyId": 311,
-      "row": 312,
+      "row": 308,
       "botanical": "Fendlera rupicola",
       "genus": "Fendlera",
       "isGenusOnly": false,
@@ -27628,7 +27226,7 @@
     {
       "id": "forestiera-neomexicana",
       "legacyId": 312,
-      "row": 313,
+      "row": 309,
       "botanical": "Forestiera pubescens",
       "genus": "Forestiera",
       "isGenusOnly": false,
@@ -27888,7 +27486,7 @@
     {
       "id": "genista",
       "legacyId": 313,
-      "row": 314,
+      "row": 310,
       "botanical": "Genista",
       "genus": "Genista",
       "isGenusOnly": true,
@@ -27947,7 +27545,7 @@
     {
       "id": "helianthemum",
       "legacyId": 314,
-      "row": 315,
+      "row": 311,
       "botanical": "Helianthemum",
       "genus": "Helianthemum",
       "isGenusOnly": true,
@@ -28012,7 +27610,7 @@
     {
       "id": "hibiscus-syriacus",
       "legacyId": 315,
-      "row": 316,
+      "row": 312,
       "botanical": "Hibiscus syriacus",
       "genus": "Hibiscus",
       "isGenusOnly": false,
@@ -28082,7 +27680,7 @@
     {
       "id": "holodiscus-dumosus",
       "legacyId": 316,
-      "row": 317,
+      "row": 313,
       "botanical": "Holodiscus dumosus",
       "genus": "Holodiscus",
       "isGenusOnly": false,
@@ -28326,7 +27924,7 @@
     {
       "id": "hypericum-kalmianum-h-kouytchense",
       "legacyId": 317,
-      "row": 318,
+      "row": 314,
       "botanical": "Hypericum kalmianum, H. kouytchense",
       "genus": "Hypericum",
       "isGenusOnly": false,
@@ -28390,7 +27988,7 @@
     {
       "id": "hyssopus",
       "legacyId": 318,
-      "row": 319,
+      "row": 315,
       "botanical": "Hyssopus",
       "genus": "Hyssopus",
       "isGenusOnly": true,
@@ -28451,7 +28049,7 @@
     {
       "id": "juniperus",
       "legacyId": 319,
-      "row": 320,
+      "row": 316,
       "botanical": "Juniperus",
       "genus": "Juniperus",
       "isGenusOnly": true,
@@ -28514,7 +28112,7 @@
     {
       "id": "kolkwitzia-amabilis",
       "legacyId": 320,
-      "row": 321,
+      "row": 317,
       "botanical": "Kolkwitzia amabilis",
       "genus": "Kolkwitzia",
       "isGenusOnly": false,
@@ -28576,7 +28174,7 @@
     {
       "id": "lavandula",
       "legacyId": 321,
-      "row": 322,
+      "row": 318,
       "botanical": "Lavandula",
       "genus": "Lavandula",
       "isGenusOnly": true,
@@ -28636,7 +28234,7 @@
     {
       "id": "lespedeza-thunbergii",
       "legacyId": 322,
-      "row": 323,
+      "row": 319,
       "botanical": "Lespedeza thunbergii",
       "genus": "Lespedeza",
       "isGenusOnly": false,
@@ -28698,7 +28296,7 @@
     {
       "id": "mahonia-fremontii",
       "legacyId": 323,
-      "row": 324,
+      "row": 320,
       "botanical": "Mahonia fremontii",
       "genus": "Mahonia",
       "isGenusOnly": false,
@@ -28962,7 +28560,7 @@
     {
       "id": "mahonia-haematocarpa",
       "legacyId": 324,
-      "row": 325,
+      "row": 321,
       "botanical": "Mahonia haematocarpa",
       "genus": "Mahonia",
       "isGenusOnly": false,
@@ -29032,7 +28630,7 @@
     {
       "id": "onobrychis",
       "legacyId": 325,
-      "row": 326,
+      "row": 322,
       "botanical": "Onobrychis",
       "genus": "Onobrychis",
       "isGenusOnly": true,
@@ -29099,7 +28697,7 @@
     {
       "id": "peraphyllum-ramosissimum",
       "legacyId": 326,
-      "row": 327,
+      "row": 323,
       "botanical": "Peraphyllum ramosissimum",
       "genus": "Peraphyllum",
       "isGenusOnly": false,
@@ -29326,7 +28924,7 @@
     {
       "id": "perovskia",
       "legacyId": 327,
-      "row": 328,
+      "row": 324,
       "botanical": "Perovskia",
       "genus": "Perovskia",
       "isGenusOnly": true,
@@ -29387,7 +28985,7 @@
     {
       "id": "philadelphus",
       "legacyId": 328,
-      "row": 329,
+      "row": 325,
       "botanical": "Philadelphus",
       "genus": "Philadelphus",
       "isGenusOnly": true,
@@ -29454,7 +29052,7 @@
     {
       "id": "prunus-besseyi",
       "legacyId": 329,
-      "row": 330,
+      "row": 326,
       "botanical": "Prunus besseyi",
       "genus": "Prunus",
       "isGenusOnly": false,
@@ -29768,7 +29366,7 @@
     {
       "id": "purshia-tridentata",
       "legacyId": 330,
-      "row": 331,
+      "row": 327,
       "botanical": "Purshia tridentata",
       "genus": "Purshia",
       "isGenusOnly": false,
@@ -29835,7 +29433,7 @@
     {
       "id": "rhamnus-smithii",
       "legacyId": 331,
-      "row": 332,
+      "row": 328,
       "botanical": "Rhamnus smithii",
       "genus": "Rhamnus",
       "isGenusOnly": false,
@@ -29893,7 +29491,7 @@
     {
       "id": "rosa-foetida",
       "legacyId": 332,
-      "row": 333,
+      "row": 329,
       "botanical": "Rosa foetida",
       "genus": "Rosa",
       "isGenusOnly": false,
@@ -29963,7 +29561,7 @@
     {
       "id": "rosa-glauca",
       "legacyId": 333,
-      "row": 334,
+      "row": 330,
       "botanical": "Rosa glauca",
       "genus": "Rosa",
       "isGenusOnly": false,
@@ -30033,7 +29631,7 @@
     {
       "id": "rosa-hugonis",
       "legacyId": 334,
-      "row": 335,
+      "row": 331,
       "botanical": "Rosa xanthina",
       "genus": "Rosa",
       "isGenusOnly": false,
@@ -30099,7 +29697,7 @@
     {
       "id": "rosa-woodsii",
       "legacyId": 335,
-      "row": 336,
+      "row": 332,
       "botanical": "Rosa woodsii",
       "genus": "Rosa",
       "isGenusOnly": false,
@@ -30162,7 +29760,7 @@
     {
       "id": "rosa-x-alba",
       "legacyId": 336,
-      "row": 337,
+      "row": 333,
       "botanical": "Rosa x alba",
       "genus": "Rosa",
       "isGenusOnly": false,
@@ -30225,7 +29823,7 @@
     {
       "id": "rosa-x-harisonii",
       "legacyId": 337,
-      "row": 338,
+      "row": 334,
       "botanical": "Rosa x harisonii",
       "genus": "Rosa",
       "isGenusOnly": false,
@@ -30298,7 +29896,7 @@
     {
       "id": "rubus-deliciosus",
       "legacyId": 338,
-      "row": 339,
+      "row": 335,
       "botanical": "Rubus deliciosus",
       "genus": "Rubus",
       "isGenusOnly": false,
@@ -30365,7 +29963,7 @@
     {
       "id": "salvia-dorrii",
       "legacyId": 339,
-      "row": 340,
+      "row": 336,
       "botanical": "Salvia dorrii",
       "genus": "Salvia",
       "isGenusOnly": false,
@@ -30429,7 +30027,7 @@
     {
       "id": "salvia-lavandulifolia",
       "legacyId": 340,
-      "row": 341,
+      "row": 337,
       "botanical": "Salvia lavandulifolia",
       "genus": "Salvia",
       "isGenusOnly": false,
@@ -30496,7 +30094,7 @@
     {
       "id": "salvia-officinalis",
       "legacyId": 341,
-      "row": 342,
+      "row": 338,
       "botanical": "Salvia officinalis",
       "genus": "Salvia",
       "isGenusOnly": false,
@@ -30566,7 +30164,7 @@
     {
       "id": "santolina",
       "legacyId": 342,
-      "row": 343,
+      "row": 339,
       "botanical": "Santolina",
       "genus": "Santolina",
       "isGenusOnly": true,
@@ -30633,7 +30231,7 @@
     {
       "id": "senecio-longilobus",
       "legacyId": 343,
-      "row": 344,
+      "row": 340,
       "botanical": "Senecio flaccidus",
       "genus": "Senecio",
       "isGenusOnly": false,
@@ -30705,7 +30303,7 @@
     {
       "id": "shepherdia-argentea-s-canadensis",
       "legacyId": 344,
-      "row": 345,
+      "row": 341,
       "botanical": "Shepherdia argentea, S. canadensis",
       "genus": "Shepherdia",
       "isGenusOnly": false,
@@ -30769,7 +30367,7 @@
     {
       "id": "syringa",
       "legacyId": 345,
-      "row": 346,
+      "row": 342,
       "botanical": "Syringa",
       "genus": "Syringa",
       "isGenusOnly": true,
@@ -30836,7 +30434,7 @@
     {
       "id": "thymus-shrub",
       "legacyId": 346,
-      "row": 347,
+      "row": 343,
       "botanical": "Thymus",
       "genus": "Thymus",
       "isGenusOnly": true,
@@ -30902,7 +30500,7 @@
     {
       "id": "yucca",
       "legacyId": 347,
-      "row": 348,
+      "row": 344,
       "botanical": "Yucca",
       "genus": "Yucca",
       "isGenusOnly": true,
@@ -30969,7 +30567,7 @@
     {
       "id": "parthenocissus-quinquefolia",
       "legacyId": 348,
-      "row": 349,
+      "row": 345,
       "botanical": "Parthenocissus quinquefolia",
       "genus": "Parthenocissus",
       "isGenusOnly": false,
@@ -31033,7 +30631,7 @@
     {
       "id": "abronia",
       "legacyId": 349,
-      "row": 350,
+      "row": 346,
       "botanical": "Abronia",
       "genus": "Abronia",
       "isGenusOnly": true,
@@ -31103,7 +30701,7 @@
     {
       "id": "aeoniopsis-cabulica",
       "legacyId": 350,
-      "row": 351,
+      "row": 347,
       "botanical": "Bukiniczia cabulica",
       "genus": "Bukiniczia",
       "isGenusOnly": false,
@@ -31166,7 +30764,7 @@
     {
       "id": "antirrhinum-majus",
       "legacyId": 351,
-      "row": 352,
+      "row": 348,
       "botanical": "Antirrhinum majus",
       "genus": "Antirrhinum",
       "isGenusOnly": false,
@@ -31230,7 +30828,7 @@
     {
       "id": "arctotis",
       "legacyId": 352,
-      "row": 353,
+      "row": 349,
       "botanical": "Arctotis",
       "genus": "Arctotis",
       "isGenusOnly": true,
@@ -31297,7 +30895,7 @@
     {
       "id": "baileya-multiradiata",
       "legacyId": 353,
-      "row": 354,
+      "row": 350,
       "botanical": "Baileya multiradiata",
       "genus": "Baileya",
       "isGenusOnly": false,
@@ -31361,7 +30959,7 @@
     {
       "id": "borago-officinalis",
       "legacyId": 354,
-      "row": 355,
+      "row": 351,
       "botanical": "Borago officinalis",
       "genus": "Borago",
       "isGenusOnly": false,
@@ -31425,7 +31023,7 @@
     {
       "id": "brachycome-iberidifolia",
       "legacyId": 355,
-      "row": 356,
+      "row": 352,
       "botanical": "Brachyscome iberidifolia",
       "genus": "Brachyscome",
       "isGenusOnly": false,
@@ -31497,7 +31095,7 @@
     {
       "id": "calandrinia-umbellata",
       "legacyId": 356,
-      "row": 357,
+      "row": 353,
       "botanical": "Montiopsis umbellata",
       "genus": "Montiopsis",
       "isGenusOnly": false,
@@ -31565,7 +31163,7 @@
     {
       "id": "calendula-officinalis",
       "legacyId": 357,
-      "row": 358,
+      "row": 354,
       "botanical": "Calendula officinalis",
       "genus": "Calendula",
       "isGenusOnly": false,
@@ -31628,7 +31226,7 @@
     {
       "id": "catharanthus-roseus",
       "legacyId": 358,
-      "row": 359,
+      "row": 355,
       "botanical": "Catharanthus roseus",
       "genus": "Catharanthus",
       "isGenusOnly": false,
@@ -31692,7 +31290,7 @@
     {
       "id": "cheiranthus-allionii",
       "legacyId": 359,
-      "row": 360,
+      "row": 356,
       "botanical": "Erysimum x marshallii",
       "genus": "Erysimum",
       "isGenusOnly": false,
@@ -31761,7 +31359,7 @@
     {
       "id": "clarkia-amoena",
       "legacyId": 360,
-      "row": 361,
+      "row": 357,
       "botanical": "Clarkia amoena",
       "genus": "Clarkia",
       "isGenusOnly": false,
@@ -31825,7 +31423,7 @@
     {
       "id": "cleome",
       "legacyId": 361,
-      "row": 362,
+      "row": 358,
       "botanical": "Cleome",
       "genus": "Cleome",
       "isGenusOnly": true,
@@ -31889,7 +31487,7 @@
     {
       "id": "consolida-ambigua",
       "legacyId": 362,
-      "row": 363,
+      "row": 359,
       "botanical": "Consolida ambigua",
       "genus": "Consolida",
       "isGenusOnly": false,
@@ -31944,7 +31542,7 @@
     {
       "id": "coreopsis-tinctoria",
       "legacyId": 363,
-      "row": 364,
+      "row": 360,
       "botanical": "Coreopsis tinctoria",
       "genus": "Coreopsis",
       "isGenusOnly": false,
@@ -32193,7 +31791,7 @@
     {
       "id": "cosmos",
       "legacyId": 364,
-      "row": 365,
+      "row": 361,
       "botanical": "Cosmos",
       "genus": "Cosmos",
       "isGenusOnly": true,
@@ -32262,7 +31860,7 @@
     {
       "id": "crepis-rubra",
       "legacyId": 365,
-      "row": 366,
+      "row": 362,
       "botanical": "Crepis rubra",
       "genus": "Crepis",
       "isGenusOnly": false,
@@ -32332,7 +31930,7 @@
     {
       "id": "datura-meteloides",
       "legacyId": 366,
-      "row": 367,
+      "row": 363,
       "botanical": "Datura meteloides",
       "genus": "Datura",
       "isGenusOnly": false,
@@ -32394,7 +31992,7 @@
     {
       "id": "dianthus-chinensis",
       "legacyId": 367,
-      "row": 368,
+      "row": 364,
       "botanical": "Dianthus chinensis",
       "genus": "Dianthus",
       "isGenusOnly": false,
@@ -32464,7 +32062,7 @@
     {
       "id": "diascia",
       "legacyId": 368,
-      "row": 369,
+      "row": 365,
       "botanical": "Diascia",
       "genus": "Diascia",
       "isGenusOnly": true,
@@ -32529,7 +32127,7 @@
     {
       "id": "dimorphotheca",
       "legacyId": 369,
-      "row": 370,
+      "row": 366,
       "botanical": "Dimorphotheca",
       "genus": "Dimorphotheca",
       "isGenusOnly": true,
@@ -32592,7 +32190,7 @@
     {
       "id": "dracocephalum-nutans",
       "legacyId": 370,
-      "row": 371,
+      "row": 367,
       "botanical": "Dracocephalum nutans",
       "genus": "Dracocephalum",
       "isGenusOnly": false,
@@ -32651,7 +32249,7 @@
     {
       "id": "dyssodia-tenuiloba",
       "legacyId": 371,
-      "row": 372,
+      "row": 368,
       "botanical": "Thymophylla tenuiloba",
       "genus": "Thymophylla",
       "isGenusOnly": false,
@@ -32715,7 +32313,7 @@
     {
       "id": "emilia-javanica",
       "legacyId": 372,
-      "row": 373,
+      "row": 369,
       "botanical": "Emilia javanica",
       "genus": "Emilia",
       "isGenusOnly": false,
@@ -32777,7 +32375,7 @@
     {
       "id": "erigeron-karvinskianus",
       "legacyId": 373,
-      "row": 374,
+      "row": 370,
       "botanical": "Erigeron karvinskianus",
       "genus": "Erigeron",
       "isGenusOnly": false,
@@ -32838,7 +32436,7 @@
     {
       "id": "eriogonum-annuum",
       "legacyId": 374,
-      "row": 375,
+      "row": 371,
       "botanical": "Eriogonum annuum",
       "genus": "Eriogonum",
       "isGenusOnly": false,
@@ -33045,7 +32643,7 @@
     {
       "id": "eryngium-giganteum",
       "legacyId": 375,
-      "row": 376,
+      "row": 372,
       "botanical": "Eryngium giganteum",
       "genus": "Eryngium",
       "isGenusOnly": false,
@@ -33118,7 +32716,7 @@
     {
       "id": "eschscholzia",
       "legacyId": 376,
-      "row": 377,
+      "row": 373,
       "botanical": "Eschscholzia",
       "genus": "Eschscholzia",
       "isGenusOnly": true,
@@ -33182,7 +32780,7 @@
     {
       "id": "gaillardia-pulchella",
       "legacyId": 377,
-      "row": 378,
+      "row": 374,
       "botanical": "Gaillardia pulchella",
       "genus": "Gaillardia",
       "isGenusOnly": false,
@@ -33410,7 +33008,7 @@
     {
       "id": "gazania-rigens",
       "legacyId": 378,
-      "row": 379,
+      "row": 375,
       "botanical": "Gazania rigens",
       "genus": "Gazania",
       "isGenusOnly": false,
@@ -33474,7 +33072,7 @@
     {
       "id": "gilia-ipomopsis",
       "legacyId": 379,
-      "row": 380,
+      "row": 376,
       "botanical": "Gilia/Ipomopsis",
       "genus": "Gilia",
       "isGenusOnly": true,
@@ -33542,7 +33140,7 @@
     {
       "id": "glaucium",
       "legacyId": 380,
-      "row": 381,
+      "row": 377,
       "botanical": "Glaucium",
       "genus": "Glaucium",
       "isGenusOnly": true,
@@ -33606,7 +33204,7 @@
     {
       "id": "godetia",
       "legacyId": 381,
-      "row": 382,
+      "row": 378,
       "botanical": "Clarkia",
       "genus": "Clarkia",
       "isGenusOnly": true,
@@ -33668,7 +33266,7 @@
     {
       "id": "gomphrena-globosa",
       "legacyId": 382,
-      "row": 383,
+      "row": 379,
       "botanical": "Gomphrena globosa",
       "genus": "Gomphrena",
       "isGenusOnly": false,
@@ -33730,7 +33328,7 @@
     {
       "id": "gypsophila-elegans",
       "legacyId": 383,
-      "row": 384,
+      "row": 380,
       "botanical": "Gypsophila elegans",
       "genus": "Gypsophila",
       "isGenusOnly": false,
@@ -33797,7 +33395,7 @@
     {
       "id": "helipterum",
       "legacyId": 384,
-      "row": 385,
+      "row": 381,
       "botanical": "Helipterum",
       "genus": "Helipterum",
       "isGenusOnly": true,
@@ -33861,7 +33459,7 @@
     {
       "id": "hunnemannia-fumariifolia",
       "legacyId": 385,
-      "row": 386,
+      "row": 382,
       "botanical": "Hunnemannia fumariifolia",
       "genus": "Hunnemannia",
       "isGenusOnly": false,
@@ -33928,7 +33526,7 @@
     {
       "id": "iberis-umbellata",
       "legacyId": 386,
-      "row": 387,
+      "row": 383,
       "botanical": "Iberis umbellata",
       "genus": "Iberis",
       "isGenusOnly": false,
@@ -33990,7 +33588,7 @@
     {
       "id": "kallstroemia-grandiflora",
       "legacyId": 387,
-      "row": 388,
+      "row": 384,
       "botanical": "Kallstroemia grandiflora",
       "genus": "Kallstroemia",
       "isGenusOnly": false,
@@ -34054,7 +33652,7 @@
     {
       "id": "lavatera-trimestris",
       "legacyId": 388,
-      "row": 389,
+      "row": 385,
       "botanical": "Lavatera trimestris",
       "genus": "Lavatera",
       "isGenusOnly": false,
@@ -34119,7 +33717,7 @@
     {
       "id": "layia",
       "legacyId": 389,
-      "row": 390,
+      "row": 386,
       "botanical": "Layia",
       "genus": "Layia",
       "isGenusOnly": true,
@@ -34182,7 +33780,7 @@
     {
       "id": "limonium-sinuatum",
       "legacyId": 390,
-      "row": 391,
+      "row": 387,
       "botanical": "Limonium sinuatum",
       "genus": "Limonium",
       "isGenusOnly": false,
@@ -34246,7 +33844,7 @@
     {
       "id": "linaria-maroccana",
       "legacyId": 391,
-      "row": 392,
+      "row": 388,
       "botanical": "Linaria maroccana",
       "genus": "Linaria",
       "isGenusOnly": false,
@@ -34312,7 +33910,7 @@
     {
       "id": "linum-grandiflorum",
       "legacyId": 392,
-      "row": 393,
+      "row": 389,
       "botanical": "Linum grandiflorum",
       "genus": "Linum",
       "isGenusOnly": false,
@@ -34379,7 +33977,7 @@
     {
       "id": "linum-usitatissimum",
       "legacyId": 393,
-      "row": 394,
+      "row": 390,
       "botanical": "Linum usitatissimum",
       "genus": "Linum",
       "isGenusOnly": false,
@@ -34450,7 +34048,7 @@
     {
       "id": "lobularia-maritima",
       "legacyId": 394,
-      "row": 395,
+      "row": 391,
       "botanical": "Lobularia maritima",
       "genus": "Lobularia",
       "isGenusOnly": false,
@@ -34514,7 +34112,7 @@
     {
       "id": "machaeranthera",
       "legacyId": 395,
-      "row": 396,
+      "row": 392,
       "botanical": "Machaeranthera",
       "genus": "Machaeranthera",
       "isGenusOnly": true,
@@ -34576,7 +34174,7 @@
     {
       "id": "matricaria-recutita",
       "legacyId": 396,
-      "row": 397,
+      "row": 393,
       "botanical": "Matricaria chamomilla",
       "genus": "Matricaria",
       "isGenusOnly": false,
@@ -34644,7 +34242,7 @@
     {
       "id": "matthiola-bicornis",
       "legacyId": 397,
-      "row": 398,
+      "row": 394,
       "botanical": "Matthiola longipetala subsp. bicornis",
       "genus": "Matthiola",
       "isGenusOnly": false,
@@ -34708,7 +34306,7 @@
     {
       "id": "mentzelia",
       "legacyId": 398,
-      "row": 399,
+      "row": 395,
       "botanical": "Mentzelia",
       "genus": "Mentzelia",
       "isGenusOnly": true,
@@ -34771,7 +34369,7 @@
     {
       "id": "michauxia",
       "legacyId": 399,
-      "row": 400,
+      "row": 396,
       "botanical": "Michauxia",
       "genus": "Michauxia",
       "isGenusOnly": true,
@@ -34837,7 +34435,7 @@
     {
       "id": "mirabilis-jalapa",
       "legacyId": 400,
-      "row": 401,
+      "row": 397,
       "botanical": "Mirabilis jalapa",
       "genus": "Mirabilis",
       "isGenusOnly": false,
@@ -34899,7 +34497,7 @@
     {
       "id": "nemophila",
       "legacyId": 401,
-      "row": 402,
+      "row": 398,
       "botanical": "Nemophila",
       "genus": "Nemophila",
       "isGenusOnly": true,
@@ -34966,7 +34564,7 @@
     {
       "id": "nigella",
       "legacyId": 402,
-      "row": 403,
+      "row": 399,
       "botanical": "Nigella",
       "genus": "Nigella",
       "isGenusOnly": true,
@@ -35033,7 +34631,7 @@
     {
       "id": "nolana-paradoxa",
       "legacyId": 403,
-      "row": 404,
+      "row": 400,
       "botanical": "Nolana paradoxa",
       "genus": "Nolana",
       "isGenusOnly": false,
@@ -35100,7 +34698,7 @@
     {
       "id": "oenothera-annual-biennial",
       "legacyId": 404,
-      "row": 405,
+      "row": 401,
       "botanical": "Oenothera",
       "genus": "Oenothera",
       "isGenusOnly": true,
@@ -35164,7 +34762,7 @@
     {
       "id": "orthocarpus-purpurascens",
       "legacyId": 405,
-      "row": 406,
+      "row": 402,
       "botanical": "Castilleja exserta",
       "genus": "Castilleja",
       "isGenusOnly": false,
@@ -35225,7 +34823,7 @@
     {
       "id": "papaver-annual-biennial",
       "legacyId": 406,
-      "row": 407,
+      "row": 403,
       "botanical": "Papaver",
       "genus": "Papaver",
       "isGenusOnly": true,
@@ -35286,7 +34884,7 @@
     {
       "id": "pelargonium-graveolens",
       "legacyId": 407,
-      "row": 408,
+      "row": 404,
       "botanical": "Pelargonium graveolens",
       "genus": "Pelargonium",
       "isGenusOnly": false,
@@ -35356,7 +34954,7 @@
     {
       "id": "pennisetum",
       "legacyId": 408,
-      "row": 409,
+      "row": 405,
       "botanical": "Cenchrus",
       "genus": "Cenchrus",
       "isGenusOnly": true,
@@ -35416,7 +35014,7 @@
     {
       "id": "phacelia-campanularia",
       "legacyId": 409,
-      "row": 410,
+      "row": 406,
       "botanical": "Phacelia campanularia",
       "genus": "Phacelia",
       "isGenusOnly": false,
@@ -35480,7 +35078,7 @@
     {
       "id": "phlox-drummondii",
       "legacyId": 410,
-      "row": 411,
+      "row": 407,
       "botanical": "Phlox drummondii",
       "genus": "Phlox",
       "isGenusOnly": false,
@@ -35547,7 +35145,7 @@
     {
       "id": "portulaca-grandiflora",
       "legacyId": 411,
-      "row": 412,
+      "row": 408,
       "botanical": "Portulaca grandiflora",
       "genus": "Portulaca",
       "isGenusOnly": false,
@@ -35609,7 +35207,7 @@
     {
       "id": "rudbeckia-hirta",
       "legacyId": 412,
-      "row": 413,
+      "row": 409,
       "botanical": "Rudbeckia hirta",
       "genus": "Rudbeckia",
       "isGenusOnly": false,
@@ -35852,7 +35450,7 @@
     {
       "id": "rudbeckia-triloba",
       "legacyId": 413,
-      "row": 414,
+      "row": 410,
       "botanical": "Rudbeckia triloba",
       "genus": "Rudbeckia",
       "isGenusOnly": false,
@@ -35912,7 +35510,7 @@
     {
       "id": "salvia-annual-biennial",
       "legacyId": 414,
-      "row": 415,
+      "row": 411,
       "botanical": "Salvia",
       "genus": "Salvia",
       "isGenusOnly": true,
@@ -35980,7 +35578,7 @@
     {
       "id": "salvia-coccinea",
       "legacyId": 415,
-      "row": 416,
+      "row": 412,
       "botanical": "Salvia coccinea",
       "genus": "Salvia",
       "isGenusOnly": false,
@@ -36040,7 +35638,7 @@
     {
       "id": "salvia-columbariae",
       "legacyId": 416,
-      "row": 417,
+      "row": 413,
       "botanical": "Salvia columbariae",
       "genus": "Salvia",
       "isGenusOnly": false,
@@ -36104,7 +35702,7 @@
     {
       "id": "salvia-farinacea",
       "legacyId": 417,
-      "row": 418,
+      "row": 414,
       "botanical": "Salvia farinacea",
       "genus": "Salvia",
       "isGenusOnly": false,
@@ -36166,7 +35764,7 @@
     {
       "id": "sanvitalia-procumbens",
       "legacyId": 418,
-      "row": 419,
+      "row": 415,
       "botanical": "Sanvitalia procumbens",
       "genus": "Sanvitalia",
       "isGenusOnly": false,
@@ -36230,7 +35828,7 @@
     {
       "id": "senecio-cineraria",
       "legacyId": 419,
-      "row": 420,
+      "row": 416,
       "botanical": "Jacobaea maritima",
       "genus": "Jacobaea",
       "isGenusOnly": false,
@@ -36300,7 +35898,7 @@
     {
       "id": "silene-armeria",
       "legacyId": 420,
-      "row": 421,
+      "row": 417,
       "botanical": "Silene armeria",
       "genus": "Silene",
       "isGenusOnly": false,
@@ -36363,7 +35961,7 @@
     {
       "id": "talinum",
       "legacyId": 421,
-      "row": 422,
+      "row": 418,
       "botanical": "Talinum",
       "genus": "Talinum",
       "isGenusOnly": true,
@@ -36428,7 +36026,7 @@
     {
       "id": "thelesperma",
       "legacyId": 422,
-      "row": 423,
+      "row": 419,
       "botanical": "Thelesperma",
       "genus": "Thelesperma",
       "isGenusOnly": true,
@@ -36491,7 +36089,7 @@
     {
       "id": "tropaeolum-majus",
       "legacyId": 423,
-      "row": 424,
+      "row": 420,
       "botanical": "Tropaeolum majus",
       "genus": "Tropaeolum",
       "isGenusOnly": false,
@@ -36558,7 +36156,7 @@
     {
       "id": "venidium-fastuosum",
       "legacyId": 424,
-      "row": 425,
+      "row": 421,
       "botanical": "Venidium fastuosum",
       "genus": "Venidium",
       "isGenusOnly": false,
@@ -36623,7 +36221,7 @@
     {
       "id": "verbena-annual-biennial",
       "legacyId": 425,
-      "row": 426,
+      "row": 422,
       "botanical": "Verbena",
       "genus": "Verbena",
       "isGenusOnly": true,
@@ -36695,7 +36293,7 @@
     {
       "id": "verbesina-encelioides",
       "legacyId": 426,
-      "row": 427,
+      "row": 423,
       "botanical": "Verbesina encelioides",
       "genus": "Verbesina",
       "isGenusOnly": false,
@@ -36930,7 +36528,7 @@
     {
       "id": "viola-corsica",
       "legacyId": 427,
-      "row": 428,
+      "row": 424,
       "botanical": "Viola corsica",
       "genus": "Viola",
       "isGenusOnly": false,
@@ -36997,7 +36595,7 @@
     {
       "id": "xeranthemum-annuum",
       "legacyId": 428,
-      "row": 429,
+      "row": 425,
       "botanical": "Xeranthemum annuum",
       "genus": "Xeranthemum",
       "isGenusOnly": false,
@@ -37067,7 +36665,7 @@
     {
       "id": "zinnia-angustifolia",
       "legacyId": 429,
-      "row": 430,
+      "row": 426,
       "botanical": "Zinnia angustifolia",
       "genus": "Zinnia",
       "isGenusOnly": false,

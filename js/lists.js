@@ -5,6 +5,8 @@
  * when nothing changed), so callers can detect no-ops with `===`.
  */
 
+import { migrateIdList } from './redirects.js';
+
 /** localStorage key for the versioned multi-list format. */
 export const LISTS_STORAGE_KEY = 'undaunted-garden-lists-v1';
 
@@ -258,32 +260,6 @@ export function serializeListsState(state) {
 }
 
 /**
- * Maps raw stored IDs through `resolveId`, dropping unknown IDs and duplicates.
- * @param {Array<unknown>} rawIds
- * @param {(rawId: string|number) => string|null} resolveId
- * @returns {{ids: Array<string>, migrated: boolean}} `migrated` is true if any ID was rewritten.
- */
-function resolveIds(rawIds, resolveId) {
-  const ids = new Set();
-  let migrated = false;
-  for (const rawId of rawIds) {
-    if (typeof rawId !== 'string' && typeof rawId !== 'number') {
-      continue;
-    }
-    const resolved = resolveId(rawId);
-    if (resolved === null || resolved === undefined) {
-      continue;
-    }
-    const id = String(resolved);
-    ids.add(id);
-    if (id !== String(rawId)) {
-      migrated = true;
-    }
-  }
-  return { ids: [...ids], migrated };
-}
-
-/**
  * Default ID resolver: accepts every string/number ID as-is.
  * @param {string|number} rawId
  * @returns {string}
@@ -342,7 +318,7 @@ export function parseListsState(raw, resolveId = identityResolve) {
     }
     seenNames.add(name.toLocaleLowerCase());
 
-    const resolved = resolveIds(Array.isArray(entry.plantIds) ? entry.plantIds : [], resolveId);
+    const resolved = migrateIdList(Array.isArray(entry.plantIds) ? entry.plantIds : [], resolveId);
     migrated = migrated || resolved.migrated;
     lists.push({ id, name, plantIds: resolved.ids });
   }
@@ -378,7 +354,7 @@ export function migrateLegacySavedIds(raw, resolveId = identityResolve) {
   if (!Array.isArray(parsed)) {
     return null;
   }
-  return createListsState(DEFAULT_LIST_NAME, resolveIds(parsed, resolveId).ids);
+  return createListsState(DEFAULT_LIST_NAME, migrateIdList(parsed, resolveId).ids);
 }
 
 /**

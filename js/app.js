@@ -66,6 +66,7 @@ import {
   validateListName,
 } from './lists.js';
 import { initLayout, renderSpeciesSplitter } from './layout.js';
+import { resolvePlantId } from './redirects.js';
 
 const RAW_MEDIA_BASE_URL = (
   document.querySelector('meta[name="media-base-url"]')?.getAttribute('content') || ''
@@ -213,7 +214,9 @@ const ECOLOGY_FILTER_GROUPS = [
 
 let allPlants = [];
 let plantById = new Map();
-let plantByLegacyId = new Map();
+let legacyIdToId = new Map();
+// Old plant ID (or its numeric legacyId) -> current ID, for entries merged into another (meta.redirects).
+let plantRedirects = {};
 let metaData = { source: '', total: 0, key: [] };
 let state = createDefaultState();
 let listsState = createListsState();
@@ -301,16 +304,18 @@ function collectOptions(preferred, getter, numeric = false) {
 }
 
 /**
- * Resolves a plant by current slug ID or backwards-compatible numeric `legacyId`.
+ * Resolves a plant by current slug ID, backwards-compatible numeric `legacyId`, or the old ID
+ * of an entry that was merged into another (`meta.redirects`).
  * @param {string|number|null|undefined} rawId
  * @returns {object|null}
  */
 function resolvePlant(rawId) {
-  if (rawId === null || rawId === undefined) {
-    return null;
-  }
-  const key = String(rawId);
-  return plantById.get(key) || plantByLegacyId.get(key) || null;
+  const id = resolvePlantId(rawId, {
+    liveIds: plantById,
+    legacyIds: legacyIdToId,
+    redirects: plantRedirects,
+  });
+  return id === null ? null : plantById.get(id) || null;
 }
 
 /**
@@ -3486,9 +3491,10 @@ async function init() {
         .toLowerCase();
     }
     plantById = new Map(allPlants.map((p) => [String(p.id), p]));
-    plantByLegacyId = new Map(
-      allPlants.filter((p) => p.legacyId != null).map((p) => [String(p.legacyId), p])
+    legacyIdToId = new Map(
+      allPlants.filter((p) => p.legacyId != null).map((p) => [String(p.legacyId), String(p.id)])
     );
+    plantRedirects = metaData.redirects && typeof metaData.redirects === 'object' ? metaData.redirects : {};
     loadLists();
     state = queryStringToState(window.location.search);
     isHydrated = true;

@@ -49,13 +49,13 @@ pip install -r requirements.txt
 ```
 
 Scripts in `scripts/`:
-- `scripts/build_data.py` — Parses `The Undaunted Garden – Plants for Sunny, Dry Gardens.xlsx` and merges `sizes.json`, `some_spp.json`, `photos.json`, and `gallery.json` into `data/plants.json` with deterministic slug IDs and backwards-compatible `legacyId`s.
+- `scripts/build_data.py` — Parses `The Undaunted Garden – Plants for Sunny, Dry Gardens.xlsx` and merges `sizes.json`, `some_spp.json`, `photos.json`, and `gallery.json` into `data/plants.json` with deterministic slug IDs and backwards-compatible `legacyId`s (frozen in `data/legacy_ids.json`). When an entry is merged into another, add `"old-id": "surviving-id"` to `data/redirects.json`; the build emits it as `meta.redirects`, so old `#/plant/<id>` links and saved garden lists move to the surviving plant.
 - `scripts/fetch_photos.py` — Fetches and validates primary photos from Wikipedia, iNaturalist, and Wikimedia Commons.
 - `scripts/fetch_gallery.py` — Fetches 2–3 additional deduplicated gallery photos per taxon.
 - `scripts/backfill_attributions.py` — Backfills verified `sourceUrl`, `attribution`, and `license` metadata from Wikipedia, Wikimedia Commons, and iNaturalist.
 - `scripts/optimize_images.py` — Converts photos to ≤1400 px WebP and generates 400 px WebP thumbnails.
 - `scripts/sync_images.py` — Generates/verifies `data/image_manifest.json` and packs/publishes/pulls the image bundle via GitHub Releases.
-- `scripts/validate_data.py` — Validates schema invariants, size bounds, `Some spp.` splits, WebP integrity, and manifest hashes.
+- `scripts/validate_data.py` — Validates schema invariants, redirects, size bounds, `Some spp.` splits, WebP integrity, and manifest hashes.
 
 ## Verification & Tests
 

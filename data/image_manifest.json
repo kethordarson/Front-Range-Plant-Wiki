@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalFiles": 2088,
-  "totalBytes": 245235682,
+  "totalFiles": 2068,
+  "totalBytes": 243309932,
   "files": {
     "images/gallery/abronia-2.webp": {
       "bytes": 113616,
@@ -1879,18 +1879,6 @@
       "bytes": 83038,
       "sha256": "e720e81fa61bac536012dfd7b28555b6557395a1fa1be635597ca85084a1ca32"
     },
-    "images/gallery/gaura-2.webp": {
-      "bytes": 49996,
-      "sha256": "c1d5f22532934c495aa7fb2c8cc6be2f6c35d556c6b6eabcc061467609e6dd1d"
-    },
-    "images/gallery/gaura-3.webp": {
-      "bytes": 126844,
-      "sha256": "e85bde17c95842eff363b7adc53e1d7b040dd98106704a62a94b5ce2508a3e27"
-    },
-    "images/gallery/gaura-4.webp": {
-      "bytes": 423596,
-      "sha256": "406aa89835efa7704b67d0f630e7f21f6d5d8ca48e23ffc1cc1d223ba90fad49"
-    },
     "images/gallery/gazania-rigens-2.webp": {
       "bytes": 184342,
       "sha256": "088082a1728615948751c3193dd7ee35432d0edfac4f255c81b1fa08200c9f7c"
@@ -2575,18 +2563,6 @@
       "bytes": 200732,
       "sha256": "715ec221fc50434812938906c9c222484cec86c820542dfb8cf5c6d9312e2e1f"
     },
-    "images/gallery/jurinella-2.webp": {
-      "bytes": 90820,
-      "sha256": "0bd23797e6a5149e51be4c20f80151d58ac63c9e2fbc0d065c0de191ce394d14"
-    },
-    "images/gallery/jurinella-3.webp": {
-      "bytes": 202006,
-      "sha256": "702cc88f05b9be70e3fe23266e4400ea92249a0d0508ee52e10a6a24e3b09d1f"
-    },
-    "images/gallery/jurinella-4.webp": {
-      "bytes": 71622,
-      "sha256": "2f5afa82d9577edcb6408d3ea65e50f089eef6f2b4bcb8696a6a01c1888a23c9"
-    },
     "images/gallery/kallstroemia-grandiflora-2.webp": {
       "bytes": 56580,
       "sha256": "1f43f92790acd4058d51528179d7853f73f578e2d7d091fd821aa73eeeaa207e"
@@ -2782,18 +2758,6 @@
     "images/gallery/lespedeza-thunbergii-4.webp": {
       "bytes": 307152,
       "sha256": "eaa0ab2225d0178500e47fcb83edf7807267c3c696500ea1b5ccf10292bfe1a4"
-    },
-    "images/gallery/lesquerella-2.webp": {
-      "bytes": 113862,
-      "sha256": "3e4fce6d93413360a8ae41a1d4d021e212d152714e52ad53f4fc72ba3d26d589"
-    },
-    "images/gallery/lesquerella-3.webp": {
-      "bytes": 38512,
-      "sha256": "6fe25d6924708347da6d1e551d7d9ed567ba6d0fbd44d39896e55c9e1798fac9"
-    },
-    "images/gallery/lesquerella-4.webp": {
-      "bytes": 27540,
-      "sha256": "ff124da8bf6dada951f637152e6a077a47b0a6732168e94488e36b92660e10f5"
     },
     "images/gallery/leucocrinum-montanum-2.webp": {
       "bytes": 36544,
@@ -3586,18 +3550,6 @@
     "images/gallery/perovskia-4.webp": {
       "bytes": 41460,
       "sha256": "3a79cb7c8a1dce970beeccb888aebcb76c9aaa43e292a0179ca0a282ae061a6e"
-    },
-    "images/gallery/petalostemon-purpureum-2.webp": {
-      "bytes": 87638,
-      "sha256": "80a51998f8d9060e4450d9f580160995627b6280e99444e440c5637089836b6e"
-    },
-    "images/gallery/petalostemon-purpureum-4.webp": {
-      "bytes": 148434,
-      "sha256": "cede3a03f1018678f0a7e7432d379bbb3000d3a1d6b9f0db8baad253607bb099"
-    },
-    "images/gallery/petalostemon-purpureum-r2.webp": {
-      "bytes": 54338,
-      "sha256": "b90d8039c3b6129245d0e209d097f1ea3d384e62172ce47a6ff42332209acf01"
     },
     "images/gallery/petrorhagia-saxifraga-aka-tunica-saxifraga-3.webp": {
       "bytes": 29614,
@@ -5731,10 +5683,6 @@
       "bytes": 245074,
       "sha256": "b604287f680db2a4ac4b9c7ed9cdc63614133c70cf79df10a6f5d796af3061e7"
     },
-    "images/plants/gaura.webp": {
-      "bytes": 77528,
-      "sha256": "b36da05cc841f6a488b5ce2c0d0e6b03f291d16561e066211334f4615ab971e2"
-    },
     "images/plants/gazania-rigens.webp": {
       "bytes": 105418,
       "sha256": "c4ba54d494e92a8420801eb828df4dc62422d83ee642d4b3f1315fc8df34a559"
@@ -5939,10 +5887,6 @@
       "bytes": 162680,
       "sha256": "e4c43c89aba743ec0c3a067cc4a03f77aa90eab747d56451c885ca0f271f4586"
     },
-    "images/plants/jurinella.webp": {
-      "bytes": 162680,
-      "sha256": "e4c43c89aba743ec0c3a067cc4a03f77aa90eab747d56451c885ca0f271f4586"
-    },
     "images/plants/kallstroemia-grandiflora.webp": {
       "bytes": 127856,
       "sha256": "b491e01539538d4f097990b9841a061516fc9c00f1c9d81e23d1bc30a1e30bd6"
@@ -5982,10 +5926,6 @@
     "images/plants/lespedeza-thunbergii.webp": {
       "bytes": 130280,
       "sha256": "ee67ae64306acf8426f518aa2d09f4c549a408b949667b6900e5e5dc966c82a5"
-    },
-    "images/plants/lesquerella.webp": {
-      "bytes": 58860,
-      "sha256": "cb8dbadc725add8e974e46d1c86a9302452df47df1adc51bb7502ff94f1d8e78"
     },
     "images/plants/leucocrinum-montanum.webp": {
       "bytes": 58024,
@@ -6210,10 +6150,6 @@
     "images/plants/perovskia.webp": {
       "bytes": 744308,
       "sha256": "2e21eabc9fc14f5496328c96fb05a2bc0df5e90d33d85e47fccb68783b5da8f5"
-    },
-    "images/plants/petalostemon-purpureum.webp": {
-      "bytes": 141836,
-      "sha256": "5d8757ac83298529b507ed3d55b2191886c16a4e593d8fd11382aa4a363cb82a"
     },
     "images/plants/petrorhagia-saxifraga-aka-tunica-saxifraga.webp": {
       "bytes": 41010,
@@ -7279,10 +7215,6 @@
       "bytes": 28250,
       "sha256": "a9aea4a7e9c7de4cae7e6e3efbbd31ce95683b7f024c43fef01aeea85e828646"
     },
-    "images/thumbs/gaura.webp": {
-      "bytes": 9796,
-      "sha256": "04abe5b8014a1cf3c11f4d2ecb647da60bea17553b8977584e9ab170baf37257"
-    },
     "images/thumbs/gazania-rigens.webp": {
       "bytes": 15062,
       "sha256": "a8f634e0e1873a96746940a6c59ab343c82801820b83d88964a402c1bc02d50f"
@@ -7507,10 +7439,6 @@
       "bytes": 15994,
       "sha256": "089d4e8c738b60616398ea238d4c0e9a554c971e2fe34d819a24f582f89f64e5"
     },
-    "images/thumbs/jurinella.webp": {
-      "bytes": 15994,
-      "sha256": "089d4e8c738b60616398ea238d4c0e9a554c971e2fe34d819a24f582f89f64e5"
-    },
     "images/thumbs/kallstroemia-grandiflora.webp": {
       "bytes": 16222,
       "sha256": "a4ef3215574ac97b535c2c582200886488f207e55ffd267504915a6b9061ed78"
@@ -7570,10 +7498,6 @@
     "images/thumbs/lespedeza-thunbergii.webp": {
       "bytes": 29780,
       "sha256": "172fac4e02589e3088a2f52870d074c8d078204343d28c0ffb2af8b82a0814dc"
-    },
-    "images/thumbs/lesquerella.webp": {
-      "bytes": 12198,
-      "sha256": "ce1e80035238b94e6c31f3b26e914ed3c1a82eb492bc85d31cbdf92540b2d2c5"
     },
     "images/thumbs/leucocrinum-montanum.webp": {
       "bytes": 9130,
@@ -7830,10 +7754,6 @@
     "images/thumbs/perovskia.webp": {
       "bytes": 68418,
       "sha256": "098ca01fb17df384a0c846b5a300c409670808790fc52b01ce53d8b484e6fc43"
-    },
-    "images/thumbs/petalostemon-purpureum.webp": {
-      "bytes": 11650,
-      "sha256": "46bb42776a260a88f6a01a78d96ceeb6d2ac0e043bbfef721ac38229f9824f9a"
     },
     "images/thumbs/petrorhagia-saxifraga-aka-tunica-saxifraga.webp": {
       "bytes": 5988,

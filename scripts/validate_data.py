@@ -42,10 +42,18 @@ def main() -> int:
     assert meta.get("total") == len(plants), f"meta.total ({meta.get('total')}) != number of plants ({len(plants)})"
 
     ids = [p["id"] for p in plants]
-    legacy_ids = [p.get("legacyId") for p in plants]
+    legacy_ids = [p["legacyId"] for p in plants if p.get("legacyId") is not None]
     assert all(isinstance(i, str) and i for i in ids), "All plant IDs must be non-empty strings"
     assert len(set(ids)) == len(ids), "Duplicate slug IDs found"
     assert len(set(legacy_ids)) == len(legacy_ids), "Duplicate legacyIds found"
+
+    # Redirects (old id or its numeric legacyId -> current id): sources must be gone, targets live.
+    redirects = meta.get("redirects", {})
+    live = set(ids)
+    live_legacy = {str(i) for i in legacy_ids}
+    for src, target in redirects.items():
+        assert src not in live and src not in live_legacy, f"Redirect source {src!r} is still a live plant id"
+        assert target in live, f"Redirect {src!r} -> {target!r}: target is not a live plant id"
 
     gilia = [p for p in plants if p["id"] == "gilia-ipomopsis"]
     assert len(gilia) == 1 and gilia[0]["isGenusOnly"] is True, "Gilia/Ipomopsis must have isGenusOnly=True"

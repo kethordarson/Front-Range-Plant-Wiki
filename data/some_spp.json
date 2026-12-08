@@ -115,10 +115,6 @@
     "nativeSpp": "G. aristata (common blanketflower), G. pulchella (Indian blanket)",
     "nonNativeSpp": "G. x grandiflora (garden hybrid), G. aestivalis, G. suavis"
   },
-  "gaura": {
-    "nativeSpp": "Oenothera suffrutescens (scarlet gaura; formerly G. coccinea)",
-    "nonNativeSpp": "G. lindheimeri (white gaura; now Oenothera lindheimeri)"
-  },
   "haplopappus": {
     "nativeSpp": "Xanthisma spinulosum (spiny goldenweed), X. coloradoense, Ericameria nauseosa (rubber rabbitbrush), Pyrrocoma lanceolata",
     "nonNativeSpp": "H. glutinosus (Chilean ironplant; true Haplopappus is South American)"
@@ -126,10 +122,6 @@
   "hymenoxys": {
     "nativeSpp": "Tetraneuris acaulis (perky Sue / stemless four-nerve daisy), H. hoopesii (orange sneezeweed), T. scaposa",
     "nonNativeSpp": "H. lemmonii (Lemmon's rubberweed; Great Basin)"
-  },
-  "lesquerella": {
-    "nativeSpp": "Physaria montana (mountain bladderpod), P. fendleri (Fendler's bladderpod), P. bellii (Bell's twinpod)",
-    "nonNativeSpp": "P. gordonii (SW desert), P. gracilis (TX/OK)"
   },
   "linum": {
     "nativeSpp": "L. lewisii (Lewis blue flax)",
@@ -156,8 +148,8 @@
     "nonNativeSpp": "P. digitalis ('Husker Red'), P. hartwegii, P. × mexicali hybrids"
   },
   "physaria": {
-    "nativeSpp": "P. acutifolia, P. bellii (Front Range endemic), P. montana, P. vitulifera",
-    "nonNativeSpp": "P. gordonii (SW desert), P. engelmannii (TX/OK), P. pallida"
+    "nativeSpp": "P. acutifolia, P. bellii (Front Range endemic), P. montana, P. vitulifera, P. fendleri (Fendler's bladderpod)",
+    "nonNativeSpp": "P. gordonii (SW desert), P. engelmannii (TX/OK), P. pallida, P. gracilis (TX/OK)"
   },
   "psilostrophe": {
     "nativeSpp": "P. bakeri (Baker's paperflower), P. tagetina",
