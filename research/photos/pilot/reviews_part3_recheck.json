@@ -1,0 +1,7 @@
+{
+  "reviews": {
+    "centranthus-ruber:287611351": {"stage": "flowering", "framing": "close", "ok": false, "reason": "recheck override: background leaves narrow-linear, possibly another Centranthus; flagged unsure by first reviewer", "reviewer": "agent-A-recheck"},
+    "centranthus-ruber:134729959": {"stage": "foliage", "framing": "wide", "ok": false, "reason": "recheck override: generic young rosette in pavement crack, not diagnostic for C. ruber", "reviewer": "agent-A-recheck"},
+    "centranthus-ruber:134730011": {"stage": "foliage", "framing": "wide", "ok": false, "reason": "recheck override: same observation as 134729959, non-diagnostic leafy clump", "reviewer": "agent-A-recheck"}
+  }
+}

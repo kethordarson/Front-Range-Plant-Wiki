@@ -1,5 +1,7 @@
 # Media assets (managed via scripts/sync_images.py + GitHub Releases)
 images/
+# Stage-photo review candidates and iNaturalist API cache (scripts/fetch_stage_photos.py)
+research/photos/_scratch/
 
 # macOS
 .DS_Store
