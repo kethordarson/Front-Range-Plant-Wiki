@@ -316,7 +316,7 @@
     "pelargonium-graveolens"
    ],
    "batch": "batch-15",
-   "status": "running",
+   "status": "merged",
    "natives": 0
   },
   {
@@ -376,7 +376,7 @@
     "anchusa-azurea"
    ],
    "batch": "batch-18",
-   "status": "pending",
+   "status": "running",
    "natives": 0
   },
   {
