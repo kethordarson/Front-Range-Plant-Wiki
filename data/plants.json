@@ -4996,7 +4996,160 @@
           "taxon": "Silybum marianum"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Mediterranean region - southern Europe, western Asia and northern Africa (MoBot; Oregon Dept. of Agriculture; WA Noxious Weed Control Board). Useful Temperate Plants extends it from Madeira east through Asia to Afghanistan and northern India. Not native to Colorado; naturalized widely in North America, especially California and SW Oregon.",
+        "habitat": [
+          "roadsides and waste places (ruderal in its native range)",
+          "pastures",
+          "dry, rocky ground, often near the sea"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          7,
+          8,
+          9
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Bees listed as pollinators (Useful Temperate Plants). Weak, single source. The seed-head weevil Rhinocyllus conicus is a released biocontrol agent (WA NWCB, ODA) - not a beneficial for the garden.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "loamy",
+            "sandy"
+          ],
+          "drainage": "Well-drained (RHS, MoBot); RHS: 'protect from excess winter wet'.",
+          "pH": "Neutral to slightly alkaline (RHS: 'neutral to slightly alkaline'; pH 'Alkaline or Neutral').",
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "direct-seed-spring",
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "None: poor to medium fertile, well-drained soil (RHS); 'tolerates poor soils' (MoBot). Not recommended for planting - see notes on weed status.",
+          "watering": null,
+          "season": "Sown in situ in early-mid spring it usually flowers the same summer (Useful Temperate Plants); or sow indoors in March and plant out at the last frost date for late-summer flowers; seed sown May-August flowers the following year (MoBot). RHS: sow in late spring or early summer."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Missouri Botanical Garden Plant Finder: Silybum marianum",
+            "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=277472&isprofile=0"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plants: Silybum marianum (milk thistle)",
+            "url": "https://www.rhs.org.uk/plants/17359/silybum-marianum/details"
+          },
+          {
+            "id": "s3",
+            "title": "SEINet: Silybum marianum (Flora of North America description; Gleason & Cronquist)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Silybum+marianum"
+          },
+          {
+            "id": "s4",
+            "title": "Washington State Noxious Weed Control Board: Milk Thistle (Silybum marianum) - Class A",
+            "url": "https://www.nwcb.wa.gov/weeds/milk-thistle"
+          },
+          {
+            "id": "s5",
+            "title": "Washington State Noxious Weed Control Board, Written Findings: Silybum marianum (Oct 1998)",
+            "url": "https://www.nwcb.wa.gov/images/weeds/Silybum-marianum-1998.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "Oregon Department of Agriculture, Noxious Weed Profile: Milk thistle (ODA rating B)",
+            "url": "https://oregon.gov/oda/Documents/Publications/Weeds/MilkThistleProfile.pdf"
+          },
+          {
+            "id": "s7",
+            "title": "Useful Temperate Plants Database (K. Fern): Silybum marianum",
+            "url": "https://temperate.theferns.info/plant/Silybum+marianum"
+          },
+          {
+            "id": "s8",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking and amended Rules (8 CCR 1206-2) Parts 3-5 (Lists A, B, C), adopted March 16, 2023, effective May 15, 2023",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          },
+          {
+            "id": "s9",
+            "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 - CDA list as posted by Ouray County",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "habitat": [
+            "s5",
+            "s7"
+          ],
+          "flowering": [
+            "s1"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s3"
+          ],
+          "grass": [
+            "s3"
+          ],
+          "beneficialInsects": [
+            "s7"
+          ],
+          "insectsNote": [
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s7"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s7"
+          ],
+          "firstSeasonBloom": [
+            "s1",
+            "s7"
+          ]
+        },
+        "needsReview": [
+          "notes (weed status, checked 2026-12-08): NOT on Colorado's noxious-weed lists - absent from Lists A, B and C in the 2023 rule (CDA, effective May 15, 2023; coloradosos.gov) and from the June 2020 CDA list including its 19-species Watch List (Ouray County copy). The 2023 notice reprints only Parts 3-5, so any Watch List change after 2020 was not checked; ag.colorado.gov returned 403. Elsewhere it IS regulated: Washington Class A noxious weed (eradication required) and on the WA quarantine list (sale prohibited); Oregon 'B' rated. plants.json statusNotes ('Listed noxious weed in several western states') is consistent.",
+          "bloomMonths: no Colorado source. FNA: Jul-Sep in the north (Feb-Jun in the west); MoBot July-August; ODA (western Oregon) April-July. Used FNA's northern window.",
+          "life cycle: RHS 'robust biennial' flowering in the second year; WA NWCB: annual in its native range, annual/winter annual/biennial elsewhere; ODA: biennial or winter annual. firstSeasonBloom=true applies only to early-spring sowing (MoBot, Useful Temperate Plants).",
+          "soilPreferences.fertility: RHS 'poor to medium fertile' and MoBot 'average, moderately fertile... tolerates poor soils' -> average; WA NWCB says in the wild it 'prefers high fertility soils' (overgrazed improved pastures).",
+          "beneficialInsects=true rests on a single 'Pollinators: Bees' entry (Useful Temperate Plants); no extension source.",
+          "flowering 'showy' is MoBot's 'Flower: Showy'; the plant is also grown for its white-marbled foliage."
+        ],
+        "notApplicable": [],
+        "notes": "Aggressive self-seeder: ~6,350 seeds per plant, viable 9+ years (WA NWCB findings); MoBot advises removing seed heads promptly. Nitrate accumulator - can cause lethal nitrate poisoning in livestock (WA NWCB, ODA). Spiny; medicinal (silymarin) and edible uses noted by FNA/MoBot. Japanese beetle: not on any reference list -> null. hostsBirds: no source found (thistle-seed use by finches not documented in sources opened). seasonsToEstablish not meaningful for an annual/biennial. Self-check: re-read RHS (s2) - confirmed soil 'Loam, Sand', pH 'Alkaline or Neutral', and cultivation 'Grow in poor to medium fertile, well-drained, neutral to slightly alkaline soil in full sun'."
+      }
     },
     {
       "id": "euphorbia-myrsinites",
@@ -29465,7 +29618,167 @@
           "taxon": "Anemonoides blanda"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southeastern Europe (Balkans, Greece), Cyprus, Turkey and the Caucasus to Lebanon and Syria (NCSU, MoBot, RHS 'SE Europe, SW Asia'); not native to Colorado or North America (locally naturalized in New England per Go Botany).",
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": [
+          4,
+          5
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Summer-dormant: the plant dies down by early summer (NCSU); goes dormant after flowering (MoBot). No autumn foliage.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: NCSU 'Attracts: Bees, Butterflies' and 'Landscape Theme: Pollinator Garden' (attribute tags only).",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy"
+          ],
+          "drainage": "Well-drained; moist during spring growth, dry during summer dormancy ('Needs dry dormancy after flowering', RHS). CSU PlantTalk: sandy soil that drains well; allow the ground to dry between waterings after flowering. Root rot in too-wet soils (NCSU).",
+          "pH": "Tolerates acid, neutral or alkaline soil (RHS).",
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "plant-bulb"
+        ],
+        "planting": {
+          "depth": "Tubers 2-3 in. deep and 3-5 in. apart (MoBot). CSU general bulb guidance: about 4x bulb height from soil surface to tip, 1-2 in. shallower in heavy soils.",
+          "amendment": "Soak dry tubers for several hours or overnight before planting (RHS, MoBot). CSU general bulb guidance: mix organic matter into the bed, apply phosphorus (0-46-0) at planting; bone meal is not effective in Colorado's alkaline soils.",
+          "watering": "Water after planting to settle soil (CSU general bulb guidance); keep moist during spring growth (MoBot), then let the ground dry between waterings after flowering (CSU PlantTalk 1060).",
+          "season": "Fall: 'tubers are best planted in the fall' (CSU PlantTalk 1060); September-October, late September preferred (CSU general bulb guidance)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Anemone blanda",
+            "url": "https://plants.ces.ncsu.edu/plants/anemone-blanda/"
+          },
+          {
+            "id": "s2",
+            "title": "Missouri Botanical Garden Plant Finder: Anemone blanda",
+            "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=286103&isprofile=0"
+          },
+          {
+            "id": "s3",
+            "title": "RHS Plant Profile: Anemone blanda (winter windflower)",
+            "url": "https://www.rhs.org.uk/plants/25512/anemone-blanda/details"
+          },
+          {
+            "id": "s4",
+            "title": "RHS Growing Guide: How to grow spring-flowering anemones",
+            "url": "https://www.rhs.org.uk/plants/anemone/spring-flowering/growing-guide"
+          },
+          {
+            "id": "s5",
+            "title": "CSU Extension PlantTalk Colorado 1060: Anemone",
+            "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1060-anemone/"
+          },
+          {
+            "id": "s6",
+            "title": "CSU Extension Fact Sheet 7.410, Fall-Planted Bulbs and Corms",
+            "url": "https://extension.colostate.edu/resource/fall-planted-bulbs-and-corms/"
+          },
+          {
+            "id": "s7",
+            "title": "Pacific Bulb Society wiki: Anemone",
+            "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/Anemone"
+          },
+          {
+            "id": "s8",
+            "title": "Native Plant Trust Go Botany: Anemone blanda",
+            "url": "https://gobotany.nativeplanttrust.org/species/anemone/blanda/"
+          },
+          {
+            "id": "s9",
+            "title": "Wikipedia: Anemonoides blanda",
+            "url": "https://en.wikipedia.org/wiki/Anemonoides_blanda"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3",
+            "s8"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2"
+          ],
+          "grass": [
+            "s1",
+            "s3"
+          ],
+          "fallColor": [
+            "s1",
+            "s2"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s1"
+          ],
+          "insectsNote": [
+            "s1"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3",
+            "s5"
+          ],
+          "plantingMethods": [
+            "s2",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "planting": [
+            "s2",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "growthRate": [
+            "s1"
+          ],
+          "firstSeasonBloom": [
+            "s4",
+            "s6"
+          ]
+        },
+        "needsReview": [
+          "habitat: left null. No native-habitat description found on an opened source: PBS only says a habitat photo was taken on Tahtali Dag (SW Turkey); Go Botany gives introduced-range habitat only (anthropogenic sites, forest edges in Worcester Co., MA). A Royal College of Physicians garden page (garden.rcplondon.ac.uk/Plant/Details/1370) reportedly says 'rocky slopes, scrub & light woodland' but the site refused connections.",
+          "bloomMonths: NCSU 'April-May' (4 weeks); MoBot 'April'; the Colorado source (CSU PlantTalk 1060) says only 'early spring'. No month-level Front Range source; Front Range bloom may start in late March.",
+          "soilPreferences.texture: RHS lists chalk, loam, sand (no clay) and CSU PlantTalk says sandy soil; NCSU also lists clay and high organic matter. Recorded sandy + loamy.",
+          "soilPreferences.fertility 'rich': MoBot 'organically rich', RHS 'humus-rich soil or a light, sandy soil', RHS guide 'most like rich, free-draining soil'. CSU PlantTalk recommends sandy, well-drained soil, so 'rich' may overstate it for the Front Range.",
+          "planting.amendment: CSU's general advice to add organic matter is category-level and may conflict with the drier sandy-soil approach in CSU PlantTalk 1060.",
+          "firstSeasonBloom=true is inferred from CSU 7.410 (the flower bud is already inside a fall-planted bulb) and RHS (autumn-planted woodland anemone tubers flower the following spring); not stated as a first-year figure for this species. MoBot: self-sown seedlings bloom in their second year.",
+          "growthRate 'fast' rests on the NCSU attribute 'Rapid' only; RHS says it quickly forms large clumps.",
+          "identity: now often treated as Anemonoides blanda (Wikipedia; NCSU lists Anemonoides blanda as a former/alternate name). Record kept under Anemone blanda."
+        ],
+        "notApplicable": [],
+        "notes": "Tuberous perennial in Ranunculaceae (RHS, NCSU). Hardiness: MoBot zones 5-8; NCSU 5a-9b; CSU PlantTalk says hardy to USDA zone 4; RHS H6. NCSU: 'Particularly resistant to drought'; 'can grow in full sun if kept moist during fall and spring and dry in summer'. Toxic: protoanemonin, low severity, contact dermatitis (NCSU); RHS: ingestion may cause mild stomach upset, contact may irritate skin. Spreads by tubers and self-sowing and naturalizes (MoBot, RHS). Wikipedia also says the flowers attract bees and other pollinators, but that statement is weakly sourced. Denver Botanic Gardens sells A. blanda at its fall bulb sale (2020 and 2023 catalogs), so it is grown locally. Japanese beetle: genus Anemone not on any list in japanese_beetle_reference.json -> null. hostsBirds: none documented. seasonsToEstablish: none found (RHS 'time to maturity 2-5 years' is not an establishment figure). Self-check (2026-12-08): re-read MoBot (s2): 'Plant tubers 2-3\" deep and 3-5\" apart in fall' and 'Bloom Time: April'. Both match the record."
+      }
     },
     {
       "id": "asphodeline",
@@ -29958,7 +30271,153 @@
           "taxon": "Fritillaria persica"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southern Turkey to western Iran, south to Jordan and Israel (PBS; RHS 'Turkey to Iran, Israel'; MoBot: Turkey, Syria, Iran, Jordan, Israel). Not native to Colorado or North America.",
+        "habitat": [
+          "rocky slopes",
+          "mountains (higher elevations)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          5,
+          6
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Summer-dormant bulb: soils should be allowed to dry from mid- to late summer (Chicago Botanic Garden); RHS lists foliage color for spring and summer only. No autumn foliage.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Chicago Botanic Garden 'Wildlife Interest: Attracts Butterflies' (single attribute, archived page). No pollinator information found elsewhere.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy"
+          ],
+          "drainage": "Excellent drainage essential: bulb rot is a significant problem in poorly drained soils; add sand or grit to the planting hole (MoBot). 'Very well-drained yet moisture-retentive soils that are allowed to dry from mid- to late summer' (Chicago BG). Likes hot, dry sites (MoBot); tolerates hotter sites than other Fritillaria (RHS).",
+          "pH": "Tolerates acid, neutral or alkaline soil (RHS).",
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "plant-bulb"
+        ],
+        "planting": {
+          "depth": "Bulbs 6 in. deep, 9-12 in. apart (MoBot). CSU general bulb guidance: about 4x bulb height to the bulb tip, 1-2 in. shallower in heavy soils.",
+          "amendment": "Add sand or grit to the planting hole for drainage (MoBot). CSU general bulb guidance: mix organic matter into the bed and apply phosphorus (0-46-0) at planting; bone meal is not effective in Colorado's alkaline soils.",
+          "watering": "Water after planting to settle soil (CSU general bulb guidance); let soil dry from mid- to late summer while dormant (Chicago BG). Winter mulch appreciated (MoBot).",
+          "season": "Fall (MoBot); September-October, late September preferred (CSU general bulb guidance)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Missouri Botanical Garden Plant Finder: Fritillaria persica",
+            "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=281771&isprofile=0"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plant Profile: Fritillaria persica (Persian lily)",
+            "url": "https://www.rhs.org.uk/plants/7423/fritillaria-persica/details"
+          },
+          {
+            "id": "s3",
+            "title": "Pacific Bulb Society wiki: Asian Fritillaria Three (Fritillaria persica)",
+            "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/AsianFritillariaThree"
+          },
+          {
+            "id": "s4",
+            "title": "Chicago Botanic Garden Plant Finder: Fritillaria persica (archived copy)",
+            "url": "https://www.chicagobotanic.org/plant-information/plant-finder/fritillaria-persica-persian-fritillary"
+          },
+          {
+            "id": "s5",
+            "title": "Cambridge University Botanic Garden: Fritillaria persica 'Adiyaman'",
+            "url": "https://www.botanic.cam.ac.uk/the-garden/plant-list/fritillaria-persica/"
+          },
+          {
+            "id": "s6",
+            "title": "CSU Extension Fact Sheet 7.410, Fall-Planted Bulbs and Corms",
+            "url": "https://extension.colostate.edu/resource/fall-planted-bulbs-and-corms/"
+          },
+          {
+            "id": "s7",
+            "title": "Wikipedia: Fritillaria persica",
+            "url": "https://en.wikipedia.org/wiki/Fritillaria_persica"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "habitat": [
+            "s1",
+            "s4"
+          ],
+          "flowering": [
+            "s1"
+          ],
+          "bloomMonths": [
+            "s1"
+          ],
+          "grass": [
+            "s1",
+            "s2"
+          ],
+          "fallColor": [
+            "s2",
+            "s4"
+          ],
+          "fallColorNote": [
+            "s2",
+            "s4"
+          ],
+          "beneficialInsects": [
+            "s4"
+          ],
+          "insectsNote": [
+            "s4"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s6"
+          ],
+          "planting": [
+            "s1",
+            "s4",
+            "s6"
+          ],
+          "firstSeasonBloom": [
+            "s4",
+            "s6"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: MoBot 'May to June'; Chicago Botanic Garden ticks both 'March - April' and 'May - June'; RHS, Cambridge and PBS say spring only. No Colorado source with months. Recorded MoBot's [5, 6]; Front Range bloom may be earlier (late April-May).",
+          "beneficialInsects=true rests on one Chicago Botanic Garden attribute ('Attracts Butterflies') from an archived page captured before Feb 2022.",
+          "fallColor=false is inferred from summer dormancy (Chicago BG: soils dry mid- to late summer) and RHS's season chart, which lists foliage only in spring and summer. No source says outright that the foliage dies down in summer.",
+          "soilPreferences.fertility 'rich': RHS 'fertile, humus-rich, well-drained soil', MoBot 'deep, organically rich'. Chicago BG says display bulbs flower well in 'average soils', and the wild habitat is rocky slopes.",
+          "planting.depth: MoBot gives 6 in. The CSU 4x-height rule would put large bulbs deeper. No species-specific Colorado depth found.",
+          "planting.amendment: CSU's general organic-matter advice may conflict with MoBot's advice to add sand or grit for drainage, and with the plant's rocky-slope habitat.",
+          "firstSeasonBloom=true is inferred from CSU 7.410 (the flower bud is already inside a fall-planted bulb) and from Chicago BG ('Bulbs purchased for annual display use will flower well in a sunny position'); not stated as a first-year figure."
+        ],
+        "notApplicable": [],
+        "notes": "Bulbous perennial in Liliaceae, sole member of Fritillaria subgenus Theresia (Wikipedia). Height 1-3 ft (MoBot); 0.5-1 m (RHS); PBS 15-100 cm, very variable. PBS: 'These very tall frits require excellent drainage'. Many bulbs sold as 'Adiyaman' are a seedling strain with smaller brownish flowers that is 'a more tolerant garden plant'. A new bulb forms each year to replace the old one, and the bulb has a hole through it. Hardiness: MoBot and Chicago BG zones 5-8; RHS H4 (-10 to -5 C, UK rating), so Front Range zone 5b is at the cold edge. Deer resistant (MoBot, Chicago BG); also tolerates black walnut (MoBot). Pests: slugs and lily beetle (RHS); leaf spot, rust and mosaic virus (MoBot). RHS: ornamental bulbs, not to be eaten. Propagate by offsets in late summer; seed needs a cold period (RHS). CSU PlantTalk 1093 recommends fritillaries in general for Colorado (rarely disturbed by wildlife) but does not name F. persica. Denver Botanic Gardens sells F. persica at its fall bulb sale (2020 'staff favorite', 2023 catalog). No NCSU page and no USDA PLANTS symbol (prefill). growthRate: none found. Japanese beetle: genus Fritillaria not on any list -> null. hostsBirds: none documented. Self-check (2026-12-08): re-read MoBot (s1): 'Plant bulbs 6\" deep and space 9-12\" apart in fall' and 'Bloom Time: May to June'. Both match the record."
+      }
     },
     {
       "id": "gladiolus-byzantinus",
@@ -30028,7 +30487,184 @@
           "taxon": "Gladiolus communis byzantinus"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Mediterranean region. RHS gives 'S Spain, Sicily'; NCSU and MoBot give southern Europe and northern Africa; Porcelli (PBS) calls it subendemic in southern Italy. Not native to Colorado or North America.",
+        "habitat": [
+          "dry grassland ('arid lawns')",
+          "garrigue (low open scrub on poor, dry soils)",
+          "maquis (Mediterranean evergreen scrubland)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          5,
+          6,
+          7
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Foliage yellows and dies back after flowering. NCSU: let the foliage grow until it starts turning yellow; RHS: tidy after the foliage dies down. No autumn foliage display.",
+        "japaneseBeetle": {
+          "attracts": true,
+          "resistant": false
+        },
+        "hostsBirds": true,
+        "birdsNote": "Hummingbird nectar: NCSU 'Butterflies and hummingbirds may visit the flowers' (Wildlife Value; Attracts: Hummingbirds).",
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: RHS 'Plants for Pollinators' (RHS Recommended for People & Planet); NCSU says butterflies may visit the flowers.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy"
+          ],
+          "drainage": "Well-drained ('any well-drained [soil] with full sun', RHS; NCSU 'fertile well-drained soil'). MoBot advises consistent moisture during the growing season.",
+          "pH": "Tolerates acid, neutral or alkaline soil (RHS).",
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "plant-bulb"
+        ],
+        "planting": {
+          "depth": "Corms 3-4 in. deep, 6-8 in. apart in groups of 5-7 (NCSU); MoBot 4 in. deep, 4-6 in. apart; RHS 10-15 cm (4-6 in.) deep, 10 cm apart.",
+          "amendment": "CSU general bulb guidance: mix organic matter into the bed and apply phosphorus (0-46-0) at planting; bone meal is not effective in Colorado's alkaline soils.",
+          "watering": "Water after planting to settle soil (CSU general bulb guidance); keep evenly moist during growth (MoBot). Winter mulch of hay, straw or evergreen boughs (MoBot).",
+          "season": "Fall (NCSU, MoBot); September-October, late September preferred (CSU general bulb guidance)."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Gladiolus x byzantinus",
+            "url": "https://plants.ces.ncsu.edu/plants/gladiolus-x-byzantinus/"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plant Profile: Gladiolus communis subsp. byzantinus (Byzantine gladiolus)",
+            "url": "https://www.rhs.org.uk/plants/89297/gladiolus-communis-subsp-byzantinus/details"
+          },
+          {
+            "id": "s3",
+            "title": "Missouri Botanical Garden Plant Finder: Gladiolus communis var. byzantinus",
+            "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=281320&isprofile=0"
+          },
+          {
+            "id": "s4",
+            "title": "Pacific Bulb Society wiki: Gladiolus of Southern Italy (A. Porcelli, The Bulb Garden 10(1), 2011)",
+            "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/SouthernItalianGladiolus"
+          },
+          {
+            "id": "s5",
+            "title": "Pacific Bulb Society wiki: Gladiolus byzantinus",
+            "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/Gladiolus_byzantinus"
+          },
+          {
+            "id": "s6",
+            "title": "CSU Extension Fact Sheet 7.410, Fall-Planted Bulbs and Corms",
+            "url": "https://extension.colostate.edu/resource/fall-planted-bulbs-and-corms/"
+          },
+          {
+            "id": "s7",
+            "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (plant lists pp. 12-15)",
+            "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+          },
+          {
+            "id": "s8",
+            "title": "Wikipedia: Gladiolus x byzantinus",
+            "url": "https://en.wikipedia.org/wiki/Gladiolus_%C3%97_byzantinus"
+          },
+          {
+            "id": "s9",
+            "title": "Pacific Bulb Society wiki: Gladiolus communis",
+            "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/Gladiolus_communis"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "habitat": [
+            "s4"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "grass": [
+            "s1",
+            "s2"
+          ],
+          "fallColor": [
+            "s1",
+            "s2"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s2"
+          ],
+          "japaneseBeetle": [
+            "s7"
+          ],
+          "hostsBirds": [
+            "s1"
+          ],
+          "birdsNote": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s2",
+            "s3",
+            "s6"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s3",
+            "s6"
+          ],
+          "growthRate": [
+            "s1"
+          ],
+          "firstSeasonBloom": [
+            "s6"
+          ]
+        },
+        "needsReview": [
+          "hardiness (affects whole record): MoBot rates it zones 7-10 and says corms must be lifted each fall in St. Louis; NCSU gives zones 6a-10b and says 'in colder climates the corms need to be dug up in fall'; RHS rates it H5 (-15 to -10 C). The Front Range is about zone 5b-6a, so winter survival in the ground is uncertain, although the source book lists it as a garden bulb for the region.",
+          "bloomMonths: NCSU 'May-July'; RHS 'late spring to early summer'; MoBot 'June to July'; Porcelli (southern Italy) late April. No Colorado source. Recorded NCSU's [5, 6, 7].",
+          "japaneseBeetle: attracts=true, resistant=false comes from the genus rule. APHIS lists 'gladiolus' (common name for the genus) among secondary herbaceous hosts; the listing almost certainly means garden hybrid glads, not this species specifically.",
+          "soilPreferences.fertility 'rich': NCSU 'fertile well-drained soil', MoBot 'fertile, organically rich'. Its wild habitat (arid lawns, garrigue, maquis; Porcelli) is lean and dry, and RHS says 'any well-drained [soil]'.",
+          "planting.depth: sources range from 3-4 in. (NCSU) to 4 in. (MoBot) to 4-6 in. (RHS). In a cold Front Range winter the deeper end may help, but no source says so.",
+          "firstSeasonBloom=true is inferred from CSU 7.410 (the flower bud is already inside a fall-planted corm); not stated for this species.",
+          "identity: RHS accepts Gladiolus communis subsp. byzantinus (synonym G. byzantinus); the prefill name list says USDA PLANTS treats it as G. communis subsp. byzantinus (GLCOB; USDA page not opened because the API was down); NCSU lists it as Gladiolus x byzantinus (formerly G. communis var. byzantinus); Wikipedia (citing POWO) treats it as a natural hybrid, G. dubius x G. italicus, native to the western Mediterranean; Porcelli (PBS) argues it is a distinct species. Porcelli also warns that cheap 'G. byzantinus' sold commercially is usually G. italicus, a more prolific cornfield weed. Record kept under Gladiolus byzantinus."
+        ],
+        "notApplicable": [],
+        "notes": "Cormous perennial in Iridaceae, to about 90 cm (RHS); 1-3 ft (NCSU). Spreads freely from cormlets; suits gravel gardens, borders and meadow naturalizing (RHS). Porcelli: in the wild the plants are solitary and do not increase by cormlets; in cultivation, with good soil and feeding, they make offsets. Edible corm, historically used for flour (NCSU). NCSU: problem for cats, dogs and horses; RHS: ornamental bulbs, not to be eaten. Pests and diseases: thrips, aphids, slugs; corm rots, Botrytis, Fusarium (RHS, NCSU, MoBot). Tall stems may need staking (NCSU). RHS Award of Garden Merit (NCSU: 1993). RHS also lists it among plants for both wet and dry conditions. growthRate 'medium' from NCSU only. seasonsToEstablish: none found. Self-check (2026-12-08): re-read NCSU (s1): 'Plant corms about 3-4 inches deep in fall', Wildlife Value 'Butterflies and hummingbirds may visit the flowers', and 'Blooms May-July'. All three match the record."
+      }
     },
     {
       "id": "iris-aucheri",
@@ -30098,7 +30734,122 @@
           "taxon": "Iris aucheri"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Northern Iraq, southeastern Turkey, northern Syria, western Iran and Jordan (PBS); RHS gives 'SW Asia to Himalaya'. Not native to Colorado or North America.",
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Summer-dormant: 'All [Juno irises] are dormant in summer' (PBS). RHS: remove any dying foliage in autumn. No autumn foliage display.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy"
+          ],
+          "drainage": "Well-drained (RHS; PBS 'preferring sun and well drained soil'). Good drainage and summer dormancy are common requirements of Juno irises (PBS).",
+          "pH": "Neutral to slightly alkaline (RHS).",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "plant-bulb"
+        ],
+        "planting": {
+          "depth": "No species-specific depth found. CSU general bulb guidance: about 4x bulb height to the bulb tip, 1-2 in. shallower in heavy soils. 'When planting take care not to damage the fleshy roots' (RHS).",
+          "amendment": "CSU general bulb guidance: mix organic matter into the bed and apply phosphorus (0-46-0) at planting; bone meal is not effective in Colorado's alkaline soils. RHS: neutral to slightly alkaline, well-drained soil.",
+          "watering": "Water after planting to settle soil (CSU general bulb guidance); keep dry in summer, since Juno irises need summer dormancy (PBS).",
+          "season": "September-October, late September preferred (CSU general bulb guidance)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Pacific Bulb Society wiki: Juno irises A-I (Iris aucheri)",
+            "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/JunoIrises"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plant Profile: Iris aucheri (Aucher-Eloy iris)",
+            "url": "https://www.rhs.org.uk/plants/9213/iris-aucheri/details"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension Fact Sheet 7.410, Fall-Planted Bulbs and Corms",
+            "url": "https://extension.colostate.edu/resource/fall-planted-bulbs-and-corms/"
+          },
+          {
+            "id": "s4",
+            "title": "Wikipedia: Iris aucheri",
+            "url": "https://en.wikipedia.org/wiki/Iris_aucheri"
+          },
+          {
+            "id": "s5",
+            "title": "NC State Extension Plant Toolbox: Iris aucheri x bucharica (hybrid; NOT this species, consulted for identity only)",
+            "url": "https://plants.ces.ncsu.edu/plants/iris-aucheri-x-bucharica/"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "grass": [
+            "s2"
+          ],
+          "fallColor": [
+            "s1",
+            "s2"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s2",
+            "s3"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "firstSeasonBloom": [
+            "s3"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: left null; no source gives months. RHS lists flower color under winter and spring; Wikipedia says late winter or early spring (UK); PBS says it is one of the earliest Junos to show foliage but the latest to bloom. Front Range timing is unknown.",
+          "habitat: left null. Only weak secondary sites (plant encyclopedias, nurseries) describe rocky or stony slopes; no reliable source was found. POWO and eFloras are blocked.",
+          "hardiness: PBS calls it 'easy, hardy, and vigorous', but RHS rates it H4 (-10 to -5 C, UK rating) and Wikipedia says hardy to USDA zone 6. RHS also suggests it can be grown in a container under glass. Front Range zone 5b is at or below the published limit.",
+          "planting: no species-specific depth or Colorado guidance; depth, amendment and season are CSU category-level bulb guidance. CSU's organic-matter advice may not suit a summer-dry Juno iris that needs sharp drainage.",
+          "planting (fleshy roots): RHS 'When planting take care not to damage the fleshy roots'; PBS says Juno bulbs have 'thick, also fleshy storage roots'.",
+          "beneficialInsects: left null. Only genus-level text (PBS Iris page: iris falls are a landing pad for pollinating bees, shown with I. sibirica) and nothing species-specific.",
+          "firstSeasonBloom=true is inferred from CSU 7.410 (the flower bud is already inside a fall-planted bulb); not stated for this species.",
+          "identity: Juno iris, Iris subgenus Scorpiris (PBS); synonym Iris sindjarensis (RHS). NCSU has a page only for the sterile hybrid I. aucheri x bucharica (s5), which was not used for any value."
+        ],
+        "notApplicable": [],
+        "notes": "Bulbous perennial (Juno group) to about 30 cm (RHS); PBS gives 15-50 cm. Flowers violet-blue to white with a yellow ridge on the falls and a violet-like scent (PBS). Large, brightly colored selections such as 'Olof' (syn. 'Shooting Star', an invalid name) and 'Snow White' come from a population near Leylek, Turkey (PBS). Propagate by division of bulb offsets (RHS). RHS: harmful if eaten, wear gloves; pests slugs, snails, thrips; diseases aphid-borne viruses, bacterial soft rot, grey mould. Denver Botanic Gardens sells I. aucheri at its fall bulb sale ('Juno iris', 2020 and 2023 catalogs). No NCSU species page and no USDA PLANTS symbol (prefill). growthRate and seasonsToEstablish: none found. Japanese beetle: genus Iris not on any list in japanese_beetle_reference.json -> null. hostsBirds: none documented. Self-check (2026-12-08): re-read RHS (s2): Cultivation 'Grow in well-drained, neutral to slightly alkaline soil in full sun. When planting take care not to damage the fleshy roots'. Matches soilPreferences.pH and the planting note."
+      }
     },
     {
       "id": "iris-bucharica",
@@ -30164,7 +30915,152 @@
           "taxon": "Iris bucharica"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central Asia: northeastern Afghanistan, Tajikistan and Uzbekistan (PBS, RHS), including mountains near Bukhara at about 5,000-6,000 ft (Arkansas Extension). Not native to Colorado or North America.",
+        "habitat": [
+          "stony and grassy mountain slopes",
+          "alkaline, gravelly soils (lower mountain zone, ~5,000-6,000 ft)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          4,
+          5
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Summer-dormant: foliage persists until early summer and then dies (Arkansas Extension); all Juno irises are dormant in summer (PBS). No autumn foliage.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "rocky/gravelly",
+            "sandy",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Good drainage essential: only good soil drainage and hot summers are needed to keep the bulbs and fleshy roots from rotting (Arkansas Extension). RHS: moist but well-drained or well-drained. PBS: 'one of the easier species to grow in a sunny well-drained border'.",
+          "pH": "Neutral to slightly alkaline (RHS); grows on alkaline, gravelly soils in the wild (Arkansas Extension).",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "plant-bulb"
+        ],
+        "planting": {
+          "depth": "Replant divided bulbs about 2 in. deep (Arkansas Extension). The fleshy roots persist through dormancy and must be protected from disturbance; RHS: take care not to damage the fleshy roots when transplanting.",
+          "amendment": "Work some limestone chips in around the base of the plant before planting the bulbs (Arkansas Extension). CSU general bulb guidance: organic matter and phosphorus (0-46-0) at planting; bone meal is not effective in Colorado's alkaline soils.",
+          "watering": "Water after planting to settle soil (CSU general bulb guidance); keep dry in summer (PBS: Junos need summer dormancy).",
+          "season": "Divide and replant as soon as the foliage dies down in summer (Arkansas Extension); RHS: lift and separate bulbs in early autumn. New bulbs: September-October (CSU general bulb guidance)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Pacific Bulb Society wiki: Juno irises A-I (Iris bucharica)",
+            "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/JunoIrises"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plant Profile: Iris bucharica Foster (Bokhara iris)",
+            "url": "https://www.rhs.org.uk/plants/9218/iris-bucharica-foster/details"
+          },
+          {
+            "id": "s3",
+            "title": "Univ. of Arkansas Div. of Agriculture Extension, Plant of the Week: Iris bucharica (G. Klingaman, 2011)",
+            "url": "https://uaex.uada.edu/yard-garden/resource-library/plant-week/iris-bucharica-4-8-11.aspx"
+          },
+          {
+            "id": "s4",
+            "title": "Denver Botanic Gardens blog: May Walking Tour - Xeric Bulbs (May 2018)",
+            "url": "https://www.botanicgardens.org/blog/may-walking-tour-xeric-bulbs"
+          },
+          {
+            "id": "s5",
+            "title": "Cambridge University Botanic Garden: Iris bucharica",
+            "url": "https://www.botanic.cam.ac.uk/the-garden/plant-list/iris-bucharica/"
+          },
+          {
+            "id": "s6",
+            "title": "CSU Extension Fact Sheet 7.410, Fall-Planted Bulbs and Corms",
+            "url": "https://extension.colostate.edu/resource/fall-planted-bulbs-and-corms/"
+          },
+          {
+            "id": "s7",
+            "title": "Wikipedia: Iris bucharica",
+            "url": "https://en.wikipedia.org/wiki/Iris_bucharica"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "habitat": [
+            "s1",
+            "s3"
+          ],
+          "flowering": [
+            "s2",
+            "s4"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s4"
+          ],
+          "grass": [
+            "s2"
+          ],
+          "fallColor": [
+            "s1",
+            "s3"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s3"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "plantingMethods": [
+            "s2",
+            "s3",
+            "s6"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s3",
+            "s6"
+          ],
+          "firstSeasonBloom": [
+            "s6"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths [4, 5]: May comes from the Colorado source, a Denver Botanic Gardens May 2018 tour post ('Iris bucharica appears now' in the Water-Smart Garden). April-May comes from PBS, but for the cultivar 'Princess' ('flowers ... in April-May'). Arkansas Extension says the leaves emerge in March. No source gives months for the wild species; Front Range bloom may be mainly May.",
+          "planting.depth '2 in.' is for replanting divided bulbs (Arkansas Extension, a gardener's experience in Arkansas), not a general rule; CSU's general 4x-bulb-height rule would be deeper. No Colorado-specific depth found.",
+          "soilPreferences.texture: RHS lists chalk, clay, loam and sand; rocky/gravelly comes from Arkansas Extension (wild plants on alkaline, gravelly soils). Clay is listed only because RHS lists it; heavy wet clay conflicts with the strict drainage requirement.",
+          "planting.amendment: Arkansas Extension's limestone-chip tip (to match its alkaline, gravelly wild soils) differs from CSU's general advice to add organic matter. Front Range soils are often already alkaline.",
+          "planting (fleshy roots): RHS 'Take care not to damage the fleshy roots when transplanting'; Arkansas Extension says the fleshy roots 'persist even during the dormant season and must be protected from accidental disturbance'; Cambridge BG: Junos have 'thick, fleshy roots when dormant'.",
+          "beneficialInsects: left null; only genus-level iris pollination text found (PBS Iris page).",
+          "firstSeasonBloom=true is inferred from CSU 7.410 (the flower bud is already inside a fall-planted bulb); not stated for this species. Plants grown from seed take several years to reach flowering size (Wikipedia).",
+          "identity: Juno iris, Iris subgenus Scorpiris (PBS; Arkansas Extension says 'Scorpiris section'). Pure-yellow plants are sometimes sold as I. orchioides; RHS lists 'I. orchioides misapplied' as a synonym. The NCSU page I. aucheri x bucharica is a hybrid and was not used."
+        ],
+        "notApplicable": [],
+        "notes": "Bulbous Juno iris to about 40 cm (RHS); 12-15 in. (Arkansas Extension). Up to 6 creamy-white and yellow flowers in the leaf axils (RHS); flowers open from the stem tip downward (Arkansas Extension). Hardiness: Arkansas Extension says zones 3-8; RHS H5 (-15 to -10 C). PBS calls it one of the easier Junos and says 'Princess' 'does not need to be lifted over the summer'. Cambridge BG calls it 'more challenging', more reliable pot-grown with protection from rain. Arkansas Extension: easy to grow; multiplies and needs division after a few years. Denver Botanic Gardens grows it in the Water-Smart Garden (May 2018 tour post) and sells it at its fall bulb sale (2020 and 2023 catalogs), which supports suitability for the Front Range. RHS: harmful if eaten (also to pets), wear gloves; pests slugs, snails, thrips; diseases aphid-borne viruses, bacterial soft rot, grey mould. Propagate by seed in a cold frame or by bulb division in early autumn (RHS). No NCSU species page and no USDA PLANTS symbol (prefill). growthRate and seasonsToEstablish: none found. Japanese beetle: genus Iris not on any list -> null. hostsBirds: none documented. Self-check (2026-12-08): re-read Arkansas Extension (s3): 'Iris bucharica grows on alkaline, gravelly soils' and 'replanting the bulbs 2 inches deep'. Both match the record."
+      }
     },
     {
       "id": "iris-danfordiae",
@@ -55801,7 +56697,140 @@
           "taxon": "Atocion armeria"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central and southern Europe (MoBot); Useful Temperate Plants gives Poland to southern France, east to European Russia, Ukraine and Greece, plus Turkey and Egypt. Not native to Colorado; a naturalized garden escape in much of eastern and central North America and the Pacific Northwest (FNA does not list Colorado).",
+        "habitat": [
+          "fields and meadows",
+          "waste places and disturbed ground"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Well-drained, dry to medium moisture; prefers dryish sandy or gravelly soil and 'generally appreciate[s] sharp soil drainage' (MoBot).",
+          "pH": null,
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "direct-seed-spring",
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "None needed: average, dry to medium, well-drained soil; prefers dryish sandy or gravelly sites (MoBot). Front Range xeric guidance: lean soil, inorganic 'squeegee' amendment rather than organic matter (Plant Select/DBG, general).",
+          "watering": "Keep the seedbed moist until seedlings emerge (CSU 7.409, general); tolerates drought and dry soil once growing (MoBot).",
+          "season": "Direct sow about 3 weeks before the last spring frost (or in fall), or start indoors 8-10 weeks before the last frost (MoBot). Front Range last frost is generally May 10-15 (CSU PlantTalk 1005)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "SEINet: Silene armeria (Flora of North America description; Gleason & Cronquist; Morton Arboretum Chicago-region notes)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Silene+armeria"
+          },
+          {
+            "id": "s2",
+            "title": "Missouri Botanical Garden Plant Finder: Silene armeria",
+            "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=279050&isprofile=0"
+          },
+          {
+            "id": "s3",
+            "title": "Useful Temperate Plants Database (K. Fern): Silene armeria",
+            "url": "https://temperate.theferns.info/plant/Silene+armeria"
+          },
+          {
+            "id": "s4",
+            "title": "Go Botany (Native Plant Trust): Atocion armeria",
+            "url": "https://gobotany.nativeplanttrust.org/species/atocion/armeria/"
+          },
+          {
+            "id": "s5",
+            "title": "CSU Extension Fact Sheet 7.409, Growing Annual Plants from Seed (Table 1 seed-starting times; direct seeding)",
+            "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+          },
+          {
+            "id": "s6",
+            "title": "CSU PlantTalk Colorado #1005 - Annuals (Front Range last frost)",
+            "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+          },
+          {
+            "id": "s7",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "habitat": [
+            "s1",
+            "s3",
+            "s4"
+          ],
+          "flowering": [
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "soilPreferences": [
+            "s2"
+          ],
+          "plantingMethods": [
+            "s2"
+          ],
+          "planting": [
+            "s2",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "firstSeasonBloom": [
+            "s1",
+            "s2"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: no Colorado source. Morton Arboretum (Chicago region, on SEINet) mid-June to late August; MoBot July-August; Gleason & Cronquist June-July; FNA 'summer'. Used June-August.",
+          "plantingMethods: MoBot also says seed 'may be planted directly in the garden in fall'; no cold-stratification need is stated, so direct-seed-fall was not listed.",
+          "life cycle: FNA and Gleason & Cronquist call it an annual; Useful Temperate Plants says annual to biennial; MoBot lists 'herbaceous perennial' (zones 5-8) but says it is 'typically grown in U.S. gardens as a cool weather annual or biennial'.",
+          "firstSeasonBloom=true is inferred from the annual life cycle (FNA) and MoBot's annual culture from indoor-started seed; no source states spring-sown bloom timing outright.",
+          "soilPreferences.fertility 'average' rests on MoBot alone; Useful Temperate Plants' genus-level note says Silene generally likes 'fertile soil'.",
+          "beneficialInsects left null: only a generic 'Pollinators: Insects' entry (Useful Temperate Plants); the sticky stems trap small insects (MoBot), which is not a benefit."
+        ],
+        "notApplicable": [],
+        "notes": "Accepted name now Atocion armeria (L.) Raf. (Go Botany; GBIF fallback via name_review WFO); researched under both names, not renamed. Self-seeds; FNA calls it 'an occasional and adventive garden escape' and Morton notes it becomes 'a weed in flower beds'. Not on Colorado's noxious-weed lists (2023 Lists A-C; 2020 list incl. Watch List). Japanese beetle: not on any reference list -> null. fallColor/hostsBirds/growthRate/seasonsToEstablish: nothing found. seasonsToEstablish not meaningful for an annual. firstSeasonBloom refers to bloom from seed in the same year. Self-check: re-read MoBot (s2) - confirmed 'Bloom Time: July to August', 'Grow in average, dry to medium moisture, well-drained soils', and 'about 3 weeks before last frost date in spring'."
+      }
     },
     {
       "id": "talinum",
@@ -56159,7 +57188,183 @@
           "taxon": "Tropaeolum majus"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "South America - Peru (Useful Temperate Plants, citing Flora Europaea); NCSU gives 'Central and South America'. Not native to Colorado; grown as a tender annual, a garden escape locally naturalized in parts of Europe.",
+        "habitat": [
+          "coastal areas",
+          "disturbed ground, sea level to about 3,000 m"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": false,
+          "resistant": true
+        },
+        "hostsBirds": true,
+        "birdsNote": "Hummingbirds (nectar) - NCSU 'Attracts: Hummingbirds'. No seed/fruit or cover value documented.",
+        "beneficialInsects": true,
+        "insectsNote": "Butterflies and other pollinators (NCSU 'Attracts: Butterflies, Pollinators'); RHS 'Plants for Pollinators'.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "loamy",
+            "sandy"
+          ],
+          "drainage": "Well-drained (NCSU 'Good Drainage'; RHS; CSU 7.237 'well-drained soil').",
+          "pH": "Acid, neutral or alkaline (NCSU: Acid <6.0, Neutral 6.0-8.0, Alkaline >8.0; RHS 'Acid or Alkaline or Neutral').",
+          "fertility": "lean"
+        },
+        "plantingMethods": [
+          "direct-seed-spring",
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "None: best in poor, well-drained soil - rich soil or fertilizer gives foliage at the expense of flowers (RHS, NCSU).",
+          "watering": "In CSU's xeriscape tables it is among annuals needing 1/2-1 in. of additional water per week (CSU 7.231); keep the seedbed moist until seedlings emerge (CSU 7.409, general); NCSU: tolerant of drought.",
+          "season": "Direct sow about 2 weeks before the average last frost, or start indoors 4 weeks before it (CSU 7.409 lists nasturtium among annuals 'best suited for direct seeding'; CSU edible-annuals article). Front Range last frost is generally May 10-15 (CSU PlantTalk 1005)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Tropaeolum majus",
+            "url": "https://plants.ces.ncsu.edu/plants/tropaeolum-majus/"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plants: Tropaeolum majus (garden nasturtium)",
+            "url": "https://www.rhs.org.uk/plants/85362/tropaeolum-majus/details"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers (perennial and annual tables)",
+            "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+          },
+          {
+            "id": "s4",
+            "title": "CSU Extension Fact Sheet 7.237, Edible Flowers (table)",
+            "url": "https://extension.colostate.edu/resource/edible-flowers/"
+          },
+          {
+            "id": "s5",
+            "title": "CSU Extension: How to grow, harvest and eat 12 tasty edible annual flowers in Colorado",
+            "url": "https://extension.colostate.edu/resource/how-to-grow-harvest-and-eat-12-tasty-edible-annual-flowers-in-colorado/"
+          },
+          {
+            "id": "s6",
+            "title": "CSU Extension Fact Sheet 7.409, Growing Annual Plants from Seed (Table 1 seed-starting times; direct seeding)",
+            "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+          },
+          {
+            "id": "s7",
+            "title": "CSU PlantTalk Colorado #1005 - Annuals (Front Range last frost)",
+            "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+          },
+          {
+            "id": "s8",
+            "title": "Useful Temperate Plants Database (K. Fern): Tropaeolum majus",
+            "url": "https://temperate.theferns.info/plant/Tropaeolum+majus"
+          },
+          {
+            "id": "s9",
+            "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (plant lists pp. 12-15)",
+            "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+          },
+          {
+            "id": "s10",
+            "title": "Nebraska Extension in Lancaster County, Japanese Beetles - Turn off the Welcome Sign ('Plant for Resistance')",
+            "url": "https://lancaster.unl.edu/japanese-beetle-resistant-plants"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s8"
+          ],
+          "habitat": [
+            "s8"
+          ],
+          "flowering": [
+            "s1"
+          ],
+          "bloomMonths": [
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "grass": [
+            "s2"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "japaneseBeetle": [
+            "s9",
+            "s10"
+          ],
+          "hostsBirds": [
+            "s1"
+          ],
+          "birdsNote": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s6",
+            "s5",
+            "s8"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "growthRate": [
+            "s1"
+          ],
+          "firstSeasonBloom": [
+            "s2",
+            "s3"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: Colorado sources differ - CSU 7.231 (xeriscape annuals table) June-September; CSU 7.237 and the CSU edible-annuals article July-August. Used CSU 7.231's wider window.",
+          "japaneseBeetle: APHIS lists 'nasturtium' among 20 herbaceous plants resistant to adult feeding (species entry); UNL 'nasturtium' resistant (genus, mapped from common name). attracts=false is inferred from the resistant listing (owner-approved rule).",
+          "fallColor=false follows the pilot convention (herbaceous annual; NCSU lists no fall leaf color).",
+          "habitat comes only from Useful Temperate Plants ('Coastal and disturbed areas; at elevations from sea level to 3,000 metres') and may mix wild and naturalized occurrences; no flora account of its wild habitat was opened.",
+          "nativeRange: Useful Temperate Plants says Peru; NCSU says Central and South America.",
+          "plantingMethods: CSU 7.409 recommends direct sowing 2 weeks before the frost-free date even though CSU 7.231 calls it 'Tender' and RHS rates it H3; a late frost can kill seedlings."
+        ],
+        "notApplicable": [],
+        "notes": "Leaves, buds, flowers, pods and seeds edible (NCSU, CSU 7.237); RHS: skin allergen. NCSU lists it as a problem for cats, dogs and horses. Climbing types reach ~10 ft, dwarf types ~12 in. (NCSU). Watch for aphids, mealybugs, whiteflies; self-seeding can cause spread (NCSU). NCSU's 'Previously known as: Nasturtium officinale' (watercress) is a database error, not a synonym. seasonsToEstablish not meaningful for an annual. firstSeasonBloom: blooms the same season from spring sowing (annual; RHS time to maturity 1 year). Self-check: re-read CSU 7.231 (s3) - confirmed Tropaeolum majus row: 'Sun', 'Red, Orange, Yellow', 'Jun-Sep', '12\"', 'Tender', in the 1/2-1 in. per week table."
+      }
     },
     {
       "id": "venidium-fastuosum",
@@ -56224,7 +57429,138 @@
           "taxon": "Arctotis fastuosa"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southern Africa: centred on Namaqualand (South Africa), extending north into Namibia and south to the Biedouw Valley and the Tankwa Karoo (PlantZAfrica). Not native to Colorado.",
+        "habitat": [
+          "sandy and gravel slopes in succulent karoo vegetation",
+          "very dry winter-rainfall areas (survives summer as seed)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Bee-pollinated (PlantZAfrica); Gardeners' World: attracts bees, beneficial insects and other pollinators, nectar/pollen-rich flowers.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Well-drained (PlantZAfrica; Gardeners' World 'light soil').",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Well-drained soil in full sun; Kirstenbosch notes plants 'respond well to feeding with an organic fertilizer' (PlantZAfrica). Gardeners' World: hot, sunny position on light soil.",
+          "watering": "Regular watering is important for seedlings and young plants (PlantZAfrica); Gardeners' World says it 'enjoy[s] a good drought'.",
+          "season": "UK timing: sow March-May, plant out May-June as a half-hardy annual (Gardeners' World). Kirstenbosch sows in late September/early October (late spring there); seed germinates within a week, seedlings are transplanted about a month later, and summer flowering follows from late December to February (PlantZAfrica). Front Range last frost is generally May 10-15 (CSU PlantTalk 1005)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "PlantZAfrica (SANBI): Arctotis fastuosa (L. van der Walt, Kirstenbosch NBG, Dec 2006)",
+            "url": "https://plantzafrica.com/plantab/arctotfast.html"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plants: Arctotis fastuosa (Cape daisy) - name status 'Correct'",
+            "url": "https://www.rhs.org.uk/plants/142477/arctotis-fastuosa/details"
+          },
+          {
+            "id": "s3",
+            "title": "RHS Plants: Venidium fastuosum - name status 'Unresolved'",
+            "url": "https://www.rhs.org.uk/plants/153229/venidium-fastuosum/details"
+          },
+          {
+            "id": "s4",
+            "title": "BBC Gardeners' World: Arctotis fastuosa (magazine plant profile and calendar, UK)",
+            "url": "https://www.gardenersworld.com/plants/arctotis-fastuosa/"
+          },
+          {
+            "id": "s5",
+            "title": "CSU PlantTalk Colorado #1005 - Annuals (Front Range last frost)",
+            "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1"
+          ],
+          "habitat": [
+            "s1"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s4"
+          ],
+          "grass": [
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s4"
+          ],
+          "insectsNote": [
+            "s1",
+            "s4"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s4"
+          ],
+          "planting": [
+            "s1",
+            "s4",
+            "s5"
+          ],
+          "growthRate": [
+            "s1"
+          ],
+          "firstSeasonBloom": [
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "identity: RHS gives Arctotis fastuosa name status 'Correct' and Venidium fastuosum 'Unresolved'; GBIF matches the name to Arctotis fastuosa. Researched under Arctotis fastuosa; record not renamed (owner review pending).",
+          "bloomMonths: only source with months is Gardeners' World (UK magazine) calendar, flowering June-October. No Colorado source. PlantZAfrica: wild plants flower July-October (southern-hemisphere spring); Kirstenbosch summer displays flower late December-February.",
+          "planting rests on a South African botanic-garden page and a UK magazine; no extension source found.",
+          "hardiness: Gardeners' World calls it a tender perennial grown as a half-hardy annual; PlantZAfrica says wild plants are 'frost tolerant'.",
+          "soilPreferences.texture from the wild habitat (sandy and gravel slopes, PlantZAfrica) and Gardeners' World 'light soil'; GW's soil list also includes clay/heavy, which contradicts. Fertility left null: lean wild habitat vs Kirstenbosch's organic feeding.",
+          "hostsBirds left null: Gardeners' World says 'not known to attract birds', which is absence of evidence only."
+        ],
+        "notApplicable": [],
+        "notes": "Book name Venidium fastuosum = Arctotis fastuosa Jacq. (PlantZAfrica, RHS). Fast-growing annual that responds opportunistically to rain; parent of many bedding hybrids; flowers open only in sun and close by mid-afternoon (PlantZAfrica). Milk of cows grazing it turns bitter (PlantZAfrica). Japanese beetle: not on any reference list -> null. seasonsToEstablish not meaningful for an annual. firstSeasonBloom: blooms about three months after sowing (Kirstenbosch sows late Sep/early Oct; flowers late Dec-Feb). Self-check: re-read PlantZAfrica (s1) - confirmed 'fast-growing annual', 'pollinated by bees', and 'sandy and gravel slopes with the unique local succulent karoo vegetation'."
+      }
     },
     {
       "id": "verbena-annual-biennial",
@@ -56667,7 +58003,144 @@
           "taxon": "Viola corsica"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Corsica, Sardinia and Elba (Flora Europaea). Not native to Colorado or North America (Plant Select).",
+        "habitat": [
+          "mountain pastures",
+          "oromediterranean siliceous dry grassland",
+          "mountain hedgehog-heath and sparsely vegetated rock/scree"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": false,
+          "resistant": true
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy",
+            "sandy"
+          ],
+          "drainage": "Well-drained or moist but well-drained (RHS); RHS: drought resistant. Plant Select: 'can take considerable drought'.",
+          "pH": "Acid, neutral or alkaline in gardens (RHS); wild populations grow on acidic, siliceous soils (FloraVeg/Pladias).",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Front Range xeric guidance (Plant Select/DBG, general): lean, well-drained soil - work ~3 in. of inorganic amendment ('squeegee') into the top 6 in., or use 50% squeegee in the backfill; avoid organic matter and wood mulch.",
+          "watering": "Plant Select rates water needs 'Moderate': about 2 in. per month during establishment, then precipitation plus irrigation totalling 1-2 in. per month (Plant Select/DBG flyer).",
+          "season": "Plant Select recommends installing perennials as 1-quart plants (Plant Select/DBG flyer); RHS: divide in spring or autumn, sow seed in a cold frame when ripe or in spring."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Plant Select: Corsican violet (Viola corsica) - Plant Select plant, 2003",
+            "url": "https://plantselect.org/plant/viola-corsica/"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plants: Viola corsica (Corsican violet)",
+            "url": "https://www.rhs.org.uk/plants/84633/viola-corsica/details"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers (perennial and annual tables)",
+            "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+          },
+          {
+            "id": "s4",
+            "title": "Flora Europaea vol. 2 (Tutin et al. 1981), Viola corsica Nyman - treatment on Plazi TreatmentBank",
+            "url": "https://treatment.plazi.org/GgServer/xhtml/03B0402CFEE9E240FEDDFC85D8F7FAF1"
+          },
+          {
+            "id": "s5",
+            "title": "FloraVeg.eu / Pladias factsheet: Viola corsica (habitat, ecology)",
+            "url": "https://floraveg.eu/factsheet/default/137386"
+          },
+          {
+            "id": "s6",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s7",
+            "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (plant lists pp. 12-15)",
+            "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s4",
+            "s1"
+          ],
+          "habitat": [
+            "s4",
+            "s5"
+          ],
+          "flowering": [
+            "s1",
+            "s3"
+          ],
+          "bloomMonths": [
+            "s3",
+            "s1"
+          ],
+          "grass": [
+            "s2"
+          ],
+          "japaneseBeetle": [
+            "s7"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s5"
+          ],
+          "plantingMethods": [
+            "s2",
+            "s6"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s6"
+          ]
+        },
+        "needsReview": [
+          "category: plants.json files it as Annual/Biennial, but Plant Select, RHS, CSU 7.231 and FloraVeg all treat it as a (short-lived) perennial; Plant Select says it reseeds freely and plants may need replacing every 5-10 years.",
+          "bloomMonths: CSU 7.231 (Colorado) April-September; Plant Select 'Early spring to late fall'; RHS: spring to early summer in the wild, spring to autumn in cultivation; FloraVeg March-June (wild). Used CSU 7.231.",
+          "japaneseBeetle: genus-level APHIS listing 'violet, pansy' (resistant), mapped from common names; attracts=false inferred from the resistant listing (owner-approved rules).",
+          "beneficialInsects left null: Plant Select lists 'Good for Pollination: No'; no source documents insect value.",
+          "soilPreferences.texture: Plant Select 'Clay, Loam'; RHS 'Chalk, Loam, Sand'. pH: RHS any vs acidic siliceous substrates in the wild (FloraVeg). Fertility left null (wild habitat oligotrophic per FloraVeg; no garden source).",
+          "plantingMethods: only transplanting is documented for gardens; RHS seed sowing is in containers, and Plant Select notes self-sown seedlings can be transplanted. Direct seeding not documented.",
+          "planting.* is Plant Select's general Front Range perennial guidance, not species-specific."
+        ],
+        "notApplicable": [],
+        "notes": "Plant Select plant (introduced 2003): zones 3-8, up to 8,150 ft, sun to part sun; 'Reseeds freely once established. Seedlings are easy to pull.' Not deer resistant (Plant Select). RHS hardiness H4; pests slugs, snails, aphids, violet gall midge; diseases pansy leaf spot, mildews, rust. Synonym V. bertolonii Salis (Flora Europaea). firstSeasonBloom: no source on bloom in the first year from seed. Self-check: re-read Plant Select (s1) - confirmed 'Flowering Season: Early spring to late fall', 'Soil Type: Clay, Loam', 'Water Needs: Moderate', 'USDA Hardiness Zone: Zones 3-8'."
+      }
     },
     {
       "id": "xeranthemum-annuum",
@@ -56737,7 +58210,124 @@
           "taxon": "Xeranthemum annuum"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central and southeastern Europe (Austria, Czech Republic, Hungary, Slovakia, the Balkans, Greece), Moldova, Ukraine, southern European Russia, the Caucasus and Turkey (USDA GRIN). Not native to Colorado.",
+        "habitat": [
+          "dry grasslands",
+          "submontane scrub (Balkan-Anatolian)",
+          "ruderal (synanthropic) sites"
+        ],
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "loamy",
+            "sandy"
+          ],
+          "drainage": "Well-drained (RHS); wild populations on dry substrates (FloraVeg/Pladias).",
+          "pH": "Acid, neutral or alkaline (RHS); slightly acidic to near-neutral in the wild (FloraVeg/Pladias).",
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": "Press seed into the surface or cover only lightly - light aids germination (Johnny's Selected Seeds).",
+          "amendment": "RHS: moderately fertile, well-drained soil in full sun; give light support on exposed sites. No amendment specified.",
+          "watering": "Keep soil moist until seedlings emerge (Johnny's; CSU 7.409, general).",
+          "season": "Start indoors 5-8 weeks before planting out (recommended), or direct sow after danger of frost (Johnny's); RHS: sow at 16 C in spring. Front Range last frost is generally May 10-15 (CSU PlantTalk 1005)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "RHS Plants: Xeranthemum annuum (annual everlasting)",
+            "url": "https://www.rhs.org.uk/plants/162039/xeranthemum-annuum/details"
+          },
+          {
+            "id": "s2",
+            "title": "USDA ARS GRIN-Global Taxonomy: Xeranthemum annuum L. (distribution)",
+            "url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=42102"
+          },
+          {
+            "id": "s3",
+            "title": "FloraVeg.eu / Pladias factsheet: Xeranthemum annuum (habitat, ecology)",
+            "url": "https://floraveg.eu/factsheet/default/137636"
+          },
+          {
+            "id": "s4",
+            "title": "Johnny's Selected Seeds: Xeranthemum (Paper Flower, Immortelle) - Key Growing Information (seed company)",
+            "url": "https://www.johnnyseeds.com/growers-library/flowers/xeranthemum/xeranthemum-key-growing-information.html"
+          },
+          {
+            "id": "s5",
+            "title": "CSU Extension Fact Sheet 7.409, Growing Annual Plants from Seed (Table 1 seed-starting times; direct seeding)",
+            "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+          },
+          {
+            "id": "s6",
+            "title": "CSU PlantTalk Colorado #1005 - Annuals (Front Range last frost)",
+            "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s2"
+          ],
+          "habitat": [
+            "s3"
+          ],
+          "flowering": [
+            "s1"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s3"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s4"
+          ],
+          "planting": [
+            "s1",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "firstSeasonBloom": [
+            "s1",
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths left null: RHS says flowers 'in summer and autumn' (no months); FloraVeg gives May-August for wild European plants. No Colorado or North American source with months.",
+          "planting.depth/season rest on Johnny's Selected Seeds (seed company); no extension source found.",
+          "soilPreferences.fertility 'average' from RHS 'moderately fertile'; FloraVeg classes wild populations as oligotrophic (nutrient-poor) and dry.",
+          "firstSeasonBloom=true inferred from the annual life cycle (RHS 'slender annual'; Johnny's direct sowing after frost); RHS also gives 'time to maturity 1-2 years'.",
+          "flowering 'showy': RHS describes daisy-like everlasting flowers 4 cm across, grown for cutting and drying; RHS has no explicit 'showy' tag."
+        ],
+        "notApplicable": [],
+        "notes": "Everlasting (dried) flower: cut before fully open and dry upside down (RHS). RHS hardiness H2 (frost-tender); generally pest- and disease-free (RHS). Not in USDA PLANTS (prefill). Japanese beetle: not on any reference list -> null. Insects/birds: nothing documented. seasonsToEstablish not meaningful for an annual. Self-check: re-read RHS (s1) - confirmed 'Loam, Sand', 'Well-drained', 'Acid or Alkaline or Neutral', 'Grow in moderately fertile, well-drained soil in full sun', 'Propagate by seed sown at 16C in spring'."
+      }
     },
     {
       "id": "zinnia-angustifolia",
@@ -56794,7 +58384,150 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/170438"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Northern and western Mexico (NCSU); MoBot gives 'Southeastern United States, Mexico'. Not native to Colorado.",
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": true,
+          "resistant": false
+        },
+        "hostsBirds": true,
+        "birdsNote": "Hummingbirds (nectar) - NCSU 'Attracts: Hummingbirds'. No seed or cover value documented.",
+        "beneficialInsects": true,
+        "insectsNote": "Bees, honeybees, butterflies and other pollinators (NCSU 'Attracts' and wildlife value; nectar plant mid-summer to early fall); MoBot 'Attracts: Butterflies'.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy"
+          ],
+          "drainage": "Well-drained to occasionally dry (NCSU 'Good Drainage; Occasionally Dry'); MoBot: 'evenly moist, well-drained'. Good drought tolerance (MoBot, NCSU).",
+          "pH": "Acid, neutral or alkaline (NCSU: Acid <6.0, Neutral 6.0-8.0, Alkaline >8.0).",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "direct-seed-spring",
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "NCSU: 'Adding compost to the soil before planting will improve the plant's quality'; MoBot: humusy soil. (Conflicts with the Front Range lean-soil xeric approach.)",
+          "watering": "Keep the seedbed moist until seedlings emerge (CSU 7.409, general); good drought tolerance once growing (MoBot, NCSU).",
+          "season": "Sow directly after the last frost date or start indoors 4-6 weeks earlier; set out plants after the last frost (MoBot). Front Range last frost is generally May 10-15 (CSU PlantTalk 1005)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Zinnia angustifolia",
+            "url": "https://plants.ces.ncsu.edu/plants/zinnia-angustifolia/"
+          },
+          {
+            "id": "s2",
+            "title": "Missouri Botanical Garden Plant Finder: Zinnia angustifolia",
+            "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=277390&isprofile=0"
+          },
+          {
+            "id": "s3",
+            "title": "EPPO Global Database: Zinnia angustifolia (ZIIAN) - synonyms",
+            "url": "https://gd.eppo.int/taxon/ZIIAN"
+          },
+          {
+            "id": "s4",
+            "title": "CSU Extension Fact Sheet 7.409, Growing Annual Plants from Seed (Table 1 seed-starting times; direct seeding)",
+            "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+          },
+          {
+            "id": "s5",
+            "title": "CSU PlantTalk Colorado #1005 - Annuals (Front Range last frost)",
+            "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+          },
+          {
+            "id": "s6",
+            "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (plant lists pp. 12-15)",
+            "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s2",
+            "s1"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "japaneseBeetle": [
+            "s6"
+          ],
+          "hostsBirds": [
+            "s1"
+          ],
+          "birdsNote": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s2"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s4",
+            "s5"
+          ],
+          "growthRate": [
+            "s1"
+          ],
+          "firstSeasonBloom": [
+            "s2"
+          ]
+        },
+        "needsReview": [
+          "identity: MoBot: 'Z. angustifolia and Z. haageana are considered synonymous by some references'; EPPO lists Zinnia linearis Benth. as a synonym of Z. angustifolia; eFloraMex treats Z. haageana as a separate species. Garden plants sold under this name (e.g. 'Star', 'Crystal' series) may be Z. linearis-type selections, and 'Profusion' zinnias are hybrids. Not renamed.",
+          "bloomMonths: MoBot 'June to frost'; NCSU summer-fall ('from summer to frost'). No Colorado source. Used June-September because the Front Range first frost usually ends bloom in early October (inference; frost date not from a cited source).",
+          "japaneseBeetle: APHIS lists 'zinnia' (secondary susceptible list) - a common name applied to the whole genus (owner-approved genus rule); APHIS most likely meant common zinnia (Z. elegans).",
+          "soilPreferences.fertility left null: NCSU recommends adding compost and MoBot says 'humusy' soil, but both also stress drought tolerance; no fertility statement.",
+          "habitat: no source describing the wild habitat was found (NCSU and MoBot give range only).",
+          "fallColor=false follows the pilot convention (herbaceous annual; NCSU lists no fall leaf color)."
+        ],
+        "notApplicable": [],
+        "notes": "Excellent disease resistance (powdery mildew, leaf spots, Phytophthora) and deer resistance (NCSU); deadheading not required and does not fade in summer heat like Z. elegans (MoBot). Non-toxic to pets (NCSU tags). seasonsToEstablish not meaningful for an annual. firstSeasonBloom: blooms the same season from post-frost sowing (MoBot: sow after last frost; blooms June to frost). Self-check: re-read NCSU (s1) - confirmed Growth Rate 'Rapid', Soil Texture 'Clay; High Organic Matter; Loam (Silt)', Attracts 'Bees; Butterflies; Hummingbirds; Pollinators', Origin 'Northern and western Mexico'."
+      }
     }
   ]
 }
