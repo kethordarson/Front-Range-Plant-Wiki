@@ -8972,7 +8972,95 @@
           "taxon": "Anthemis sterilis"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": null,
+          "drainage": "Well-drained (RHS Cota tinctoria, syn. Anthemis tinctoria: 'Grow in full sun in well-drained soil; it is drought-resistant and tolerant of poor soils').",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "gbif",
+            "title": "GBIF Backbone species match: Anthemis (genus, family Asteraceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Anthemis&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "gbif2",
+            "title": "GBIF Backbone species match: Anthemis tinctoria L. (SYNONYM of Cota tinctoria)",
+            "url": "https://api.gbif.org/v1/species/match?name=Anthemis%20tinctoria&kingdom=Plantae"
+          },
+          {
+            "id": "seinet",
+            "title": "SEINet taxon page: Anthemis (genus description from Flora of North America vols. 19-21 and Gleason & Cronquist 1991)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Anthemis"
+          },
+          {
+            "id": "rhs1",
+            "title": "RHS Plants: Cota tinctoria (golden marguerite; syn. Anthemis tinctoria)",
+            "url": "https://www.rhs.org.uk/plants/324868/cota-tinctoria/details"
+          },
+          {
+            "id": "cda2020",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (Ouray County-posted copy)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "rule2023",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 (Colorado Noxious Weed Act rules; Lists A, B, C), adopted Mar 16, 2023, effective May 15, 2023",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "gbif"
+          ],
+          "flowering": [
+            "seinet",
+            "rhs1"
+          ],
+          "soilPreferences": [
+            "rhs1"
+          ]
+        },
+        "needsReview": [
+          "WEED STATUS: only a weedy relative is listed; the garden species is not. Anthemis cotula (mayweed / stinking chamomile) is Colorado List B (2020 CDA list; 2023 rule 4.1 and 4.8.22). A. arvensis (corn chamomile) is not on any Colorado list. Scentless chamomile (List B) is Tripleurospermum inodorum, a different genus. Golden marguerite (A. tinctoria = Cota tinctoria) is not listed. plants.json statusNotes ('A. cotula ... is CO List B; garden A. tinctoria is not listed') agrees.",
+          "Identity: the garden 'marguerite' (golden marguerite, A. tinctoria) is now Cota tinctoria (GBIF: Anthemis tinctoria L. = SYNONYM of Cota tinctoria; RHS files it under Cota). Anthemis in the strict sense in North America is mostly annual weeds (FNA: 'Annuals (biennials) [perennials, subshrubs]'). The owner may want this entry renamed to Cota or re-scoped.",
+          "Genus-only entry: no species listed. soilPreferences.drainage rests on the RHS Cota tinctoria profile only. fertility left null: RHS says 'tolerant of poor soils' (a tolerance, not a requirement).",
+          "flowering 'showy': FNA genus 'Heads radiate [discoid]', rays 'usually white, rarely yellow or pink'; RHS C. tinctoria 'Plentiful golden yellow flowers'. Judgment, not a source rating.",
+          "beneficialInsects null for the genus; RHS lists C. tinctoria as a 'Plants for Pollinators' plant.",
+          "japaneseBeetle null: Anthemis and Cota are not in the Japanese beetle reference."
+        ],
+        "notApplicable": [],
+        "notes": "Asteraceae (GBIF: Anthemis L., accepted; Cota J.Gay also accepted as a separate genus). Gleason & Cronquist: '60, Old World'. RHS C. tinctoria: hardiness H6; 'Cut back hard after flowering to encourage basal growth that will overwinter'. Self-check: re-read the 2023 rule List B: 'Mayweed/stinking chamomile (Anthemis cotula) [Rule 4.8.22.]'; and the RHS C. tinctoria page: 'Synonyms | Anthemis tinctoria' and the drainage sentence quoted above."
+      }
     },
     {
       "id": "centaurea",
@@ -9036,7 +9124,93 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/48160"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": null,
+          "drainage": null,
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "gbif",
+            "title": "GBIF Backbone species match: Centaurea (genus, family Asteraceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Centaurea&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "seinet",
+            "title": "SEINet taxon page: Centaurea (genus description from Flora of North America vols. 19-21 (Keil & Ochsmann))",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Centaurea"
+          },
+          {
+            "id": "ncsu",
+            "title": "NC State Extension Plant Toolbox: Centaurea montana (mountain bluet)",
+            "url": "https://plants.ces.ncsu.edu/plants/centaurea-montana/"
+          },
+          {
+            "id": "csu7405",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          },
+          {
+            "id": "cda2020",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (Ouray County-posted copy)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "rule2023",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 (Colorado Noxious Weed Act rules; Lists A, B, C), adopted Mar 16, 2023, effective May 15, 2023",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "gbif"
+          ],
+          "flowering": [
+            "seinet",
+            "ncsu",
+            "csu7405"
+          ]
+        },
+        "needsReview": [
+          "WEED STATUS: several Centaurea species are Colorado-listed; the common garden species are not. List A (2020 list and 2023 rule 3.1): meadow knapweed (C. x moncktonii), squarrose knapweed (C. virgata), yellow starthistle (C. solstitialis). List B (2020 list and 2023 rule 4.1): diffuse knapweed (C. diffusa), spotted knapweed (C. stoebe ssp. micranthos), spotted x diffuse hybrid (C. x psammogena). Russian knapweed (List B) is now Rhaponticum repens, outside Centaurea. Not on any list: C. montana (mountain bluet; CSU 7.405 recommends it) and C. cyanus (cornflower). plants.json statusNotes ('Spotted, diffuse, meadow and squarrose knapweeds and yellow starthistle are CO List A/B') agrees.",
+          "Common name: plants.json gives this entry the common name 'knapweed', the name of the listed noxious weeds. Owner may want 'cornflower / mountain bluet' or similar, and a warning to check the species before planting.",
+          "Genus-only entry: no species listed. Garden species differ (C. montana: rhizomatous perennial that 'rapidly form[s] colonies', NCSU; C. cyanus: annual). Soil, bloom, growth rate and planting left null. For C. montana only: NCSU 'average, dry to medium moisture, well-drained soils', 'drought tolerant', growth rate Rapid, attracts bees and butterflies; CSU 7.405 bloom June-July.",
+          "flowering 'showy': FNA describes heads with outer florets 'slender and inconspicuous to much expanded'; garden species are showy (NCSU C. montana 'Showy'; CSU 7.405 'Perennial version of the Bachelor button'). Some weedy species have smaller heads.",
+          "japaneseBeetle null: the reference lists only Centaurea cineraria (dusty-miller, APHIS resistant) at species level; not applied to the genus (owner rule).",
+          "nativeRange: FNA moves the two native North American species (C. americana, C. rothrockii) to Plectocephalus, so as treated by FNA no Centaurea is native to North America; consistent with coNative 'No'."
+        ],
+        "notApplicable": [],
+        "notes": "Asteraceae (GBIF: Centaurea L., accepted). FNA: 'Taxonomic limits of Centaurea have been controversial'; 'several Centaurea species are widely established as members of the North American flora, and some of these are widely distributed invasive weeds'. Self-check: re-read the 2023 rule Lists A and B (lines for C. x moncktonii, C. virgata, C. solstitialis, C. diffusa, C. stoebe ssp. micranthos, C. x psammogena) and CSU 7.405 row 'Centaurea montana / Mountain bluet / Blue-Purple / June-July'."
+      }
     },
     {
       "id": "cirsium",
@@ -9263,7 +9437,86 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/53022"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": null,
+          "drainage": null,
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "gbif",
+            "title": "GBIF Backbone species match: Convolvulus (genus, family Convolvulaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Convolvulus&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "seinet",
+            "title": "SEINet taxon page: Convolvulus (genus description from Vascular Plants of Arizona (Austin 1998) and Gleason & Cronquist 1991)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Convolvulus"
+          },
+          {
+            "id": "rhs1",
+            "title": "RHS Plants: Convolvulus cneorum (silverbush), incl. RHS genus description",
+            "url": "https://www.rhs.org.uk/plants/4333/convolvulus-cneorum/details"
+          },
+          {
+            "id": "cda2020",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (Ouray County-posted copy)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "rule2023",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 (Colorado Noxious Weed Act rules; Lists A, B, C), adopted Mar 16, 2023, effective May 15, 2023",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "gbif"
+          ],
+          "flowering": [
+            "seinet",
+            "rhs1"
+          ]
+        },
+        "needsReview": [
+          "WEED STATUS: only a weedy relative is listed. Field bindweed (Convolvulus arvensis) is Colorado List C (2020 CDA list; 2023 rule 5.1). No other Convolvulus is on the 2020 list (incl. Watch List) or the 2023 Lists A/B/C. plants.json statusNotes ('Field bindweed (C. arvensis) is CO List C') agrees. The non-invasive garden species are not listed, but the entry does not name them.",
+          "Genus-only entry: no species listed (bookNotes 'Several noninvasive species'). The genus ranges from twining perennial weeds to shrubs (SEINet: 'Woody or herbaceous vines and shrubs'), so soil, growth, bloom and planting are left null. RHS C. cneorum (silverbush): 'well-drained soil of low to moderate fertility, in a sheltered spot with full sun', drought resistant, but hardiness H4, which suggests it may not be reliably hardy on the Front Range (not verified for Colorado).",
+          "Identity: which non-invasive species the book means is unknown (possibly C. cneorum, C. sabatius or C. lineatus). Owner should confirm.",
+          "flowering 'showy': genus corolla 'white to rose or purple or blue on the limb', funnelform (SEINet/Austin); RHS C. cneorum 'funnel-shaped white flowers tinged pink in bud, up to 4cm in width'.",
+          "japaneseBeetle null: Convolvulus is not in the Japanese beetle reference."
+        ],
+        "notApplicable": [],
+        "notes": "Convolvulaceae (GBIF: Convolvulus L., accepted). SEINet (Austin): 'Ca. 100 spp., mostly Mediterranean'; Gleason & Cronquist: '200+, cosmop., mainly Old World'. Self-check: re-read the 2023 rule List C: 'Field bindweed (Convolvulus arvensis)'; and the RHS C. cneorum profile (H4; 'Drought Resistance | Yes')."
+      }
     },
     {
       "id": "erodium",
@@ -10743,7 +10996,106 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": null,
+          "drainage": "Well-drained (RHS A. montanum: 'Prefers a sunny, well-drained situation; ideally suited to rock garden conditions').",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "gbif",
+            "title": "GBIF Backbone species match: Alyssum (genus, family Brassicaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Alyssum&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "seinet",
+            "title": "SEINet taxon page: Alyssum (genus description from Flora of North America vol. 7 and Gleason & Cronquist 1991)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Alyssum"
+          },
+          {
+            "id": "rhs1",
+            "title": "RHS Plants: Alyssum montanum (mountain madwort), incl. RHS genus description",
+            "url": "https://www.rhs.org.uk/plants/1032/alyssum-montanum/details"
+          },
+          {
+            "id": "fna_simplex",
+            "title": "SEINet: Alyssum simplex (Flora of North America treatment: distribution)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Alyssum%20simplex"
+          },
+          {
+            "id": "fna_alyssoides",
+            "title": "SEINet: Alyssum alyssoides (Flora of North America treatment: distribution)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Alyssum%20alyssoides"
+          },
+          {
+            "id": "csu7405",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          },
+          {
+            "id": "cda2020",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (Ouray County-posted copy)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "rule2023",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 (Colorado Noxious Weed Act rules; Lists A, B, C), adopted Mar 16, 2023, effective May 15, 2023",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "gbif",
+            "seinet"
+          ],
+          "flowering": [
+            "rhs1",
+            "seinet"
+          ],
+          "soilPreferences": [
+            "rhs1"
+          ]
+        },
+        "needsReview": [
+          "WEED STATUS: the naturalized weedy Alyssum species are NOT on Colorado's noxious weed lists. FNA (via SEINet) lists A. simplex and A. alyssoides as introduced in 'Colo.' (A. simplex: sagebrush areas, fields, roadsides, sandy slopes, 1400-2400 m), but neither appears on the June 2020 CDA list (A/B/C/Watch) or in the 2023 rule's Lists A/B/C. 'Hoary alyssum' on the 2020 Watch List is Berteroa incana, a different genus. plants.json statusNotes ('naturalized weeds in CO') agrees; no source was found for invasive 'Some spp. aggressive'. The garden perennials (e.g. A. montanum) are not listed.",
+          "Genus-only entry: no species listed. Filled only values shared by the garden perennials checked. Native range, habit and life cycle vary: FNA 'Annuals or perennials [biennials, subshrubs]'; the weedy annuals differ completely from the mat-forming perennials this entry describes.",
+          "flowering 'showy' applies to the garden mat-formers (RHS A. montanum 'Spherical flowerheads of soft yellow, scented flowers'; RHS genus 'short racemes of small, 4-petalled yellow or white flowers'). The weedy annuals have tiny flowers (Gleason & Cronquist, A. alyssoides: 'fls pale yellow or nearly white, 2 mm wide').",
+          "soilPreferences.drainage rests on one RHS species profile (A. montanum).",
+          "Identity: basket-of-gold is now Aurinia saxatilis (CSU 7.405 lists 'Aurinia saxatilis (Alyssum saxatile)'; GBIF accepts Aurinia as a separate genus), and sweet alyssum is Lobularia. If the book's 'Alyssum' includes basket-of-gold, the owner may want a separate Aurinia entry.",
+          "japaneseBeetle null: Alyssum is not in the Japanese beetle reference."
+        ],
+        "notApplicable": [],
+        "notes": "Brassicaceae (GBIF: Alyssum L., accepted). Gleason & Cronquist: '170, mainly Eurasia'. A. simplex is the name FNA uses for what most authors called A. minus. Self-check: re-read the saved FNA/SEINet species pages: A. simplex 'introduced; Ariz., Calif., Colo., ...'; A. alyssoides 'introduced; ... Colo. ...'. Also re-read the 2020 Watch List: 'Hoary alyssum (Berteroa incana L.)'."
+      }
     },
     {
       "id": "cerastium",
@@ -12563,7 +12915,99 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/183245"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy"
+          ],
+          "drainage": "Well-drained; RHS: A. grandiflorum 'fertile, well-drained, alkaline soil'; 'Warley Rose' 'Grows best in well-drained alkaline soil'.",
+          "pH": "Alkaline preferred; both RHS profiles say it tolerates poor acid soils (A. grandiflorum: growth more compact).",
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "gbif",
+            "title": "GBIF Backbone species match: Aethionema (genus, family Brassicaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Aethionema&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "rhs1",
+            "title": "RHS Plants: Aethionema grandiflorum (Persian stone cress)",
+            "url": "https://www.rhs.org.uk/plants/593/aethionema-grandiflorum/details"
+          },
+          {
+            "id": "rhs2",
+            "title": "RHS Plants: Aethionema armenum 'Warley Rose' (stone cress 'Warley Rose')",
+            "url": "https://www.rhs.org.uk/plants/222471/aethionema-armenum-warley-rose/details"
+          },
+          {
+            "id": "seinet",
+            "title": "SEINet taxon page: Aethionema (genus page; species list only, no description)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Aethionema"
+          },
+          {
+            "id": "cda2020",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (Ouray County-posted copy)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "rule2023",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 (Colorado Noxious Weed Act rules; Lists A, B, C), adopted Mar 16, 2023, effective May 15, 2023",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "gbif"
+          ],
+          "flowering": [
+            "rhs1",
+            "rhs2"
+          ],
+          "soilPreferences": [
+            "rhs1",
+            "rhs2"
+          ]
+        },
+        "needsReview": [
+          "Genus-only entry: no species listed in plants.json, so only values shared by the two commonly grown dry-garden taxa checked (A. grandiflorum and A. armenum 'Warley Rose', RHS) were filled. Native range, bloom timing, size and longevity differ (RHS: 'Warley Rose' 'Short-lived'; A. grandiflorum evergreen vs 'Warley Rose' semi-evergreen).",
+          "flowering: 'showy' is a judgment from RHS wording, not a source rating: genus 'racemes of small pink or white flowers held above neat foliage'; 'Warley Rose' 'bright rose-pink, in terminal clusters'; A. grandiflorum 'Flowers small, pink, in compact sprays'.",
+          "soilPreferences.texture from RHS 'Soil Types: Chalk, Loam, Sand' on both profiles (chalk has no texture equivalent). fertility left null: A. grandiflorum 'fertile' soil but both tolerate poor soils.",
+          "japaneseBeetle null: Aethionema is not in the Japanese beetle reference (APHIS, CSU 5.601, CSU 2018, UNL, UMN).",
+          "Weed status: no Aethionema species appears on Colorado's noxious weed lists (June 2020 CDA list incl. Watch List; Lists A/B/C in 8 CCR 1206-2 as amended effective May 15, 2023). Checked both documents. plants.json invasive null agrees.",
+          "Identity: RHS now files 'Warley Rose' under A. armenum (the old plantid 71 page redirects there and carries Name Status 'Synonym'); it was formerly sold as a hybrid (A. 'Warley Rose')."
+        ],
+        "notApplicable": [],
+        "notes": "Brassicaceae (GBIF: Aethionema W.T.Aiton, accepted genus). RHS genus text: 'Aethionema can be annuals, evergreen perennials or sub-shrubs'. RHS hardiness H5 for both taxa (UK rating; no Front Range source found). No NCSU genus or species page (404). Self-check: re-read the saved RHS pages (rhs1, rhs2): confirmed 'Grow in fertile, well-drained, alkaline soil in full sun. Will tolerate poor, acid soils' and 'Grows best in well-drained alkaline soil but will tolerate poor acid soils. Short-lived'."
+      }
     },
     {
       "id": "agastache",
@@ -13233,7 +13677,113 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": null,
+          "drainage": "Well-drained (RHS A. rosea: 'Thrives in well-drained, moderately fertile soil'; NCSU A. rosea: 'moist well-drained sandy to clay loams').",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "gbif",
+            "title": "GBIF Backbone species match: Alcea (genus, family Malvaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Alcea&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "rhs1",
+            "title": "RHS Plants: Alcea rosea (common hollyhock), incl. RHS genus description",
+            "url": "https://www.rhs.org.uk/plants/57087/alcea-rosea/details"
+          },
+          {
+            "id": "rhs2",
+            "title": "RHS Plants: Alcea rugosa (stub profile: range and genus description only)",
+            "url": "https://www.rhs.org.uk/plants/60078/alcea-rugosa/details"
+          },
+          {
+            "id": "ncsu",
+            "title": "NC State Extension Plant Toolbox: Alcea rosea",
+            "url": "https://plants.ces.ncsu.edu/plants/alcea-rosea/"
+          },
+          {
+            "id": "csu7405",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          },
+          {
+            "id": "unl",
+            "title": "Nebraska Extension in Lancaster County, Japanese Beetles - Turn off the Welcome Sign ('Eliminate Problem Plants')",
+            "url": "https://lancaster.unl.edu/japanese-beetles-turn-welcome-sign/"
+          },
+          {
+            "id": "seinet",
+            "title": "SEINet taxon page: Alcea (genus page; species list only)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Alcea"
+          },
+          {
+            "id": "cda2020",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (Ouray County-posted copy)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "rule2023",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 (Colorado Noxious Weed Act rules; Lists A, B, C), adopted Mar 16, 2023, effective May 15, 2023",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "gbif"
+          ],
+          "flowering": [
+            "rhs1",
+            "rhs2",
+            "ncsu"
+          ],
+          "soilPreferences": [
+            "rhs1",
+            "ncsu"
+          ]
+        },
+        "needsReview": [
+          "Genus-only entry: no species listed. Values come from the genus description (RHS: 'robust biennials or short-lived perennials with showy funnel-shaped flowers borne in tall, erect racemes in summer') and A. rosea, the common hollyhock. A. rugosa and A. ficifolia, also grown in dry gardens, were not documented beyond range (RHS A. rugosa stub: 'E Europe to Caucasus').",
+          "japaneseBeetle: left null by the reference rules, but owner attention advised. The reference lists only the species Alcea rosea as attracting Japanese beetles (APHIS primary list 'hollyhock'; CSU/Cranshaw 2018 'highly favored'; UNL; UMN). I confirmed 'hollyhock' on UNL's 'Eliminate Problem Plants' list, and NCSU's A. rosea page says 'Slugs, spider mites, and Japanese Beetles can also be a problem'. Species listings are not applied to genus entries. If the owner treats this entry as A. rosea, set attracts=true.",
+          "soilPreferences.drainage rests on A. rosea only. fertility left null: RHS 'moderately fertile' vs NCSU 'rich in organic matter'.",
+          "bloomMonths null for the genus; CSU 7.405 (Front Range table) gives June-Aug for A. rosea (NCSU also 'June to August').",
+          "beneficialInsects / hostsBirds null for the genus. For A. rosea only: RHS 'Plants for Pollinators'; NCSU tags 'butterfly friendly', 'pollinator garden' and 'hummingbird friendly'.",
+          "Weed status: no Alcea species appears on Colorado's noxious weed lists (June 2020 CDA list incl. Watch List; 2023 rule Lists A/B/C). NCSU: A. rosea 'will escape the garden but rarely lasts long in the wild'; CSU 7.405: 'may be invasive in warm climates; short-lived'. plants.json invasive null agrees; consider a self-seeding note (RHS growing text: propagate 'in-situ in spring'; NCSU 'readily reseeds').",
+          "Possible site note: hollyhock rust (CSU 7.405 'prone to rust disease'; RHS 'May be susceptible to hollyhock rust')."
+        ],
+        "notApplicable": [],
+        "notes": "Malvaceae (GBIF: Alcea L., accepted). Hollyhocks are biennials or short-lived perennials (RHS genus text), although plants.json files the entry as Perennial. Self-check: re-read the saved NCSU A. rosea page: confirmed 'moist well-drained sandy to clay loams rich in organic matter', 'long bloom period from June to August' and the Japanese beetle sentence; and the UNL page lists 'hollyhock' under 'Eliminate Problem Plants'."
+      }
     },
     {
       "id": "alyssoides-utriculata",
@@ -14886,7 +15436,99 @@
           "taxon": "Armeria maritima"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Bees and butterflies for A. maritima (NCSU 'Attracts: Bees, Butterflies'; RHS 'Plants for Pollinators'). Other Armeria species not checked.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": null,
+          "drainage": "Well-drained; too much water causes root rot (RHS and NCSU, A. maritima).",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "GBIF Backbone species match: Armeria (Armeria Willd., genus, family Plumbaginaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Armeria&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "s2",
+            "title": "SEINet taxon page: Armeria (genus description from Flora of North America vol. 5)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Armeria"
+          },
+          {
+            "id": "s3",
+            "title": "NC State Extension Plant Toolbox: Armeria maritima",
+            "url": "https://plants.ces.ncsu.edu/plants/armeria-maritima/"
+          },
+          {
+            "id": "s4",
+            "title": "RHS Plants: Armeria maritima (thrift), incl. RHS genus description",
+            "url": "https://www.rhs.org.uk/plants/1597/armeria-maritima/details"
+          },
+          {
+            "id": "s5",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "s1"
+          ],
+          "flowering": [
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "beneficialInsects": [
+            "s3",
+            "s4"
+          ],
+          "insectsNote": [
+            "s3",
+            "s4"
+          ],
+          "soilPreferences": [
+            "s3",
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "Genus-only entry with no species listed; the common name 'sea thrift' is A. maritima, so beneficialInsects and soil drainage were taken from A. maritima pages (NCSU, RHS) and other Armeria species (e.g. alpine cushion species) were not checked. Native range, habitat, bloom timing and size vary across the genus/subspecies (NCSU lists 12 subspecies of A. maritima alone), so those fields are null.",
+          "bloomMonths null: CSU 7.405 (Front Range) gives April-June for A. maritima; NCSU says April-May with sporadic repeat through fall; RHS 'late spring and summer'. Not applied to the whole genus.",
+          "flowering 'showy': NCSU A. maritima 'Flower Value To Gardener: Showy'; RHS genus line 'long-stalked, dense clusters of small cup-shaped flowers'; FNA genus: 'dense hemispheric heads', petals 'white to deep purple'.",
+          "nativeRange (not filled): NCSU says A. maritima subsp. sibirica grows in 'subarctic Eurasia and North America and Colorado', but plants.json has coNative 'No'; the Colorado claim was not verified.",
+          "japaneseBeetle null: Armeria is not in the Japanese beetle reference (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+        ],
+        "notApplicable": [],
+        "notes": "Plumbaginaceae (GBIF). A. maritima is native around the N Hemisphere (RHS range 'N Hemisphere'; native to GB/Ireland) incl. North American coasts (NCSU). CSU 7.405 lists A. maritima (sea pink) for sunny Front Range sites: 'Dense rounded mat foliage adapts to dry soil; salt tolerant.' RHS: drought resistant; soils chalk, clay, loam, sand; pH acid, alkaline or neutral. Self-check: re-read RHS A. maritima page (s4) - confirmed 'Grow in well-drained soil in full sun', 'Moisture: Well-drained' and the 'For Bio-Diversity: Plants for Pollinators' badge."
+      }
     },
     {
       "id": "asclepias-tuberosa",
@@ -16405,7 +17047,93 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: RHS marks both A. deltoidea and A. x cultorum (the garden hybrids) as 'Plants for Pollinators' (pollen/nectar for bees, butterflies, hoverflies).",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": null,
+          "drainage": "Well-drained; RHS: 'an ideal plant for dry areas such as chalky slopes and on walls'.",
+          "pH": "Alkaline or neutral (RHS, A. deltoidea and A. x cultorum).",
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "GBIF Backbone species match: Aubrieta (Aubrieta Adans., genus, family Brassicaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Aubrieta&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "s2",
+            "title": "SEINet taxon page: Aubrieta (genus description from Flora of North America vol. 7)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Aubrieta"
+          },
+          {
+            "id": "s3",
+            "title": "RHS Plants: Aubrieta deltoidea (rock cress), incl. RHS genus description",
+            "url": "https://www.rhs.org.uk/plants/1909/aubrieta-deltoidea/details"
+          },
+          {
+            "id": "s4",
+            "title": "RHS Plants: Aubrieta x cultorum",
+            "url": "https://www.rhs.org.uk/plants/310368/aubrieta-x-cultorum/details"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "s1"
+          ],
+          "flowering": [
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "beneficialInsects": [
+            "s3",
+            "s4"
+          ],
+          "insectsNote": [
+            "s3",
+            "s4"
+          ],
+          "soilPreferences": [
+            "s3",
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "Genus-only entry: no species listed; garden aubrieta is mostly A. deltoidea and the A. x cultorum hybrids, which are the only taxa checked (RHS). Native range and habitat of the wild species differ (RHS gives A. deltoidea range 'Balkans'), so those stay null.",
+          "bloomMonths null: RHS genus line says flowers 'in spring' and both RHS profiles say 'mid-spring to early summer' (UK timing); no Colorado/Front Range bloom source found.",
+          "flowering 'showy' is from descriptions (FNA genus: petals 'usually purple to violet, rarely white'; RHS genus: 'short racemes of 4-petalled flowers in shades of pink and purple'); no source uses the word 'showy'.",
+          "japaneseBeetle null: Aubrieta is not in the Japanese beetle reference (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+        ],
+        "notApplicable": [],
+        "notes": "Brassicaceae (GBIF). RHS genus line: 'Aubrieta are mat-forming evergreen perennials with small leaves and short racemes of 4-petalled flowers in shades of pink and purple in spring.' RHS cultivation: well-drained soil in full sun, tolerates light shade; cut back after flowering to keep compact; may get white blister. Not to be confused with Arabis or Aurinia, also called rock cress. No NCSU or Colorado page found for the genus. Self-check: re-read RHS A. deltoidea page (s3) - confirmed 'pH: Alkaline or Neutral', 'Moisture: Well-drained' and 'an ideal plant for dry areas such as chalky slopes and on walls'."
+      }
     },
     {
       "id": "aurinia-saxatilis",
@@ -16681,7 +17409,81 @@
           "taxon": "Ballota nigra"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": null,
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": null,
+          "drainage": "Well-drained (RHS: B. pseudodictamnus 'poor, well-drained soil'; B. nigra 'well-drained soil').",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "GBIF Backbone species match: Ballota (Ballota L., genus, family Lamiaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Ballota&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "s2",
+            "title": "SEINet taxon page: Ballota (genus description from Gleason & Cronquist 1991)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Ballota"
+          },
+          {
+            "id": "s3",
+            "title": "RHS Plants: Ballota pseudodictamnus (listed as a synonym)",
+            "url": "https://www.rhs.org.uk/plants/1966/ballota-pseudodictamnus/details"
+          },
+          {
+            "id": "s4",
+            "title": "RHS Plants: Ballota nigra (black horehound), incl. RHS genus description",
+            "url": "https://www.rhs.org.uk/plants/1964/ballota-nigra/details"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "s1"
+          ],
+          "soilPreferences": [
+            "s3",
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "Genus-only entry, no species listed. plants.json describes 'mounded subshrubs', 12-24 in, semi-evergreen, which fits the silver-leaved B. pseudodictamnus / B. acetabulosa type, not the weedy herbaceous B. nigra. Native range, habitat, size and wildlife value differ between these, so species fields are null.",
+          "flowering null: Gleason & Cronquist describe 'pink or purple (white) fls in loose, short-peduncled cymes'; RHS says 'small pink flowers in whorls' (B. pseudodictamnus) and 'small, dull purple' (B. nigra). The garden subshrubs are grown mainly for foliage; no source rates the flowers showy or inconspicuous.",
+          "beneficialInsects null: RHS marks B. nigra 'Plants for Pollinators' but gives no pollinator badge for B. pseudodictamnus.",
+          "Identity: RHS now lists Ballota pseudodictamnus with name status 'Synonym' and has separate Pseudodictamnus pages (P. mediterraneus, P. hispanicus, P. acetabulosus), i.e. the main dry-garden 'Ballota' species have moved to Pseudodictamnus. name_review.json keeps Ballota (6/6 authorities accept the genus name), so the owner may want to decide whether this entry means Pseudodictamnus.",
+          "japaneseBeetle null: Ballota (and Pseudodictamnus) is not in the Japanese beetle reference (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+        ],
+        "notApplicable": [],
+        "notes": "Lamiaceae (GBIF). Gleason & Cronquist (SEINet): '35, Eur., Medit., w. Asia.' RHS genus line: 'Ballota can be perennials or evergreen sub-shrubs, with opposite, aromatic leaves and whorls of small, 2-lipped flowers often with large funnel-shaped calyces.' RHS B. pseudodictamnus: drought resistant, E Mediterranean, 'Grow in poor, well-drained soil in full sun'. No NCSU or Colorado source found (NCSU genus/species URLs 404). Self-check: re-read RHS B. pseudodictamnus page (s3) - confirmed 'Grow in poor, well-drained soil in full sun', 'Name Status: Synonym' and no pollinator badge."
+      }
     },
     {
       "id": "baptisia-australis",
@@ -18137,7 +18939,93 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/493202"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": null,
+          "drainage": "Well-drained; flowers best in a warm, open, sunny position (RHS Calamintha nepeta and C. grandiflora; NCSU C. nepeta).",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "GBIF Backbone species match: Calamintha (Calamintha Mill., SYNONYM of Clinopodium L., family Lamiaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Calamintha&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "s2",
+            "title": "GBIF Backbone species match: Clinopodium (Clinopodium L., genus, family Lamiaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Clinopodium&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "s3",
+            "title": "NC State Extension Plant Toolbox: Clinopodium nepeta (previously Calamintha nepeta)",
+            "url": "https://plants.ces.ncsu.edu/plants/clinopodium-nepeta/"
+          },
+          {
+            "id": "s4",
+            "title": "RHS Plants: Calamintha nepeta (lesser calamint), incl. RHS genus description",
+            "url": "https://www.rhs.org.uk/plants/2605/calamintha-nepeta/details"
+          },
+          {
+            "id": "s5",
+            "title": "RHS Plants: Calamintha grandiflora 'Variegata'",
+            "url": "https://www.rhs.org.uk/plants/69676/calamintha-grandiflora-variegata-v/details"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "s1",
+            "s2"
+          ],
+          "flowering": [
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "soilPreferences": [
+            "s3",
+            "s4",
+            "s5"
+          ]
+        },
+        "needsReview": [
+          "Genus-only entry, no species listed. Scope taken as the garden calamints formerly in Calamintha (book name): C. nepeta and C. grandiflora. Native range, height, flower color and bloom timing differ (RHS: C. nepeta to 60 cm, white or pale lilac flowers summer into early autumn; C. grandiflora 'Variegata' to 45 cm, rose-pink flowers from mid-summer), so species fields are null.",
+          "beneficialInsects null for the genus: C. nepeta is well documented (NCSU 'Attracts: Bees, Butterflies, Pollinators, Specialized Bees'; RHS 'Plants for Pollinators'), but the RHS C. grandiflora page has no pollinator badge and no other C. grandiflora source was checked. Could be set true if the entry is taken to mean C. nepeta.",
+          "flowering 'showy': NCSU C. nepeta 'Flower Value To Gardener: Showy, Long Bloom Season'; RHS genus line 'loose clusters of small, 2-lipped flowers in summer and autumn'. Clinopodium in the wide sense includes many other species not checked here.",
+          "Identity: book name Calamintha is treated as a synonym of Clinopodium by GBIF (Calamintha Mill. = SYNONYM, accepted Clinopodium L.), NCSU ('Previously known as: Calamintha nepeta') and per name_review.json POWO, WFO and ITIS; RHS and SEINet still use Calamintha for C. nepeta. Clinopodium is a much larger genus (SEINet's Clinopodium page is paginated at 50 taxa) than the garden calamints this entry probably means.",
+          "japaneseBeetle null: neither Calamintha nor Clinopodium is in the Japanese beetle reference (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+        ],
+        "notApplicable": [],
+        "notes": "Lamiaceae (GBIF). NCSU C. nepeta: short-lived perennial native to the Mediterranean and parts of Iran; 'well-drained, moist to dry sandy, rocky or loamy soils'; deer and drought tolerant; 2021 Perennial Plant of the Year. RHS (both taxa): drought resistant; soils chalk, loam, sand; 'Prefers a well-drained soil and flowers best when grown in a warm, open position in full sun.' No Colorado source checked. Self-check: re-read RHS C. grandiflora 'Variegata' page (s5) - confirmed 'Prefers a well-drained soil and flowers best when grown in a warm, open position in full sun' and no 'Plants for Pollinators' badge."
+      }
     },
     {
       "id": "callirhoe",
@@ -18552,7 +19440,80 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/56304"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": null,
+          "drainage": "Well-drained (RHS, C. acaulis subsp. simplex).",
+          "pH": null,
+          "fertility": "lean"
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "GBIF Backbone species match: Carlina (Carlina L., genus, family Asteraceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Carlina&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "s2",
+            "title": "SEINet taxon page: Carlina (genus descriptions from Flora of North America vol. 19-21 and Gleason & Cronquist 1991)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Carlina"
+          },
+          {
+            "id": "s3",
+            "title": "RHS Plants: Carlina acaulis subsp. simplex",
+            "url": "https://www.rhs.org.uk/plants/59353/carlina-acaulis-subsp-simplex/details"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "s1"
+          ],
+          "flowering": [
+            "s2",
+            "s3"
+          ],
+          "soilPreferences": [
+            "s3"
+          ]
+        },
+        "needsReview": [
+          "Genus-only entry, no species listed. plants.json ('stemless alpine thistle rosettes', 2-10 in; dried heads persist) points to C. acaulis, the only taxon with cultivation data found (RHS subsp. simplex). The genus is varied (FNA: biennials, annuals, perennials, shrubs or dwarf trees, 10-80 cm), so native range, habitat, life span and bloom timing are null.",
+          "soilPreferences (drainage, fertility 'lean') come from one RHS profile: 'Grow in poor, well-drained soil in full sun'. Not checked for other Carlina species.",
+          "flowering 'showy' is from descriptions, not a 'showy' rating: RHS C. acaulis subsp. simplex has stemless flowerheads '10cm across' with 'silvery, off white petals' (the raylike inner phyllaries; FNA: 'white to stramineous, raylike'), good for dried flowers. Not confirmed for other Carlina species.",
+          "bloomMonths null: RHS says mid and late summer for C. acaulis subsp. simplex (UK timing); no Colorado source.",
+          "beneficialInsects null: no pollinator information found (RHS page has no pollinator badge).",
+          "japaneseBeetle null: Carlina is not in the Japanese beetle reference (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+        ],
+        "notApplicable": [],
+        "notes": "Asteraceae (GBIF). Gleason & Cronquist (SEINet): '28, Eurasia and n. Afr.'; spiny herbs. RHS C. acaulis subsp. simplex: short-lived clump-forming perennial or biennial to 10 cm, H7 hardiness, propagate by seed in autumn in situ or in a cold frame. The main RHS C. acaulis page (id 3109) returned only names (alpine thistle, Charlemagne thistle, wolf thistle). Colorado noxious weed status not checked (ag.colorado.gov returned 403); nothing seen suggests Carlina is listed. Self-check: re-read RHS subsp. simplex page (s3) - confirmed 'Grow in poor, well-drained soil in full sun', flowers '10cm across' and no pollinator badge."
+      }
     },
     {
       "id": "castilleja",
@@ -18776,7 +19737,91 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": null,
+          "drainage": "Any well-drained soil; often short-lived on heavy soil (RHS, C. caerulea).",
+          "pH": "Acid, neutral or alkaline (RHS, C. caerulea).",
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "GBIF Backbone species match: Catananche (Catananche L., genus, family Asteraceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Catananche&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "s2",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1: Catananche caerulea)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          },
+          {
+            "id": "s3",
+            "title": "RHS Plants: Catananche caerulea (Cupid's dart), incl. RHS genus description",
+            "url": "https://www.rhs.org.uk/plants/24141/catananche-caerulea/details"
+          },
+          {
+            "id": "s4",
+            "title": "SEINet taxon page: Catananche (species list)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Catananche"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "s1"
+          ],
+          "flowering": [
+            "s2",
+            "s3"
+          ],
+          "bloomMonths": [
+            "s2"
+          ],
+          "soilPreferences": [
+            "s3"
+          ]
+        },
+        "needsReview": [
+          "Genus-only entry; plants.json says 'primarily C. caerulea', so bloomMonths, soil drainage and pH are C. caerulea values (CSU 7.405, RHS). Other species (RHS genus line: 'annuals or short-lived perennials'; SEINet lists e.g. C. arenaria, C. caespitosa) were not checked; native range and habitat left null.",
+          "bloomMonths: CSU 7.405 (Front Range) gives June-Aug; RHS says 'mid-summer to autumn' (UK). Used CSU.",
+          "flowering 'showy': CSU 7.405 'Dark-eyed blooms' (blue-purple); RHS 'dark-centred, violet-blue daisy-like flowers 3-5cm in width'. No explicit 'showy' rating.",
+          "beneficialInsects null: no pollinator information found (RHS page has no pollinator badge; CSU table silent).",
+          "japaneseBeetle null: Catananche is not in the Japanese beetle reference (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+        ],
+        "notApplicable": [],
+        "notes": "Asteraceae (GBIF). CSU 7.405 lists Catananche caerulea (Cupid's dart; printed 'caeruleal') for sunny sites, 1-1.5 ft, marked X (xeric) and C. RHS: short-lived herbaceous perennial, C Europe to W Mediterranean; 'Suited to any well-drained soil in full sun; good drought resistance. Often short-lived especially if grown on heavy soil'; papery seedheads; can be dried; propagate by seed, division in spring or root cuttings in winter. Self-check: re-read CSU 7.405 table row (s2) - confirmed 'Catananche caeruleal / Cupid's dart / Blue-Purple / June-Aug. / 1-1.5' / Dark-eyed blooms; tall clumps with slender leaves; X,C'."
+      }
     },
     {
       "id": "cephalaria-alpina",
@@ -20105,7 +21150,92 @@
           "taxon": "Crambe maritima"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: RHS marks both C. maritima and C. cordifolia 'Plants for Pollinators' (pollen/nectar for bees, butterflies, hoverflies).",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": null,
+          "drainage": "Well-drained (RHS, both C. maritima and C. cordifolia).",
+          "pH": "Acid, neutral or alkaline (RHS, both species).",
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "GBIF Backbone species match: Crambe (Crambe L., genus, family Brassicaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Crambe&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "s2",
+            "title": "SEINet taxon page: Crambe (genus description from Flora of North America vol. 7)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Crambe"
+          },
+          {
+            "id": "s3",
+            "title": "RHS Plants: Crambe maritima (sea kale), incl. RHS genus description",
+            "url": "https://www.rhs.org.uk/plants/4710/crambe-maritima/details"
+          },
+          {
+            "id": "s4",
+            "title": "RHS Plants: Crambe cordifolia (greater sea kale)",
+            "url": "https://www.rhs.org.uk/plants/4709/crambe-cordifolia/details"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "s1"
+          ],
+          "flowering": [
+            "s3",
+            "s4"
+          ],
+          "beneficialInsects": [
+            "s3",
+            "s4"
+          ],
+          "insectsNote": [
+            "s3",
+            "s4"
+          ],
+          "soilPreferences": [
+            "s3",
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "Genus-only entry; plants.json names C. maritima (2-3 ft) and C. cordifolia (5-6 ft). Values filled only where RHS agrees for both. They differ in native range (RHS: C. maritima Europe to Caucasus, native to GB, 'Natually occurs in shingle and sand in coastal areas'; C. cordifolia Caucasus), size and soil fertility (C. maritima 'will tolerate poor soil'; C. cordifolia 'Ideally grow in a deep, fertile, well-drained soil'), so fertility and species fields are null.",
+          "flowering 'showy' is a judgment from descriptions: the individual flowers are small (FNA petals 'white, cream, or yellow'), but RHS describes 'dense racemes to 60cm across of small white flowers' (C. maritima) and 'branched sprays of small, scented white flowers' (C. cordifolia), and lists both for cut flowers. No explicit 'showy' rating found.",
+          "bloomMonths null: RHS gives early summer (C. maritima) and summer (C. cordifolia), UK timing; no Colorado source.",
+          "japaneseBeetle null: Crambe is not in the Japanese beetle reference (APHIS, CSU 5.601, CSU 2018, UNL, UMN). RHS notes flea beetles (C. cordifolia), slugs and caterpillars and club root."
+        ],
+        "notApplicable": [],
+        "notes": "Brassicaceae (GBIF). RHS genus line: 'Crambe are robust annuals and perennials with large, simple or divided leaves and racemes or large panicles of small, fragrant white flowers.' Both RHS profiles: full sun or part shade; chalk, loam or sand; 'Provide shelter from strong winds' (relevant to chinook sites); cut down to ground level in autumn; propagate by seed in a cold frame in spring or autumn, division in early spring or root cuttings in winter. SEINet also lists Crambe abyssinica in the genus. No NCSU or Colorado source found (NCSU URLs 404). Self-check: re-read RHS C. cordifolia page (s4) - confirmed 'Moisture: Well-drained', 'pH: Acid or Alkaline or Neutral', 'deep, fertile, well-drained soil' and the 'Plants for Pollinators' badge."
+      }
     },
     {
       "id": "dalea-purpurea",
@@ -20388,7 +21518,115 @@
           "source": "iNaturalist"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Bees and butterflies (NCSU genus page: 'Attracts: Bees, Butterflies', tagged 'bee friendly'); Plant Select lists 'Good for Pollination: Yes' for its Delosperma introductions.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Very well-drained; winter wetness causes die-back; avoid heavy or poorly drained soils (NCSU genus and D. cooperi pages; Plant Select).",
+          "pH": null,
+          "fertility": "lean"
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "GBIF Backbone species match: Delosperma (Delosperma N.E.Br., genus, family Aizoaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Delosperma&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "s2",
+            "title": "NC State Extension Plant Toolbox: Delosperma (genus; hybrid hardy ice plant)",
+            "url": "https://plants.ces.ncsu.edu/plants/delosperma/"
+          },
+          {
+            "id": "s3",
+            "title": "SEINet taxon page: Delosperma (genus description from Flora of North America vol. 4)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Delosperma"
+          },
+          {
+            "id": "s4",
+            "title": "NC State Extension Plant Toolbox: Delosperma cooperi",
+            "url": "https://plants.ces.ncsu.edu/plants/delosperma-cooperi/"
+          },
+          {
+            "id": "s5",
+            "title": "NC State Extension Plant Toolbox: Delosperma nubigenum",
+            "url": "https://plants.ces.ncsu.edu/plants/delosperma-nubigenum/"
+          },
+          {
+            "id": "s6",
+            "title": "Plant Select: Delosperma 'Kelaidis' PP 13,876",
+            "url": "https://plantselect.org/plant/delosperma-kelaidis-pp-13-876/"
+          },
+          {
+            "id": "s7",
+            "title": "Plant Select: Delosperma floribundum",
+            "url": "https://plantselect.org/plant/delosperma-floribundum/"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "s1"
+          ],
+          "flowering": [
+            "s2",
+            "s3"
+          ],
+          "beneficialInsects": [
+            "s2",
+            "s6",
+            "s7"
+          ],
+          "insectsNote": [
+            "s2",
+            "s6",
+            "s7"
+          ],
+          "soilPreferences": [
+            "s2",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ]
+        },
+        "needsReview": [
+          "Genus-only entry: only genus-uniform fields filled. Commonly grown hardy species/hybrids differ in bloom timing (NCSU: D. nubigenum blooms in spring; D. cooperi summer to fall; Plant Select: 'Kelaidis' early summer, D. floribundum June to frost), winter foliage color (D. nubigenum reddens in winter) and hardiness (NCSU: D. cooperi zones 6-10, D. nubigenum grows well in zone 5; Plant Select: zones 4-8 / 5-9), so bloomMonths, fallColor and growth fields are left null.",
+          "soilPreferences.fertility 'lean' is inferred from NCSU's genus advice 'Do not overwater or fertilize'; no source says 'lean' in so many words.",
+          "soilPreferences.texture: NCSU genus, D. cooperi and D. nubigenum pages list Sand and Shallow Rocky; Plant Select also lists Loam (with Sandy, Gravelly) for 'Kelaidis' and D. floribundum, so loam is tolerated for those.",
+          "japaneseBeetle null: Delosperma is not in the Japanese beetle reference (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+        ],
+        "notApplicable": [],
+        "notes": "Aizoaceae (GBIF). NCSU genus page: native to Africa and the Arabian Peninsula; 'showy flowers'; 'very drought and heat-tolerant'; 'They need full sun and very well-drained soils. Do not overwater or fertilize.' FNA (SEINet): 'Flowers showy'. Front Range relevance: Plant Select (Denver Botanic Gardens/CSU program) has introduced several Delosperma (e.g. 'Kelaidis', D. floribundum, Granita and other series), rated up to 6,200 ft; its tip: 'Wetness in the winter can cause die-back' and 'Does not like bark mulch - consider gravel.' Self-check: re-read NCSU genus page (s2) text - confirmed 'Attracts: Bees, Butterflies', 'Flower Value To Gardener: Showy', 'Soil Drainage: Good Drainage, Occasionally Dry, Very Dry' and 'Do not overwater or fertilize.'"
+      }
     },
     {
       "id": "dianthus",
@@ -20454,7 +21692,112 @@
           "taxon": "Dianthus palinensis"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": null,
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": false,
+          "resistant": true
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: NCSU genus page 'Attracts butterflies and other insect pollinators'; 'Attracts: Bees, Butterflies, Pollinators'.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy",
+            "sandy"
+          ],
+          "drainage": "Well-drained: NCSU 'Well-drained soil and good air circulation are necessary to avoid root rot and fungal diseases'; tolerates occasionally dry soil.",
+          "pH": "Neutral to slightly alkaline preferred; tolerates some acidity (NCSU genus page).",
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "gbif",
+            "title": "GBIF Backbone species match: Dianthus (genus, family Caryophyllaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Dianthus&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "ncsu",
+            "title": "NC State Extension Plant Toolbox: Dianthus (genus)",
+            "url": "https://plants.ces.ncsu.edu/plants/dianthus/"
+          },
+          {
+            "id": "seinet",
+            "title": "SEINet taxon page: Dianthus (genus description from Flora of North America vol. 5 and Gleason & Cronquist 1991)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Dianthus"
+          },
+          {
+            "id": "unl",
+            "title": "Nebraska Extension in Lancaster County, Japanese Beetles - Turn off the Welcome Sign ('Plant for Resistance')",
+            "url": "https://lancaster.unl.edu/japanese-beetles-turn-welcome-sign/"
+          },
+          {
+            "id": "csu7405",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          },
+          {
+            "id": "cda2020",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (Ouray County-posted copy)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "rule2023",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 (Colorado Noxious Weed Act rules; Lists A, B, C), adopted Mar 16, 2023, effective May 15, 2023",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "grass": [
+            "gbif"
+          ],
+          "flowering": [
+            "ncsu"
+          ],
+          "japaneseBeetle": [
+            "unl"
+          ],
+          "beneficialInsects": [
+            "ncsu"
+          ],
+          "insectsNote": [
+            "ncsu"
+          ],
+          "soilPreferences": [
+            "ncsu"
+          ]
+        },
+        "needsReview": [
+          "Genus-only entry: no species listed (sizeNote 'alpine and border pinks'). Bloom, size, life cycle and growth rate vary by species. CSU 7.405 (Front Range table): D. deltoides May-June, D. gratianopolitanus May-June, D. barbatus (sweet William, biennial) May-July, Dianthus hybrids May-Sept. NCSU's genus page rates growth 'Slow' and lists annual, biennial and perennial life cycles.",
+          "japaneseBeetle: attracts=false / resistant=true rests on one genus-level listing: UNL Lancaster's 'Plant for Resistance (little to no feeding damage)' list names 'Dianthus' (confirmed on the page). attracts=false is inferred from the resistant listing (owner-approved rule). Not a Colorado source.",
+          "soilPreferences.texture from NCSU genus attributes (Clay, Loam (Silt), Sand); fertility not stated.",
+          "Toxicity (possible site note): NCSU genus page 'the leaves can cause mild gastrointestinal distress if eaten and mild dermatitis in some sensitive individuals'; flags 'Problem for Cats/Dogs/Horses'.",
+          "fallColor null: NCSU says 'Deciduous Leaf Fall Color: Insignificant', but most garden pinks are evergreen (plants.json winterInterest 'Evergreen'); left null for the genus.",
+          "Weed status: no Dianthus species appears on Colorado's noxious weed lists (June 2020 CDA list incl. Watch List; Lists A/B/C in 8 CCR 1206-2 as amended effective May 15, 2023). Checked both documents."
+        ],
+        "notApplicable": [],
+        "notes": "Caryophyllaceae (GBIF: Dianthus L., accepted). FNA: 'Herbs, perennial (D. armeria annual or biennial), sometimes mat-forming'; Gleason & Cronquist: '300, Old World'. NCSU genus: 'over 27,000 registered cultivar names'; origin 'Eurasia, southern Africa'. Self-check: re-read the saved NCSU genus page: confirmed 'Well-drained soil and good air circulation are necessary to avoid root rot', 'preferring neutral to slightly alkaline soil, but can tolerate some acidity' and 'Flower Value To Gardener: ... Showy'; UNL page lists 'Dianthus' under 'Plant for Resistance'."
+      }
     },
     {
       "id": "dictamnus",
@@ -20515,7 +21858,154 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "genus",
+        "nativeRange": "Southern and central Europe east to central and eastern Asia (RHS 'SW Europe to E Asia'; NCSU 'Europe to South Western Siberia and Western Himalaya'). Not native to Colorado or North America; NCSU notes introductions in Vermont, New York and Michigan.",
+        "habitat": [
+          "Woodland margins",
+          "Rocky soils"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          5,
+          6
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: RHS 'Plants for Pollinators'; NCSU 'Attracts butterflies' / attracts pollinators; Conservation Garden Park (Utah) 'Pollinator Favorite: Yes'.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay",
+            "rocky/gravelly"
+          ],
+          "drainage": "Well-drained: RHS 'any well-drained, moderately fertile soil'; NCSU 'moist, well-drained, humusy' soil, 'will tolerate some drought once established'.",
+          "pH": "Neutral to alkaline; prefers slightly alkaline (NCSU: 'slightly alkaline soils'; pH attributes Neutral, Alkaline).",
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "direct-seed-fall"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": "Conservation Garden Park (Utah, semi-arid): 'Moderate (1/2\" every 7-10 days)'; NCSU says it tolerates some drought once established.",
+          "season": "Sow seed outdoors in fall so it is cold-stratified over winter (NCSU); RHS: sow in pots in a cold frame as soon as ripe or in early spring."
+        },
+        "growthRate": "slow",
+        "firstSeasonBloom": false,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "gbif",
+            "title": "GBIF Backbone species match: Dictamnus (genus, family Rutaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Dictamnus&rank=GENUS&kingdom=Plantae"
+          },
+          {
+            "id": "ncsu",
+            "title": "NC State Extension Plant Toolbox: Dictamnus albus (gas plant, dittany)",
+            "url": "https://plants.ces.ncsu.edu/plants/dictamnus-albus/"
+          },
+          {
+            "id": "rhs1",
+            "title": "RHS Plants: Dictamnus albus (dittany)",
+            "url": "https://www.rhs.org.uk/plants/5799/dictamnus-albus/details"
+          },
+          {
+            "id": "cgp",
+            "title": "Conservation Garden Park (Jordan Valley Water Conservancy District, Utah): Gas Plant, Dictamnus albus 'Albiflorus'",
+            "url": "https://conservationgardenpark.jvwcd.gov/plants/1530/gas-plant"
+          },
+          {
+            "id": "seinet",
+            "title": "SEINet taxon page: Dictamnus (genus page; species list only)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Dictamnus"
+          },
+          {
+            "id": "cda2020",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (Ouray County-posted copy)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "rule2023",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 (Colorado Noxious Weed Act rules; Lists A, B, C), adopted Mar 16, 2023, effective May 15, 2023",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "rhs1",
+            "ncsu"
+          ],
+          "habitat": [
+            "ncsu"
+          ],
+          "flowering": [
+            "ncsu",
+            "cgp"
+          ],
+          "bloomMonths": [
+            "cgp",
+            "ncsu",
+            "rhs1"
+          ],
+          "grass": [
+            "gbif"
+          ],
+          "beneficialInsects": [
+            "rhs1",
+            "ncsu",
+            "cgp"
+          ],
+          "insectsNote": [
+            "rhs1",
+            "ncsu",
+            "cgp"
+          ],
+          "soilPreferences": [
+            "ncsu",
+            "rhs1"
+          ],
+          "plantingMethods": [
+            "ncsu",
+            "rhs1"
+          ],
+          "planting": [
+            "cgp",
+            "ncsu",
+            "rhs1"
+          ],
+          "growthRate": [
+            "ncsu"
+          ],
+          "firstSeasonBloom": [
+            "ncsu"
+          ]
+        },
+        "needsReview": [
+          "SKIN WARNING (possible site warning): gas plant causes phytophotodermatitis. RHS: 'TOXIC to skin with sunlight. Wear gloves and other protective equipment when handling' and 'TOXIC to pets with sunlight'; NCSU: 'Flowers and foliage can cause skin rash in some individuals', 'Causes Contact Dermatitis: Yes'; Conservation Garden Park: 'Foliage can cause skin irritation'. NCSU and CGP also note the flammable oil emitted in hot weather (the source of the common name).",
+          "Scope: genus entry treated as D. albus (plants.json sizeNote 'primarily D. albus'); SEINet also lists D. dasycarpus, which was not checked. Species-level values are applied here on that basis.",
+          "bloomMonths: Conservation Garden Park (Utah) 'May - Jun' (nearest semi-arid regional source; no Colorado source found); NCSU 'late spring to early summer'; RHS 'early summer'. Front Range timing unverified.",
+          "plantingMethods: only fall direct seeding is documented. NCSU: seed 'sown outdoors in the fall' needs cold stratification, and the plant 'does not transplant well, and once established should not be divided'. Nursery container plants are common but no source discusses planting them; transplant-seedling not added.",
+          "firstSeasonBloom false is for plants from seed: NCSU 'they can take 2 to 4 years before they will bloom'. seasonsToEstablish left null: NCSU says only 'slow to establish, but once established, is very long lived'.",
+          "soilPreferences.texture combines NCSU (Loam, Sand, Shallow Rocky) and RHS (Chalk, Clay, Loam, Sand). fertility 'average' from RHS 'moderately fertile'; NCSU 'humusy' but 'can tolerate poor soil'.",
+          "Water: CGP rates irrigation 'Moderate'; NCSU says it 'does best in climates with cooler summer nights'. Its suitability as a very-dry Front Range plant is not documented.",
+          "japaneseBeetle null: Dictamnus is not in the Japanese beetle reference.",
+          "Weed status: no Dictamnus species appears on Colorado's noxious weed lists (June 2020 CDA list incl. Watch List; Lists A/B/C in 8 CCR 1206-2 as amended effective May 15, 2023). Checked both documents."
+        ],
+        "notApplicable": [],
+        "notes": "Rutaceae (GBIF: Dictamnus L., accepted). NCSU: 'slow to establish, but once established, is very long lived'; star-shaped seed heads give some fall interest. RHS hardiness H6. Self-check: re-read the saved RHS page: confirmed 'TOXIC to skin with sunlight', 'Plant Range | SW Europe to E Asia' and 'Grow in any well-drained, moderately fertile soil'; and the CGP page 'Bloom Period: May - Jun'."
+      }
     },
     {
       "id": "digitalis-lanata",
