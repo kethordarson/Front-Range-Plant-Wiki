@@ -3,7 +3,7 @@
 
 Inputs (all optional, merged in this order; a plant may appear in only one file):
   research/traits/pilot.json
-  research/traits/batches/batch-NN.json   (finished batches only; part files are ignored)
+  research/traits/batches/batch-NN.json   (only batches plan.json marks "merged"; part files ignored)
 
 Outputs:
   data/traits.json                  keyed by plant id, in plants.json order
@@ -39,8 +39,17 @@ def input_files() -> list[Path]:
     pilot = RESEARCH_DIR / "pilot.json"
     if pilot.exists():
         files.append(pilot)
-    # Only finished batch files (batch-NN.json), never in-progress part files like batch-02.partB.json.
-    files.extend(sorted(f for f in (RESEARCH_DIR / "batches").glob("batch-*.json") if re.fullmatch(r"batch-\d+\.json", f.name)))
+    # Only batches that research/traits/batches/plan.json marks "merged" (i.e. reviewed by the
+    # orchestrator). Research agents write batch-NN.json incrementally, so a file existing on disk
+    # doesn't mean the batch is finished. Part files (batch-NN.partB.json) are never merged.
+    plan_path = RESEARCH_DIR / "batches" / "plan.json"
+    merged = set()
+    if plan_path.exists():
+        plan = json.loads(plan_path.read_text(encoding="utf-8"))
+        merged = {b["batch"] for b in plan.get("batches", []) if b.get("status") == "merged"}
+    for f in sorted((RESEARCH_DIR / "batches").glob("batch-*.json")):
+        if re.fullmatch(r"batch-\d+\.json", f.name) and f.stem in merged:
+            files.append(f)
     return files
 
 
