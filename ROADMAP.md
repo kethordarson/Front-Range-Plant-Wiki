@@ -34,27 +34,28 @@ IDs (UI-1, DB-2, …) are for referring to items; they don't imply order.
 
 ## New information (needs research)
 
-Progress: 9 of 429 plants researched (pilot) and shown on the site; the other 420 run in 32 batches, Colorado natives first. Owner decisions: hummingbird nectar counts as hosting birds; grasses are tagged "inconspicuous" flowers; bulbs get their own planting method. The site's "Growing & ecology" section and filters are built (photo run is on hold until the research is reviewed).
+Progress: **first research pass complete: all 425 plants** (pilot + 32 batches) are researched, merged into `data/traits.json`, and shown in the site's "Growing & ecology" section and filters. Every value cites its sources. Fields are left blank where sources disagree, or where a genus-only entry's species differ too much to give one value. **Next: owner review**: 2,471 needsReview notes are in `research/traits/review_sheet.csv` (one row per note: id, botanical name, field, note, batch file). The photo run stays on hold until the research is reviewed. Owner decisions: hummingbird nectar counts as hosting birds; grasses are tagged "inconspicuous" flowers; bulbs (and rhizomes/corms) get the "plant bulb" planting method; seedling stage includes young plants.
 
 - [?] **R-1 · Genus-only entries.** *(To be decided later.)*
-- [ ] **R-2 · Native range**
-- [ ] **R-3 · Preferred habitat / biome**
-- [ ] **R-4 · Flowering vs. non-flowering tag**, plus an "inconspicuous flowers" tag where it applies
-- [ ] **R-5 · Bloom month(s)** (where applicable)
-- [ ] **R-6 · Grass tag**
-- [ ] **R-7 · Fall color tag**
-- [ ] **R-8 · Attracts Japanese beetles?**
-- [ ] **R-9 · Japanese beetle resistant?**
-- [ ] **R-10 · Hosts birds?**
-- [ ] **R-11 · Hosts beneficial insects?**
-- [ ] **R-12 · Soil health benefits?**
-- [ ] **R-13 · Soil preferences**
-- [ ] **R-14 · Best planting method**
+- [x] **R-2 · Native range** *(filled: 324/425)*
+- [x] **R-3 · Preferred habitat / biome** *(filled: 231/425)*
+- [x] **R-4 · Flowering vs. non-flowering tag**, plus an "inconspicuous flowers" tag where it applies *(filled: 407/425)*
+- [x] **R-5 · Bloom month(s)** (where applicable) *(filled: 242/425)*
+- [x] **R-6 · Grass tag** *(filled: 425/425)*
+- [x] **R-7 · Fall color tag** *(filled: 148/425)*
+- [x] **R-8 · Attracts Japanese beetles?** *(filled: 59/425)*
+- [x] **R-9 · Japanese beetle resistant?** *(filled: 59/425)*
+- [x] **R-10 · Hosts birds?** *(filled: 140/425)*
+- [x] **R-11 · Hosts beneficial insects?** *(filled: 259/425)*
+- [x] **R-12 · Soil health benefits?** *(filled: 68/425)*
+- [x] **R-13 · Soil preferences** *(filled: 368/425)*
+- [x] **R-14 · Best planting method** *(filled: 271/425)*
   - transplant (mature plant)
   - transplant (seedling)
   - direct seed: spring/summer, no cold stratification
   - direct seed: fall/winter, cold stratification needed
-- [ ] **R-15 · Planting instructions** (where applicable): depth, soil amendment, watering, preferred planting season
-- [ ] **R-16 · Growth rate** (fast / medium / slow)
-- [ ] **R-17 · Blooms in first season?** (if applicable)
-- [ ] **R-18 · Seasons until established**
+  - plant bulb (also rhizomes, corms, bare-root crowns)
+- [x] **R-15 · Planting instructions** (where applicable): depth, soil amendment, watering, preferred planting season *(filled: 268/425)*
+- [x] **R-16 · Growth rate** (fast / medium / slow) *(filled: 150/425)*
+- [x] **R-17 · Blooms in first season?** (if applicable) *(filled: 101/425)*
+- [x] **R-18 · Seasons until established** *(filled: 77/425)*
