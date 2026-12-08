@@ -5982,6 +5982,93 @@
     ],
     "notes": "Invasion: NCSU says it forms dense thickets that displace natives, is allelopathic and is reported invasive in natural areas in 30 states. FEIS calls it an 'aggressive' invader of disturbed sites and Southwest riparian zones; it spreads by root sprouts (one clone can cover over an acre) and wind-dispersed samaras. Dioecious; foul-smelling flowers and crushed leaves; weak, brittle wood (USU, NCSU). Japanese beetle: not on any reference list, so null. firstSeasonBloom not applicable (tree); seasonsToEstablish left null along with the planting fields. Self-check: re-read the 2023 rule (List C, 5.1) and the 2020 list (Watch List; the PDF text shifts names by one row): confirmed."
   },
+  "gypsophila": {
+    "researchScope": "genus",
+    "nativeRange": "Mainly temperate Eurasia, about 125 species (Gleason & Cronquist, via SEINet); none native to North America (FNA/Gleason & Cronquist: 'none native'). G. paniculata is native to Europe (NCSU). Not native to Colorado.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained (NCSU, G. paniculata: 'needs full sun and well-drained alkaline to neutral soil').",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "SEINet: Gypsophila (genus), Flora of North America vol. 5 description (J. S. Pringle) and Gleason & Cronquist genus text",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Gypsophila"
+      },
+      {
+        "id": "s2",
+        "title": "NC State Extension Plant Toolbox: Gypsophila paniculata (baby's breath)",
+        "url": "https://plants.ces.ncsu.edu/plants/gypsophila-paniculata/"
+      },
+      {
+        "id": "s3",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      },
+      {
+        "id": "s4",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "Washington State Noxious Weed Control Board, 2026 State Noxious Weed List (scientific names)",
+        "url": "https://www.nwcb.wa.gov/pdfs/scientific-name-2026.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s2"
+      ]
+    },
+    "needsReview": [
+      "Weed status: Gypsophila paniculata (baby's breath) is on the Colorado Watch List (June 2020 CDA list), not on Lists A, B or C (8 CCR 1206-2, 2023 rule text, which does not cover the Watch List). It also appears on the 2026 Washington State Noxious Weed List, and NCSU says it is 'a declared noxious weed' in the Pacific Northwest and California and invasive around the Great Lakes; NCSU tags it 'Weedy'. No other Gypsophila is on these lists. The entry's common name 'baby's breath' is G. paniculata itself, so the garden species is the listed one (Watch List = monitoring/education, not regulated). data/plants.json (invasive 'CO Watch List'; 'G. paniculata is on the Watch List; creeping G. repens is not') is confirmed. I did not find a Watch List newer than 2020.",
+      "Genus-only entry (annuals and perennials, about 125 species; no species list in data/plants.json; sizeNote 'low mat-formers to airy mounds'). Species differ in habit, life cycle, bloom time and size, so species-variable fields are null. G. paniculata: blooms summer to fall (NCSU), propagated by seed, 'large, fleshy roots' that should be left undisturbed (NCSU).",
+      "flowering: 'showy' is a judgment. NCSU's Flower Value for G. paniculata is 'Good Cut, Good Dried, Long Bloom Season, Long-lasting' (not the word 'Showy') and Play Value 'Attractive Flowers'; FNA describes many small white, pink or rose-purple flowers in diffuse cymes.",
+      "soilPreferences.pH: left null at genus level. NCSU gives alkaline to neutral for G. paniculata ('soils that are not strongly acidic'). NCSU's attribute list also oddly includes 'Frequent Standing Water' and 'Occasionally Wet' alongside 'Good Drainage'; the prose says well-drained, which was used.",
+      "japaneseBeetle: null. Gypsophila is not in japanese_beetle_reference.json."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. Family Caryophyllaceae (FNA). Toxicity/irritation: NCSU lists G. paniculata as poisonous to humans, severity medium: eye, nose and sinus irritation and asthma after repeated handling, skin irritation after contact (toxic principle 'Saponin?'). NCSU: G. paniculata grows in fields, roadsides, beaches and other open, sandy areas (introduced range); resistant to salt, drought and deer. A separate entry gypsophila-elegans covers annual baby's breath. Self-check: re-read the saved 2020 CDA list (s3) and confirmed 'Baby's breath (Gypsophila paniculata)' heads the Watch List; re-read the NCSU page (s2) text 'needs full sun and well-drained alkaline to neutral soil'."
+  },
   "lathyrus-latifolius": {
     "researchScope": "species",
     "nativeRange": "Southern and central Europe (France to Portugal, east to Ukraine and Greece) and North Africa (Morocco, Algeria, Tunisia) (PFAF database, citing Flora Europaea; RHS 'C&S Europe & N Africa'; NCSU 'Southern Europe'). NOT native to Colorado: an introduced garden escape on the Colorado Noxious Weed Watch List.",
@@ -6148,6 +6235,98 @@
     ],
     "notApplicable": [],
     "notes": "Herbaceous perennial vine (dies to the ground each year) climbing by tendrils to 6-10 ft; it also mounds as a ground cover on banks (NCSU, RHS). It spreads by rhizomes and by seed: pods twist and eject seeds up to 20 m (King County). It can form dense mats that smother other plants in disturbed areas, roadsides and riparian corridors (King County, WA NWCB). TOXIC: seeds cause lathyrism if large quantities are eaten (NCSU; WA NWCB: toxic to humans and livestock; RHS: pods and seeds potentially harmful to people and pets). Flowers are magenta-pink, rose or white and unscented (King County, MDC). Self-check: re-read NCSU and confirmed 'planting less than half an inch deep in the early spring' and 'Growth Rate: Rapid'; re-read the Weld County Watch List page listing 'Perennial Sweet Pea'."
+  },
+  "galega": {
+    "researchScope": "genus",
+    "nativeRange": "G. officinalis (goat's rue, the species named in this entry's statusNotes): Central and Southern Europe, Western Asia and Northern Africa (Washington State Noxious Weed Control Board). The genus also includes several East African species (SEINet genus list, e.g. G. battiscombei, G. lindblomii). Not native to Colorado or North America.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": null,
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "SEINet: Galega (genus; family Fabaceae; species list)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Galega"
+      },
+      {
+        "id": "s2",
+        "title": "Washington State Noxious Weed Control Board: Goatsrue (Galega officinalis)",
+        "url": "https://www.nwcb.wa.gov/weeds/goatsrue"
+      },
+      {
+        "id": "s3",
+        "title": "Utah State University Extension (2021): Goatsrue (Galega officinalis) Identification and Management in Pastures and Croplands",
+        "url": "https://extension.usu.edu/crops/research/goatsrue-identification-and-management-in-pastures-and-croplands"
+      },
+      {
+        "id": "s4",
+        "title": "eCFR, 7 CFR 360.200 Designation of noxious weeds (Federal Noxious Weed List), via eCFR versioner API",
+        "url": "https://www.ecfr.gov/api/versioner/v1/full/2024-01-01/title-7.xml?section=360.200"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      },
+      {
+        "id": "s7",
+        "title": "Washington State Noxious Weed Control Board, 2026 State Noxious Weed List (scientific names)",
+        "url": "https://www.nwcb.wa.gov/pdfs/scientific-name-2026.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s2",
+        "s1"
+      ],
+      "flowering": [
+        "s3",
+        "s2"
+      ],
+      "grass": [
+        "s1",
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Weed status (important): Galega officinalis is on the US Federal Noxious Weed List, 7 CFR 360.200(c) Terrestrial weeds: 'Galega officinalis Linnaeus (goatsrue)'. The listing is species-level, so it covers G. officinalis and its infraspecific taxa but not other Galega species (e.g. the forage legume G. orientalis). It is also a Washington Class A weed (2026 list) and a Utah Category 1B noxious weed (USU). It is NOT on Colorado Lists A, B or C (8 CCR 1206-2, 2023 rule text) or the June 2020 CDA list incl. Watch List. data/plants.json already says invasive='Federal noxious weed' with statusNotes 'G. officinalis is on the US federal noxious weed list': confirmed. Since the entry's own common name 'goat's rue' is G. officinalis, the garden plant itself is the listed species; federal listing restricts interstate movement/sale, so the owner may want to reconsider recommending it.",
+      "Toxicity (important): USU: 'goatsrue is toxic and unpalatable to livestock'; WA NWCB: 'unpalatable and toxic to sheep', 'fatal if ingested', toxicity to 'humans, livestock'. USU cites research on galegine content by plant part and growth stage.",
+      "Genus-only entry (no species list in data/plants.json). Species-variable fields are null. G. officinalis blooms from May until fall frost (USU) with flowers purple to white (USU) / 'white to bluish lilac to reddish purple' (WA).",
+      "flowering: 'showy' is a judgment from the source descriptions (pea-like flowers in purple, lilac or white, blooming May to frost) and the plant's use as a garden ornamental; neither source uses the word 'showy'.",
+      "soilHealth: left null. USU calls goatsrue 'a perennial legume' with a 'deep taproot', but no source read states nitrogen fixation, so it was not recorded.",
+      "habitat: null. Native-range habitat was not found; the sources describe only invaded habitat (see notes).",
+      "japaneseBeetle: null. Galega is not in japanese_beetle_reference.json."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. Family Fabaceae (SEINet). Invasion: introduced to Cache Valley, Utah, in 1891 as a possible forage crop and spread through the Bear River drainage's canals and rivers (USU); flourishes where soil moisture is high, such as wetlands and waterways (USU); in Washington it grows in cropland, ditch banks, irrigation waterways, pastures, fence lines, roadsides and wet marshy areas (WA NWCB). Seeds stay viable in soil at least 11 years (USU); a plant can produce 15,000 pods or more (WA). Self-check: re-read the saved 7 CFR 360.200 text (s4) and confirmed 'Galega officinalis Linnaeus (goatsrue)' sits under '(c) Terrestrial weeds'; re-checked the Colorado 2023 rule text and 2020 list (s5, s6) and found no Galega."
   },
   "anthemis": {
     "researchScope": "genus",
@@ -6506,6 +6685,100 @@
     ],
     "notApplicable": [],
     "notes": "Convolvulaceae (GBIF: Convolvulus L., accepted). SEINet (Austin): 'Ca. 100 spp., mostly Mediterranean'; Gleason & Cronquist: '200+, cosmop., mainly Old World'. Self-check: re-read the 2023 rule List C: 'Field bindweed (Convolvulus arvensis)'; and the RHS C. cneorum profile (H4; 'Drought Resistance | Yes')."
+  },
+  "erodium": {
+    "researchScope": "genus",
+    "nativeRange": "About 75 species, mostly in the Mediterranean region and Middle East (Gleason & Cronquist, via SEINet). The widespread weed E. cicutarium is native to the Mediterranean and introduced in the US (Gleason & Cronquist). The garden storksbills are not native to Colorado; whether any Erodium is native to Colorado was not checked.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained to sharply drained (RHS: E. reichardii 'well-drained'; E. manescavii 'gritty, sharply drained ... rock garden, alpine house or trough').",
+      "pH": "Neutral to alkaline (RHS, E. reichardii and E. manescavii: 'Alkaline or Neutral').",
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "SEINet: Erodium (genus; Gleason & Cronquist genus text, family Geraniaceae)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Erodium"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet: Erodium cicutarium (Gleason & Cronquist; Morton Arboretum/Field Museum text)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Erodium%20cicutarium"
+      },
+      {
+        "id": "s3",
+        "title": "RHS Plants: Erodium reichardii",
+        "url": "https://www.rhs.org.uk/plants/99997/erodium-reichardii/details"
+      },
+      {
+        "id": "s4",
+        "title": "RHS Plants: Erodium manescavii (Manescau stork's bill)",
+        "url": "https://www.rhs.org.uk/plants/243420/erodium-manescavii/details"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s3",
+        "s4",
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s3",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "Weed status: Redstem filaree, Erodium cicutarium, is on Colorado List C (8 CCR 1206-2 Part 5.1, 2023 rule text; also on the June 2020 CDA list). It is a winter-annual/biennial weed 'established as a common weed throughout most of the U.S.' (Gleason & Cronquist), not one of the perennial rock-garden storksbills this entry describes (sizeNote 'low rock-garden mat'). No other Erodium is on the Colorado lists. data/plants.json ('Genus has listed spp.'; 'Redstem filaree (E. cicutarium) is CO List C') is confirmed: only a relative is listed, not the garden species.",
+      "Genus-only entry (about 75 species; no species list in data/plants.json). Species differ in bloom period (RHS: E. reichardii summer; E. manescavii early summer to early autumn) and hardiness, so species-variable fields are null. Both RHS species are H5 (-15 to -10 C), which is marginal for Front Range zone 5b; not recorded as a field.",
+      "flowering: 'showy' rests on RHS descriptions of garden species (E. manescavii pink/purple flowers 'freely borne on long stems'; E. reichardii white or pink with darker veins). The genus also contains small-flowered weeds (E. cicutarium petals 5-8 mm).",
+      "soilPreferences.pH: both RHS species pages give 'Alkaline or Neutral'. A garden.org how-to seen only in search results reportedly prefers slightly acidic to neutral; not opened, not used.",
+      "japaneseBeetle: null. Erodium is not in japanese_beetle_reference.json (Geranium is listed as resistant at genus level, but that does not transfer to Erodium)."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. Family Geraniaceae (SEINet). RHS (E. reichardii, E. manescavii): full sun; soil chalk, loam or sand; propagate by seed, basal stem cuttings or division; deadhead E. manescavii regularly. E. cicutarium (weed): introduced from the Mediterranean, a weed of waste areas or cultivated ground; flowering April to November (Field Museum text on SEINet). No toxicity documented in the sources read. Self-check: re-read the saved 2023 rule text (s5) Part 5.1 and confirmed 'Redstem filaree (Erodium cicutarium)' in List C; RHS E. manescavii page (s4) re-read for 'Alkaline or Neutral' and 'Well-drained'."
   },
   "hieracium-lanatum-h-waldsteinii": {
     "researchScope": "species",
@@ -7500,6 +7773,148 @@
     ],
     "notApplicable": [],
     "notes": "C. tomentosum spreads by underground runners and self-seeds; NCSU flags it 'Short-lived' and 'Weedy' (the entry's status note says garden snow-in-summer 'spreads hard'). NCSU: does well in poor, dry, sandy, well-drained soils in full sun; struggles in hot, humid summers; divide every few years in spring or fall. Bees visit C. tomentosum flowers (NCSU). grass=false: Caryophyllaceae (GBIF). japaneseBeetle null: Cerastium is not in the Japanese beetle reference. Self-check: re-read NPIN CEAR4 text: 'Soil Moisture: Dry' and 'Conspicuous Flowers: yes' confirmed."
+  },
+  "hemerocallis": {
+    "researchScope": "genus",
+    "nativeRange": "Temperate Eurasia, especially eastern Asia; about 20 species (Gleason & Cronquist, via SEINet); NCSU: 'Asia, hybrid origin' (most garden plants are hybrids). Not native to Colorado or North America; H. fulva is introduced and widely escaped in the US (FNA).",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": false,
+      "resistant": true
+    },
+    "hostsBirds": true,
+    "birdsNote": "Hummingbird nectar: NCSU's genus page lists 'Attracts: Butterflies, Hummingbirds' and wildlife value 'Attracts butterflies and birds'.",
+    "beneficialInsects": true,
+    "insectsNote": "Pollinators: NCSU genus page lists butterflies and 'Attracts Pollinators'. No larval-host or predator information found.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained (UMN: 'moist soil that is high in organic matter and well-drained'; NCSU genus: 'Good Drainage, Occasionally Dry').",
+      "pH": "Slightly acidic preferred but adaptable to most soils (UMN).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "plant-bulb"
+    ],
+    "planting": {
+      "depth": "Set the crown (where stem and roots meet) 1 in. below the soil line (UMN).",
+      "amendment": "Incorporate organic material to a depth of 12-14 in. at planting (CSU PlantTalk Colorado).",
+      "watering": "At planting, water until the soil around the plant is saturated (UMN); once established, occasional deep watering rather than frequent light watering (CSU); 'somewhat drought tolerant' (CSU).",
+      "season": "Plant as soon as the soil can be worked in spring (UMN); divide or move in spring as new growth emerges or late summer after flowering (CSU)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "SEINet: Hemerocallis (genus), Flora of North America vol. 26 description (Straley & Utech) and Gleason & Cronquist genus text",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Hemerocallis"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet: Hemerocallis fulva (FNA distribution; Gleason & Cronquist; Field Museum text)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Hemerocallis%20fulva"
+      },
+      {
+        "id": "s3",
+        "title": "NC State Extension Plant Toolbox: Hemerocallis (daylily, genus page)",
+        "url": "https://plants.ces.ncsu.edu/plants/hemerocallis/"
+      },
+      {
+        "id": "s4",
+        "title": "CSU Extension PlantTalk Colorado #1032: Daylily",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1032-daylily"
+      },
+      {
+        "id": "s5",
+        "title": "University of Minnesota Extension: Growing daylilies",
+        "url": "https://extension.umn.edu/flowers/daylilies"
+      },
+      {
+        "id": "s6",
+        "title": "University of Minnesota Extension, Japanese beetles in yards and gardens: 'Plants usually not damaged by Japanese beetles'",
+        "url": "https://extension.umn.edu/yard-and-garden-insects/japanese-beetles"
+      },
+      {
+        "id": "s7",
+        "title": "Nebraska Extension in Lancaster County (2023), Japanese Beetles - Turn off the Welcome Sign: 'Plant for Resistance'",
+        "url": "https://lancaster.unl.edu/japanese-beetle-resistant-plants"
+      },
+      {
+        "id": "s8",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s9",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "flowering": [
+        "s1",
+        "s3"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "japaneseBeetle": [
+        "s6",
+        "s7"
+      ],
+      "hostsBirds": [
+        "s3"
+      ],
+      "birdsNote": [
+        "s3"
+      ],
+      "beneficialInsects": [
+        "s3"
+      ],
+      "insectsNote": [
+        "s3"
+      ],
+      "soilPreferences": [
+        "s5",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s3",
+        "s4",
+        "s5",
+        "s1"
+      ],
+      "planting": [
+        "s5",
+        "s4"
+      ],
+      "growthRate": [
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry. Daylilies are overwhelmingly hybrid cultivars with uniform culture, so genus-level extension sources (NCSU genus page, CSU PlantTalk, UMN) were used for culture fields. Bloom timing varies by cultivar (NCSU: spring-summer; H. fulva June-July per Gleason & Cronquist; each plant blooms 30-40 days per UMN), so bloomMonths is null.",
+      "plantingMethods / plant-bulb: daylilies grow from rhizomes with 'fibrous or fleshy contractile roots often enlarged at ends' (FNA). They are not bulbs; 'plant-bulb' is listed second per the owner's rule that bulb-like underground organs use plant-bulb (bare-root, tuberous-rooted divisions). NCSU's recommended propagation is division; UMN says divisions need 2-3 fans with roots. 'transplant-seedling' (potted plants or divisions) is listed first. Depth: crown 1 in. below the soil (UMN). Season: spring (UMN) or late summer after flowering (CSU, for division).",
+      "japaneseBeetle: genus-level listing 'daylily' (common name mapped to Hemerocallis) applied per owner rules: UMN 'Plants usually not damaged' and UNL 'Plant for Resistance'. attracts=false is inferred from 'resistant'.",
+      "hostsBirds: true rests on NCSU's genus attribute 'Attracts: Hummingbirds' (hummingbird nectar counts per owner rule). Daylily flowers are mostly diurnal and ephemeral (FNA); no Colorado source on hummingbird use.",
+      "soilPreferences: UMN's 'slightly acidic' and CSU's heavy organic amendment (12-14 in.) are general daylily advice and differ from lean xeric-garden practice; Front Range soils are alkaline. fertility left null (no explicit fertility rating; NCSU texture 'High Organic Matter').",
+      "Weed status: no Hemerocallis on Colorado Lists A, B or C (8 CCR 1206-2, 2023) or the June 2020 CDA list incl. Watch List. FNA lists H. fulva as introduced across much of the US (Colorado is not in its list; Utah, Idaho, Montana, Kansas, Nebraska and South Dakota are); Field Museum text on SEINet: 'A common escape from cultivation ... It forms large, dense colonies'; Gleason & Cronquist: 'freely escaped'. data/plants.json statusNotes 'H. fulva spreads aggressively' is consistent."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry. Family Asphodelaceae (FNA; formerly Hemerocallidaceae/Liliaceae). Toxicity: NCSU lists 'Problem for Cats'; FNA notes hemerocallin, a root neurotoxin, and that flowers, shoots and tuberous roots are eaten in Asia after preparation. NCSU: flowers edible (may act as diuretic or laxative); resistant to drought and salt; height and width 1-3 ft. CSU: divide every 3-4 years; dark red and purple cultivars benefit from afternoon shade. Self-check: re-read the saved NCSU genus page (s3) and confirmed 'Growth Rate: Medium', 'Attracts: Butterflies, Hummingbirds' and 'Problem for Cats'; re-opened the UMN Japanese beetle page (s6) and confirmed daylily is in the 'usually not damaged' list."
   },
   "malva": {
     "researchScope": "genus",
@@ -15300,6 +15715,213 @@
     "notApplicable": [],
     "notes": "NPIN: E. triglochidiatus favors, but is not restricted to, volcanic soils, on rocky desert slopes and in dry mountain woodland; E. viridiflorus grows on dry plains and hills; propagation by seed (E. triglochidiatus). grass=false: Cactaceae (GBIF). japaneseBeetle null: Echinocereus is not in the Japanese beetle reference. Self-check: re-read NPIN ECVI2 text: 'Soil Moisture: Dry', 'Water Use: Low', bloom color Yellow/Green, and no Conspicuous Flowers line confirmed."
   },
+  "echinops": {
+    "researchScope": "genus",
+    "nativeRange": "Old World: about 100 species (Gleason & Cronquist, via SEINet); the common garden species E. ritro ranges from Europe to Mongolia and Turkey (NCSU). Not native to Colorado; E. sphaerocephalus is introduced and recorded in Colorado (FNA).",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Good drainage (NCSU, E. ritro: 'Good Drainage', 'Occasionally Dry'); Illinois Extension (E. ritro): 'Needs very well-drained soil to overwinter successfully'.",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "SEINet: Echinops (genus), Flora of North America description (D. J. Keil) and Gleason & Cronquist genus text",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Echinops"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet: Echinops sphaerocephalus, FNA treatment (distribution, escape from cultivation)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Echinops%20sphaerocephalus"
+      },
+      {
+        "id": "s3",
+        "title": "NC State Extension Plant Toolbox: Echinops ritro (globe thistle)",
+        "url": "https://plants.ces.ncsu.edu/plants/echinops-ritro/"
+      },
+      {
+        "id": "s4",
+        "title": "University of Illinois Extension, Flowers: Globe Thistle (Echinops ritro)",
+        "url": "https://extension.illinois.edu/flowers/globe-thistle"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      },
+      {
+        "id": "s7",
+        "title": "Washington State Noxious Weed Control Board, 2026 State Noxious Weed List (scientific names)",
+        "url": "https://www.nwcb.wa.gov/pdfs/scientific-name-2026.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "flowering": [
+        "s3",
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s3",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry (about 100 species; no species list in data/plants.json; sizeNote 'across globe thistles'). Garden species differ in height and bloom timing, so bloomMonths, growthRate and planting are null. For reference, E. ritro: summer (NCSU), July-August (Illinois); E. sphaerocephalus: Jun-Aug (FNA), July-Sept (Gleason & Cronquist).",
+      "Weed status: no Echinops species is on Colorado Lists A, B or C (8 CCR 1206-2, 2023), the June 2020 CDA list incl. Watch List, or the 2026 Washington list. But FNA says E. sphaerocephalus 'is sometimes cultivated, and sometimes it escapes from cultivation', and lists it as introduced in Colorado (disturbed sites); Illinois Extension says E. ritro 'may reseed and spread'. data/plants.json has invasive=null and statusNotes=null; owner may want a 'can escape/self-seed' note.",
+      "beneficialInsects: left null at genus level. NCSU lists E. ritro as attracting butterflies and pollinators; no genus-wide source was read.",
+      "japaneseBeetle: null. Echinops is not in japanese_beetle_reference.json."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. Family Asteraceae (FNA genus page): spiny, usually tomentose perennials 100-200 cm with spherical secondary heads of white, blue-gray, blue or purple florets. NCSU (E. ritro): showy, good cut and dried flower; resistant to deer, drought, dry and poor soil; propagation by division or root cutting; soil texture clay, loam, sand, shallow rocky. CSU's Flowers for Mountain Communities list includes E. ritro (not opened; seen only in search results). No toxicity documented in the sources read. Self-check: re-read the saved SEINet E. sphaerocephalus page (s2) and confirmed 'Echinops sphaerocephalus is sometimes cultivated, and sometimes it escapes from cultivation' and 'introduced; ... Colo.'."
+  },
+  "enceliopsis": {
+    "researchScope": "genus",
+    "nativeRange": "Southwestern North America: Arizona, California, Idaho, Nevada and Utah (FNA, via SEINet: E. nudicaulis Ariz., Calif., Idaho, Nev., Utah; E. argophylla Ariz., Nev.; E. covillei Calif.). Three species. Not native to Colorado (no Colorado record in FNA distributions).",
+    "habitat": [
+      "Stony hillsides, canyons and stony plains in desert regions, about 400-2000 m (FNA, all three species)",
+      "E. nudicaulis: gypsum badlands within blackbrush, salt-desert, mixed desert shrub and pinyon-juniper communities (Utah Native Plant Society)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Very well-drained (UNPS, E. nudicaulis: 'Prefers full sun and very well-drained soils'); all three species grow on stony hillsides/plains (FNA).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "SEINet: Enceliopsis (genus), Flora of North America vol. 21 description (Curtis Clark)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Enceliopsis"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet: Enceliopsis nudicaulis, FNA treatment (phenology, habitat, distribution)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Enceliopsis%20nudicaulis"
+      },
+      {
+        "id": "s3",
+        "title": "SEINet: Enceliopsis argophylla, FNA treatment",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Enceliopsis%20argophylla"
+      },
+      {
+        "id": "s4",
+        "title": "SEINet: Enceliopsis covillei, FNA treatment",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Enceliopsis%20covillei"
+      },
+      {
+        "id": "s5",
+        "title": "Utah Native Plant Society plant database, Fact Sheet: Nakedstem Sunray (Enceliopsis nudicaulis)",
+        "url": "https://user.xmission.com/~unps/plant%20data%20base/plant%20sheets/enceliopsnudic.html"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "habitat": [
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "flowering": [
+        "s1",
+        "s5"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s5",
+        "s2",
+        "s3",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry (3 species, no species list in data/plants.json). Species differ in bloom period (FNA: E. argophylla Apr-May, E. covillei Apr-Jun, E. nudicaulis Apr-Aug; UNPS: E. nudicaulis 'blossoms early in the spring'), so bloomMonths and other species-variable fields are null.",
+      "soilPreferences / planting: UNPS (Utah, Wasatch Front) reports E. nudicaulis 'did not survive more than a year in a typical garden soil, even without supplemental water' and is 'very intolerant of overwatering and excessive fertility' (fertility left null at genus level; lean is implied for E. nudicaulis). Seed is dormant and needs 4-8 weeks moist chilling; container-grown plants may flower the first year. plantingMethods not filled: UNPS has not tried direct seeding. Owner may want to flag this genus as difficult in Front Range clay gardens.",
+      "flowering: 'showy' rests on UNPS ('stunningly beautiful ... very large flowering heads', 2-4 in. across, E. nudicaulis) and FNA (radiate heads with 20-35 yellow rays, involucres 10-30+ mm, all species).",
+      "japaneseBeetle: null. Enceliopsis is not in japanese_beetle_reference.json."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. Family Asteraceae (FNA genus page). Weed status: no Enceliopsis on Colorado Lists A, B or C (8 CCR 1206-2, 2023 rule text) or on the June 2020 CDA list including its Watch List; matches the null invasive/statusNotes in data/plants.json. No toxicity documented in the sources read. No Front Range or extension horticultural source was found; RHS has species pages (not opened). Self-check: re-opened the E. nudicaulis SEINet/FNA page (s2) and confirmed 'Flowering Apr-Aug. Stony hillsides, canyons; 900-2000 m; Ariz., Calif., Idaho, Nev., Utah.'"
+  },
   "erigeron": {
     "researchScope": "genus",
     "nativeRange": null,
@@ -15604,6 +16226,94 @@
     ],
     "notApplicable": [],
     "notes": "Asteraceae; native forb/subshrub of western North America, not Colorado (data/plants.json coNative 'No' agrees). USDA: prolific seed producer that 'will rapidly spread to any surrounding open ground'; remove flower heads before seed ripens to limit spread. Insects may damage foliage and seed. Weed status: not on the Colorado noxious weed lists A/B/C or the Watch List (CDA list effective June 2020; amended 8 CCR 1206-2, 2023 notice). This matches data/plants.json (invasive null, statusNotes null). Japanese beetle: genus not in the reference lists, so null. No bird use documented, so hostsBirds is null. fallColor null: no source mentions it. Self-check: re-opened the USDA Plant Guide (s2) and confirmed seed depth '0.6 to 1.25 cm (0.25 to 0.5 in)', the 90-day cold-moist stratification, and first-year flowering. The Fact Sheet (s3) gives 0.25 in. only."
+  },
+  "eryngium": {
+    "researchScope": "genus",
+    "nativeRange": "Widespread; about 200 species (Gleason & Cronquist, via SEINet). The common garden sea holly E. planum is native from east-central Europe to Mongolia and the western Himalaya (NCSU). Colorado nativity of the genus was not checked (data/plants.json marks coNative 'No').",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained (NCSU, E. planum: 'well-drained sandy or loamy soil'; RHS, E. bourgatii: 'dry, well-drained soil', protect from winter wet).",
+      "pH": "Wide range (NCSU, E. planum: 'tolerant of a wide range of soil pH'; RHS, E. bourgatii: 'Acid or Alkaline or Neutral').",
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "SEINet: Eryngium (genus; Gleason & Cronquist genus text, family Apiaceae)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Eryngium"
+      },
+      {
+        "id": "s2",
+        "title": "NC State Extension Plant Toolbox: Eryngium planum (sea holly)",
+        "url": "https://plants.ces.ncsu.edu/plants/eryngium-planum/"
+      },
+      {
+        "id": "s3",
+        "title": "RHS Plants: Eryngium bourgatii",
+        "url": "https://www.rhs.org.uk/plants/6780/eryngium-bourgatii/details"
+      },
+      {
+        "id": "s4",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s2",
+        "s3"
+      ],
+      "grass": [
+        "s1",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s2",
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry (about 200 species; no species list in data/plants.json; sizeNote 'across xeric sea hollies'). Species differ in bloom period, life cycle and fertility needs (RHS: E. bourgatii 'poor to moderately fertile'; E. eburneum, seen only in search results, wants fertile, moist but well-drained soil), so bloomMonths, fertility and planting are null. E. planum blooms June-September (NCSU); E. bourgatii summer (RHS).",
+      "beneficialInsects: left null at genus level. NCSU says E. planum flowers 'attract butterflies and bees'; no genus-wide source was read.",
+      "plantingMethods: null. Propagation differs by species: E. planum by separating basal plantlets or seed (NCSU), E. bourgatii by root cuttings in late winter (RHS).",
+      "japaneseBeetle: null. Eryngium is not in japanese_beetle_reference.json."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. Family Apiaceae; 'biennial or perennial, often spiny herbs' with flowers in dense bracted heads (Gleason & Cronquist). NCSU (E. planum): tolerant of poor or dry soils; spiny leaves resist rabbit and deer browsing; 'sometimes self-seeds ... but it rarely becomes a problem'; flowers good for cutting or drying; fresh flowers smell slightly of manure. A separate entry eryngium-giganteum covers silver sea holly. Weed status: no Eryngium on Colorado Lists A, B or C (8 CCR 1206-2, 2023) or the June 2020 CDA list incl. Watch List; matches the null invasive/statusNotes in data/plants.json. No toxicity documented in the sources read. Self-check: re-read the saved NCSU E. planum page (s2) and confirmed 'well-drained sandy or loamy soil' and 'tolerant of a wide range of soil pH'."
   },
   "erysimum": {
     "researchScope": "genus",
@@ -16087,6 +16797,102 @@
     ],
     "notApplicable": [],
     "notes": "IRRITANT / TOXIC SAP: Milky latex sap in all parts: NCSU says it 'can cause mild to severe contact dermatitis', that sap in the eyes 'can cause temporary to permanent damage to the cornea', and that eating it causes blistering of the lips and mouth (toxic principle: diterpene esters). Keep away from children and pets, and wear gloves and eye protection when handling. RHS: 'IRRITANT to skin/eye; harmful if eaten'. Colorado weed status: not itself on the CDA 2020 list (A, B, C or Watch List) or the 2023 amended rule 8 CCR 1206-2 Lists A/B/C. The listed spurges are myrtle spurge E. myrsinites (List A), cypress spurge E. cyparissias (List A) and leafy spurge E. esula (List B). The existing invasive='Genus has listed spp.' and statusNotes in data/plants.json agree with the 2020/2023 lists. Japanese beetle: Euphorbia not on any reference list, so null. RHS Award of Garden Merit (per NCSU). Stems die back after flowering (NCSU); deadhead to prevent self-seeding. Self-check: re-read NCSU and confirmed 'winter hardy in USDA Hardiness Zones 7 to 11', 'Growth Rate: Medium' and the fall color 'red to bronze'."
+  },
+  "ferula": {
+    "researchScope": "genus",
+    "nativeRange": "Mediterranean region east to central Asia; about 220 species (Wikipedia, tertiary). Not native to Colorado (data/plants.json coNative 'No').",
+    "habitat": [
+      "dry, arid regions (Wikipedia: most species grow in dry climates)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained (RHS, F. communis).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Ferula (genus)",
+        "url": "https://en.wikipedia.org/wiki/Ferula"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Ferula communis (giant fennel)",
+        "url": "https://en.wikipedia.org/wiki/Ferula_communis"
+      },
+      {
+        "id": "s3",
+        "title": "RHS Find a Plant: Ferula communis (giant fennel)",
+        "url": "https://www.rhs.org.uk/plants/24471/ferula-communis/details"
+      },
+      {
+        "id": "s4",
+        "title": "GBIF Backbone species match: Ferula L. (genus, family Apiaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Ferula&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1"
+      ],
+      "habitat": [
+        "s1"
+      ],
+      "flowering": [
+        "s1",
+        "s3"
+      ],
+      "grass": [
+        "s4"
+      ],
+      "soilPreferences": [
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry with thin sources: no extension or Colorado page was found (NCSU genus page 404; POWO blocked; USDA PLANTS API down). nativeRange and habitat come from Wikipedia (tertiary). Species differ in size, hardiness and bloom time, so bloomMonths, soil texture/pH/fertility, planting, growthRate and wildlife fields are null.",
+      "flowering: 'showy' is a judgment. Wikipedia: flowers 'usually yellow, rarely white, produced in large umbels'; RHS (F. communis): 'many rounded umbels of small yellow flowers in early summer' on stems 2.5-4 m tall. The individual flowers are small.",
+      "soilPreferences.drainage rests on one species (RHS, F. communis); it is consistent with the genus's dry-climate habitat (Wikipedia) but is not a genus-level statement.",
+      "Hardiness concern: RHS rates F. communis, the best-known garden Ferula, H3 (-5 to 1 C, mild UK areas only), and advises a dry winter mulch. The Front Range is much colder, so the owner may want to confirm which Ferula species the book means.",
+      "japaneseBeetle: null. Ferula is not in japanese_beetle_reference.json."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. Wikipedia: herbaceous perennials 1-4 m tall with hollow, fleshy stems; resins from several species give asafoetida (F. assa-foetida, F. foetida) and galbanum (F. gummosa). RHS (F. communis): full sun, fertile well-drained soil; 'may die after seeding'; removing flower stems improves the foliage; sow seed in pots in a cold frame as soon as ripe and move seedlings into deep pots for the taproot; listed in RHS Plants for Pollinators (single species, so beneficialInsects was not filled). Toxicity: Wikipedia (F. communis) says 'poisoning may occur'; in Sardinia one chemotype is poisonous, especially to sheep, goats, cattle and horses. Weed status: no Ferula on Colorado Lists A, B or C in 8 CCR 1206-2 (2023 rule text) or on the June 2020 CDA list including its Watch List; matches the entry's null invasive/statusNotes. Self-check: re-opened the RHS F. communis page (s3) and confirmed 'Well-drained' and the H3 hardiness rating."
   },
   "festuca": {
     "researchScope": "genus",
@@ -16935,6 +17741,99 @@
     "notApplicable": [],
     "notes": "Fabaceae. Alpine sweetvetch, also called bear root or Eskimo potato. Clump-forming perennial, 1.5-3 ft, from a woody caudex with deep taproots and rhizomes; dense racemes of pink-purple pea flowers; flat, jointed pods (FEIS, NPIN, Yukon University). Roots are a traditional food for Alaska Natives and a key grizzly bear food; FEIS warns that the related northern sweetvetch (H. boreale subsp. mackenziei) may have poisonous roots, so identification matters. NPIN: 'Seed germination is good', 'Germination is increased with scarification'; also propagated by cuttings or divisions. growthRate null: FEIS reports slow regrowth after cutting and slow seedling growth on gravel, but gives no general rate. fallColor null: no source. Japanese beetle: Hedysarum is not on any reference list. Self-check: re-fetched FEIS (s2) and confirmed the distribution names only Glacier County MT and Albany and Weston counties WY (no Colorado), and 'flowers between June and August throughout its range'."
   },
+  "helichrysum": {
+    "researchScope": "genus",
+    "nativeRange": "Africa (South Africa alone has 244 species), Madagascar, Australasia and Eurasia; about 600 species (Wikipedia, tertiary). Not native to Colorado or North America (data/plants.json coNative 'No'; no source opened here lists a North American native species).",
+    "habitat": null,
+    "flowering": null,
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Good / sharp drainage. H. armenium 'prefers good drainage' (CSU Extension, Adams County); H. milfordiae needs 'gritty, sharply drained soil' and protection from winter wet (RHS).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Helichrysum (genus)",
+        "url": "https://en.wikipedia.org/wiki/Helichrysum"
+      },
+      {
+        "id": "s2",
+        "title": "CSU Extension, Adams County: Armenian Everlasting (Helichrysum armenium) (archived copy, Wayback Machine, Dec. 2024)",
+        "url": "https://web.archive.org/web/20241211150729/https://adams.extension.colostate.edu/horticulture/armenian-everlasting/"
+      },
+      {
+        "id": "s3",
+        "title": "RHS Find a Plant: Helichrysum milfordiae",
+        "url": "https://www.rhs.org.uk/Plants/8523/i-Helichrysum-milfordiae-i/Details"
+      },
+      {
+        "id": "s4",
+        "title": "SEINet: Helichrysum (genus page with Flora of North America vol. 19-21 description, G. L. Nesom)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Helichrysum"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF Backbone species match: Helichrysum Mill. (genus, family Asteraceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Helichrysum&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s7",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1"
+      ],
+      "grass": [
+        "s5",
+        "s4"
+      ],
+      "soilPreferences": [
+        "s2",
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry ('hardy dryland everlasting species'). Helichrysum has about 600 species of annuals, perennials, subshrubs and shrubs (Wikipedia; FNA via SEINet), and it was a 'wastebasket' genus (the annual strawflower is now Xerochrysum bracteatum). Bloom time, form and hardiness differ: H. armenium is a 2-3 in. groundcover with small yellow flower clusters in late spring/early summer, zones 4-9, xeric, moderate growth rate (CSU Adams County); H. milfordiae is a silvery mat with white, crimson-backed heads in spring, RHS H4, alkaline or neutral soil (RHS). So bloomMonths, pH, fertility, growthRate and planting fields are null.",
+      "flowering: null. Heads are papery 'everlasting' flowers in some species (RHS, H. milfordiae) but 'small yellow flower bunches' in H. armenium (CSU), and FNA describes small disciform/discoid heads; the owner may want 'showy' for the everlastings.",
+      "nativeRange: from Wikipedia (tertiary); POWO is blocked and the USDA PLANTS API is down, so no primary distribution source was opened.",
+      "japaneseBeetle: null. Helichrysum is not in japanese_beetle_reference.json."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. FNA (via SEINet): annuals to shrubs, often aromatic, usually gray-white woolly foliage, taprooted. Wikipedia: caterpillars of some moths (leaf-miners, case-bearers) feed on Helichrysum, for example Bucculatrix gnaphaliella, which feeds only on H. arenarium. CSU's old Adams County page now redirects, so the archived copy is cited. No toxicity documented on the pages opened. Weed status: no Helichrysum on Colorado Lists A, B or C in 8 CCR 1206-2 (2023 rule text) or on the June 2020 CDA list including its Watch List; matches the entry's null invasive/statusNotes. Self-check: re-opened the archived CSU Adams County page (s2) and confirmed 'Soil Requirements: Prefers good drainage' and 'Water Requirements: Xeric'."
+  },
   "helictotrichon-sempervirens": {
     "researchScope": "species",
     "nativeRange": "Endemic to the Western Alps and French Préalpes (Ley et al. 2018); 'Southeast France to Italy' (NCSU); 'SW Europe' (RHS). Not native to Colorado.",
@@ -17233,6 +18132,108 @@
     "notApplicable": [],
     "notes": "Asteraceae (GBIF), so grass is false. Japanese beetle: not on the reference lists, so null. Self-check: re-read NPIN HYHO and confirmed 'Soil Description: Moist to wet soils' and habitat 'High elevation meadows, streambanks & wet slopes', the basis for leaving drainage null."
   },
+  "iberis": {
+    "researchScope": "genus",
+    "nativeRange": "Old World: Mediterranean basin, western Europe, western Asia and the Caucasus; about 30 species (Wikipedia, tertiary). The main perennial, I. sempervirens, is native to southern Europe from the Iberian Peninsula to Turkey and NW Africa (NCSU). Not native to Colorado (Colorado Springs Utilities: 'Colorado Native: No').",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained; I. sempervirens is 'intolerant to wet or poorly drained soils' and wet soils lead to crown rot (NCSU).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Iberis sempervirens (candytuft)",
+        "url": "https://plants.ces.ncsu.edu/plants/iberis-sempervirens/"
+      },
+      {
+        "id": "s2",
+        "title": "Colorado Springs Utilities, Water Wise plants: Candytuft (Iberis sempervirens)",
+        "url": "https://www.csu.org/water-wise-plants/candytuft"
+      },
+      {
+        "id": "s3",
+        "title": "Colorado Springs Utilities, Water Wise plants: Snowflake Candytuft (Iberis sempervirens 'Snowflake')",
+        "url": "https://www.csu.org/water-wise-plants/snowflake-candytuft"
+      },
+      {
+        "id": "s4",
+        "title": "SEINet: Iberis (genus page with Flora of North America vol. 7 description, I. A. Al-Shehbaz)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Iberis"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Iberis (genus)",
+        "url": "https://en.wikipedia.org/wiki/Iberis"
+      },
+      {
+        "id": "s6",
+        "title": "GBIF Backbone species match: Iberis Dill. ex L. (genus, family Brassicaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Iberis&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s7",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s5",
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s1",
+        "s4"
+      ],
+      "grass": [
+        "s6",
+        "s4"
+      ],
+      "soilPreferences": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry (evergreen subshrub/perennial candytufts; annual candytuft is the separate iberis-umbellata entry). The genus mixes annuals, perennials and subshrubs (FNA via SEINet), so bloomMonths, soil texture/pH/fertility, planting, growthRate and wildlife fields are null. If the owner treats this entry as I. sempervirens: Colorado Springs Utilities gives bloom 'In May' (generic page, which also says 'early summer') and 'May, June' for 'Snowflake'; NCSU gives April to July, growth rate medium, soil pH 'Alkaline (>8.0), Neutral (6.0-8.0)', clay, loam or sand, and says plants are 'easily transplanted'.",
+      "soilPreferences.drainage rests on I. sempervirens only (NCSU species page); no genus-level horticultural page was found (NCSU and RHS genus pages return 404).",
+      "japaneseBeetle: null. Iberis is not in japanese_beetle_reference.json."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. FNA (via SEINet): annuals, perennials or subshrubs; petals white or pink to purple, the outer pair larger. Regional (Colorado Springs Utilities, I. sempervirens): evergreen mound, hardy to 8,000 ft, 'can tolerate low water, but does not tolerate extreme heat well'; trim spent flowers after bloom and brown stems in spring. NCSU (I. sempervirens): evergreen in warmer climates, semi-evergreen in colder ones; mulch in cold climates to prevent winter damage; drought-tolerant; flowers attract butterflies. Wikipedia: the butterfly Euchloe tagis (Europe) feeds only on Iberis; the plants contain glucosinolates and cucurbitacins, but no toxicity to people or pets is documented in the pages opened. Weed status: no Iberis on Colorado Lists A, B or C in 8 CCR 1206-2 (2023 rule text) or on the June 2020 CDA list including its Watch List; matches the entry's null invasive/statusNotes. Self-check: re-opened the Colorado Springs Utilities candytuft page (s2) and confirmed 'Colorado Native: No', 'Natural Habitat: species is native to Southern Europe' and 'In May, tiny sparkling white flowers'."
+  },
   "incarvillea-olgae": {
     "researchScope": "species",
     "nativeRange": "Central Asia: Pamir-Alay (Missouri Botanical Garden, Ornamental plants from Russia); 'Central Asia to Afghanistan' (RHS). Not native to Colorado.",
@@ -17493,6 +18494,132 @@
     ],
     "notApplicable": [],
     "notes": "Convolvulaceae. A long-lived perennial (USDA: life expectancy may exceed 50 years) with a massive taproot 6-24 in. thick, reaching 10 ft or more, and laterals spreading 15-25 ft (USDA). It is not frost tolerant: top growth dies at the first fall frost and new growth appears well after the last spring frost (USDA). firstSeasonBloom null: USDA says plants won't flower until they have stored enough resources and drop buds in drought, and gives no first-year figure. Wild Ones FR says germination is erratic; plant in sandy soil. soilHealth null: the huge root system is documented, but no soil benefit is claimed. Japanese beetle: see needsReview. Self-check: re-fetched the NPIN page (s2) as raw HTML and confirmed 'Bloom Time: Jun, Jul, Aug', 'Soil Description: Sandy or gravelly soils', 'CaCO3 Tolerance: None' and 'Tuber makes plant drought-tolerant but difficult to transplant'."
+  },
+  "iris": {
+    "researchScope": "genus",
+    "nativeRange": "Arilbred irises are garden hybrids of aril irises (desert/mountain species) with bearded irises (AIS), so they have no wild range. The genus is native to north-temperate North America, Europe and Asia (NCSU genus page); about 150-200 species, mostly Eurasian (SEINet).",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Particularly good drainage; give arilbreds the best-drained, most open location (AIS). NCSU genus: good drainage.",
+      "pH": "Neutral to alkaline; avoid or reduce excessive soil acidity (AIS). NCSU genus: alkaline or neutral; CSU: bearded irises do best in 'dry, alkaline soils'.",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "plant-bulb",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Shallow: set the rhizome no deeper than 1 in. (CSU PlantTalk 1071), with the top third above the soil and roots spread (CSU PlantTalk 1041). This is CSU's bearded-iris guidance; AIS says arilbreds of less than half aril content are grown exactly like bearded irises.",
+      "amendment": "Site choice matters more than amendment: the best-drained, most open, sunniest spot, not a sheltered damp corner; reduce excessive soil acidity (AIS).",
+      "watering": null,
+      "season": "Plant or divide after flowering, no later than August (CSU bearded-iris guidance). AIS: divide arilbreds every other year, or even annually."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Iris (genus page)",
+        "url": "https://plants.ces.ncsu.edu/plants/iris/"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet: Iris (genus; Arizona flora description and Gleason & Cronquist genus text)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Iris"
+      },
+      {
+        "id": "s3",
+        "title": "American Iris Society, Basic Iris Culture bulletin, p. 17 (arilbred culture)",
+        "url": "https://old.irises.org/emembers/AIS_Bulletins/BasicIrisCulture/page_19.html"
+      },
+      {
+        "id": "s4",
+        "title": "American Iris Society, Basic Iris Culture bulletin, p. 16 (aril irises: hardiness, summer dormancy)",
+        "url": "https://old.irises.org/emembers/AIS_Bulletins/BasicIrisCulture/page_18.html"
+      },
+      {
+        "id": "s5",
+        "title": "CSU Extension PlantTalk Colorado #1041: Iris",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1041-iris/"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension PlantTalk Colorado #1071: Iris Division",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1071-iris-division/"
+      },
+      {
+        "id": "s7",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      },
+      {
+        "id": "s9",
+        "title": "Washington State Noxious Weed Control Board, 2026 State Noxious Weed List (scientific names)",
+        "url": "https://www.nwcb.wa.gov/pdfs/scientific-name-2026.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s3",
+        "s4",
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s1",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s3",
+        "s1",
+        "s5"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "planting": [
+        "s5",
+        "s6",
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Identity: this genus-level entry's common name is 'arilbred hybrids' and its sizeNote is 'Genus range for arilbred iris hybrids', so it was researched as arilbred irises (aril x bearded hybrids), not the genus as a whole. Separate entries exist for I. germanica, I. pallida, I. pumila, I. spuria, I. orientalis, the bulbous irises and 'Iris oncocyclus group' (pure arils, p. 42). The owner may want to rename this entry (e.g. 'Iris arilbred hybrids').",
+      "Weed status: yellow flag iris (Iris pseudacorus) is on Colorado List A (8 CCR 1206-2, 2023 rule text, Rule 3.6.26; it was on the Watch List in June 2020) and on the 2026 Washington list. It is a wetland relative, not an arilbred or a parent of arilbreds; no arilbred or other Iris is listed. data/plants.json ('Genus has listed spp.'; 'Yellow flag iris (I. pseudacorus) is CO List A') is confirmed; only a relative is listed.",
+      "plantingMethods: 'plant-bulb' first for rhizome divisions, per the owner's rule and matching the iris-germanica record (batch-21); 'transplant-seedling' for potted plants. Depth and season are CSU's bearded-iris guidance, which AIS says applies to arilbreds under half aril content; those over half aril 'will appreciate the best drained, most open location your garden can provide'.",
+      "bloomMonths: null. No source giving arilbred bloom months was found (bearded I. germanica is [5, 6] in batch-21).",
+      "planting.watering: null. AIS says most arilbreds 'do not go completely dormant' and need no summer rain protection, unlike pure arils, whose rhizomes need 'warm, very dry, well-drained soil' during summer dormancy (AIS p. 16). No watering schedule found.",
+      "japaneseBeetle: null. Iris is not in japanese_beetle_reference.json; UMN and UNL pages checked do not list iris."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. Family Iridaceae; rhizomatous herbs with showy flowers (SEINet). AIS: aril irises are not especially vulnerable to winter cold, and winter care suitable for Tall Bearded irises 'should also work for irises of aril ancestry'; don't coddle arilbreds in sheltered corners, which are shadier and damper in summer; practice clean culture. Toxicity (NCSU genus): poisonous to humans (low severity; nausea, vomiting, diarrhea if eaten), contact dermatitis from seeds, rootstock or sap; problem for cats, dogs and horses; toxic parts roots, sap and seeds. NCSU: resistant to deer and rabbits. Self-check: re-read the saved AIS page 17 text (s3) and confirmed 'place arilbreds where ... drainage is particularly good' and 'Take steps to avoid or reduce excessive soil acidity'; re-read the 2023 rule text (s7) and confirmed 'Yellow flag iris (Iris pseudacorus) [Rule 3.6.26.]' in List A."
   },
   "iris-germanica": {
     "researchScope": "species",
@@ -18243,6 +19370,109 @@
     ],
     "notApplicable": []
   },
+  "jurinea": {
+    "researchScope": "genus",
+    "nativeRange": "Europe, Asia and northwestern Africa (Wikipedia); 150-300 species depending on classification, about 150 in the former USSR (Missouri Botanical Garden). Not native to Colorado (data/plants.json coNative 'No').",
+    "habitat": [
+      "rocky, gravelly and sandy slopes and steppes in foothills (MOBOT: J. bucharica, J. monticola)",
+      "alpine cliffs, talus and subalpine/alpine meadows (MOBOT: J. filicifolia, Jurinella/Jurinea subacaulis)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained. Jurinella (Jurinea) subacaulis 'requires well-drained soil, sunny place'; the other species described grow on rocky, gravelly or sandy ground (MOBOT).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Missouri Botanical Garden, Ornamental Plants from Russia: Jurinea Cass. (selection of perennials)",
+        "url": "https://www.mobot.org/MOBOT/Research/russia/jurinea.shtml"
+      },
+      {
+        "id": "s2",
+        "title": "Missouri Botanical Garden, Ornamental Plants from Russia: Jurinella Jaub. et Spach (selection of perennials)",
+        "url": "https://www.mobot.org/MOBOT/research/russia/jurinella.shtml"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Jurinea (genus; synonyms include Jurinella)",
+        "url": "https://en.wikipedia.org/wiki/Jurinea"
+      },
+      {
+        "id": "s4",
+        "title": "GBIF Backbone species match: Jurinea Cass. (genus, family Asteraceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Jurinea&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF Backbone species match: Jurinella Jaub. & Spach (synonym; accepted genus Jurinea)",
+        "url": "https://api.gbif.org/v1/species/match?name=Jurinella&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s3",
+        "s1"
+      ],
+      "habitat": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s4"
+      ],
+      "soilPreferences": [
+        "s2",
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry ('alpine and steppe species') with thin sources: no extension, RHS growing guide or Colorado page was found; USDA PLANTS has no symbol for Jurinea. Values rest on Missouri Botanical Garden's notes on four species (J. bucharica, J. filicifolia, J. monticola, Jurinella/Jurinea subacaulis). They differ in size (3 cm rosettes to 60 cm plants) and bloom time (April-May in the wild for J. bucharica, June-July for J. filicifolia, mid-summer for J. monticola, May-July for J. subacaulis), so bloomMonths, planting fields and growthRate are null.",
+      "flowering: 'showy' rests on MOBOT, which lists these species as ornamental perennials with large solitary heads of bright pink or pink-purple (violet in J. subacaulis) flowers.",
+      "japaneseBeetle: null. Neither Jurinea nor Jurinella is in japanese_beetle_reference.json."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. Also listed in the book as Jurinella (p. 39); the owner merged the former 'jurinella' entry into this one. Jurinella is treated as Jurinea: name_review accepts Jurinea (4 of 4 authorities), GBIF matches Jurinella Jaub. & Spach as a synonym of Jurinea, and Wikipedia lists Jurinella among Jurinea's synonyms. MOBOT still treats Jurinella as a small separate genus (three species in the former USSR) and gives J. subacaulis with the synonym Jurinea subacaulis. MOBOT cultivation notes: J. bucharica is 'very drought resistant', zone 5; J. monticola is 'drought and heat resistant', zone 6 (5); J. filicifolia is 'well suited to the rock garden'; all propagate by seed, J. filicifolia also by division. No toxicity documented on the pages opened. Weed status: no Jurinea or Jurinella on Colorado Lists A, B or C in 8 CCR 1206-2 (2023 rule text) or on the June 2020 CDA list including its Watch List; matches the entry's null invasive. Self-check: re-opened the MOBOT Jurinella page (s2) and confirmed 'Requires well-drained soil, sunny place' and 'Corolla and pollen violet'."
+  },
   "knautia-macedonica": {
     "researchScope": "species",
     "nativeRange": "Southeastern Europe: Balkan Peninsula (Albania, Bulgaria, Greece, North Macedonia) and SE Romania, into European Turkey (Kirklareli). Not native to Colorado or North America.",
@@ -18399,6 +19629,132 @@
     ],
     "notApplicable": [],
     "notes": "Colorado Springs Utilities (Water Wise Demonstration Garden): not a Colorado native, hardy to 6,500 ft, USDA zones 5-9, 18-24 in. tall; 'spreads readily by seed' (a 3-inch wood-mulch layer reduces spread) and staff occasionally remove unwanted seedlings. Wikipedia reports escapes/naturalization in Slovakia and the Czech Republic. Not on Colorado noxious weed Lists A, B or C (rule text in the 2023 SOS attachment; the CDA site returned HTTP 403 and the Watch List was not checked). Japanese beetle: genus Knautia not on any list in japanese_beetle_reference.json, so both null. RHS 'time to maturity 2-5 years' (not used for seasonsToEstablish). firstSeasonBloom/seasonsToEstablish: no source found. Self-check: re-opened the Colorado Springs Utilities page and confirmed bloom time 'July' and that the water-usage widget shows two filled droplets (= 'about once per week, once established'; a search-engine summary had wrongly said twice a week)."
+  },
+  "kniphofia": {
+    "researchScope": "genus",
+    "nativeRange": "Africa: Cameroon and Eritrea south to South Africa, plus Madagascar; a genus of about 70 species (NCSU genus page). Not native to Colorado (Colorado Springs Utilities: 'Colorado Native: No').",
+    "habitat": [
+      "mountainous areas of southern to tropical Africa (NCSU genus page)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Hummingbird nectar: NCSU genus page lists 'Attracts: Hummingbirds, Songbirds'; Colorado Springs Utilities (K. uvaria): 'Hummingbirds are attracted to this plant.' Songbird use is not explained.",
+    "beneficialInsects": true,
+    "insectsNote": "Pollinators: NCSU genus page says the flowers 'produce copious nectar' and are attractive to bees; RHS says the nectar-rich flowers attract bees and butterflies.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained / free-draining; wet or waterlogged soil, especially in winter, causes root rot (NCSU genus page, RHS genus guide).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Pot-grown plants at the same depth as in the container; a dormant 'bulb' (trimmed side-shoot) with the top shoot just proud of the soil (RHS). NCSU: cover rhizomes to about 4 in. when transplanting.",
+      "amendment": null,
+      "watering": "Occasional thorough watering in the first year (RHS); once established, an occasional deep watering during extended dry periods (Colorado Springs Utilities, K. uvaria; Plant Select, K. caulescens).",
+      "season": "Spring, as the soil warms (RHS genus guide)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Kniphofia (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/kniphofia/"
+      },
+      {
+        "id": "s2",
+        "title": "RHS Growing Guide: How to grow kniphofia",
+        "url": "https://www.rhs.org.uk/plants/kniphofia/growing-guide"
+      },
+      {
+        "id": "s3",
+        "title": "Colorado Springs Utilities, Water Wise plants: Torch Lily (Kniphofia uvaria)",
+        "url": "https://www.csu.org/water-wise-plants/torch-lily"
+      },
+      {
+        "id": "s4",
+        "title": "Plant Select, Plant Stories: Out of Africa - again! (regal torchlily, Kniphofia caulescens)",
+        "url": "https://plantselect.org/plantstories/out-of-africa-again-regal-torchlily/"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3"
+      ],
+      "habitat": [
+        "s1"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "hostsBirds": [
+        "s1",
+        "s3"
+      ],
+      "birdsNote": [
+        "s1",
+        "s3"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2"
+      ],
+      "plantingMethods": [
+        "s2",
+        "s1"
+      ],
+      "planting": [
+        "s2",
+        "s1",
+        "s3",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: species differ in bloom time (NCSU genus: 'early summer to late fall, depending on species'; Colorado Springs Utilities, K. uvaria: July; Plant Select, K. caulescens: late July to September), evergreen vs herbaceous habit and hardiness (RHS: a few species are tender), so bloomMonths, growthRate and fallColor are null.",
+      "soilPreferences: texture and fertility null because sources conflict. NCSU genus: sand or loam, 'does not tolerate clay', prefers 'rich' soil; Plant Select (K. caulescens): clay, loam or sandy soil, 'lightly amended with compost'; RHS: 'not hungry plants', usually no feeding needed.",
+      "plantingMethods: transplant-seedling (RHS: sold mainly in 9 cm, 1 L or 2 L pots, or as trimmed side-shoots; divisions in spring). Seed is possible for species, but RHS says seed-grown plants take about three years to flower and cultivars do not come true (NCSU), so seeding is not listed.",
+      "firstSeasonBloom: null. RHS: divisions 'flower within a year or two'; seed-grown plants take about three years.",
+      "japaneseBeetle: null. Kniphofia is not in japanese_beetle_reference.json."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. Family Asphodelaceae (NCSU), not a grass; GBIF's genus match for 'Kniphofia' returned only a higher-rank match, so the family comes from NCSU. Regional: Colorado Springs Utilities (K. uvaria) says hardy to 8,000 ft, USDA zones 5-9, adapts well to dry conditions but needs an occasional deep watering; cut old leaves back in late winter rather than fall. Plant Select (K. caulescens): xeric with occasional deep watering, zones 4b-9 up to 7,000 ft; in a reader reply Plant Select staff say fall planting also works if watered about weekly until December. RHS and NCSU: leave foliage over winter to protect the crown; NCSU suggests tying leaves over the crown to avoid ice. Toxicity: NCSU tags the genus 'non-toxic for cats', 'non-toxic for dogs', 'non-toxic for horses'. Weed status: no Kniphofia on Colorado Lists A, B or C in 8 CCR 1206-2 (2023 rule text) or on the June 2020 CDA list including its Watch List; matches the entry's null invasive/statusNotes. Self-check: re-opened the NCSU genus page (s1) and confirmed 'Flower Value To Gardener: Showy', 'Attracts: Bees, Hummingbirds, Pollinators, Songbirds' and 'Soil Drainage: Good Drainage'. Batch-lead spot-check: independently re-fetched the NCSU genus page (s1) and confirmed Attracts: Bees, Hummingbirds, Pollinators, Songbirds and 'cover the rhizomes to a depth of 4 inches'."
   },
   "koeleria-cristata": {
     "researchScope": "species",
@@ -18701,6 +20057,114 @@
     "notApplicable": [],
     "notes": "Perennial, taprooted, low (to ~15 in.) vining legume with pinnate leaves and axillary flowers; fruit a legume pod (NPIN). Seeds of some Lathyrus species are toxic (lathyrism) - not verified for this species. Genus note: perennial sweet pea (L. latifolius) is on the Colorado Watch List (plants.json). Self-check: re-fetched NPIN LAPO2 and confirmed 'Bloom Time: Jun, Jul' and the distribution list."
   },
+  "lavatera": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": [
+      "rocky, dry places (RHS genus guide: 'found in many parts of the globe usually in rocky, dry places')"
+    ],
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained; tolerates drier soils than most plants; wet winter conditions shorten its life (RHS genus guide). Malva (Lavatera) thuringiaca: well-drained (RHS).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "On very dry or light sandy soils add a little garden compost to the backfill; heavy soils need organic matter to make them freer draining (RHS genus guide).",
+      "watering": "Water well to establish; once well rooted, fairly drought tolerant (RHS genus guide).",
+      "season": "Spring (RHS genus guide: container-grown shrubby plants, 'ideally for spring planting')."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Growing Guide: How to grow Lavatera",
+        "url": "https://www.rhs.org.uk/plants/lavatera/growing-guide"
+      },
+      {
+        "id": "s2",
+        "title": "RHS Find a Plant: Malva thuringiaca (syn. Lavatera thuringiaca), garden tree mallow",
+        "url": "https://www.rhs.org.uk/plants/389087/malva-thuringiaca/details"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Malva thuringiaca (formerly Lavatera thuringiaca)",
+        "url": "https://en.wikipedia.org/wiki/Malva_thuringiaca"
+      },
+      {
+        "id": "s4",
+        "title": "GBIF Backbone species match: Lavatera L. (synonym of Malva L., family Malvaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Lavatera&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s5",
+        "title": "SEINet: Lavatera (genus page; species list incl. L. thuringiaca, L. cachemiriana, L. olbia)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Lavatera"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "habitat": [
+        "s1"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s4",
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2"
+      ],
+      "plantingMethods": [
+        "s1"
+      ],
+      "planting": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "Taxonomy (name_review action 'review'): GBIF treats Lavatera as a synonym of Malva, and RHS and Wikipedia now list the garden tree mallow as Malva thuringiaca (syn. Lavatera thuringiaca); Wikipedia says the shrubby garden cultivars are hybrids with Malva olbia, now Malva x clementii. SEINet still uses Lavatera. Searched under both names. This entry is the woody-based shrub mallows; the annual is the separate lavatera-trimestris entry, and there is a separate malva entry.",
+      "Genus-only entry: forms vary (RHS: woody shrubs, subshrubs, hardy annuals, perennials and tender shrubs; about 24 species), so nativeRange, bloomMonths, soil texture/pH/fertility, growthRate and wildlife fields are null. For reference: M. thuringiaca is native from southern Germany and Italy east to Turkey, southern Russia and Kazakhstan (Wikipedia), blooms in summer, and grows in chalk, loam or sand of any pH (RHS). RHS says Lavatera are 'not heavy feeders' and M. thuringiaca wants 'moderately fertile' soil; fertility was not mapped.",
+      "beneficialInsects: left null at genus level. RHS lists M. thuringiaca as recommended for Plants for Pollinators (single species).",
+      "plantingMethods: transplant-seedling, from RHS (buy container-grown shrubby plants for spring planting; propagate shrubby cultivars from softwood cuttings). Seed applies to annual and biennial lavatera, not this entry.",
+      "japaneseBeetle: null. Only Malva rotundifolia (common mallow) is in japanese_beetle_reference.json, as a species-level APHIS 'attracts' listing; per owner rules it is NOT applied to these Lavatera/Malva species."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. RHS genus guide: shrubby types are not very long-lived (sub-shrubs average four to five years); prune sub-shrub cultivars (L. cachemiriana, L. x clementii) hard in late spring, as they flower on current year's growth; site out of strong wind; rust is the main problem; check hardiness labels, since some are tender. RHS rates M. thuringiaca H5 (-15 to -10 C), which may be marginal on the Front Range; no Colorado source was found. No toxicity documented on the pages opened. Weed status: no Lavatera or Malva on Colorado Lists A, B or C in 8 CCR 1206-2 (2023 rule text) or on the June 2020 CDA list including its Watch List; matches the entry's null invasive/statusNotes. Self-check: re-opened the RHS genus guide (s1) and confirmed 'Lavatera are best planted in spring' and 'Lavatera will tolerate drier soils than most plants'. Batch-lead spot-check: re-opened the RHS genus guide (s1) and confirmed 'best planted in spring', 'well-draining site' and 'fairly drought tolerant' once established."
+  },
   "leuzea-conifera": {
     "researchScope": "species",
     "nativeRange": "Western and central Mediterranean: Portugal, Spain, Balearics, southern France, Corsica, Sardinia, Italy, Sicily, and NW Africa (Morocco, Algeria, Tunisia). Not native to Colorado or North America.",
@@ -18841,6 +20305,108 @@
     ],
     "notApplicable": [],
     "notes": "Asteraceae, tribe Cardueae (knapweed relatives); basionym Centaurea conifera L. Clump-forming, ~15-40 cm tall (RHS ~30 cm; data/plants.json 6-12 in.), grey felted leaves, cone-like brown-scaled heads used dried. RHS: generally pest- and disease-free, no pruning needed, may self-seed in good conditions. Not on Colorado noxious weed Lists A-C (2023 SOS rule attachment); Russian knapweed (Rhaponticum repens) is on List B, a different species, so not applied. Japanese beetle: Leuzea/Rhaponticum not in japanese_beetle_reference.json, so both null. No pollinator, bird, growth-rate or establishment data found. Self-check: re-read the RHS profile and confirmed 'midsummer' flowering, soil types Chalk/Loam/Sand, 'Well-drained', and 'protect from frost and winter wet' (hardiness H3)."
+  },
+  "limonium": {
+    "researchScope": "genus",
+    "nativeRange": "Nearly cosmopolitan: North America, Europe, Asia, Africa and Australia; L. carolinianum is native to the coastal eastern US (NCSU genus page; Gleason & Cronquist via SEINet: '200+, cosmop.'). The entry is listed as not native to Colorado (data/plants.json coNative 'No'); no source opened here addresses Colorado.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained; some species are susceptible to crown and root rot (NCSU genus page). L. platyphyllum: 'tolerates any well-drained soil' (RHS).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": "Spring, for seed sowing or division (NCSU genus page; RHS for L. platyphyllum)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Limonium (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/limonium/"
+      },
+      {
+        "id": "s2",
+        "title": "RHS Find a Plant: Limonium platyphyllum (syn. L. latifolium), broad-leaved statice",
+        "url": "https://www.rhs.org.uk/plants/71750/limonium-platyphyllum/details"
+      },
+      {
+        "id": "s3",
+        "title": "SEINet: Limonium (genus page with Gleason & Cronquist, Manual of Vascular Plants of NE US, description)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Limonium"
+      },
+      {
+        "id": "s4",
+        "title": "GBIF Backbone species match: Limonium Mill. (genus, family Plumbaginaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Limonium&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Dept. of Agriculture, 8 CCR 1206-2 Rules ... Colorado Noxious Weed Act, notice of rulemaking with amended rule text, Parts 3-5 (Lists A, B, C), hearing Feb. 15, 2023",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Noxious Weeds (including Watch List), effective June 2020 (CDA list, hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "grass": [
+        "s4",
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2"
+      ],
+      "planting": [
+        "s1",
+        "s2"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry (perennial sea lavenders; annual statice is the separate limonium-sinuatum entry). The genus has 200-600+ species (sources differ), from salt-marsh coastal plants to dry-garden perennials, so habitat, bloomMonths, soil texture/pH/fertility, growthRate and wildlife fields are null. Example conflict: NCSU's genus page gives 'Soil pH: Acid (<6.0)' and moist sandy soil (coastal species), while RHS gives L. platyphyllum acid, alkaline or neutral soil and calls it useful for dry, stony sites.",
+      "plantingMethods: transplant-seedling is based on division in spring (NCSU genus page, RHS L. platyphyllum). Both also allow spring seed, but RHS says to sow in pots outdoors, so direct seeding is not listed.",
+      "beneficialInsects: left null at genus level. RHS lists L. platyphyllum in Plants for Pollinators (bees, butterflies, hoverflies); NCSU's genus page has a 'Butterfly Garden' theme and an 'NC Native Pollinator Plant' tag, which appears to refer to native L. carolinianum.",
+      "japaneseBeetle: null. Limonium is not in japanese_beetle_reference.json."
+    ],
+    "notApplicable": [],
+    "notes": "Owner rule: genus-only entry, kept brief. NCSU genus page: 'Flower Value To Gardener: Good Cut, Long-lasting, Showy'; summer bloom; many species are exceptionally salt tolerant; provide good air circulation to prevent crown and root problems. The usual dry-garden perennial, L. platyphyllum (syn. L. latifolium), is an herbaceous perennial with late-summer lavender-blue sprays, hardy to RHS H7 (below -20 C), full sun, sandy soil best (RHS). No toxicity was documented on the pages opened. Weed status: no Limonium on Colorado Lists A, B or C in 8 CCR 1206-2 (2023 rule text) or on the June 2020 CDA list including its Watch List; matches the entry's null invasive/statusNotes. Self-check: re-opened the NCSU genus page (s1) and confirmed 'Soil Drainage: Good Drainage, Moist' and 'Flower Value To Gardener: ... Showy'."
   },
   "linum": {
     "researchScope": "genus",
