@@ -256,7 +256,7 @@
     "layia"
    ],
    "batch": "batch-12",
-   "status": "running",
+   "status": "merged",
    "natives": 6
   },
   {
@@ -336,7 +336,7 @@
     "senecio-cineraria"
    ],
    "batch": "batch-16",
-   "status": "pending",
+   "status": "running",
    "natives": 0
   },
   {
