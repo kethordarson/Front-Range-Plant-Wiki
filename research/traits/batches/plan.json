@@ -18,7 +18,7 @@
     "berlandiera-lyrata"
    ],
    "batch": "batch-01",
-   "status": "pending",
+   "status": "merged",
    "natives": 12
   },
   {
@@ -38,7 +38,7 @@
     "mirabilis-multiflora"
    ],
    "batch": "batch-02",
-   "status": "pending",
+   "status": "running",
    "natives": 12
   },
   {
@@ -58,7 +58,7 @@
     "thermopsis-rhombifolia"
    ],
    "batch": "batch-03",
-   "status": "pending",
+   "status": "running",
    "natives": 12
   },
   {
