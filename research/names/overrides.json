@@ -1,0 +1,173 @@
+{
+ "_comment": "Hand-checked corrections applied on top of the automatic vote in build_review.py. Each entry says why. 'note' is appended to the automatic rationale; 'rationale' replaces it.",
+
+ "koeleria-cristata": {
+  "action": "review",
+  "rationale": "Misapplied name. Koeleria cristata (L.) Pers. is a European name that POWO, WFO, ITIS and SEINet send to K. pyramidata, but the North American plant once called K. cristata is prairie junegrass, K. macrantha (USDA; accepted by all six sources when looked up directly). The automatic vote would have proposed K. pyramidata, which is the wrong plant.",
+  "candidates": ["Koeleria macrantha"]
+ },
+ "helipterum": {
+  "action": "review",
+  "rationale": "Genus broken up. POWO and WFO send the genus name Helipterum to Syncarpha (South African), but the garden annual strawflowers sold as Helipterum are now Rhodanthe (H. roseum -> Rhodanthe chlorocephala subsp. rosea, H. manglesii -> Rhodanthe manglesii, per POWO, WFO, ITIS and GBIF). Which name fits depends on the species meant.",
+  "candidates": ["Rhodanthe", "Syncarpha"]
+ },
+ "gaura": {
+  "action": "rename",
+  "proposedName": "Oenothera",
+  "rationale": "Gaura has been merged into Oenothera: POWO, WFO, USDA and ITIS put the genus there, and every species checked moves too, in SEINet as well (G. coccinea -> O. suffrutescens, G. lindheimeri -> O. lindheimeri in all sources). SEINet's genus-level 'Gaura' page is an uncurated leftover; its species pages redirect to Oenothera. Note that this entry would then share the name of the existing Oenothera entries."
+ },
+ "schrankia": {
+  "action": "rename",
+  "proposedName": "Mimosa",
+  "rationale": "Schrankia (sensitive briar) has been merged into Mimosa: POWO, WFO and ITIS accept Mimosa (POWO's 'Schrankia' has a homonym that goes to Rapistrum; the Willdenow name goes to Mimosa). The species agree everywhere: S. nuttallii -> Mimosa nuttallii, also in SEINet. SEINet's genus page is an uncurated leftover."
+ },
+ "petalostemon-purpureum": {
+  "action": "rename",
+  "proposedName": "Dalea purpurea",
+  "rationale": "POWO, WFO, USDA, ITIS and GBIF all accept Dalea purpurea. SEINet's 'Petalostemon purpureum' page is an uncurated record with no synonymy (the correct old combination is spelled Petalostemon purpureus), and SEINet's own Dalea purpurea page is the curated treatment. Note that this duplicates the existing Dalea purpurea entry."
+ },
+ "forestiera-neomexicana": {
+  "action": "rename",
+  "proposedName": "Forestiera pubescens",
+  "rationale": "All six sources place F. neomexicana in Forestiera pubescens. Below the species they disagree: USDA says var. pubescens; POWO, WFO and GBIF say var. parvifolia; ITIS and SEINet stop at the species. So only the species name, which every source supports including the Colorado source, is proposed. (Self-check found the USDA variety difference and the rationale was corrected.)"
+ },
+ "matthiola-bicornis": {
+  "action": "rename",
+  "proposedName": "Matthiola longipetala subsp. bicornis",
+  "rationale": "All six sources place M. bicornis in Matthiola longipetala. POWO, WFO and GBIF keep it as subsp. bicornis (night-scented stock); USDA, ITIS and SEINet stop at the species and don't contradict the subspecies."
+ },
+ "cheiranthus-allionii": {
+  "proposedName": "Erysimum x marshallii",
+  "note": "This is a hybrid (nothospecies), so the name is written with the hybrid sign, in the book's 'x' style. 'Cheiranthus allionii' is a garden name for this hybrid, not for the true species E. allionii."
+ },
+ "chrysopsis": {
+  "action": "review",
+  "rationale": "Genus split. Chrysopsis is still accepted (for eastern US golden-asters), but the western/Colorado golden-asters it once included are now Heterotheca. C. villosa -> Heterotheca villosa in POWO, ITIS, GBIF and SEINet (WFO still says Chrysopsis villosa). Which name fits depends on the species the book meant.",
+  "candidates": ["Heterotheca", "Chrysopsis"]
+ },
+ "haplopappus": {
+  "action": "review",
+  "rationale": "Genus split. Haplopappus is still accepted as a genus, but its North American species are spread among Xanthisma, Stenotus, Pyrrocoma, Ericameria and others (e.g. H. spinulosus -> Xanthisma spinulosum, H. acaulis -> Stenotus acaulis). There is no single replacement name.",
+  "candidates": ["Xanthisma", "Stenotus", "Pyrrocoma", "Ericameria"]
+ },
+ "hymenoxys": {
+  "action": "review",
+  "rationale": "Genus split. Hymenoxys is still accepted (e.g. H. grandiflora, which all five sources keep), but perky Sue and its relatives (H. acaulis, H. scaposa) are now Tetraneuris in all five sources checked. Which name fits depends on the species meant.",
+  "candidates": ["Tetraneuris", "Hymenoxys"]
+ },
+ "talinum": {
+  "action": "review",
+  "rationale": "Genus split. The genus Talinum is still accepted, but the North American 'fameflowers' grown in dry gardens (T. parviflorum, T. calycinum) are now Phemeranthus in all five sources checked.",
+  "candidates": ["Phemeranthus", "Talinum"]
+ },
+ "cleome": {
+  "action": "review",
+  "rationale": "Genus split. Cleome is still accepted as a genus, but the garden spider flower (C. hassleriana) is Tarenaya hassleriana / T. houtteana in ITIS, SEINet, WFO and GBIF (POWO: Cleome houtteana). The native Rocky Mountain bee plant (C. serrulata) is Peritoma serrulata (ITIS) or Cleomella serrulata (POWO, WFO, SEINet).",
+  "candidates": ["Tarenaya", "Peritoma", "Cleomella", "Cleome"]
+ },
+ "chrysothamnus": {
+  "action": "review",
+  "rationale": "Genus split. Chrysothamnus is still accepted (e.g. C. viscidiflorus), but rubber rabbitbrush (C. nauseosus) is Ericameria nauseosa in all five sources checked. Which name fits depends on which rabbitbrush the book meant.",
+  "candidates": ["Ericameria", "Chrysothamnus"]
+ },
+ "lavatera": {
+  "action": "review",
+  "rationale": "Genus partly merged into Malva. The genus vote was 4-2 to keep Lavatera, but POWO and WFO move the garden perennials into Malva (L. thuringiaca -> Malva thuringiaca, L. cachemiriana -> Malva cachemiriana), while ITIS and SEINet keep Lavatera. USDA was unavailable when the species were checked. This matches the 3-3 split for Lavatera trimestris.",
+  "candidates": ["Malva", "Lavatera"]
+ },
+ "emilia-javanica": {
+  "action": "review",
+  "rationale": "Probably a misapplied name. POWO, WFO, GBIF and SEINet accept Emilia javanica as an Asian species name (USDA: E. sonchifolia var. javanica; ITIS: E. sonchifolia). But the garden annual 'tassel flower' sold under this name is usually E. coccinea (syn. E. sagittata, which POWO, WFO and SEINet send to E. coccinea). Confirm which plant is meant.",
+  "candidates": ["Emilia coccinea", "Emilia javanica"]
+ },
+ "lathyrus-polymorphos": {
+  "action": "review",
+  "rationale": "The book misspells the epithet: the name is Lathyrus polymorphus. ITIS and SEINet accept L. polymorphus. POWO and WFO list two homonyms under that name, one sent to L. decaphyllus var. decaphyllus and one to L. nevadensis, so the international sources don't support it as a species. At minimum, correct the spelling to 'polymorphus'.",
+  "candidates": ["Lathyrus polymorphus", "Lathyrus decaphyllus"]
+ },
+ "cowania-neomexicana": {
+  "action": "review",
+  "rationale": "No source has the name 'Cowania neomexicana' (likely a slip for Cowania mexicana or C. stansburiana). Cliffrose (C. stansburiana) is Purshia stansburyana in POWO, WFO and SEINet (the Colorado source), Purshia mexicana var. stansburyana in ITIS, and 'Purshia stansburiana' (variant spelling) in GBIF. C. mexicana is Purshia mexicana in all five. Confirm which plant is meant; for Colorado's cliffrose the majority name is Purshia stansburyana.",
+  "candidates": ["Purshia stansburyana", "Purshia mexicana"]
+ },
+ "senecio-longilobus": {
+  "note": "POWO, ITIS, USDA and SEINet put S. longilobus in Senecio flaccidus var. flaccidus (WFO and GBIF stop at the species). The current status note says 'S. flaccidus var. douglasii', which disagrees with the sources; the species-level name is safe either way."
+ },
+ "spraguea-umbellata": {
+  "note": "This is the weakest rename: it passes the rule with 3 of 5 sources (WFO, USDA, ITIS), but POWO accepts Calyptridium umbellatum and does not accept Cistanthe umbellata at all (confirmed in self-check), while SEINet keeps Spraguea umbellata."
+ },
+ "tanacetum-densum-var-amani": {
+  "note": "The book's rank is wrong: no source has a 'var. amani'. The name POWO, GBIF and SEINet accept is Tanacetum densum subsp. amani Heywood."
+ },
+ "hieracium-lanatum-h-waldsteinii": {
+  "note": "'Hieracium lanatum' is a homonym. H. lanatum Vill. (the woolly alpine hawkweed grown in gardens) is H. tomentosum in WFO, SEINet and POWO; self-check confirmed POWO lists it as a synonym of H. tomentosum. GBIF's accepted 'H. lanatum' is a different name (Waldst. & Kit. ex Willd.), and POWO sends that one to H. pannosum. H. waldsteinii is kept by the majority."
+ },
+ "calandrinia-umbellata": {
+  "note": "Coverage is thin: USDA and ITIS don't list this Andean annual. WFO puts it in Montiopsis umbellata directly. In POWO, one of two homonyms goes there, and self-check confirmed POWO lists Calandrinia umbellata under Montiopsis umbellata. GBIF accepts Montiopsis umbellata. SEINet keeps Calandrinia."
+ },
+ "brachycome-iberidifolia": {
+  "note": "This is a spelling correction. 'Brachycome' is a later variant of the original genus spelling 'Brachyscome', which POWO, WFO and GBIF use. SEINet keeps the old spelling."
+ },
+ "anacyclus-depressus": {
+  "note": "Horticulturally this is the Mount Atlas daisy, often given as A. pyrethrum var. depressus, but the sources consulted put A. depressus straight into A. pyrethrum."
+ },
+ "prunus-besseyi": {
+  "candidates": ["Prunus pumila var. besseyi"],
+  "note": "The other five sources all agree on Prunus pumila var. besseyi. SEINet's Prunus besseyi page has no synonymy or treatment (it looks uncurated), so check Ackerfield's Flora of Colorado before renaming."
+ },
+ "phlox-bryoides": {
+  "candidates": ["Phlox hoodii subsp. muscoides"],
+  "note": "The other five sources all agree on Phlox hoodii subsp. muscoides. SEINet's Phlox bryoides page has no synonymy or treatment (it looks uncurated), so check Ackerfield's Flora of Colorado before renaming."
+ },
+ "campanula-aucheri-c-bellidifolia-c-sarmatica-c-thessala-c-tridentata": {
+  "note": "C. thessala: POWO and WFO list two homonyms. C. thessala Maire (the Greek rock-garden plant) goes to Campanula pelia; C. thessala Gand. goes to C. persicifolia. If Maire's plant is meant, the name would be Campanula pelia. C. bellidifolia, C. sarmatica and C. tridentata are kept by the majority.",
+  "candidates": ["Campanula saxifraga subsp. aucheri", "Campanula pelia"]
+ },
+ "holodiscus-dumosus": {
+  "candidates": ["Holodiscus dumosus", "Holodiscus discolor var. dumosus", "Holodiscus australis"],
+  "note": "POWO and WFO have two homonyms of H. dumosus, sent to H. australis and H. discolor; GBIF says H. australis. USDA and SEINet (the Colorado source) keep H. dumosus."
+ },
+ "opuntia": {
+  "note": "Tree cholla, mentioned in the status notes, is now Cylindropuntia imbricata in POWO, WFO, ITIS and SEINet. The genus Opuntia itself is unchanged."
+ },
+ "verbena-perennial": {
+  "note": "The species mentioned in the status notes, Glandularia bipinnatifida, is Glandularia in POWO, ITIS and SEINet (WFO and GBIF: Verbena bipinnatifida). The genus Verbena itself is unchanged."
+ },
+ "sedum": {
+  "note": "Some garden sedums have been moved to segregate genera (e.g. S. spurium -> Phedimus spurius in POWO, WFO and ITIS). The genus Sedum is still accepted, and S. lanceolatum stays in it."
+ },
+ "papaver-perennial": {
+  "note": "POWO and WFO now put the arctic-alpine poppies (P. nudicaule group, which includes the native alpine poppies in the status notes) in Oreomecon; ITIS, GBIF and SEINet keep them in Papaver. Garden poppies (P. orientale etc.) stay in Papaver."
+ },
+ "arabis": {
+  "note": "The native rockcresses moved to Boechera long ago, as the native-species column already says. Garden A. caucasica stays in Arabis in all sources."
+ },
+ "alyssum": {
+  "note": "Some species have been moved to Odontarrhena (e.g. A. murale in POWO and WFO). Common garden species such as A. montanum stay in Alyssum."
+ },
+ "machaeranthera": {
+  "note": "The genus has been split, but M. tanacetifolia (Tahoka daisy, the species in the status notes) stays in Machaeranthera in all five sources checked."
+ },
+ "iris-oncocyclus-group": {
+  "note": "Only the genus Iris was checked; Oncocyclus is a section of Iris, not a separate genus."
+ },
+ "pennisetum": {
+  "note": "This is a whole-genus merge: the garden species follow it (P. setaceum -> Cenchrus setaceus and P. villosum -> Cenchrus longisetus in POWO, WFO, ITIS and GBIF). USDA and SEINet still use Pennisetum."
+ },
+ "calamintha": {
+  "note": "Species-level check: C. nepeta -> Clinopodium nepeta (POWO and WFO, via homonyms; ITIS; GBIF). SEINet keeps Calamintha nepeta but sends C. grandiflora to Clinopodium."
+ },
+ "zauschneria": {
+  "note": "The whole genus has been merged into Epilobium: Z. californica and Z. garrettii -> Epilobium canum subspecies in all five sources checked."
+ },
+ "datura-meteloides": {
+  "candidates": ["Datura inoxia (USDA/ITIS spelling) = Datura innoxia (POWO/WFO/GBIF spelling)", "Datura wrightii"],
+  "note": "D. meteloides is a misapplied name. ITIS splits it between D. discolor and D. wrightii ('pro parte'), and the garden plant sold under this name is often D. wrightii. Most sources send the name itself to D. inoxia/innoxia. Confirm which plant is meant."
+ },
+ "consolida-ambigua": {
+  "note": "C. ambigua is a misapplied name for rocket larkspur. The genus vote is Delphinium (POWO, WFO, GBIF, SEINet) vs Consolida (USDA, ITIS); the epithet is 'ajacis' in five sources ('ambiguum' in WFO). The leading name is Delphinium ajacis."
+ },
+ "perovskia": {
+  "note": "Species-level check gives the same split: P. atriplicifolia -> Salvia yangii (POWO, WFO, GBIF) but Perovskia atriplicifolia (ITIS, SEINet)."
+ }
+}

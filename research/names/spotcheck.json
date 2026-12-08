@@ -1,0 +1,2423 @@
+{
+ "erianthus-ravennae::Erianthus ravennae": {
+  "plant": "erianthus-ravennae",
+  "bookName": "Erianthus ravennae",
+  "proposed": "Tripidium ravennae",
+  "powo": {
+   "query": "Tripidium ravennae",
+   "usages": [
+    {
+     "label": "Tripidium ravennae (L.) H.Scholz",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:77075505-1",
+   "synonyms": [
+    "Agrostis ravennae",
+    "Andropogon caudatus",
+    "Andropogon ravennae",
+    "Erianthus elephantinus",
+    "Erianthus jamaicensis",
+    "Erianthus moustieri",
+    "Erianthus parviflorus",
+    "Erianthus purpurascens",
+    "Erianthus ravennae",
+    "Erianthus ravennae subsp. parviflorus",
+    "Erianthus ravennae var. binervis",
+    "Erianthus ravennae var. jamaicensis",
+    "Erianthus ravennae var. purpurascens",
+    "Erianthus scriptorius",
+    "Ripidium elephantinum",
+    "Ripidium ravennae",
+    "Saccharum elephantinum",
+    "Saccharum jamaicense",
+    "Saccharum parviflorum",
+    "Saccharum ravennae",
+    "Tripidium ravennae subsp. parviflorum"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77075505-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Tripidium ravennae"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Saccharum ravennae",
+    "url": "https://plants.usda.gov/plant-profile/SARA3"
+   }
+  }
+ },
+ "buddleia::Buddleia": {
+  "plant": "buddleia",
+  "bookName": "Buddleia",
+  "proposed": "Buddleja",
+  "powo": {
+   "query": "Buddleja",
+   "usages": [
+    {
+     "label": "Buddleja Houst. ex L.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:25036-1",
+   "synonyms": [
+    "Adenoplea",
+    "Adenoplusia",
+    "Chilianthus",
+    "Emorya",
+    "Nicodemia",
+    "Romana",
+    "Semnos",
+    "Toxina"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:25036-1",
+   "bookNameListedAsSynonym": false
+  },
+  "wcvp16": {
+   "type": "none",
+   "accepted": null
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "rosa-eglanteria::Rosa eglanteria": {
+  "plant": "rosa-eglanteria",
+  "bookName": "Rosa eglanteria",
+  "proposed": "Rosa rubiginosa",
+  "powo": {
+   "query": "Rosa rubiginosa",
+   "usages": [
+    {
+     "label": "Rosa rubiginosa L.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:734069-1",
+   "synonyms": [
+    "Chabertia rotundifolia",
+    "Chabertia rubiginosa",
+    "Chabertia umbellata",
+    "Laggeria eglanteria",
+    "Rosa almeriensis",
+    "Rosa apricorum",
+    "Rosa caloacantha",
+    "Rosa camberiensis",
+    "Rosa canina var. sassnowskyana",
+    "Rosa canina var. sepium",
+    "Rosa chailletii",
+    "Rosa communis var. aciculata",
+    "Rosa comosa",
+    "Rosa comosa f. globosa",
+    "Rosa comosa f. senticosa",
+    "Rosa comosella",
+    "Rosa densa",
+    "Rosa dimorphacantha",
+    "Rosa dolorosa",
+    "Rosa drosophora",
+    "Rosa dumetorum var. klukii",
+    "Rosa echinocarpa",
+    "Rosa eglanteria",
+    "Rosa eglanteria bicolor",
+    "Rosa eglanteria concava",
+    "Rosa eglanteria cymosa",
+    "Rosa eglanteria f. amphadenoides",
+    "Rosa eglanteria f. anacantha",
+    "Rosa eglanteria f. densa",
+    "Rosa eglanteria f. dimorphacanthoides",
+    "Rosa eglanteria f. dimorphophylla",
+    "Rosa eglanteria f. dolorosa",
+    "Rosa eglanteria f. duplex",
+    "Rosa eglanteria f. longae",
+    "Rosa eglanteria f. minuscula",
+    "Rosa eglanteria f. moravica",
+    "Rosa eglanteria f. obovatocuneata",
+    "Rosa eglanteria f. ostryifolia",
+    "Rosa eglanteria f. pauciflora",
+    "Rosa eglanteria f. paucispinosa",
+    "Rosa eglanteria f. submicrantha",
+    "Rosa eglanteria f. subnuda",
+    "Rosa eglanteria lutea",
+    "Rosa eglanteria major",
+    "Rosa eglanteria marmorea",
+    "Rosa eglanteria multiplex",
+    "Rosa eglanteria muscosae",
+    "Rosa eglanteria pubescens",
+    "Rosa eglanteria robusta",
+    "Rosa eglanteria rubra",
+    "Rosa eglanteria subvar. microphylla",
+    "Rosa eglanteria tulipa",
+    "Rosa eglanteria var. comosa",
+    "Rosa eglanteria var. cretica",
+    "Rosa eglanteria var. decurtata",
+    "Rosa eglanteria var. densa",
+    "Rosa eglanteria var. dimenticata",
+    "Rosa eglanteria var. dolorosa",
+    "Rosa eglanteria var. drosophora",
+    "Rosa eglanteria var. duplex",
+    "Rosa eglanteria var. finitima",
+    "Rosa eglanteria var. florepleno",
+    "Rosa eglanteria var. glabra",
+    "Rosa eglanteria var. gremlii",
+    "Rosa eglanteria var. ladae",
+    "Rosa eglanteria var. longa",
+    "Rosa eglanteria var. luteola",
+    "Rosa eglanteria var. microphylla",
+    "Rosa eglanteria var. octodurensis",
+    "Rosa eglanteria var. plena",
+    "Rosa eglanteria var. pseudocomosa",
+    "Rosa eglanteria var. rara",
+    "Rosa eglanteria var. rotundifolia",
+    "Rosa eglanteria var. sabolata",
+    "Rosa eglanteria var. spineourceolata",
+    "Rosa eglanteria var. subrubra",
+    "Rosa eglanteria var. umbellata",
+    "Rosa elliptica f. klukii",
+    "Rosa elliptica var. klukii",
+    "Rosa floribunda",
+    "Rosa grandiflora",
+    "Rosa graveolens var. klukii",
+    "Rosa gremlii",
+    "Rosa jenensis",
+    "Rosa klukii",
+    "Rosa kurganica",
+    "Rosa lemanii var. pimpinelloides",
+    "Rosa lemanii var. rotundifolia",
+    "Rosa lutea var. eglanteria",
+    "Rosa micrantha var. eriophora",
+    "Rosa micrantha var. gremlii",
+    "Rosa micrantha var. pallidiflora",
+    "Rosa minuscula",
+    "Rosa moutinii",
+    "Rosa ostryifolia",
+    "Rosa puymaurea",
+    "Rosa resinosa",
+    "Rosa rotundifolia",
+    "Rosa rubiginella",
+    "Rosa rubiginosa aculeatissima",
+    "Rosa rubiginosa anemoneflora",
+    "Rosa rubiginosa comosa",
+    "Rosa rubiginosa cretica",
+    "Rosa rubiginosa densiflora",
+    "Rosa rubiginosa denudata",
+    "Rosa rubiginosa echinocarpa",
+    "Rosa rubiginosa f. acantophora",
+    "Rosa rubiginosa f. aciculosa",
+    "Rosa rubiginosa f. albiflora",
+    "Rosa rubiginosa f. altimontis",
+    "Rosa rubiginosa f. apricorum",
+    "Rosa rubiginosa f. atroviridis",
+    "Rosa rubiginosa f. canescens",
+    "Rosa rubiginosa f. comosa",
+    "Rosa rubiginosa f. comosoides",
+    "Rosa rubiginosa f. corymbosa",
+    "Rosa rubiginosa f. densa",
+    "Rosa rubiginosa f. denudata",
+    "Rosa rubiginosa f. dimorphacantha",
+    "Rosa rubiginosa f. dolorosa",
+    "Rosa rubiginosa f. echinocarpa",
+    "Rosa rubiginosa f. eriocalyx",
+    "Rosa rubiginosa f. fallax",
+    "Rosa rubiginosa f. flagellaris",
+    "Rosa rubiginosa f. genuina",
+    "Rosa rubiginosa f. giersteri",
+    "Rosa rubiginosa f. gremlii",
+    "Rosa rubiginosa f. heterocarpa",
+    "Rosa rubiginosa f. intermedia",
+    "Rosa rubiginosa f. lactea",
+    "Rosa rubiginosa f. leptopoda",
+    "Rosa rubiginosa f. monacensis",
+    "Rosa rubiginosa f. pallida",
+    "Rosa rubiginosa f. parvifrons",
+    "Rosa rubiginosa f. paupercula",
+    "Rosa rubiginosa f. pimpinelloides",
+    "Rosa rubiginosa f. pseudohystrix",
+    "Rosa rubiginosa f. pubescens",
+    "Rosa rubiginosa f. purpurea",
+    "Rosa rubiginosa f. rochemollensis",
+    "Rosa rubiginosa f. rotundifolia",
+    "Rosa rubiginosa f. schulzei",
+    "Rosa rubiginosa f. setocarpa",
+    "Rosa rubiginosa f. silesiaca",
+    "Rosa rubiginosa f. spinosissima",
+    "Rosa rubiginosa f. subeglandulosa",
+    "Rosa rubiginosa f. subhispida",
+    "Rosa rubiginosa f. tenuifolia",
+    "Rosa rubiginosa f. typica",
+    "Rosa rubiginosa f. umbellata",
+    "Rosa rubiginosa f. umbrosa",
+    "Rosa rubiginosa glabra",
+    "Rosa rubiginosa horrida",
+    "Rosa rubiginosa nemoralis",
+    "Rosa rubiginosa plena",
+    "Rosa rubiginosa subf. subiensis",
+    "Rosa rubiginosa subsp. aciculata",
+    "Rosa rubiginosa subsp. comosa",
+    "Rosa rubiginosa subsp. eriophora",
+    "Rosa rubiginosa subsp. heteracantha",
+    "Rosa rubiginosa subsp. homeoacantha",
+    "Rosa rubiginosa subsp. joannae",
+    "Rosa rubiginosa subsp. micranthiformis",
+    "Rosa rubiginosa subsp. pulvinaris",
+    "Rosa rubiginosa subsp. sepium",
+    "Rosa rubiginosa subsp. umbellata",
+    "Rosa rubiginosa subvar. abbreviata",
+    "Rosa rubiginosa subvar. acanthophora",
+    "Rosa rubiginosa subvar. aciculosa",
+    "Rosa rubiginosa subvar. atriviridis",
+    "Rosa rubiginosa subvar. baumgartneri",
+    "Rosa rubiginosa subvar. densa",
+    "Rosa rubiginosa subvar. dimorphacantha",
+    "Rosa rubiginosa subvar. echinocarpa",
+    "Rosa rubiginosa subvar. eriocalyx",
+    "Rosa rubiginosa subvar. isacantha",
+    "Rosa rubiginosa subvar. lactea",
+    "Rosa rubiginosa subvar. minima",
+    "Rosa rubiginosa subvar. minuscula",
+    "Rosa rubiginosa subvar. pallida",
+    "Rosa rubiginosa subvar. parvifolia",
+    "Rosa rubiginosa subvar. purpurea",
+    "Rosa rubiginosa subvar. rotundifolia",
+    "Rosa rubiginosa subvar. rubiginella",
+    "Rosa rubiginosa subvar. schulzei",
+    "Rosa rubiginosa subvar. scleroxylon",
+    "Rosa rubiginosa subvar. spinosissima",
+    "Rosa rubiginosa subvar. spinourceolata",
+    "Rosa rubiginosa subvar. subcuneata",
+    "Rosa rubiginosa umbellata",
+    "Rosa rubiginosa vaillantina",
+    "Rosa rubiginosa var. aculiatissima",
+    "Rosa rubiginosa var. adei",
+    "Rosa rubiginosa var. albiflora",
+    "Rosa rubiginosa var. albimoeni",
+    "Rosa rubiginosa var. amphadena",
+    "Rosa rubiginosa var. anceps",
+    "Rosa rubiginosa var. apricorum",
+    "Rosa rubiginosa var. archetypa",
+    "Rosa rubiginosa var. calcophila",
+    "Rosa rubiginosa var. camadrae",
+    "Rosa rubiginosa var. chiovendae",
+    "Rosa rubiginosa var. comosa",
+    "Rosa rubiginosa var. comosella",
+    "Rosa rubiginosa var. decipiens",
+    "Rosa rubiginosa var. densa",
+    "Rosa rubiginosa var. dubia",
+    "Rosa rubiginosa var. dunensis",
+    "Rosa rubiginosa var. echinocarpa",
+    "Rosa rubiginosa var. fallax",
+    "Rosa rubiginosa var. ferox",
+    "Rosa rubiginosa var. flagellaris",
+    "Rosa rubiginosa var. flexuosa",
+    "Rosa rubiginosa var. floribunda",
+    "Rosa rubiginosa var. foetida",
+    "Rosa rubiginosa var. glabra",
+    "Rosa rubiginosa var. glabriuscula",
+    "Rosa rubiginosa var. grandiflora",
+    "Rosa rubiginosa var. gremlii",
+    "Rosa rubiginosa var. hirta",
+    "Rosa rubiginosa var. hoevensis",
+    "Rosa rubiginosa var. inermis",
+    "Rosa rubiginosa var. isacantha",
+    "Rosa rubiginosa var. jenensis",
+    "Rosa rubiginosa var. jessenii",
+    "Rosa rubiginosa var. klukii",
+    "Rosa rubiginosa var. laevis",
+    "Rosa rubiginosa var. lagynoides",
+    "Rosa rubiginosa var. leioclona",
+    "Rosa rubiginosa var. leiostyla",
+    "Rosa rubiginosa var. leucantha",
+    "Rosa rubiginosa var. licostyla",
+    "Rosa rubiginosa var. macrostyla",
+    "Rosa rubiginosa var. major",
+    "Rosa rubiginosa var. micrantha",
+    "Rosa rubiginosa var. microcarpa",
+    "Rosa rubiginosa var. microphylla",
+    "Rosa rubiginosa var. minor",
+    "Rosa rubiginosa var. mirabilis",
+    "Rosa rubiginosa var. moutinii",
+    "Rosa rubiginosa var. muricata",
+    "Rosa rubiginosa var. nudipes",
+    "Rosa rubiginosa var. nudiuscula",
+    "Rosa rubiginosa var. olivina",
+    "Rosa rubiginosa var. pallidiflora",
+    "Rosa rubiginosa var. parviflora",
+    "Rosa rubiginosa var. parvifolia",
+    "Rosa rubiginosa var. pimpinelloides",
+    "Rosa rubiginosa var. prunieriana",
+    "Rosa rubiginosa var. pseudohystrix",
+    "Rosa rubiginosa var. pubera",
+    "Rosa rubiginosa var. pubescens",
+    "Rosa rubiginosa var. pulvinaris",
+    "Rosa rubiginosa var. pura",
+    "Rosa rubiginosa var. reducta",
+    "Rosa rubiginosa var. resinosa",
+    "Rosa rubiginosa var. rotundifolia",
+    "Rosa rubiginosa var. scleroxylon",
+    "Rosa rubiginosa var. sepium",
+    "Rosa rubiginosa var. silesiaca",
+    "Rosa rubiginosa var. sospitellii",
+    "Rosa rubiginosa var. sphaerocarpa",
+    "Rosa rubiginosa var. sylvicola",
+    "Rosa rubiginosa var. timbalii",
+    "Rosa rubiginosa var. triflora",
+    "Rosa rubiginosa var. typica",
+    "Rosa rubiginosa var. umbellata",
+    "Rosa rubiginosa var. vera",
+    "Rosa rubiginosa var. vulgaris",
+    "Rosa rubiginosa var. zabeth",
+    "Rosa rubiginosa var. zamensis",
+    "Rosa rugibinosa",
+    "Rosa sassnowskyana",
+    "Rosa sciaphila",
+    "Rosa sepium subsp. rubiginosa",
+    "Rosa sepium var. klukii",
+    "Rosa spinourceolata",
+    "Rosa suaveolens",
+    "Rosa suaveolens var. alba",
+    "Rosa suaveolens var. glauca",
+    "Rosa suavifolia",
+    "Rosa sylvicola",
+    "Rosa tanaitica",
+    "Rosa uliginosa",
+    "Rosa umbellata",
+    "Rosa vaillantiana",
+    "Rosa viscaria subsp. rubiginosa",
+    "Rosa viscaria var. apricorum",
+    "Rosa viscaria var. comosa",
+    "Rosa viscaria var. comosella",
+    "Rosa viscaria var. densa",
+    "Rosa viscaria var. dimorphophylla",
+    "Rosa viscaria var. dolorosa",
+    "Rosa viscaria var. echinocarpa",
+    "Rosa viscaria var. isacantha",
+    "Rosa viscaria var. minuscula",
+    "Rosa viscaria var. mirabilis",
+    "Rosa viscaria var. parvifolia",
+    "Rosa viscaria var. prunieriana",
+    "Rosa viscaria var. pseudocomosa",
+    "Rosa viscaria var. rotundifolia",
+    "Rosa viscaria var. setocarpa",
+    "Rosa viscaria var. stenocarpa",
+    "Rosa walpoleana",
+    "Rosa zamensis"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:734069-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Rosa rubiginosa"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Rosa rubiginosa",
+    "url": "https://plants.usda.gov/plant-profile/RORU82"
+   }
+  }
+ },
+ "kochia-scoparia::Kochia scoparia": {
+  "plant": "kochia-scoparia",
+  "bookName": "Kochia scoparia",
+  "proposed": "Bassia scoparia",
+  "powo": {
+   "query": "Bassia scoparia",
+   "usages": [
+    {
+     "label": "Bassia scoparia (L.) Voss",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:164422-1",
+   "synonyms": [
+    "Atriplex scoparia",
+    "Bushiola scoparia",
+    "Chenopodium scoparia",
+    "Kochia scoparia",
+    "Salsola scoparia"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:164422-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Bassia scoparia"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Bassia scoparia",
+    "url": "https://plants.usda.gov/plant-profile/BASC5"
+   }
+  }
+ },
+ "hieracium-lanatum-h-waldsteinii::Hieracium lanatum": {
+  "plant": "hieracium-lanatum-h-waldsteinii",
+  "bookName": "Hieracium lanatum",
+  "proposed": "Hieracium tomentosum",
+  "powo": {
+   "query": "Hieracium tomentosum",
+   "usages": [
+    {
+     "label": "Hieracium tomentosum L.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:224211-1",
+   "synonyms": [
+    "Andryala lanata",
+    "Hieracium lanatum"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:224211-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "higherrank",
+   "status": "accepted",
+   "accepted": "Hieracium"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "anacyclus-depressus::Anacyclus depressus": {
+  "plant": "anacyclus-depressus",
+  "bookName": "Anacyclus depressus",
+  "proposed": "Anacyclus pyrethrum",
+  "powo": {
+   "query": "Anacyclus pyrethrum",
+   "usages": [
+    {
+     "label": "Anacyclus pyrethrum (L.) Lag.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:941366-1",
+   "synonyms": [
+    "Anacyclus depressus",
+    "Anacyclus freynii",
+    "Anacyclus officinarum",
+    "Anacyclus pseudopyrethrum",
+    "Anacyclus pulcher",
+    "Anacyclus pyrethrum var. depressus",
+    "Anthemis pyrethrum",
+    "Matricaria officinarum",
+    "Matricaria pyrethrum"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:941366-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Anacyclus pyrethrum"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "aster-ericoides::Aster ericoides": {
+  "plant": "aster-ericoides",
+  "bookName": "Aster ericoides",
+  "proposed": "Symphyotrichum ericoides",
+  "powo": {
+   "query": "Symphyotrichum ericoides",
+   "usages": [
+    {
+     "label": "Symphyotrichum ericoides (L.) G.L.Nesom",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:981811-1",
+   "synonyms": [
+    "Aster ericoides",
+    "Lasallea ericoides",
+    "Virgulus ericoides"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:981811-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Symphyotrichum ericoides"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Symphyotrichum ericoides var. ericoides",
+    "url": "https://plants.usda.gov/plant-profile/SYERE"
+   }
+  }
+ },
+ "aster-kumleinii::Aster kumleinii": {
+  "plant": "aster-kumleinii",
+  "bookName": "Aster kumleinii",
+  "proposed": "Symphyotrichum oblongifolium",
+  "powo": {
+   "query": "Symphyotrichum oblongifolium",
+   "usages": [
+    {
+     "label": "Symphyotrichum oblongifolium (Nutt.) G.L.Nesom",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:981868-1",
+   "synonyms": [
+    "Aster graveolens",
+    "Aster kumleini",
+    "Aster kumleinii",
+    "Aster kumleinii f. roseoligulatus",
+    "Aster kumleinii var. oliganthemos",
+    "Aster multiceps",
+    "Aster oblongifolius",
+    "Aster oblongifolius f. albaligulatus",
+    "Aster oblongifolius f. roseoligulatus",
+    "Aster oblongifolius f. roseus",
+    "Aster oblongifolius var. angustatus",
+    "Aster oblongifolius var. orientis",
+    "Aster oblongifolius var. rigidulus",
+    "Lasallea oblongifolia",
+    "Virgulus oblongifolius",
+    "Virgulus oblongifolius var. angustatus"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:981868-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Symphyotrichum oblongifolium"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Symphyotrichum oblongifolium",
+    "url": "https://plants.usda.gov/plant-profile/SYOB"
+   }
+  }
+ },
+ "aster-linariifolius::Aster linariifolius": {
+  "plant": "aster-linariifolius",
+  "bookName": "Aster linariifolius",
+  "proposed": "Ionactis linariifolia",
+  "powo": {
+   "query": "Ionactis linariifolia",
+   "usages": [
+    {
+     "label": "Ionactis linariifolia (L.) Greene",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:128903-2",
+   "synonyms": [
+    "Aster fragilis",
+    "Aster linariifolius",
+    "Aster linariifolius f. lateralis",
+    "Aster linariifolius f. leucactis",
+    "Aster linariifolius f. monocephalus",
+    "Aster linariifolius var. victorinii",
+    "Aster pulcherrimus",
+    "Aster rigidus",
+    "Aster squarrosus",
+    "Chrysopsis linariifolia",
+    "Diplopappus linariifolius",
+    "Diplopappus rigidus",
+    "Diplostephium linariifolium",
+    "Diplostephium rigidum"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:128903-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Ionactis linariifolia"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Ionactis linariifolius",
+    "url": "https://plants.usda.gov/plant-profile/IOLI2"
+   }
+  }
+ },
+ "aster-porteri::Aster porteri": {
+  "plant": "aster-porteri",
+  "bookName": "Aster porteri",
+  "proposed": "Symphyotrichum porteri",
+  "powo": {
+   "query": "Symphyotrichum porteri",
+   "usages": [
+    {
+     "label": "Symphyotrichum porteri (A.Gray) G.L.Nesom",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:981881-1",
+   "synonyms": [
+    "Aster ericoides var. strictus",
+    "Aster porteri"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:981881-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Symphyotrichum porteri"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Symphyotrichum porteri",
+    "url": "https://plants.usda.gov/plant-profile/SYPO4"
+   }
+  }
+ },
+ "aster-sericeus::Aster sericeus": {
+  "plant": "aster-sericeus",
+  "bookName": "Aster sericeus",
+  "proposed": "Symphyotrichum sericeum",
+  "powo": {
+   "query": "Symphyotrichum sericeum",
+   "usages": [
+    {
+     "label": "Symphyotrichum sericeum (Vent.) G.L.Nesom",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:981898-1",
+   "synonyms": [
+    "Aster argenteus",
+    "Aster montanus",
+    "Aster sericeus",
+    "Aster sericeus f. albiligulatus",
+    "Aster sericeus var. montanus",
+    "Aster sibiricus",
+    "Aster subspathulatus",
+    "Lasallea sericea",
+    "Virgulus sericeus"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:981898-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Symphyotrichum sericeum"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Symphyotrichum sericeum",
+    "url": "https://plants.usda.gov/plant-profile/SYSE2"
+   }
+  }
+ },
+ "buchloe-dactyloides::Buchloe dactyloides": {
+  "plant": "buchloe-dactyloides",
+  "bookName": "Buchloe dactyloides",
+  "proposed": "Bouteloua dactyloides",
+  "powo": {
+   "query": "Bouteloua dactyloides",
+   "usages": [
+    {
+     "label": "Bouteloua dactyloides (Nutt.) Columbus",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:1008094-1",
+   "synonyms": [
+    "Anthephora axilliflora",
+    "Bouteloua mutica",
+    "Buchloe dactyloides",
+    "Bulbilis dactyloides",
+    "Calanthera dactyloides",
+    "Casiostega dactyloides",
+    "Casiostega hookeri",
+    "Casiostega humilis",
+    "Melica mexicana",
+    "Sesleria dactyloides"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1008094-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Bouteloua dactyloides"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Bouteloua dactyloides",
+    "url": "https://plants.usda.gov/plant-profile/BODA2"
+   }
+  }
+ },
+ "calamintha::Calamintha": {
+  "plant": "calamintha",
+  "bookName": "Calamintha",
+  "proposed": "Clinopodium",
+  "powo": {
+   "query": "Clinopodium",
+   "usages": [
+    {
+     "label": "Clinopodium L.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:30008690-2",
+   "synonyms": [
+    "Antonina",
+    "Bancroftia",
+    "Calamintha",
+    "Calapodium",
+    "Ceratominthe",
+    "Diodeilis",
+    "Drymosiphon",
+    "Faucibarba",
+    "Gardoquia",
+    "Nostelis",
+    "Oreosphacus",
+    "Rafinesquia",
+    "Rizoa",
+    "Stellante",
+    "Xenopoma"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30008690-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Clinopodium"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Calamintha",
+    "url": "https://plants.usda.gov/plant-profile/CALAM4"
+   }
+  }
+ },
+ "gaura::Gaura": {
+  "plant": "gaura",
+  "bookName": "Gaura",
+  "proposed": "Oenothera",
+  "powo": {
+   "query": "Oenothera",
+   "usages": [
+    {
+     "label": "Oenothera L.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:60437227-2",
+   "synonyms": [
+    "Anogra",
+    "Antogoeringia",
+    "Baumannia",
+    "Blennoderma",
+    "Brunyera",
+    "Calylophus",
+    "Dictyopetalum",
+    "Galpinsia",
+    "Gaura",
+    "Gaurella",
+    "Gauridium",
+    "Gauropsis",
+    "Hartmannia",
+    "Kneiffia",
+    "Lavauxia",
+    "Megapterium",
+    "Meriolix",
+    "Onagra",
+    "Onosuris",
+    "Pachylophus",
+    "Peniophyllum",
+    "Pleurandra",
+    "Pleurostemon",
+    "Pseudo-oenothera",
+    "Raimannia",
+    "Salpingia",
+    "Schizocarya",
+    "Stenosiphon",
+    "Usoricum",
+    "Xylopleurum"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60437227-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "ambiguous",
+   "accepted": null
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Oenothera",
+    "url": "https://plants.usda.gov/plant-profile/OENOT"
+   }
+  }
+ },
+ "jurinella::Jurinella": {
+  "plant": "jurinella",
+  "bookName": "Jurinella",
+  "proposed": "Jurinea",
+  "powo": {
+   "query": "Jurinea",
+   "usages": [
+    {
+     "label": "Jurinea Cass.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:9554-1",
+   "synonyms": [
+    "Aegopordon",
+    "Derderia",
+    "Himalaiella",
+    "Hyalochaete",
+    "Jurinella",
+    "Lipschitziella",
+    "Microlonchoides",
+    "Outreya",
+    "Perplexia",
+    "Pilostemon",
+    "Stechmannia",
+    "Tulakenia"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:9554-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Jurinea"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "lesquerella::Lesquerella": {
+  "plant": "lesquerella",
+  "bookName": "Lesquerella",
+  "proposed": "Physaria",
+  "powo": {
+   "query": "Physaria",
+   "usages": [
+    {
+     "label": "Physaria A.Gray",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:60433946-2",
+   "synonyms": [
+    "Coulterina",
+    "Discovium",
+    "Lesquerella"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60433946-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Physaria"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Lesquerella",
+    "url": "https://plants.usda.gov/plant-profile/LESQU"
+   }
+  }
+ },
+ "pardanthopsis-dichotoma::Pardanthopsis dichotoma": {
+  "plant": "pardanthopsis-dichotoma",
+  "bookName": "Pardanthopsis dichotoma",
+  "proposed": "Iris dichotoma",
+  "powo": {
+   "query": "Iris dichotoma",
+   "usages": [
+    {
+     "label": "Iris dichotoma Pall.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:438546-1",
+   "synonyms": [
+    "Evansia dichotoma",
+    "Evansia vespertina",
+    "Iris pomeridiana",
+    "Pardanthopsis dichotoma",
+    "Pardanthus dichotomus"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438546-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Iris dichotoma"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Pardanthopsis dichotoma",
+    "url": "https://plants.usda.gov/plant-profile/PADI26"
+   }
+  }
+ },
+ "petalostemon-purpureum::Petalostemon purpureum": {
+  "plant": "petalostemon-purpureum",
+  "bookName": "Petalostemon purpureum",
+  "proposed": "Dalea purpurea",
+  "powo": {
+   "query": "Dalea purpurea",
+   "usages": [
+    {
+     "label": "Dalea purpurea Vent.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:490847-1",
+   "synonyms": [
+    "Kuhnistera purpurea",
+    "Petalostemon purpureus",
+    "Psoralea purpurea"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:490847-1",
+   "bookNameListedAsSynonym": false
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Dalea purpurea"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "phlox-tumulosa::Phlox tumulosa": {
+  "plant": "phlox-tumulosa",
+  "bookName": "Phlox tumulosa",
+  "proposed": "Phlox griseola subsp. tumulosa",
+  "powo": {
+   "query": "Phlox griseola subsp. tumulosa",
+   "usages": [
+    {
+     "label": "Phlox griseola subsp. tumulosa (Wherry) Wherry",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:193507-2",
+   "synonyms": [
+    "Phlox tumulosa"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:193507-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Phlox griseola subsp. tumulosa"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Phlox griseola subsp. tumulosa",
+    "url": "https://plants.usda.gov/plant-profile/PHGRT"
+   }
+  }
+ },
+ "ptilotrichum-spinosum::Ptilotrichum spinosum": {
+  "plant": "ptilotrichum-spinosum",
+  "bookName": "Ptilotrichum spinosum",
+  "proposed": "Hormathophylla spinosa",
+  "powo": {
+   "query": "Hormathophylla spinosa",
+   "usages": [
+    {
+     "label": "Hormathophylla spinosa (L.) P.Küpfer",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:285373-1",
+   "synonyms": [
+    "Adyseton spinosum",
+    "Alyssum spinosum",
+    "Anodontea spinosa",
+    "Clypeola spinosa",
+    "Draba spinosa",
+    "Iberis semperflorens",
+    "Koniga spinosa",
+    "Lobularia spinosa",
+    "Ptilotrichum spinosum",
+    "Ptilotrichum spinosum var. roseum",
+    "Ptilotrichum spinosum var. virens",
+    "Vesicaria spinosa"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:285373-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Hormathophylla spinosa"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "scabiosa-graminifolia::Scabiosa graminifolia": {
+  "plant": "scabiosa-graminifolia",
+  "bookName": "Scabiosa graminifolia",
+  "proposed": "Lomelosia graminifolia",
+  "powo": {
+   "query": "Lomelosia graminifolia",
+   "usages": [
+    {
+     "label": "Lomelosia graminifolia (L.) Greuter & Burdet",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:915219-1",
+   "synonyms": [
+    "Asterocephalus graminifolius",
+    "Scabiosa graminifolia",
+    "Succisa graminifolia",
+    "Trochocephalus graminifolius"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:915219-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Lomelosia graminifolia"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "schrankia::Schrankia": {
+  "plant": "schrankia",
+  "bookName": "Schrankia",
+  "proposed": "Mimosa",
+  "powo": {
+   "query": "Mimosa",
+   "usages": [
+    {
+     "label": "Mimosa L.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:30001613-2",
+   "synonyms": [
+    "Acanthopteron",
+    "Eburnax",
+    "Haitimimosa",
+    "Leptoglottis",
+    "Lomoplis",
+    "Mimosopsis",
+    "Morongia",
+    "Neomimosa",
+    "Pteromimosa",
+    "Schranckiastrum",
+    "Schrankia",
+    "Sensitiva"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30001613-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "ambiguous",
+   "accepted": null
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "sorghastrum-avenaceum::Sorghastrum avenaceum": {
+  "plant": "sorghastrum-avenaceum",
+  "bookName": "Sorghastrum avenaceum",
+  "proposed": "Sorghastrum nutans",
+  "powo": {
+   "query": "Sorghastrum nutans",
+   "usages": [
+    {
+     "label": "Sorghastrum nutans (L.) Nash",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:240823-2",
+   "synonyms": [
+    "Andropogon albescens",
+    "Andropogon arenaceus",
+    "Andropogon avenaceus",
+    "Andropogon ciliatus",
+    "Andropogon confertus",
+    "Andropogon linnaeanus",
+    "Andropogon nutans",
+    "Andropogon nutans var. avenaceus",
+    "Andropogon nutans var. linnaeanus",
+    "Andropogon rufidulus",
+    "Andropogon stipoides",
+    "Chalcoelytrum nutans",
+    "Chrysopogon avenaceus",
+    "Chrysopogon minor",
+    "Chrysopogon nutans",
+    "Chrysopogon nutans var. avenaceus",
+    "Chrysopogon nutans var. linnaeanus",
+    "Digitaria nutans",
+    "Holcus nutans",
+    "Holcus nutans var. avenaceus",
+    "Poranthera ciliata",
+    "Poranthera nutans",
+    "Rhaphis nutans",
+    "Sorghastrum albescens",
+    "Sorghastrum avenaceum",
+    "Sorghastrum flexuosum",
+    "Sorghastrum linnaeanum",
+    "Sorghum avenaceum",
+    "Sorghum nutans",
+    "Sorghum nutans subsp. avenaceum",
+    "Sorghum nutans subsp. linnaeanum",
+    "Sorghum nutans subvar. avenaceum",
+    "Sorghum nutans var. elongatum",
+    "Sorghum nutans var. genuinum",
+    "Stipa stricta",
+    "Stipa villosa",
+    "Trichachne nutans"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:240823-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Sorghastrum nutans"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Sorghastrum nutans",
+    "url": "https://plants.usda.gov/plant-profile/SONU2"
+   }
+  }
+ },
+ "spraguea-umbellata::Spraguea umbellata": {
+  "plant": "spraguea-umbellata",
+  "bookName": "Spraguea umbellata",
+  "proposed": "Cistanthe umbellata",
+  "powo": {
+   "query": "Cistanthe umbellata",
+   "usages": [
+    {
+     "label": "Cistanthe umbellata (Torr.) Hershk.",
+     "status": "synonym",
+     "accepted": "Calyptridium umbellatum (Torr.) Greene"
+    }
+   ],
+   "bookNameListedAsSynonym": false
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Calyptridium umbellatum"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Cistanthe umbellata var. umbellata",
+    "url": "https://plants.usda.gov/plant-profile/CIUMU"
+   }
+  }
+ },
+ "stipa-comata::Stipa comata": {
+  "plant": "stipa-comata",
+  "bookName": "Stipa comata",
+  "proposed": "Hesperostipa comata",
+  "powo": {
+   "query": "Hesperostipa comata",
+   "usages": [
+    {
+     "label": "Hesperostipa comata (Trin. & Rupr.) Barkworth",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:969792-1",
+   "synonyms": [
+    "Stipa comata"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:969792-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Hesperostipa comata"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Hesperostipa comata subsp. comata",
+    "url": "https://plants.usda.gov/plant-profile/HECOC8"
+   }
+  }
+ },
+ "tanacetum-densum-var-amani::Tanacetum densum var. amani": {
+  "plant": "tanacetum-densum-var-amani",
+  "bookName": "Tanacetum densum var. amani",
+  "proposed": "Tanacetum densum subsp. amani",
+  "powo": {
+   "query": "Tanacetum densum subsp. amani",
+   "usages": [
+    {
+     "label": "Tanacetum densum subsp. amani Heywood",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:60475751-2",
+   "synonyms": [],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60475751-2",
+   "bookNameListedAsSynonym": false
+  },
+  "wcvp16": {
+   "type": "higherrank",
+   "status": "accepted",
+   "accepted": "Tanacetum densum"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "viguiera-multiflora::Viguiera multiflora": {
+  "plant": "viguiera-multiflora",
+  "bookName": "Viguiera multiflora",
+  "proposed": "Heliomeris multiflora",
+  "powo": {
+   "query": "Heliomeris multiflora",
+   "usages": [
+    {
+     "label": "Heliomeris multiflora Nutt.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:1068741-2",
+   "synonyms": [
+    "Gymnolomia multiflora",
+    "Viguiera multiflora",
+    "Viguiera multiflora var. genuina"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1068741-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Heliomeris multiflora"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Heliomeris multiflora var. multiflora",
+    "url": "https://plants.usda.gov/plant-profile/HEMUM"
+   }
+  }
+ },
+ "zauschneria::Zauschneria": {
+  "plant": "zauschneria",
+  "bookName": "Zauschneria",
+  "proposed": "Epilobium",
+  "powo": {
+   "query": "Epilobium",
+   "usages": [
+    {
+     "label": "Epilobium Dill. ex L.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:30000954-2",
+   "synonyms": [
+    "Boisduvalia",
+    "Chamaenerion",
+    "Chamerion",
+    "Cordylophorum",
+    "Cratericarpium",
+    "Crossostigma",
+    "Epilobiopsis",
+    "Pyrogennema",
+    "Zauschneria"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30000954-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Epilobium"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "nectaroscordum::Nectaroscordum": {
+  "plant": "nectaroscordum",
+  "bookName": "Nectaroscordum",
+  "proposed": "Allium",
+  "powo": {
+   "query": "Allium",
+   "usages": [
+    {
+     "label": "Allium L.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:30000901-2",
+   "synonyms": [
+    "Aglitheis",
+    "Anguinum",
+    "Ascalonicum",
+    "Berenice",
+    "Briseis",
+    "Butomissa",
+    "Calliprena",
+    "Caloscordum",
+    "Camarilla",
+    "Canidia",
+    "Cepa",
+    "Codonoprasum",
+    "Endotis",
+    "Geboscon",
+    "Getuonis",
+    "Gynodon",
+    "Hexonychia",
+    "Hylogeton",
+    "Iulus",
+    "Kalabotis",
+    "Kepa",
+    "Kromon",
+    "Loncostemon",
+    "Maligia",
+    "Milula",
+    "Moenchia",
+    "Molium",
+    "Moly",
+    "Molyza",
+    "Nectaroscordum",
+    "Ophioscorodon",
+    "Panstenum",
+    "Phyllodolon",
+    "Plexistena",
+    "Porrum",
+    "Praskoinon",
+    "Raphione",
+    "Rhizirideum",
+    "Saturnia",
+    "Schoenissa",
+    "Schoenoprasum",
+    "Scorodon",
+    "Stelmesus",
+    "Stemodoxis",
+    "Trigonea",
+    "Validallium",
+    "Xylorhiza"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30000901-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Allium"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "nemastylis-acuta::Nemastylis acuta": {
+  "plant": "nemastylis-acuta",
+  "bookName": "Nemastylis acuta",
+  "proposed": "Nemastylis geminiflora",
+  "powo": {
+   "query": "Nemastylis geminiflora",
+   "usages": [
+    {
+     "label": "Nemastylis geminiflora Nutt.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:440370-1",
+   "synonyms": [
+    "Calydorea texana",
+    "Gelasine texana",
+    "Nemastylis acuta",
+    "Nemastylis selidandra",
+    "Nemastylis texana"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:440370-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Nemastylis geminiflora"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Nemastylis geminiflora",
+    "url": "https://plants.usda.gov/plant-profile/NEGE"
+   }
+  }
+ },
+ "acanthopanax-sieboldianus::Acanthopanax sieboldianus": {
+  "plant": "acanthopanax-sieboldianus",
+  "bookName": "Acanthopanax sieboldianus",
+  "proposed": "Eleutherococcus sieboldianus",
+  "powo": {
+   "query": "Eleutherococcus sieboldianus",
+   "usages": [
+    {
+     "label": "Eleutherococcus sieboldianus (Makino) Koidz.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:90437-1",
+   "synonyms": [
+    "Acanthopanax pentaphyllus var. variegatus",
+    "Acanthopanax sieboldianus",
+    "Acanthopanax sieboldianus var. variegatus",
+    "Aralia pentaphylla var. variegata",
+    "Eleutherococcus japonicus var. variegata",
+    "Eleutherococcus sieboldianus f. variegatus"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90437-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Eleutherococcus sieboldianus"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Eleutherococcus pentaphyllus",
+    "url": "https://plants.usda.gov/plant-profile/ELPE6"
+   }
+  }
+ },
+ "pinus-leucodermis::Pinus leucodermis": {
+  "plant": "pinus-leucodermis",
+  "bookName": "Pinus leucodermis",
+  "proposed": "Pinus heldreichii",
+  "powo": {
+   "query": "Pinus heldreichii",
+   "usages": [
+    {
+     "label": "Pinus heldreichii Christ",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:262987-1",
+   "synonyms": [
+    "Pinus heldreichii f. vivipara",
+    "Pinus heldreichii subsp. leucodermis",
+    "Pinus heldreichii var. leucodermis",
+    "Pinus heldreichii var. pancicii",
+    "Pinus laricio var. heldreichii",
+    "Pinus laricio var. leucodermis",
+    "Pinus laricio var. pindica",
+    "Pinus leucodermis",
+    "Pinus nigra var. leucodermis",
+    "Pinus pindica"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262987-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Pinus heldreichii"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Pinus leucodermis",
+    "url": "https://plants.usda.gov/plant-profile/PILE6"
+   }
+  }
+ },
+ "ceratoides-lanata::Ceratoides lanata": {
+  "plant": "ceratoides-lanata",
+  "bookName": "Ceratoides lanata",
+  "proposed": "Krascheninnikovia lanata",
+  "powo": {
+   "query": "Krascheninnikovia lanata",
+   "usages": [
+    {
+     "label": "Krascheninnikovia lanata (Pursh) A.Meeuse & A.Smit",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:133914-2",
+   "synonyms": [
+    "Ceratoides lanata",
+    "Ceratoides lanata var. ruinina",
+    "Ceratoides lanata var. subspinosa",
+    "Diotis lanata",
+    "Diotis revoluta",
+    "Eurotia ceratoides var. lanata",
+    "Eurotia lanata",
+    "Eurotia lanata var. subspinosa",
+    "Eurotia subspinosa",
+    "Krascheninnikovia ceratoides subsp. lanata",
+    "Krascheninnikovia lanata var. ruinina",
+    "Krascheninnikovia lanata var. subspinosa"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:133914-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Krascheninnikovia lanata"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Krascheninnikovia lanata",
+    "url": "https://plants.usda.gov/plant-profile/KRLA2"
+   }
+  }
+ },
+ "forestiera-neomexicana::Forestiera neomexicana": {
+  "plant": "forestiera-neomexicana",
+  "bookName": "Forestiera neomexicana",
+  "proposed": "Forestiera pubescens",
+  "powo": {
+   "query": "Forestiera pubescens",
+   "usages": [
+    {
+     "label": "Forestiera pubescens Nutt.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:608873-1",
+   "synonyms": [
+    "Adelia pubescens",
+    "Forestiera ligustrina var. pubescens"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608873-1",
+   "bookNameListedAsSynonym": false
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Forestiera pubescens var. parvifolia"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Forestiera pubescens var. pubescens",
+    "url": "https://plants.usda.gov/plant-profile/FOPUP"
+   }
+  }
+ },
+ "rosa-hugonis::Rosa hugonis": {
+  "plant": "rosa-hugonis",
+  "bookName": "Rosa hugonis",
+  "proposed": "Rosa xanthina",
+  "powo": {
+   "query": "Rosa xanthina",
+   "usages": [
+    {
+     "label": "Rosa xanthina Lindl.",
+     "status": "accepted",
+     "accepted": null
+    },
+    {
+     "label": "Rosa xanthina Hook.f.",
+     "status": "synonym",
+     "accepted": "Rosa ecae Aitch."
+    },
+    {
+     "label": "Rosa xanthina Crép.",
+     "status": "bare name",
+     "accepted": null
+    },
+    {
+     "label": "Rosa xanthina Franch.",
+     "status": "bare name",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:734748-1",
+   "synonyms": [
+    "Rosa hugonis",
+    "Rosa hugonis f. pteracantha",
+    "Rosa pimpinellifolia",
+    "Rosa xanthina f. hugonis",
+    "Rosa xanthina f. normalis",
+    "Rosa xanthina f. spontanea",
+    "Rosa xanthina var. pilosa",
+    "Rosa xanthinoides"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:734748-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Rosa xanthina"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Rosa xanthina",
+    "url": "https://plants.usda.gov/plant-profile/ROXA2"
+   }
+  }
+ },
+ "senecio-longilobus::Senecio longilobus": {
+  "plant": "senecio-longilobus",
+  "bookName": "Senecio longilobus",
+  "proposed": "Senecio flaccidus",
+  "powo": {
+   "query": "Senecio flaccidus",
+   "usages": [
+    {
+     "label": "Senecio flaccidus Less.",
+     "status": "accepted",
+     "accepted": null
+    },
+    {
+     "label": "Senecio flaccidus Bolle",
+     "status": "synonym",
+     "accepted": "Senecio ilsae A.Santos & Reyes-Bet."
+    },
+    {
+     "label": "Senecio flaccidus A.Rich.",
+     "status": "synonym",
+     "accepted": "Senecio biserratus Belcher"
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:30064271-2",
+   "synonyms": [],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30064271-2",
+   "bookNameListedAsSynonym": false
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Senecio flaccidus var. flaccidus"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Senecio flaccidus var. flaccidus",
+    "url": "https://plants.usda.gov/plant-profile/SEFLF"
+   }
+  }
+ },
+ "aeoniopsis-cabulica::Aeoniopsis cabulica": {
+  "plant": "aeoniopsis-cabulica",
+  "bookName": "Aeoniopsis cabulica",
+  "proposed": "Bukiniczia cabulica",
+  "powo": {
+   "query": "Bukiniczia cabulica",
+   "usages": [
+    {
+     "label": "Bukiniczia cabulica (Boiss.) Lincz.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:686542-1",
+   "synonyms": [
+    "Aeoniopsis cabulica",
+    "Goniolimon cabulicum",
+    "Limonium cabulicum",
+    "Statice cabulica"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686542-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Bukiniczia cabulica"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "brachycome-iberidifolia::Brachycome iberidifolia": {
+  "plant": "brachycome-iberidifolia",
+  "bookName": "Brachycome iberidifolia",
+  "proposed": "Brachyscome iberidifolia",
+  "powo": {
+   "query": "Brachyscome iberidifolia",
+   "usages": [
+    {
+     "label": "Brachyscome iberidifolia Benth.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:185950-1",
+   "synonyms": [
+    "Brachyscome capillacea",
+    "Brachyscome iberidifolia var. alba",
+    "Brachyscome iberidifolia var. diffusa",
+    "Brachyscome iberidifolia var. divergens",
+    "Brachyscome iberidifolia var. flore-albo",
+    "Brachyscome iberidifolia var. glandulifera",
+    "Brachyscome iberidifolia var. huegeliana",
+    "Brachyscome iberidifolia var. major",
+    "Steiroglossa chamomillifolia"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:185950-1",
+   "bookNameListedAsSynonym": false
+  },
+  "wcvp16": {
+   "type": "none",
+   "accepted": null
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "calandrinia-umbellata::Calandrinia umbellata": {
+  "plant": "calandrinia-umbellata",
+  "bookName": "Calandrinia umbellata",
+  "proposed": "Montiopsis umbellata",
+  "powo": {
+   "query": "Montiopsis umbellata",
+   "usages": [
+    {
+     "label": "Montiopsis umbellata (Ruiz & Pav.) D.I.Ford",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:971977-1",
+   "synonyms": [
+    "Calandrinia chubutensis",
+    "Calandrinia hispida",
+    "Calandrinia phalacra",
+    "Calandrinia sanfurgoi",
+    "Calandrinia sericea var. phalacra",
+    "Calandrinia umbellata",
+    "Calandriniopsis umbellata",
+    "Claytonia umbellata",
+    "Colobanthus chubutensis",
+    "Portulaca prostrata",
+    "Talinum umbellatum"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:971977-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "higherrank",
+   "status": "accepted",
+   "accepted": "Calandrinia"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "cheiranthus-allionii::Cheiranthus allionii": {
+  "plant": "cheiranthus-allionii",
+  "bookName": "Cheiranthus allionii",
+  "proposed": "Erysimum x marshallii",
+  "powo": {
+   "query": "Erysimum marshallii",
+   "usages": [
+    {
+     "label": "Erysimum × marshallii (Henfr.) Bois",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:283977-1",
+   "synonyms": [
+    "Cheiranthus allionii",
+    "Cheiranthus marshallii",
+    "Erysimum allionii",
+    "Erysimum perofskianum var. marshallii"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:283977-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Erysimum marshallii"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Erysimum marshallii",
+    "url": "https://plants.usda.gov/plant-profile/ERMA17"
+   }
+  }
+ },
+ "dyssodia-tenuiloba::Dyssodia tenuiloba": {
+  "plant": "dyssodia-tenuiloba",
+  "bookName": "Dyssodia tenuiloba",
+  "proposed": "Thymophylla tenuiloba",
+  "powo": {
+   "query": "Thymophylla tenuiloba",
+   "usages": [
+    {
+     "label": "Thymophylla tenuiloba (DC.) Small",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:252878-2",
+   "synonyms": [
+    "Dyssodia tenuiloba",
+    "Hymenatherum tenuilobum"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:252878-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Thymophylla tenuiloba"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Thymophylla tenuiloba var. tenuiloba",
+    "url": "https://plants.usda.gov/plant-profile/THTET"
+   }
+  }
+ },
+ "godetia::Godetia": {
+  "plant": "godetia",
+  "bookName": "Godetia",
+  "proposed": "Clarkia",
+  "powo": {
+   "query": "Clarkia",
+   "usages": [
+    {
+     "label": "Clarkia Pursh",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:30001602-2",
+   "synonyms": [
+    "Eucharidium",
+    "Gauropsis",
+    "Godetia",
+    "Heterogaura",
+    "Oenotheridium",
+    "Opsianthes",
+    "Phaeostoma"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30001602-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Clarkia"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": false,
+    "accepted": null,
+    "url": null
+   }
+  }
+ },
+ "matricaria-recutita::Matricaria recutita": {
+  "plant": "matricaria-recutita",
+  "bookName": "Matricaria recutita",
+  "proposed": "Matricaria chamomilla",
+  "powo": {
+   "query": "Matricaria chamomilla",
+   "usages": [
+    {
+     "label": "Matricaria chamomilla L.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:154715-2",
+   "synonyms": [
+    "Anthemis vulgaris",
+    "Camomilla deflexa",
+    "Camomilla patens",
+    "Chamaemelum chamomilla",
+    "Chamaemelum suaveolens",
+    "Chamaemelum vulgare",
+    "Chamomilla chamomilla",
+    "Chamomilla courrantiana",
+    "Chamomilla meridionalis",
+    "Chamomilla officinalis",
+    "Chamomilla recutita",
+    "Chamomilla recutita var. bayeri",
+    "Chamomilla unilateralis",
+    "Chamomilla vulgaris",
+    "Chrysanthemum chamomilla",
+    "Chrysanthemum suaveolens",
+    "Courrantia chamomilloides",
+    "Leucanthemum chamaemelum",
+    "Matricaria bayeri",
+    "Matricaria capitellata",
+    "Matricaria chamaemilla",
+    "Matricaria chamomilla f. courrantiana",
+    "Matricaria chamomilla f. kochiana",
+    "Matricaria chamomilla f. suaveolens",
+    "Matricaria chamomilla subsp. courrantiana",
+    "Matricaria chamomilla subsp. pusilla",
+    "Matricaria chamomilla var. coronata",
+    "Matricaria chamomilla var. courrantiana",
+    "Matricaria chamomilla var. pappulosa",
+    "Matricaria chamomilla var. pusilla",
+    "Matricaria chamomilla var. recutita",
+    "Matricaria chamomilla var. suaveolens",
+    "Matricaria chamomilla var. tenuis",
+    "Matricaria coronata",
+    "Matricaria courrantiana",
+    "Matricaria deflexa",
+    "Matricaria exigua",
+    "Matricaria kochiana",
+    "Matricaria littoralis",
+    "Matricaria obliqua",
+    "Matricaria patens",
+    "Matricaria pusilla",
+    "Matricaria pyrethroides",
+    "Matricaria recutita",
+    "Matricaria recutita f. kochiana",
+    "Matricaria recutita var. coronata",
+    "Matricaria recutita var. kochiana",
+    "Matricaria recutita var. pappulosa",
+    "Matricaria salina",
+    "Matricaria suaveolens",
+    "Matricaria suaveolens f. macrocephala",
+    "Matricaria tenuifolia",
+    "Matricaria tenuifolia f. nikolicii",
+    "Pyrethrum hispanicum"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:154715-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Matricaria chamomilla"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Matricaria recutita",
+    "url": "https://plants.usda.gov/plant-profile/MARE6"
+   }
+  }
+ },
+ "matthiola-bicornis::Matthiola bicornis": {
+  "plant": "matthiola-bicornis",
+  "bookName": "Matthiola bicornis",
+  "proposed": "Matthiola longipetala subsp. bicornis",
+  "powo": {
+   "query": "Matthiola longipetala subsp. bicornis",
+   "usages": [
+    {
+     "label": "Matthiola longipetala subsp. bicornis (Sm.) P.W.Ball",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:147303-3",
+   "synonyms": [
+    "Cheiranthus bicornis",
+    "Hesperis lacera",
+    "Matthiola bicornis",
+    "Matthiola longipetala var. bicornis",
+    "Notoceras sibthorpii",
+    "Triceras bicorne"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:147303-3",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Matthiola longipetala subsp. bicornis"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Matthiola longipetala",
+    "url": "https://plants.usda.gov/plant-profile/MALO3"
+   }
+  }
+ },
+ "orthocarpus-purpurascens::Orthocarpus purpurascens": {
+  "plant": "orthocarpus-purpurascens",
+  "bookName": "Orthocarpus purpurascens",
+  "proposed": "Castilleja exserta",
+  "powo": {
+   "query": "Castilleja exserta",
+   "usages": [
+    {
+     "label": "Castilleja exserta (A.Heller) T.I.Chuang & Heckard",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:963256-1",
+   "synonyms": [
+    "Orthocarpus exsertus"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:963256-1",
+   "bookNameListedAsSynonym": false
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Castilleja exserta var. exserta"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Castilleja exserta subsp. exserta",
+    "url": "https://plants.usda.gov/plant-profile/CAEXE"
+   }
+  }
+ },
+ "pennisetum::Pennisetum": {
+  "plant": "pennisetum",
+  "bookName": "Pennisetum",
+  "proposed": "Cenchrus",
+  "powo": {
+   "query": "Cenchrus",
+   "usages": [
+    {
+     "label": "Cenchrus L.",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:30002698-2",
+   "synonyms": [
+    "Amphochaeta",
+    "Beckeropsis",
+    "Catatherophora",
+    "Cenchropsis",
+    "Echinaria",
+    "Eriochaeta",
+    "Gymnotrix",
+    "Kikuyuochloa",
+    "Lloydia",
+    "Odontelytrum",
+    "Penicillaria",
+    "Pennisetum",
+    "Pseudochaetochloa",
+    "Raram",
+    "Runcina",
+    "Sericura"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30002698-2",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Cenchrus"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Pennisetum",
+    "url": "https://plants.usda.gov/plant-profile/PENNI"
+   }
+  }
+ },
+ "senecio-cineraria::Senecio cineraria": {
+  "plant": "senecio-cineraria",
+  "bookName": "Senecio cineraria",
+  "proposed": "Jacobaea maritima",
+  "powo": {
+   "query": "Jacobaea maritima",
+   "usages": [
+    {
+     "label": "Jacobaea maritima (L.) Pelser & Meijden",
+     "status": "accepted",
+     "accepted": null
+    }
+   ],
+   "acceptedId": "urn:lsid:ipni.org:names:77075194-1",
+   "synonyms": [
+    "Cineraria maritima",
+    "Othonna maritima",
+    "Senecio bicolor subsp. cineraria",
+    "Senecio cineraria",
+    "Senecio gibbosus subsp. cineraria",
+    "Senecio maritimus"
+   ],
+   "powoUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77075194-1",
+   "bookNameListedAsSynonym": true
+  },
+  "wcvp16": {
+   "type": "variant",
+   "status": "synonym",
+   "accepted": "Jacobaea maritima"
+  },
+  "usda": {
+   "available": false,
+   "http": 500,
+   "body": "Failed to generate SSPI context.",
+   "cachedFirstRun": {
+    "found": true,
+    "accepted": "Senecio cineraria",
+    "url": "https://plants.usda.gov/plant-profile/SECI2"
+   }
+  }
+ }
+}

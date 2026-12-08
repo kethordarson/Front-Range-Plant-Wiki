@@ -1,0 +1,6672 @@
+[
+ {
+  "id": "centranthus-ruber",
+  "bookName": "Centranthus ruber",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Centranthus ruber",
+    "query": "Centranthus ruber",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "erianthus-ravennae",
+  "bookName": "Erianthus ravennae",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Erianthus ravennae",
+    "query": "Erianthus ravennae",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "helianthus-maximiliani",
+  "bookName": "Helianthus maximiliani",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Helianthus maximiliani",
+    "query": "Helianthus maximiliani",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "miscanthus",
+  "bookName": "Miscanthus",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Miscanthus",
+    "query": "Miscanthus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "thermopsis-rhombifolia",
+  "bookName": "Thermopsis rhombifolia",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Thermopsis rhombifolia",
+    "query": "Thermopsis rhombifolia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ornithogalum-umbellatum",
+  "bookName": "Ornithogalum umbellatum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Ornithogalum umbellatum",
+    "query": "Ornithogalum umbellatum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "euonymus-europaeus",
+  "bookName": "Euonymus europaeus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Euonymus europaeus",
+    "query": "Euonymus europaeus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "juniperus-virginiana",
+  "bookName": "Juniperus virginiana",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Juniperus virginiana",
+    "query": "Juniperus virginiana",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "morus-alba-m-rubra",
+  "bookName": "Morus alba, M. rubra",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Morus alba",
+    "query": "Morus alba",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Morus rubra",
+    "query": "Morus rubra",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phellodendron-amurense",
+  "bookName": "Phellodendron amurense",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Phellodendron amurense",
+    "query": "Phellodendron amurense",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "robinia-neomexicana",
+  "bookName": "Robinia neomexicana",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Robinia neomexicana",
+    "query": "Robinia neomexicana",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "robinia-pseudoacacia-r-x-idaho",
+  "bookName": "Robinia pseudoacacia, R. x 'Idaho'",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Robinia pseudoacacia",
+    "query": "Robinia pseudoacacia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Robinia x 'Idaho'",
+    "query": "Robinia",
+    "rank": "hybrid-cultivar",
+    "cultivars": [
+     "'Idaho'"
+    ],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "berberis-thunbergii-atropurpurea-aurea",
+  "bookName": "Berberis thunbergii, 'Atropurpurea', 'Aurea'",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Berberis thunbergii",
+    "query": "Berberis thunbergii",
+    "rank": "species",
+    "cultivars": [
+     "'Atropurpurea'",
+     "'Aurea'"
+    ],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "buddleia",
+  "bookName": "Buddleia",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Buddleia",
+    "query": "Buddleia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "caragana",
+  "bookName": "Caragana",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Caragana",
+    "query": "Caragana",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "hippophae-rhamnoides",
+  "bookName": "Hippophae rhamnoides",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Hippophae rhamnoides",
+    "query": "Hippophae rhamnoides",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rosa-eglanteria",
+  "bookName": "Rosa eglanteria",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Rosa eglanteria",
+    "query": "Rosa eglanteria",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rosa-rugosa",
+  "bookName": "Rosa rugosa",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Rosa rugosa",
+    "query": "Rosa rugosa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rosa-spinosissima",
+  "bookName": "Rosa spinosissima",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Rosa spinosissima",
+    "query": "Rosa spinosissima",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "campsis-radicans",
+  "bookName": "Campsis radicans",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Campsis radicans",
+    "query": "Campsis radicans",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "humulus-lupulus",
+  "bookName": "Humulus lupulus",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Humulus lupulus",
+    "query": "Humulus lupulus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "polygonum-aubertii",
+  "bookName": "Polygonum aubertii",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Polygonum aubertii",
+    "query": "Polygonum aubertii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "wisteria-floribunda-w-sinensis",
+  "bookName": "Wisteria floribunda, W. sinensis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Wisteria floribunda",
+    "query": "Wisteria floribunda",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Wisteria sinensis",
+    "query": "Wisteria sinensis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "centaurea-cyanus",
+  "bookName": "Centaurea cyanus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Centaurea cyanus",
+    "query": "Centaurea cyanus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "daucus-carota",
+  "bookName": "Daucus carota",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Daucus carota",
+    "query": "Daucus carota",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "echium",
+  "bookName": "Echium",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Echium",
+    "query": "Echium",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "euphorbia-marginata",
+  "bookName": "Euphorbia marginata",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Euphorbia marginata",
+    "query": "Euphorbia marginata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "foeniculum-vulgare-purpureum",
+  "bookName": "Foeniculum vulgare 'Purpureum'",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Foeniculum vulgare 'Purpureum'",
+    "query": "Foeniculum vulgare",
+    "rank": "species",
+    "cultivars": [
+     "'Purpureum'"
+    ],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ipomoea-purpurea",
+  "bookName": "Ipomoea purpurea",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Ipomoea purpurea",
+    "query": "Ipomoea purpurea",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "kochia-scoparia",
+  "bookName": "Kochia scoparia",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Kochia scoparia",
+    "query": "Kochia scoparia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "perilla-frutescens",
+  "bookName": "Perilla frutescens",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Perilla frutescens",
+    "query": "Perilla frutescens",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "salvia-sclarea",
+  "bookName": "Salvia sclarea",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Salvia sclarea",
+    "query": "Salvia sclarea",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "silybum-marianum",
+  "bookName": "Silybum marianum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Silybum marianum",
+    "query": "Silybum marianum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "euphorbia-myrsinites",
+  "bookName": "Euphorbia myrsinites",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Euphorbia myrsinites",
+    "query": "Euphorbia myrsinites",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "salvia-aethiopis",
+  "bookName": "Salvia aethiopis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Salvia aethiopis",
+    "query": "Salvia aethiopis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "elaeagnus-angustifolia",
+  "bookName": "Elaeagnus angustifolia",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Elaeagnus angustifolia",
+    "query": "Elaeagnus angustifolia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "tamarix-ramosissima",
+  "bookName": "Tamarix ramosissima",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Tamarix ramosissima",
+    "query": "Tamarix ramosissima",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "clematis-ligusticifolia-c-orientalis-c-tangutica",
+  "bookName": "Clematis ligusticifolia, C. orientalis, C. tangutica",
+  "isGenusOnly": false,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Clematis ligusticifolia",
+    "query": "Clematis ligusticifolia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Clematis orientalis",
+    "query": "Clematis orientalis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Clematis tangutica",
+    "query": "Clematis tangutica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "onopordum",
+  "bookName": "Onopordum",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Onopordum",
+    "query": "Onopordum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ailanthus-altissima",
+  "bookName": "Ailanthus altissima",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Ailanthus altissima",
+    "query": "Ailanthus altissima",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "gypsophila",
+  "bookName": "Gypsophila",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Gypsophila",
+    "query": "Gypsophila",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lathyrus-latifolius",
+  "bookName": "Lathyrus latifolius",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Lathyrus latifolius",
+    "query": "Lathyrus latifolius",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "galega",
+  "bookName": "Galega",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Galega",
+    "query": "Galega",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "anthemis",
+  "bookName": "Anthemis",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Anthemis",
+    "query": "Anthemis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "centaurea",
+  "bookName": "Centaurea",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Centaurea",
+    "query": "Centaurea",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "cirsium",
+  "bookName": "Cirsium",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Cirsium",
+    "query": "Cirsium",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "convolvulus",
+  "bookName": "Convolvulus",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Convolvulus",
+    "query": "Convolvulus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "erodium",
+  "bookName": "Erodium",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Erodium",
+    "query": "Erodium",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "hieracium-lanatum-h-waldsteinii",
+  "bookName": "Hieracium lanatum, H. waldsteinii",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Hieracium lanatum",
+    "query": "Hieracium lanatum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Hieracium waldsteinii",
+    "query": "Hieracium waldsteinii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "hypericum",
+  "bookName": "Hypericum",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Hypericum",
+    "query": "Hypericum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "linaria",
+  "bookName": "Linaria",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Linaria",
+    "query": "Linaria",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "potentilla-nevadensis",
+  "bookName": "Potentilla nevadensis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Potentilla nevadensis",
+    "query": "Potentilla nevadensis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "salvia-perennial",
+  "bookName": "Salvia",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Salvia",
+    "query": "Salvia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "saponaria",
+  "bookName": "Saponaria",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Saponaria",
+    "query": "Saponaria",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "verbascum-perennial",
+  "bookName": "Verbascum",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Verbascum",
+    "query": "Verbascum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "artemisia",
+  "bookName": "Artemisia",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Artemisia",
+    "query": "Artemisia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "cytisus",
+  "bookName": "Cytisus",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Cytisus",
+    "query": "Cytisus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "verbascum-annual-biennial",
+  "bookName": "Verbascum",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Verbascum",
+    "query": "Verbascum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "achillea",
+  "bookName": "Achillea",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Achillea",
+    "query": "Achillea",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "alyssum",
+  "bookName": "Alyssum",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Alyssum",
+    "query": "Alyssum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "cerastium",
+  "bookName": "Cerastium",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Cerastium",
+    "query": "Cerastium",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "hemerocallis",
+  "bookName": "Hemerocallis",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Hemerocallis",
+    "query": "Hemerocallis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "malva",
+  "bookName": "Malva",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Malva",
+    "query": "Malva",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "marrubium",
+  "bookName": "Marrubium",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Marrubium",
+    "query": "Marrubium",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "oenothera-perennial",
+  "bookName": "Oenothera",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Oenothera",
+    "query": "Oenothera",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "origanum",
+  "bookName": "Origanum",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Origanum",
+    "query": "Origanum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "sedum",
+  "bookName": "Sedum",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Sedum",
+    "query": "Sedum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "stachys",
+  "bookName": "Stachys",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Stachys",
+    "query": "Stachys",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "muscari",
+  "bookName": "Muscari",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Muscari",
+    "query": "Muscari",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "scilla",
+  "bookName": "Scilla",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Scilla",
+    "query": "Scilla",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lonicera-shrub",
+  "bookName": "Lonicera",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Lonicera",
+    "query": "Lonicera",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rhus-aromatica-r-glabra-r-trilobata-r-typhina",
+  "bookName": "Rhus aromatica, R. glabra, R. trilobata, R. typhina",
+  "isGenusOnly": false,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Rhus aromatica",
+    "query": "Rhus aromatica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Rhus glabra",
+    "query": "Rhus glabra",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Rhus trilobata",
+    "query": "Rhus trilobata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Rhus typhina",
+    "query": "Rhus typhina",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lonicera-vine",
+  "bookName": "Lonicera",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Lonicera",
+    "query": "Lonicera",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "aethionema",
+  "bookName": "Aethionema",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Aethionema",
+    "query": "Aethionema",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "agastache",
+  "bookName": "Agastache",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Agastache",
+    "query": "Agastache",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "agave-parryi",
+  "bookName": "Agave parryi",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Agave parryi",
+    "query": "Agave parryi",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "agave-utahensis",
+  "bookName": "Agave utahensis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Agave utahensis",
+    "query": "Agave utahensis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "alcea",
+  "bookName": "Alcea",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Alcea",
+    "query": "Alcea",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "alyssoides-utriculata",
+  "bookName": "Alyssoides utriculata",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Alyssoides utriculata",
+    "query": "Alyssoides utriculata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "amsonia-jonesii",
+  "bookName": "Amsonia jonesii",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Amsonia jonesii",
+    "query": "Amsonia jonesii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "anacyclus-depressus",
+  "bookName": "Anacyclus depressus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Anacyclus depressus",
+    "query": "Anacyclus depressus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "anchusa-azurea",
+  "bookName": "Anchusa azurea",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Anchusa azurea",
+    "query": "Anchusa azurea",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "andryala-agardhii",
+  "bookName": "Andryala agardhii",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Andryala agardhii",
+    "query": "Andryala agardhii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "antennaria",
+  "bookName": "Antennaria",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Antennaria",
+    "query": "Antennaria",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "aquilegia-bertolonii-a-laramiensis-a-saximontana",
+  "bookName": "Aquilegia bertolonii, A. laramiensis, A. saximontana",
+  "isGenusOnly": false,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Aquilegia bertolonii",
+    "query": "Aquilegia bertolonii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Aquilegia laramiensis",
+    "query": "Aquilegia laramiensis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Aquilegia saximontana",
+    "query": "Aquilegia saximontana",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "arabis",
+  "bookName": "Arabis",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Arabis",
+    "query": "Arabis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "argemone",
+  "bookName": "Argemone",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Argemone",
+    "query": "Argemone",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "armeria",
+  "bookName": "Armeria",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Armeria",
+    "query": "Armeria",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "asclepias-tuberosa",
+  "bookName": "Asclepias tuberosa",
+  "isGenusOnly": false,
+  "coNative": "Borderline",
+  "components": [
+   {
+    "bookName": "Asclepias tuberosa",
+    "query": "Asclepias tuberosa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "aster-ericoides",
+  "bookName": "Aster ericoides",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Aster ericoides",
+    "query": "Aster ericoides",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "aster-kumleinii",
+  "bookName": "Aster kumleinii",
+  "isGenusOnly": false,
+  "coNative": "Borderline",
+  "components": [
+   {
+    "bookName": "Aster kumleinii",
+    "query": "Aster kumleinii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "aster-linariifolius",
+  "bookName": "Aster linariifolius",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Aster linariifolius",
+    "query": "Aster linariifolius",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "aster-porteri",
+  "bookName": "Aster porteri",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Aster porteri",
+    "query": "Aster porteri",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "aster-sericeus",
+  "bookName": "Aster sericeus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Aster sericeus",
+    "query": "Aster sericeus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "astragalus",
+  "bookName": "Astragalus",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Astragalus",
+    "query": "Astragalus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "aubrieta",
+  "bookName": "Aubrieta",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Aubrieta",
+    "query": "Aubrieta",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "aurinia-saxatilis",
+  "bookName": "Aurinia saxatilis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Aurinia saxatilis",
+    "query": "Aurinia saxatilis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ballota",
+  "bookName": "Ballota",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Ballota",
+    "query": "Ballota",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "baptisia-australis",
+  "bookName": "Baptisia australis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Baptisia australis",
+    "query": "Baptisia australis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "baptisia-leucantha",
+  "bookName": "Baptisia leucantha",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Baptisia leucantha",
+    "query": "Baptisia leucantha",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "berlandiera-lyrata",
+  "bookName": "Berlandiera lyrata",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Berlandiera lyrata",
+    "query": "Berlandiera lyrata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "bouteloua-gracilis",
+  "bookName": "Bouteloua gracilis",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Bouteloua gracilis",
+    "query": "Bouteloua gracilis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "buchloe-dactyloides",
+  "bookName": "Buchloe dactyloides",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Buchloe dactyloides",
+    "query": "Buchloe dactyloides",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "calamagrostis-x-acutiflora-stricta",
+  "bookName": "Calamagrostis x acutiflora 'Stricta'",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Calamagrostis x acutiflora 'Stricta'",
+    "query": "Calamagrostis x acutiflora",
+    "rank": "species",
+    "cultivars": [
+     "'Stricta'"
+    ],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "calamintha",
+  "bookName": "Calamintha",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Calamintha",
+    "query": "Calamintha",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "callirhoe",
+  "bookName": "Callirhoe",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Callirhoe",
+    "query": "Callirhoe",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "campanula-aucheri-c-bellidifolia-c-sarmatica-c-thessala-c-tridentata",
+  "bookName": "Campanula aucheri, C. bellidifolia, C. sarmatica, C. thessala, C. tridentata",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Campanula aucheri",
+    "query": "Campanula aucheri",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Campanula bellidifolia",
+    "query": "Campanula bellidifolia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Campanula sarmatica",
+    "query": "Campanula sarmatica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Campanula thessala",
+    "query": "Campanula thessala",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Campanula tridentata",
+    "query": "Campanula tridentata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "carlina",
+  "bookName": "Carlina",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Carlina",
+    "query": "Carlina",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "castilleja",
+  "bookName": "Castilleja",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Castilleja",
+    "query": "Castilleja",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "catananche",
+  "bookName": "Catananche",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Catananche",
+    "query": "Catananche",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "cephalaria-alpina",
+  "bookName": "Cephalaria alpina",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Cephalaria alpina",
+    "query": "Cephalaria alpina",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ceratostigma-plumbaginoides",
+  "bookName": "Ceratostigma plumbaginoides",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Ceratostigma plumbaginoides",
+    "query": "Ceratostigma plumbaginoides",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "chrysopsis",
+  "bookName": "Chrysopsis",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Chrysopsis",
+    "query": "Chrysopsis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "coreopsis-grandiflora",
+  "bookName": "Coreopsis grandiflora",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Coreopsis grandiflora",
+    "query": "Coreopsis grandiflora",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "coreopsis-verticillata",
+  "bookName": "Coreopsis verticillata",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Coreopsis verticillata",
+    "query": "Coreopsis verticillata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "coryphantha-vivipara",
+  "bookName": "Coryphantha vivipara",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Coryphantha vivipara",
+    "query": "Coryphantha vivipara",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "crambe",
+  "bookName": "Crambe",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Crambe",
+    "query": "Crambe",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "dalea-purpurea",
+  "bookName": "Dalea purpurea",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Dalea purpurea",
+    "query": "Dalea purpurea",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "delosperma",
+  "bookName": "Delosperma",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Delosperma",
+    "query": "Delosperma",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "dianthus",
+  "bookName": "Dianthus",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Dianthus",
+    "query": "Dianthus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "dictamnus",
+  "bookName": "Dictamnus",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Dictamnus",
+    "query": "Dictamnus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "digitalis-lanata",
+  "bookName": "Digitalis lanata",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Digitalis lanata",
+    "query": "Digitalis lanata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "digitalis-obscura",
+  "bookName": "Digitalis obscura",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Digitalis obscura",
+    "query": "Digitalis obscura",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "dracocephalum",
+  "bookName": "Dracocephalum",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Dracocephalum",
+    "query": "Dracocephalum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "echinacea",
+  "bookName": "Echinacea",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Echinacea",
+    "query": "Echinacea",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "echinocereus",
+  "bookName": "Echinocereus",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Echinocereus",
+    "query": "Echinocereus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "echinops",
+  "bookName": "Echinops",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Echinops",
+    "query": "Echinops",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "enceliopsis",
+  "bookName": "Enceliopsis",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Enceliopsis",
+    "query": "Enceliopsis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "erigeron",
+  "bookName": "Erigeron",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Erigeron",
+    "query": "Erigeron",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "eriogonum",
+  "bookName": "Eriogonum",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Eriogonum",
+    "query": "Eriogonum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "eriophyllum-lanatum",
+  "bookName": "Eriophyllum lanatum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Eriophyllum lanatum",
+    "query": "Eriophyllum lanatum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "eryngium",
+  "bookName": "Eryngium",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Eryngium",
+    "query": "Eryngium",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "erysimum",
+  "bookName": "Erysimum",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Erysimum",
+    "query": "Erysimum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "euphorbia-epithymoides-aka-e-polychroma",
+  "bookName": "Euphorbia epithymoides (aka E. polychroma)",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Euphorbia epithymoides",
+    "query": "Euphorbia epithymoides",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Euphorbia polychroma",
+    "query": "Euphorbia polychroma",
+    "rank": "species",
+    "cultivars": [],
+    "role": "aka"
+   }
+  ]
+ },
+ {
+  "id": "euphorbia-nicaeensis",
+  "bookName": "Euphorbia nicaeensis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Euphorbia nicaeensis",
+    "query": "Euphorbia nicaeensis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "euphorbia-rigida",
+  "bookName": "Euphorbia rigida",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Euphorbia rigida",
+    "query": "Euphorbia rigida",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ferula",
+  "bookName": "Ferula",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Ferula",
+    "query": "Ferula",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "festuca",
+  "bookName": "Festuca",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Festuca",
+    "query": "Festuca",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "gaillardia",
+  "bookName": "Gaillardia",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Gaillardia",
+    "query": "Gaillardia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "gaura",
+  "bookName": "Gaura",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Gaura",
+    "query": "Gaura",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "geranium-cinereum-g-sanguineum-g-sessiliflorum-nigricans-g-subcaulescens",
+  "bookName": "Geranium cinereum, G. sanguineum, G. sessiliflorum 'Nigricans', G. subcaulescens",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Geranium cinereum",
+    "query": "Geranium cinereum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Geranium sanguineum",
+    "query": "Geranium sanguineum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Geranium sessiliflorum 'Nigricans'",
+    "query": "Geranium sessiliflorum",
+    "rank": "species",
+    "cultivars": [
+     "'Nigricans'"
+    ],
+    "role": "main"
+   },
+   {
+    "bookName": "Geranium subcaulescens",
+    "query": "Geranium subcaulescens",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "goniolimon-tataricum",
+  "bookName": "Goniolimon tataricum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Goniolimon tataricum",
+    "query": "Goniolimon tataricum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "gutierrezia-sarothrae",
+  "bookName": "Gutierrezia sarothrae",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Gutierrezia sarothrae",
+    "query": "Gutierrezia sarothrae",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "haplopappus",
+  "bookName": "Haplopappus",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Haplopappus",
+    "query": "Haplopappus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "hedysarum-alpinum",
+  "bookName": "Hedysarum alpinum",
+  "isGenusOnly": false,
+  "coNative": "Borderline",
+  "components": [
+   {
+    "bookName": "Hedysarum alpinum",
+    "query": "Hedysarum alpinum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "helichrysum",
+  "bookName": "Helichrysum",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Helichrysum",
+    "query": "Helichrysum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "helictotrichon-sempervirens",
+  "bookName": "Helictotrichon sempervirens",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Helictotrichon sempervirens",
+    "query": "Helictotrichon sempervirens",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "heliopsis",
+  "bookName": "Heliopsis",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Heliopsis",
+    "query": "Heliopsis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "hymenoxys",
+  "bookName": "Hymenoxys",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Hymenoxys",
+    "query": "Hymenoxys",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iberis",
+  "bookName": "Iberis",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iberis",
+    "query": "Iberis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "incarvillea-olgae",
+  "bookName": "Incarvillea olgae",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Incarvillea olgae",
+    "query": "Incarvillea olgae",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ipomoea-leptophylla",
+  "bookName": "Ipomoea leptophylla",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Ipomoea leptophylla",
+    "query": "Ipomoea leptophylla",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris",
+  "bookName": "Iris",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris",
+    "query": "Iris",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris-germanica",
+  "bookName": "Iris germanica",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris germanica",
+    "query": "Iris germanica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris-orientalis",
+  "bookName": "Iris orientalis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris orientalis",
+    "query": "Iris orientalis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris-pallida",
+  "bookName": "Iris pallida",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris pallida",
+    "query": "Iris pallida",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris-pumila",
+  "bookName": "Iris pumila",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris pumila",
+    "query": "Iris pumila",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris-spuria",
+  "bookName": "Iris spuria",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris spuria",
+    "query": "Iris spuria",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "jurinea",
+  "bookName": "Jurinea",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Jurinea",
+    "query": "Jurinea",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "jurinella",
+  "bookName": "Jurinella",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Jurinella",
+    "query": "Jurinella",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "knautia-macedonica",
+  "bookName": "Knautia macedonica",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Knautia macedonica",
+    "query": "Knautia macedonica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "kniphofia",
+  "bookName": "Kniphofia",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Kniphofia",
+    "query": "Kniphofia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "koeleria-cristata",
+  "bookName": "Koeleria cristata",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Koeleria cristata",
+    "query": "Koeleria cristata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lamium-eriocephalum",
+  "bookName": "Lamium eriocephalum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Lamium eriocephalum",
+    "query": "Lamium eriocephalum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lathyrus-polymorphos",
+  "bookName": "Lathyrus polymorphos",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Lathyrus polymorphos",
+    "query": "Lathyrus polymorphos",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lavatera",
+  "bookName": "Lavatera",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Lavatera",
+    "query": "Lavatera",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lesquerella",
+  "bookName": "Lesquerella",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Lesquerella",
+    "query": "Lesquerella",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "leuzea-conifera",
+  "bookName": "Leuzea conifera",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Leuzea conifera",
+    "query": "Leuzea conifera",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "limonium",
+  "bookName": "Limonium",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Limonium",
+    "query": "Limonium",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "linum",
+  "bookName": "Linum",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Linum",
+    "query": "Linum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lithospermum-canescens-l-caroliniense-l-incisum",
+  "bookName": "Lithospermum canescens, L. caroliniense, L. incisum",
+  "isGenusOnly": false,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Lithospermum canescens",
+    "query": "Lithospermum canescens",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Lithospermum caroliniense",
+    "query": "Lithospermum caroliniense",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Lithospermum incisum",
+    "query": "Lithospermum incisum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lupinus-argenteus",
+  "bookName": "Lupinus argenteus",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Lupinus argenteus",
+    "query": "Lupinus argenteus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "manfreda-virginica-aka-agave-virginica",
+  "bookName": "Manfreda virginica (aka Agave virginica)",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Manfreda virginica",
+    "query": "Manfreda virginica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Agave virginica",
+    "query": "Agave virginica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "aka"
+   }
+  ]
+ },
+ {
+  "id": "melampodium-leucanthum",
+  "bookName": "Melampodium leucanthum",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Melampodium leucanthum",
+    "query": "Melampodium leucanthum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "mertensia-lanceolata",
+  "bookName": "Mertensia lanceolata",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Mertensia lanceolata",
+    "query": "Mertensia lanceolata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "mirabilis-multiflora",
+  "bookName": "Mirabilis multiflora",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Mirabilis multiflora",
+    "query": "Mirabilis multiflora",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "nepeta",
+  "bookName": "Nepeta",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Nepeta",
+    "query": "Nepeta",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "neobesseya-missouriensis",
+  "bookName": "Neobesseya missouriensis",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Neobesseya missouriensis",
+    "query": "Neobesseya missouriensis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "nolina-microcarpa",
+  "bookName": "Nolina microcarpa",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Nolina microcarpa",
+    "query": "Nolina microcarpa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ononis",
+  "bookName": "Ononis",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Ononis",
+    "query": "Ononis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "onosma",
+  "bookName": "Onosma",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Onosma",
+    "query": "Onosma",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "opuntia",
+  "bookName": "Opuntia",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Opuntia",
+    "query": "Opuntia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "oryzopsis-hymenoides",
+  "bookName": "Oryzopsis hymenoides",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Oryzopsis hymenoides",
+    "query": "Oryzopsis hymenoides",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "oxytropis",
+  "bookName": "Oxytropis",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Oxytropis",
+    "query": "Oxytropis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "paeonia",
+  "bookName": "Paeonia",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Paeonia",
+    "query": "Paeonia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "papaver-perennial",
+  "bookName": "Papaver",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Papaver",
+    "query": "Papaver",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pardanthopsis-dichotoma",
+  "bookName": "Pardanthopsis dichotoma",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Pardanthopsis dichotoma",
+    "query": "Pardanthopsis dichotoma",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pediocactus-simpsonii",
+  "bookName": "Pediocactus simpsonii",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Pediocactus simpsonii",
+    "query": "Pediocactus simpsonii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "penstemon",
+  "bookName": "Penstemon",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Penstemon",
+    "query": "Penstemon",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "petalostemon-purpureum",
+  "bookName": "Petalostemon purpureum",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Petalostemon purpureum",
+    "query": "Petalostemon purpureum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "petrorhagia-saxifraga-aka-tunica-saxifraga",
+  "bookName": "Petrorhagia saxifraga (aka Tunica saxifraga)",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Petrorhagia saxifraga",
+    "query": "Petrorhagia saxifraga",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Tunica saxifraga",
+    "query": "Tunica saxifraga",
+    "rank": "species",
+    "cultivars": [],
+    "role": "aka"
+   }
+  ]
+ },
+ {
+  "id": "phlomis",
+  "bookName": "Phlomis",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Phlomis",
+    "query": "Phlomis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phlox-andicola",
+  "bookName": "Phlox andicola",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Phlox andicola",
+    "query": "Phlox andicola",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phlox-bifida",
+  "bookName": "Phlox bifida",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Phlox bifida",
+    "query": "Phlox bifida",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phlox-bryoides",
+  "bookName": "Phlox bryoides",
+  "isGenusOnly": false,
+  "coNative": "Borderline",
+  "components": [
+   {
+    "bookName": "Phlox bryoides",
+    "query": "Phlox bryoides",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phlox-douglasii",
+  "bookName": "Phlox douglasii",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Phlox douglasii",
+    "query": "Phlox douglasii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phlox-hoodii",
+  "bookName": "Phlox hoodii",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Phlox hoodii",
+    "query": "Phlox hoodii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phlox-missoulensis",
+  "bookName": "Phlox missoulensis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Phlox missoulensis",
+    "query": "Phlox missoulensis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phlox-multiflora",
+  "bookName": "Phlox multiflora",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Phlox multiflora",
+    "query": "Phlox multiflora",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phlox-nana",
+  "bookName": "Phlox nana",
+  "isGenusOnly": false,
+  "coNative": "Borderline",
+  "components": [
+   {
+    "bookName": "Phlox nana",
+    "query": "Phlox nana",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phlox-subulata",
+  "bookName": "Phlox subulata",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Phlox subulata",
+    "query": "Phlox subulata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phlox-tumulosa",
+  "bookName": "Phlox tumulosa",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Phlox tumulosa",
+    "query": "Phlox tumulosa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phlox-woodhousei",
+  "bookName": "Phlox woodhousei",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Phlox woodhousei",
+    "query": "Phlox woodhousei",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "physaria",
+  "bookName": "Physaria",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Physaria",
+    "query": "Physaria",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "psilostrophe",
+  "bookName": "Psilostrophe",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Psilostrophe",
+    "query": "Psilostrophe",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pterocephalus",
+  "bookName": "Pterocephalus",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Pterocephalus",
+    "query": "Pterocephalus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ptilotrichum-spinosum",
+  "bookName": "Ptilotrichum spinosum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Ptilotrichum spinosum",
+    "query": "Ptilotrichum spinosum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pulsatilla",
+  "bookName": "Pulsatilla",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Pulsatilla",
+    "query": "Pulsatilla",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ratibida",
+  "bookName": "Ratibida",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Ratibida",
+    "query": "Ratibida",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rudbeckia",
+  "bookName": "Rudbeckia",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Rudbeckia",
+    "query": "Rudbeckia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ruellia",
+  "bookName": "Ruellia",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Ruellia",
+    "query": "Ruellia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rumex-venosus",
+  "bookName": "Rumex venosus",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Rumex venosus",
+    "query": "Rumex venosus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ruta-graveolens",
+  "bookName": "Ruta graveolens",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Ruta graveolens",
+    "query": "Ruta graveolens",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "scabiosa-graminifolia",
+  "bookName": "Scabiosa graminifolia",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Scabiosa graminifolia",
+    "query": "Scabiosa graminifolia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "scabiosa-ochroleuca",
+  "bookName": "Scabiosa ochroleuca",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Scabiosa ochroleuca",
+    "query": "Scabiosa ochroleuca",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "schivereckia-podolica",
+  "bookName": "Schivereckia podolica",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Schivereckia podolica",
+    "query": "Schivereckia podolica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "schizachyrium-scoparium",
+  "bookName": "Schizachyrium scoparium",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Schizachyrium scoparium",
+    "query": "Schizachyrium scoparium",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "sclerocactus-whipplei",
+  "bookName": "Sclerocactus whipplei",
+  "isGenusOnly": false,
+  "coNative": "Borderline",
+  "components": [
+   {
+    "bookName": "Sclerocactus whipplei",
+    "query": "Sclerocactus whipplei",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "schrankia",
+  "bookName": "Schrankia",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Schrankia",
+    "query": "Schrankia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "scutellaria",
+  "bookName": "Scutellaria",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Scutellaria",
+    "query": "Scutellaria",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "sempervivum",
+  "bookName": "Sempervivum",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Sempervivum",
+    "query": "Sempervivum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "sidalcea",
+  "bookName": "Sidalcea",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Sidalcea",
+    "query": "Sidalcea",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "sideritis",
+  "bookName": "Sideritis",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Sideritis",
+    "query": "Sideritis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "silene-laciniata",
+  "bookName": "Silene laciniata",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Silene laciniata",
+    "query": "Silene laciniata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "solidago-puberula-s-rugosa-s-sempervirens-s-spathulata",
+  "bookName": "Solidago puberula, S. rugosa, S. sempervirens, S. spathulata",
+  "isGenusOnly": false,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Solidago puberula",
+    "query": "Solidago puberula",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Solidago rugosa",
+    "query": "Solidago rugosa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Solidago sempervirens",
+    "query": "Solidago sempervirens",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Solidago spathulata",
+    "query": "Solidago spathulata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "sorghastrum-avenaceum",
+  "bookName": "Sorghastrum avenaceum",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Sorghastrum avenaceum",
+    "query": "Sorghastrum avenaceum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "sphaeralcea",
+  "bookName": "Sphaeralcea",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Sphaeralcea",
+    "query": "Sphaeralcea",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "sphaeromeria-capitata",
+  "bookName": "Sphaeromeria capitata",
+  "isGenusOnly": false,
+  "coNative": "Borderline",
+  "components": [
+   {
+    "bookName": "Sphaeromeria capitata",
+    "query": "Sphaeromeria capitata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "spraguea-umbellata",
+  "bookName": "Spraguea umbellata",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Spraguea umbellata",
+    "query": "Spraguea umbellata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "stanleya",
+  "bookName": "Stanleya",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Stanleya",
+    "query": "Stanleya",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "stipa-comata",
+  "bookName": "Stipa comata",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Stipa comata",
+    "query": "Stipa comata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "tanacetum-densum-var-amani",
+  "bookName": "Tanacetum densum var. amani",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Tanacetum densum var. amani",
+    "query": "Tanacetum densum var. amani",
+    "rank": "infraspecies",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "tanacetum-niveum",
+  "bookName": "Tanacetum niveum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Tanacetum niveum",
+    "query": "Tanacetum niveum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "teucrium",
+  "bookName": "Teucrium",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Teucrium",
+    "query": "Teucrium",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "thermopsis-fabacea",
+  "bookName": "Thermopsis fabacea",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Thermopsis fabacea",
+    "query": "Thermopsis fabacea",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "thymus-perennial",
+  "bookName": "Thymus",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Thymus",
+    "query": "Thymus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "townsendia",
+  "bookName": "Townsendia",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Townsendia",
+    "query": "Townsendia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "tradescantia-occidentalis",
+  "bookName": "Tradescantia occidentalis",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Tradescantia occidentalis",
+    "query": "Tradescantia occidentalis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "vella-spinosa",
+  "bookName": "Vella spinosa",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Vella spinosa",
+    "query": "Vella spinosa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "verbena-perennial",
+  "bookName": "Verbena",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Verbena",
+    "query": "Verbena",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "veronica",
+  "bookName": "Veronica",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Veronica",
+    "query": "Veronica",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "viguiera-multiflora",
+  "bookName": "Viguiera multiflora",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Viguiera multiflora",
+    "query": "Viguiera multiflora",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "zauschneria",
+  "bookName": "Zauschneria",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Zauschneria",
+    "query": "Zauschneria",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "zinnia-grandiflora",
+  "bookName": "Zinnia grandiflora",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Zinnia grandiflora",
+    "query": "Zinnia grandiflora",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "allium",
+  "bookName": "Allium",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Allium",
+    "query": "Allium",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "anemone-blanda",
+  "bookName": "Anemone blanda",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Anemone blanda",
+    "query": "Anemone blanda",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "asphodeline",
+  "bookName": "Asphodeline",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Asphodeline",
+    "query": "Asphodeline",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "calochortus",
+  "bookName": "Calochortus",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Calochortus",
+    "query": "Calochortus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "colchicum",
+  "bookName": "Colchicum",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Colchicum",
+    "query": "Colchicum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "crocus",
+  "bookName": "Crocus",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Crocus",
+    "query": "Crocus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "eremurus",
+  "bookName": "Eremurus",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Eremurus",
+    "query": "Eremurus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "fritillaria-persica",
+  "bookName": "Fritillaria persica",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Fritillaria persica",
+    "query": "Fritillaria persica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "gladiolus-byzantinus",
+  "bookName": "Gladiolus byzantinus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Gladiolus byzantinus",
+    "query": "Gladiolus byzantinus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris-aucheri",
+  "bookName": "Iris aucheri",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris aucheri",
+    "query": "Iris aucheri",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris-bucharica",
+  "bookName": "Iris bucharica",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris bucharica",
+    "query": "Iris bucharica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris-danfordiae",
+  "bookName": "Iris danfordiae",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris danfordiae",
+    "query": "Iris danfordiae",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris-graeberiana",
+  "bookName": "Iris graeberiana",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris graeberiana",
+    "query": "Iris graeberiana",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris-histrioides",
+  "bookName": "Iris histrioides",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris histrioides",
+    "query": "Iris histrioides",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris-oncocyclus-group",
+  "bookName": "Iris oncocyclus group",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris oncocyclus group",
+    "query": "Iris",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iris-reticulata",
+  "bookName": "Iris reticulata",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iris reticulata",
+    "query": "Iris reticulata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "leucocrinum-montanum",
+  "bookName": "Leucocrinum montanum",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Leucocrinum montanum",
+    "query": "Leucocrinum montanum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lewisia-rediviva",
+  "bookName": "Lewisia rediviva",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Lewisia rediviva",
+    "query": "Lewisia rediviva",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "liatris-aspera-l-punctata-l-spicata",
+  "bookName": "Liatris aspera, L. punctata, L. spicata",
+  "isGenusOnly": false,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Liatris aspera",
+    "query": "Liatris aspera",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Liatris punctata",
+    "query": "Liatris punctata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Liatris spicata",
+    "query": "Liatris spicata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lycoris-squamigera",
+  "bookName": "Lycoris squamigera",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Lycoris squamigera",
+    "query": "Lycoris squamigera",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "nectaroscordum",
+  "bookName": "Nectaroscordum",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Nectaroscordum",
+    "query": "Nectaroscordum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "nemastylis-acuta",
+  "bookName": "Nemastylis acuta",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Nemastylis acuta",
+    "query": "Nemastylis acuta",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "sternbergia",
+  "bookName": "Sternbergia",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Sternbergia",
+    "query": "Sternbergia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "tulipa",
+  "bookName": "Tulipa",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Tulipa",
+    "query": "Tulipa",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "acanthopanax-sieboldianus",
+  "bookName": "Acanthopanax sieboldianus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Acanthopanax sieboldianus",
+    "query": "Acanthopanax sieboldianus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "amelanchier-alnifolia",
+  "bookName": "Amelanchier alnifolia",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Amelanchier alnifolia",
+    "query": "Amelanchier alnifolia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "catalpa-speciosa",
+  "bookName": "Catalpa speciosa",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Catalpa speciosa",
+    "query": "Catalpa speciosa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "celtis-occidentalis",
+  "bookName": "Celtis occidentalis",
+  "isGenusOnly": false,
+  "coNative": "Borderline",
+  "components": [
+   {
+    "bookName": "Celtis occidentalis",
+    "query": "Celtis occidentalis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "corylus-colurna",
+  "bookName": "Corylus colurna",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Corylus colurna",
+    "query": "Corylus colurna",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "crataegus-ambigua",
+  "bookName": "Crataegus ambigua",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Crataegus ambigua",
+    "query": "Crataegus ambigua",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "gleditsia-triacanthos",
+  "bookName": "Gleditsia triacanthos",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Gleditsia triacanthos",
+    "query": "Gleditsia triacanthos",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "gymnocladus-dioicus",
+  "bookName": "Gymnocladus dioicus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Gymnocladus dioicus",
+    "query": "Gymnocladus dioicus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "juniperus-monosperma",
+  "bookName": "Juniperus monosperma",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Juniperus monosperma",
+    "query": "Juniperus monosperma",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "juniperus-scopulorum",
+  "bookName": "Juniperus scopulorum",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Juniperus scopulorum",
+    "query": "Juniperus scopulorum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "koelreuteria-paniculata",
+  "bookName": "Koelreuteria paniculata",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Koelreuteria paniculata",
+    "query": "Koelreuteria paniculata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "maackia-amurensis",
+  "bookName": "Maackia amurensis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Maackia amurensis",
+    "query": "Maackia amurensis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "picea-omorika",
+  "bookName": "Picea omorika",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Picea omorika",
+    "query": "Picea omorika",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pinus-aristata",
+  "bookName": "Pinus aristata",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Pinus aristata",
+    "query": "Pinus aristata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pinus-edulis",
+  "bookName": "Pinus edulis",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Pinus edulis",
+    "query": "Pinus edulis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pinus-flexilis",
+  "bookName": "Pinus flexilis",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Pinus flexilis",
+    "query": "Pinus flexilis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pinus-leucodermis",
+  "bookName": "Pinus leucodermis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Pinus leucodermis",
+    "query": "Pinus leucodermis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pinus-mugo",
+  "bookName": "Pinus mugo",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Pinus mugo",
+    "query": "Pinus mugo",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pinus-nigra",
+  "bookName": "Pinus nigra",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Pinus nigra",
+    "query": "Pinus nigra",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pinus-parviflora",
+  "bookName": "Pinus parviflora",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Pinus parviflora",
+    "query": "Pinus parviflora",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pinus-ponderosa",
+  "bookName": "Pinus ponderosa",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Pinus ponderosa",
+    "query": "Pinus ponderosa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pinus-sylvestris",
+  "bookName": "Pinus sylvestris",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Pinus sylvestris",
+    "query": "Pinus sylvestris",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "prunus-americana",
+  "bookName": "Prunus americana",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Prunus americana",
+    "query": "Prunus americana",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ptelea-trifoliata",
+  "bookName": "Ptelea trifoliata",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Ptelea trifoliata",
+    "query": "Ptelea trifoliata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pyrus-ussuriensis",
+  "bookName": "Pyrus ussuriensis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Pyrus ussuriensis",
+    "query": "Pyrus ussuriensis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "quercus-gambelii",
+  "bookName": "Quercus gambelii",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Quercus gambelii",
+    "query": "Quercus gambelii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "quercus-macrocarpa",
+  "bookName": "Quercus macrocarpa",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Quercus macrocarpa",
+    "query": "Quercus macrocarpa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "acantholimon",
+  "bookName": "Acantholimon",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Acantholimon",
+    "query": "Acantholimon",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "amorpha",
+  "bookName": "Amorpha",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Amorpha",
+    "query": "Amorpha",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "arctostaphylos",
+  "bookName": "Arctostaphylos",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Arctostaphylos",
+    "query": "Arctostaphylos",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "atriplex",
+  "bookName": "Atriplex",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Atriplex",
+    "query": "Atriplex",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "berberis-koreana",
+  "bookName": "Berberis koreana",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Berberis koreana",
+    "query": "Berberis koreana",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "caryopteris-x-clandonensis",
+  "bookName": "Caryopteris x clandonensis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Caryopteris x clandonensis",
+    "query": "Caryopteris x clandonensis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ceratoides-lanata",
+  "bookName": "Ceratoides lanata",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Ceratoides lanata",
+    "query": "Ceratoides lanata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "cercocarpus",
+  "bookName": "Cercocarpus",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Cercocarpus",
+    "query": "Cercocarpus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "chamaebatiaria-millefolium",
+  "bookName": "Chamaebatiaria millefolium",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Chamaebatiaria millefolium",
+    "query": "Chamaebatiaria millefolium",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "chamaecytisus",
+  "bookName": "Chamaecytisus",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Chamaecytisus",
+    "query": "Chamaecytisus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "chrysothamnus",
+  "bookName": "Chrysothamnus",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Chrysothamnus",
+    "query": "Chrysothamnus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "cotinus-coggygria-c-obovatus",
+  "bookName": "Cotinus coggygria, C. obovatus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Cotinus coggygria",
+    "query": "Cotinus coggygria",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Cotinus obovatus",
+    "query": "Cotinus obovatus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "cowania-neomexicana",
+  "bookName": "Cowania neomexicana",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Cowania neomexicana",
+    "query": "Cowania neomexicana",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "ephedra",
+  "bookName": "Ephedra",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Ephedra",
+    "query": "Ephedra",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "fallugia-paradoxa",
+  "bookName": "Fallugia paradoxa",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Fallugia paradoxa",
+    "query": "Fallugia paradoxa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "fendlera-rupicola",
+  "bookName": "Fendlera rupicola",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Fendlera rupicola",
+    "query": "Fendlera rupicola",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "forestiera-neomexicana",
+  "bookName": "Forestiera neomexicana",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Forestiera neomexicana",
+    "query": "Forestiera neomexicana",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "genista",
+  "bookName": "Genista",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Genista",
+    "query": "Genista",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "helianthemum",
+  "bookName": "Helianthemum",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Helianthemum",
+    "query": "Helianthemum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "hibiscus-syriacus",
+  "bookName": "Hibiscus syriacus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Hibiscus syriacus",
+    "query": "Hibiscus syriacus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "holodiscus-dumosus",
+  "bookName": "Holodiscus dumosus",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Holodiscus dumosus",
+    "query": "Holodiscus dumosus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "hypericum-kalmianum-h-kouytchense",
+  "bookName": "Hypericum kalmianum, H. kouytchense",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Hypericum kalmianum",
+    "query": "Hypericum kalmianum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Hypericum kouytchense",
+    "query": "Hypericum kouytchense",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "hyssopus",
+  "bookName": "Hyssopus",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Hyssopus",
+    "query": "Hyssopus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "juniperus",
+  "bookName": "Juniperus",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Juniperus",
+    "query": "Juniperus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "kolkwitzia-amabilis",
+  "bookName": "Kolkwitzia amabilis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Kolkwitzia amabilis",
+    "query": "Kolkwitzia amabilis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lavandula",
+  "bookName": "Lavandula",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Lavandula",
+    "query": "Lavandula",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lespedeza-thunbergii",
+  "bookName": "Lespedeza thunbergii",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Lespedeza thunbergii",
+    "query": "Lespedeza thunbergii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "mahonia-fremontii",
+  "bookName": "Mahonia fremontii",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Mahonia fremontii",
+    "query": "Mahonia fremontii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "mahonia-haematocarpa",
+  "bookName": "Mahonia haematocarpa",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Mahonia haematocarpa",
+    "query": "Mahonia haematocarpa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "onobrychis",
+  "bookName": "Onobrychis",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Onobrychis",
+    "query": "Onobrychis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "peraphyllum-ramosissimum",
+  "bookName": "Peraphyllum ramosissimum",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Peraphyllum ramosissimum",
+    "query": "Peraphyllum ramosissimum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "perovskia",
+  "bookName": "Perovskia",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Perovskia",
+    "query": "Perovskia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "philadelphus",
+  "bookName": "Philadelphus",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Philadelphus",
+    "query": "Philadelphus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "prunus-besseyi",
+  "bookName": "Prunus besseyi",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Prunus besseyi",
+    "query": "Prunus besseyi",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "purshia-tridentata",
+  "bookName": "Purshia tridentata",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Purshia tridentata",
+    "query": "Purshia tridentata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rhamnus-smithii",
+  "bookName": "Rhamnus smithii",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Rhamnus smithii",
+    "query": "Rhamnus smithii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rosa-foetida",
+  "bookName": "Rosa foetida",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Rosa foetida",
+    "query": "Rosa foetida",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rosa-glauca",
+  "bookName": "Rosa glauca",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Rosa glauca",
+    "query": "Rosa glauca",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rosa-hugonis",
+  "bookName": "Rosa hugonis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Rosa hugonis",
+    "query": "Rosa hugonis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rosa-woodsii",
+  "bookName": "Rosa woodsii",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Rosa woodsii",
+    "query": "Rosa woodsii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rosa-x-alba",
+  "bookName": "Rosa x alba",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Rosa x alba",
+    "query": "Rosa x alba",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rosa-x-harisonii",
+  "bookName": "Rosa x harisonii",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Rosa x harisonii",
+    "query": "Rosa x harisonii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rubus-deliciosus",
+  "bookName": "Rubus deliciosus",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Rubus deliciosus",
+    "query": "Rubus deliciosus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "salvia-dorrii",
+  "bookName": "Salvia dorrii",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Salvia dorrii",
+    "query": "Salvia dorrii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "salvia-lavandulifolia",
+  "bookName": "Salvia lavandulifolia",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Salvia lavandulifolia",
+    "query": "Salvia lavandulifolia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "salvia-officinalis",
+  "bookName": "Salvia officinalis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Salvia officinalis",
+    "query": "Salvia officinalis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "santolina",
+  "bookName": "Santolina",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Santolina",
+    "query": "Santolina",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "senecio-longilobus",
+  "bookName": "Senecio longilobus",
+  "isGenusOnly": false,
+  "coNative": "Borderline",
+  "components": [
+   {
+    "bookName": "Senecio longilobus",
+    "query": "Senecio longilobus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "shepherdia-argentea-s-canadensis",
+  "bookName": "Shepherdia argentea, S. canadensis",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Shepherdia argentea",
+    "query": "Shepherdia argentea",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Shepherdia canadensis",
+    "query": "Shepherdia canadensis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "syringa",
+  "bookName": "Syringa",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Syringa",
+    "query": "Syringa",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "thymus-shrub",
+  "bookName": "Thymus",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Thymus",
+    "query": "Thymus",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "yucca",
+  "bookName": "Yucca",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Yucca",
+    "query": "Yucca",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "parthenocissus-quinquefolia",
+  "bookName": "Parthenocissus quinquefolia",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Parthenocissus quinquefolia",
+    "query": "Parthenocissus quinquefolia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "abronia",
+  "bookName": "Abronia",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Abronia",
+    "query": "Abronia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "aeoniopsis-cabulica",
+  "bookName": "Aeoniopsis cabulica",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Aeoniopsis cabulica",
+    "query": "Aeoniopsis cabulica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "antirrhinum-majus",
+  "bookName": "Antirrhinum majus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Antirrhinum majus",
+    "query": "Antirrhinum majus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "arctotis",
+  "bookName": "Arctotis",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Arctotis",
+    "query": "Arctotis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "baileya-multiradiata",
+  "bookName": "Baileya multiradiata",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Baileya multiradiata",
+    "query": "Baileya multiradiata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "borago-officinalis",
+  "bookName": "Borago officinalis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Borago officinalis",
+    "query": "Borago officinalis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "brachycome-iberidifolia",
+  "bookName": "Brachycome iberidifolia",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Brachycome iberidifolia",
+    "query": "Brachycome iberidifolia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "calandrinia-umbellata",
+  "bookName": "Calandrinia umbellata",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Calandrinia umbellata",
+    "query": "Calandrinia umbellata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "calendula-officinalis",
+  "bookName": "Calendula officinalis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Calendula officinalis",
+    "query": "Calendula officinalis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "catharanthus-roseus",
+  "bookName": "Catharanthus roseus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Catharanthus roseus",
+    "query": "Catharanthus roseus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "cheiranthus-allionii",
+  "bookName": "Cheiranthus allionii",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Cheiranthus allionii",
+    "query": "Cheiranthus allionii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "clarkia-amoena",
+  "bookName": "Clarkia amoena",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Clarkia amoena",
+    "query": "Clarkia amoena",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "cleome",
+  "bookName": "Cleome",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Cleome",
+    "query": "Cleome",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "consolida-ambigua",
+  "bookName": "Consolida ambigua",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Consolida ambigua",
+    "query": "Consolida ambigua",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "coreopsis-tinctoria",
+  "bookName": "Coreopsis tinctoria",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Coreopsis tinctoria",
+    "query": "Coreopsis tinctoria",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "cosmos",
+  "bookName": "Cosmos",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Cosmos",
+    "query": "Cosmos",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "crepis-rubra",
+  "bookName": "Crepis rubra",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Crepis rubra",
+    "query": "Crepis rubra",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "datura-meteloides",
+  "bookName": "Datura meteloides",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Datura meteloides",
+    "query": "Datura meteloides",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "dianthus-chinensis",
+  "bookName": "Dianthus chinensis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Dianthus chinensis",
+    "query": "Dianthus chinensis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "diascia",
+  "bookName": "Diascia",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Diascia",
+    "query": "Diascia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "dimorphotheca",
+  "bookName": "Dimorphotheca",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Dimorphotheca",
+    "query": "Dimorphotheca",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "dracocephalum-nutans",
+  "bookName": "Dracocephalum nutans",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Dracocephalum nutans",
+    "query": "Dracocephalum nutans",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "dyssodia-tenuiloba",
+  "bookName": "Dyssodia tenuiloba",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Dyssodia tenuiloba",
+    "query": "Dyssodia tenuiloba",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "emilia-javanica",
+  "bookName": "Emilia javanica",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Emilia javanica",
+    "query": "Emilia javanica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "erigeron-karvinskianus",
+  "bookName": "Erigeron karvinskianus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Erigeron karvinskianus",
+    "query": "Erigeron karvinskianus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "eriogonum-annuum",
+  "bookName": "Eriogonum annuum",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Eriogonum annuum",
+    "query": "Eriogonum annuum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "eryngium-giganteum",
+  "bookName": "Eryngium giganteum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Eryngium giganteum",
+    "query": "Eryngium giganteum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "eschscholzia",
+  "bookName": "Eschscholzia",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Eschscholzia",
+    "query": "Eschscholzia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "gaillardia-pulchella",
+  "bookName": "Gaillardia pulchella",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Gaillardia pulchella",
+    "query": "Gaillardia pulchella",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "gazania-rigens",
+  "bookName": "Gazania rigens",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Gazania rigens",
+    "query": "Gazania rigens",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "gilia-ipomopsis",
+  "bookName": "Gilia/Ipomopsis",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Gilia",
+    "query": "Gilia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   },
+   {
+    "bookName": "Ipomopsis",
+    "query": "Ipomopsis",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "glaucium",
+  "bookName": "Glaucium",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Glaucium",
+    "query": "Glaucium",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "godetia",
+  "bookName": "Godetia",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Godetia",
+    "query": "Godetia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "gomphrena-globosa",
+  "bookName": "Gomphrena globosa",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Gomphrena globosa",
+    "query": "Gomphrena globosa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "gypsophila-elegans",
+  "bookName": "Gypsophila elegans",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Gypsophila elegans",
+    "query": "Gypsophila elegans",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "helipterum",
+  "bookName": "Helipterum",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Helipterum",
+    "query": "Helipterum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "hunnemannia-fumariifolia",
+  "bookName": "Hunnemannia fumariifolia",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Hunnemannia fumariifolia",
+    "query": "Hunnemannia fumariifolia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "iberis-umbellata",
+  "bookName": "Iberis umbellata",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Iberis umbellata",
+    "query": "Iberis umbellata",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "kallstroemia-grandiflora",
+  "bookName": "Kallstroemia grandiflora",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Kallstroemia grandiflora",
+    "query": "Kallstroemia grandiflora",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lavatera-trimestris",
+  "bookName": "Lavatera trimestris",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Lavatera trimestris",
+    "query": "Lavatera trimestris",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "layia",
+  "bookName": "Layia",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Layia",
+    "query": "Layia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "limonium-sinuatum",
+  "bookName": "Limonium sinuatum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Limonium sinuatum",
+    "query": "Limonium sinuatum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "linaria-maroccana",
+  "bookName": "Linaria maroccana",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Linaria maroccana",
+    "query": "Linaria maroccana",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "linum-grandiflorum",
+  "bookName": "Linum grandiflorum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Linum grandiflorum",
+    "query": "Linum grandiflorum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "linum-usitatissimum",
+  "bookName": "Linum usitatissimum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Linum usitatissimum",
+    "query": "Linum usitatissimum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "lobularia-maritima",
+  "bookName": "Lobularia maritima",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Lobularia maritima",
+    "query": "Lobularia maritima",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "machaeranthera",
+  "bookName": "Machaeranthera",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Machaeranthera",
+    "query": "Machaeranthera",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "matricaria-recutita",
+  "bookName": "Matricaria recutita",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Matricaria recutita",
+    "query": "Matricaria recutita",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "matthiola-bicornis",
+  "bookName": "Matthiola bicornis",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Matthiola bicornis",
+    "query": "Matthiola bicornis",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "mentzelia",
+  "bookName": "Mentzelia",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Mentzelia",
+    "query": "Mentzelia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "michauxia",
+  "bookName": "Michauxia",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Michauxia",
+    "query": "Michauxia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "mirabilis-jalapa",
+  "bookName": "Mirabilis jalapa",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Mirabilis jalapa",
+    "query": "Mirabilis jalapa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "nemophila",
+  "bookName": "Nemophila",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Nemophila",
+    "query": "Nemophila",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "nigella",
+  "bookName": "Nigella",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Nigella",
+    "query": "Nigella",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "nolana-paradoxa",
+  "bookName": "Nolana paradoxa",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Nolana paradoxa",
+    "query": "Nolana paradoxa",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "oenothera-annual-biennial",
+  "bookName": "Oenothera",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Oenothera",
+    "query": "Oenothera",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "orthocarpus-purpurascens",
+  "bookName": "Orthocarpus purpurascens",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Orthocarpus purpurascens",
+    "query": "Orthocarpus purpurascens",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "papaver-annual-biennial",
+  "bookName": "Papaver",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Papaver",
+    "query": "Papaver",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pelargonium-graveolens",
+  "bookName": "Pelargonium graveolens",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Pelargonium graveolens",
+    "query": "Pelargonium graveolens",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "pennisetum",
+  "bookName": "Pennisetum",
+  "isGenusOnly": true,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Pennisetum",
+    "query": "Pennisetum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phacelia-campanularia",
+  "bookName": "Phacelia campanularia",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Phacelia campanularia",
+    "query": "Phacelia campanularia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "phlox-drummondii",
+  "bookName": "Phlox drummondii",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Phlox drummondii",
+    "query": "Phlox drummondii",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "portulaca-grandiflora",
+  "bookName": "Portulaca grandiflora",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Portulaca grandiflora",
+    "query": "Portulaca grandiflora",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rudbeckia-hirta",
+  "bookName": "Rudbeckia hirta",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Rudbeckia hirta",
+    "query": "Rudbeckia hirta",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "rudbeckia-triloba",
+  "bookName": "Rudbeckia triloba",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Rudbeckia triloba",
+    "query": "Rudbeckia triloba",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "salvia-annual-biennial",
+  "bookName": "Salvia",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Salvia",
+    "query": "Salvia",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "salvia-coccinea",
+  "bookName": "Salvia coccinea",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Salvia coccinea",
+    "query": "Salvia coccinea",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "salvia-columbariae",
+  "bookName": "Salvia columbariae",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Salvia columbariae",
+    "query": "Salvia columbariae",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "salvia-farinacea",
+  "bookName": "Salvia farinacea",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Salvia farinacea",
+    "query": "Salvia farinacea",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "sanvitalia-procumbens",
+  "bookName": "Sanvitalia procumbens",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Sanvitalia procumbens",
+    "query": "Sanvitalia procumbens",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "senecio-cineraria",
+  "bookName": "Senecio cineraria",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Senecio cineraria",
+    "query": "Senecio cineraria",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "silene-armeria",
+  "bookName": "Silene armeria",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Silene armeria",
+    "query": "Silene armeria",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "talinum",
+  "bookName": "Talinum",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Talinum",
+    "query": "Talinum",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "thelesperma",
+  "bookName": "Thelesperma",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Thelesperma",
+    "query": "Thelesperma",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "tropaeolum-majus",
+  "bookName": "Tropaeolum majus",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Tropaeolum majus",
+    "query": "Tropaeolum majus",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "venidium-fastuosum",
+  "bookName": "Venidium fastuosum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Venidium fastuosum",
+    "query": "Venidium fastuosum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "verbena-annual-biennial",
+  "bookName": "Verbena",
+  "isGenusOnly": true,
+  "coNative": "Some spp.",
+  "components": [
+   {
+    "bookName": "Verbena",
+    "query": "Verbena",
+    "rank": "genus",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "verbesina-encelioides",
+  "bookName": "Verbesina encelioides",
+  "isGenusOnly": false,
+  "coNative": "Yes",
+  "components": [
+   {
+    "bookName": "Verbesina encelioides",
+    "query": "Verbesina encelioides",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "viola-corsica",
+  "bookName": "Viola corsica",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Viola corsica",
+    "query": "Viola corsica",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "xeranthemum-annuum",
+  "bookName": "Xeranthemum annuum",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Xeranthemum annuum",
+    "query": "Xeranthemum annuum",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ },
+ {
+  "id": "zinnia-angustifolia",
+  "bookName": "Zinnia angustifolia",
+  "isGenusOnly": false,
+  "coNative": "No",
+  "components": [
+   {
+    "bookName": "Zinnia angustifolia",
+    "query": "Zinnia angustifolia",
+    "rank": "species",
+    "cultivars": [],
+    "role": "main"
+   }
+  ]
+ }
+]
