@@ -1218,15 +1218,6 @@
     "widthMaxIn": 24,
     "sizeNote": "Genus range across blanket flowers"
   },
-  "gaura": {
-    "matureHeight": "2–4 ft",
-    "matureWidth": "2–3 ft",
-    "heightMinIn": 24,
-    "heightMaxIn": 48,
-    "widthMinIn": 24,
-    "widthMaxIn": 36,
-    "sizeNote": "Genus range (syn. Oenothera lindheimeri)"
-  },
   "geranium-cinereum-g-sanguineum-g-sessiliflorum-nigricans-g-subcaulescens": {
     "matureHeight": "4–15 in",
     "matureWidth": "12–24 in",
@@ -1389,15 +1380,6 @@
     "widthMaxIn": 24,
     "sizeNote": "Genus range across alpine and steppe species"
   },
-  "jurinella": {
-    "matureHeight": "6–24 in",
-    "matureWidth": "12–20 in",
-    "heightMinIn": 6,
-    "heightMaxIn": 24,
-    "widthMinIn": 12,
-    "widthMaxIn": 20,
-    "sizeNote": "Genus range across alpine cushion/rosette species"
-  },
   "knautia-macedonica": {
     "matureHeight": "2–3 ft",
     "matureWidth": "18–24 in",
@@ -1448,15 +1430,6 @@
     "widthMinIn": 36,
     "widthMaxIn": 60,
     "sizeNote": "Genus range; woody-based shrubby mallows"
-  },
-  "lesquerella": {
-    "matureHeight": "4–12 in",
-    "matureWidth": "6–12 in",
-    "heightMinIn": 4,
-    "heightMaxIn": 12,
-    "widthMinIn": 6,
-    "widthMaxIn": 12,
-    "sizeNote": "Genus range across dryland bladderpods"
   },
   "leuzea-conifera": {
     "matureHeight": "6–12 in",
@@ -1649,15 +1622,6 @@
     "widthMinIn": 8,
     "widthMaxIn": 24,
     "sizeNote": "Genus range from alpine mat-formers to tall border beardtongues"
-  },
-  "petalostemon-purpureum": {
-    "matureHeight": "1.5–2.5 ft",
-    "matureWidth": "12–18 in",
-    "heightMinIn": 18,
-    "heightMaxIn": 30,
-    "widthMinIn": 12,
-    "widthMaxIn": 18,
-    "sizeNote": "Syn. Dalea purpurea"
   },
   "petrorhagia-saxifraga-aka-tunica-saxifraga": {
     "matureHeight": "6–10 in",

@@ -22,6 +22,10 @@ PHOTOS_PATH = ROOT_DIR / "data" / "photos.json"
 GALLERY_PATH = ROOT_DIR / "data" / "gallery.json"
 SOME_SPP_PATH = ROOT_DIR / "data" / "some_spp.json"
 TRAITS_PATH = ROOT_DIR / "data" / "traits.json"
+# Old plant id -> current plant id, for entries merged into another (saved lists and URLs keep working).
+REDIRECTS_PATH = ROOT_DIR / "data" / "redirects.json"
+# Plant id -> numeric legacyId (pre-slug ids), frozen so removing a row doesn't renumber later plants.
+LEGACY_IDS_PATH = ROOT_DIR / "data" / "legacy_ids.json"
 
 def clean_str(value: Any) -> str | None:
     """Normalize a cell value to a trimmed string, or None if empty/NaN."""
@@ -121,7 +125,7 @@ def parse_plant_sheet(ws: openpyxl.worksheet.worksheet.Worksheet) -> list[dict[s
         plants.append(
             {
                 "id": explicit_id or "",
-                "legacyId": len(plants) + 1,
+                "legacyId": None,  # filled in by assign_legacy_ids
                 "row": row_idx,
                 "botanical": botanical,
                 "genus": extract_genus(botanical),
@@ -167,6 +171,24 @@ def parse_plant_sheet(ws: openpyxl.worksheet.worksheet.Worksheet) -> list[dict[s
         print(f"Note: row {plant['row']} ({plant['botanical']}) has no ID; using {slug_id!r}. Add it to the ID column.")
 
     return plants
+
+
+def assign_legacy_ids(plants: list[dict[str, Any]]) -> None:
+    """Set each plant's numeric legacyId from data/legacy_ids.json (null for plants added since)."""
+    legacy = json.loads(LEGACY_IDS_PATH.read_text(encoding="utf-8"))
+    for plant in plants:
+        plant["legacyId"] = legacy.get(plant["id"])
+
+
+def load_redirects() -> dict[str, str]:
+    """Return data/redirects.json (old id -> current id), plus the old ids' numeric legacyIds."""
+    redirects = json.loads(REDIRECTS_PATH.read_text(encoding="utf-8")) if REDIRECTS_PATH.exists() else {}
+    legacy = json.loads(LEGACY_IDS_PATH.read_text(encoding="utf-8"))
+    out = dict(redirects)
+    for old_id, target in redirects.items():
+        if old_id in legacy:
+            out[str(legacy[old_id])] = target
+    return out
 
 
 def validate_plants(plants: list[dict[str, Any]]) -> dict[str, int]:
@@ -242,6 +264,7 @@ def main() -> None:
     wb = openpyxl.load_workbook(WORKBOOK_PATH, data_only=True)
     source, key_entries = parse_key_sheet(wb["Key"])
     plants = parse_plant_sheet(wb["Plant list"])
+    assign_legacy_ids(plants)
     category_counts = validate_plants(plants)
     enrich_plants(plants)
     attach_traits(plants)
@@ -251,6 +274,7 @@ def main() -> None:
             "source": source,
             "total": len(plants),
             "key": key_entries,
+            "redirects": load_redirects(),
         },
         "plants": plants,
     }

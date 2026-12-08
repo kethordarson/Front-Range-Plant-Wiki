@@ -4649,35 +4649,6 @@
       "source": "Wikimedia Commons"
     }
   ],
-  "gaura": [
-    {
-      "path": "images/plants/gaura.webp",
-      "width": 946,
-      "height": 1400,
-      "source": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Gaura",
-      "attribution": "Didier Descouens (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0"
-    },
-    {
-      "path": "images/gallery/gaura-2.webp",
-      "width": 933,
-      "height": 1400,
-      "source": "Wikimedia Commons"
-    },
-    {
-      "path": "images/gallery/gaura-3.webp",
-      "width": 1400,
-      "height": 1400,
-      "source": "Wikimedia Commons"
-    },
-    {
-      "path": "images/gallery/gaura-4.webp",
-      "width": 1040,
-      "height": 1400,
-      "source": "Wikimedia Commons"
-    }
-  ],
   "geranium-cinereum-g-sanguineum-g-sessiliflorum-nigricans-g-subcaulescens": [
     {
       "path": "images/plants/geranium-cinereum-g-sanguineum-g-sessiliflorum-nigricans-g-subcaulescens.webp",
@@ -5307,38 +5278,6 @@
       "taxon": "Jurinea berardioides"
     }
   ],
-  "jurinella": [
-    {
-      "path": "images/plants/jurinella.webp",
-      "width": 1400,
-      "height": 1050,
-      "source": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Jurinea",
-      "attribution": "xulescu_g (CC BY-SA 2.0)",
-      "license": "CC BY-SA 2.0"
-    },
-    {
-      "path": "images/gallery/jurinella-2.webp",
-      "width": 1000,
-      "height": 664,
-      "source": "iNaturalist",
-      "sourceUrl": "https://www.inaturalist.org/taxa/186345"
-    },
-    {
-      "path": "images/gallery/jurinella-3.webp",
-      "width": 1024,
-      "height": 1024,
-      "source": "iNaturalist",
-      "sourceUrl": "https://www.inaturalist.org/taxa/186345"
-    },
-    {
-      "path": "images/gallery/jurinella-4.webp",
-      "width": 1024,
-      "height": 768,
-      "source": "iNaturalist",
-      "sourceUrl": "https://www.inaturalist.org/taxa/186345"
-    }
-  ],
   "knautia-macedonica": [
     {
       "path": "images/gallery/knautia-macedonica-2.webp",
@@ -5547,38 +5486,6 @@
       "license": "cc-by",
       "taxon": "Malva thuringiaca",
       "qualityGrade": "research"
-    }
-  ],
-  "lesquerella": [
-    {
-      "path": "images/plants/lesquerella.webp",
-      "width": 900,
-      "height": 1128,
-      "source": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Lesquerella",
-      "attribution": "Stan Shebs (CC BY-SA 3.0)",
-      "license": "CC BY-SA 3.0"
-    },
-    {
-      "path": "images/gallery/lesquerella-2.webp",
-      "width": 1024,
-      "height": 768,
-      "source": "iNaturalist",
-      "sourceUrl": "https://www.inaturalist.org/taxa/72299"
-    },
-    {
-      "path": "images/gallery/lesquerella-3.webp",
-      "width": 1024,
-      "height": 768,
-      "source": "iNaturalist",
-      "sourceUrl": "https://www.inaturalist.org/taxa/72299"
-    },
-    {
-      "path": "images/gallery/lesquerella-4.webp",
-      "width": 1024,
-      "height": 801,
-      "source": "iNaturalist",
-      "sourceUrl": "https://www.inaturalist.org/taxa/72299"
     }
   ],
   "leuzea-conifera": [
@@ -6272,41 +6179,6 @@
       "height": 1024,
       "source": "iNaturalist",
       "sourceUrl": "https://www.inaturalist.org/taxa/48367"
-    }
-  ],
-  "petalostemon-purpureum": [
-    {
-      "path": "images/plants/petalostemon-purpureum.webp",
-      "width": 1400,
-      "height": 1400,
-      "source": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Dalea_purpurea",
-      "attribution": "Eric Hunt (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0"
-    },
-    {
-      "path": "images/gallery/petalostemon-purpureum-2.webp",
-      "width": 1024,
-      "height": 768,
-      "source": "iNaturalist",
-      "sourceUrl": "https://www.inaturalist.org/taxa/63547"
-    },
-    {
-      "path": "images/gallery/petalostemon-purpureum-4.webp",
-      "width": 678,
-      "height": 1024,
-      "source": "iNaturalist",
-      "sourceUrl": "https://www.inaturalist.org/taxa/63547"
-    },
-    {
-      "path": "images/gallery/petalostemon-purpureum-r2.webp",
-      "width": 768,
-      "height": 1024,
-      "source": "iNaturalist",
-      "sourceUrl": "https://www.inaturalist.org/observations/33444218",
-      "attribution": "no rights reserved",
-      "license": "cc0",
-      "taxon": "Dalea purpurea"
     }
   ],
   "petrorhagia-saxifraga-aka-tunica-saxifraga": [

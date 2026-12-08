@@ -1507,17 +1507,6 @@
     "license": "CC BY-SA 4.0",
     "thumb": "images/thumbs/gaillardia.webp"
   },
-  "gaura": {
-    "path": "images/plants/gaura.webp",
-    "width": 946,
-    "height": 1400,
-    "source": "Wikipedia",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Gaura",
-    "matchedTaxon": "Gaura",
-    "attribution": "Didier Descouens (CC BY-SA 4.0)",
-    "license": "CC BY-SA 4.0",
-    "thumb": "images/thumbs/gaura.webp"
-  },
   "geranium-cinereum-g-sanguineum-g-sessiliflorum-nigricans-g-subcaulescens": {
     "path": "images/plants/geranium-cinereum-g-sanguineum-g-sessiliflorum-nigricans-g-subcaulescens.webp",
     "width": 1400,
@@ -1724,17 +1713,6 @@
     "license": "CC BY-SA 2.0",
     "thumb": "images/thumbs/jurinea.webp"
   },
-  "jurinella": {
-    "path": "images/plants/jurinella.webp",
-    "width": 1400,
-    "height": 1050,
-    "source": "Wikipedia",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Jurinea",
-    "matchedTaxon": "Jurinea",
-    "attribution": "xulescu_g (CC BY-SA 2.0)",
-    "license": "CC BY-SA 2.0",
-    "thumb": "images/thumbs/jurinella.webp"
-  },
   "knautia-macedonica": {
     "matchedTaxon": "Knautia",
     "path": "images/gallery/knautia-macedonica-2.webp",
@@ -1796,17 +1774,6 @@
     "attribution": "(c) Eridan Xharahi, some rights reserved (CC BY)",
     "license": "cc-by",
     "thumb": "images/thumbs/lavatera.webp"
-  },
-  "lesquerella": {
-    "path": "images/plants/lesquerella.webp",
-    "width": 900,
-    "height": 1128,
-    "source": "Wikipedia",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Lesquerella",
-    "matchedTaxon": "Lesquerella",
-    "attribution": "Stan Shebs (CC BY-SA 3.0)",
-    "license": "CC BY-SA 3.0",
-    "thumb": "images/thumbs/lesquerella.webp"
   },
   "leuzea-conifera": {
     "path": "images/plants/leuzea-conifera.webp",
@@ -2043,17 +2010,6 @@
     "attribution": "Patrick Alexander https://www.inaturalist.org/people/aspidoscelis (CC0)",
     "license": "CC0",
     "thumb": "images/thumbs/penstemon.webp"
-  },
-  "petalostemon-purpureum": {
-    "matchedTaxon": "Dalea purpurea",
-    "path": "images/plants/petalostemon-purpureum.webp",
-    "width": 1400,
-    "height": 1400,
-    "source": "Wikipedia",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Dalea_purpurea",
-    "attribution": "Eric Hunt (CC BY-SA 4.0)",
-    "license": "CC BY-SA 4.0",
-    "thumb": "images/thumbs/petalostemon-purpureum.webp"
   },
   "petrorhagia-saxifraga-aka-tunica-saxifraga": {
     "matchedTaxon": "Petrorhagia saxifraga",
