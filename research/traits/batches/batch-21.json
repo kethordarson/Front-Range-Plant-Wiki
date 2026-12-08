@@ -1,0 +1,1752 @@
+{
+  "iris-germanica": {
+    "researchScope": "species",
+    "nativeRange": "No wild range: a garden hybrid complex. NCSU calls it a hybrid of ancient natural origin that arose in the Balkans as a cross of I. pallida x I. variegata; MOBOT says origin uncertain, probably southern Europe/Mediterranean, now naturalized in much of Europe and the US; PBS notes it is probably not a true wild species. Not native to Colorado (Colorado Springs Utilities: 'Colorado Native: No').",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "No fall color attribute on NCSU; USU: leaves stay green until late fall in cold climates.",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Bees: Penn State says pollinators love it; bees land on the falls and climb through the beard to the pollen. USFS describes iris flowers generally as built for bumblebee pollination (falls as landing pads).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Good drainage essential; tolerates occasionally to very dry soil (NCSU); rhizomes rot where water stands (USU, AIS).",
+      "pH": "Alkaline tolerated/preferred: CSU says bearded irises do best in Colorado's dry, alkaline soils; USU: 'lime soil'. AIS gives an ideal of pH 6.8 but says irises are tolerant.",
+      "fertility": "rich"
+    },
+    "plantingMethods": [
+      "plant-bulb",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Shallow: rhizome no deeper than 1 in., top third above the soil (CSU PlantTalk); AIS: at or just below the surface, covered up to 1 in. only in very hot climates or light soils.",
+      "amendment": "Well-drained site is the priority; AIS: compost or gypsum improves heavy clay, low-nitrogen fertilizer, no fresh manure. Don't mulch over rhizomes (NCSU, Penn State).",
+      "watering": "Water thoroughly at planting and until roots establish (AIS); then water when the top 3 in. are dry, deep and infrequent (AIS). Colorado Springs Utilities rates bearded iris 2 droplets (about once a week once established) and very drought-tolerant.",
+      "season": "Late summer: plant or divide after bloom, no later than August in Colorado (CSU PlantTalk); AIS July-September, at least 4-6 weeks before hard freeze."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "notes": "Treated as the bearded-iris hybrid complex (tall bearded cultivars). NCSU lists it as Iris x germanica. MOBOT: the species itself is rarely sold; commerce is thousands of cultivars, classed as miniature dwarf to tall. Iris borer is the main pest; bacterial soft rot follows borer damage and wet soil. Poisonous to people and pets; sap can irritate skin (NCSU). Colorado Springs Utilities: hardy in zones 3-9 and to 9,000 ft. Weed status: the only Iris on Colorado's noxious weed lists is yellow flag iris (I. pseudacorus, List A, Rule 3.6.26) per the 8 CCR 1206-2 rule text (s14); this species is not listed (Watch List not checked). Japanese beetle: genus Iris not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN) -> both null. Self-check: re-read NCSU (s1). Confirmed Soil Texture 'High Organic Matter, Loam (Silt), Sand', Soil Drainage 'Good Drainage, Occasionally Dry, Very Dry', origin 'Yugoslavia', and no Fall Color or Growth Rate attribute.",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Iris x germanica",
+        "url": "https://plants.ces.ncsu.edu/plants/iris-x-germanica/"
+      },
+      {
+        "id": "s2",
+        "title": "Missouri Botanical Garden Plant Finder: Iris germanica",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281085&isprofile=0"
+      },
+      {
+        "id": "s3",
+        "title": "CSU Extension PlantTalk Colorado #1041: Iris",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1041-iris/"
+      },
+      {
+        "id": "s4",
+        "title": "CSU Extension PlantTalk Colorado #1076: Divide bearded iris",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1076-divide-bearded-iris/"
+      },
+      {
+        "id": "s5",
+        "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+        "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+      },
+      {
+        "id": "s7",
+        "title": "Colorado Springs Utilities Water-Wise Plants: Bearded Iris (Iris spp.)",
+        "url": "https://www.csu.org/water-wise-plants/bearded-iris"
+      },
+      {
+        "id": "s8",
+        "title": "Utah State University Extension Yard & Garden: Growing Iris (general iris guidance)",
+        "url": "https://extension.usu.edu/yardandgarden/research/growing-iris"
+      },
+      {
+        "id": "s9",
+        "title": "American Iris Society: Growing Bearded Iris",
+        "url": "https://irises.org/growing-bearded-iris/"
+      },
+      {
+        "id": "s10",
+        "title": "Penn State Extension: German Bearded Iris",
+        "url": "https://extension.psu.edu/german-bearded-iris"
+      },
+      {
+        "id": "s11",
+        "title": "USDA Forest Service, Celebrating Wildflowers: Iris flower structure and pollination (genus-level)",
+        "url": "https://www.fs.usda.gov/wildflowers/beauty/iris/flower.shtml"
+      },
+      {
+        "id": "s12",
+        "title": "Pacific Bulb Society wiki: Garden Bearded Irises",
+        "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/GardenBeardedIrises"
+      },
+      {
+        "id": "s13",
+        "title": "Wikipedia: Iris x germanica (secondary/tertiary source)",
+        "url": "https://en.wikipedia.org/wiki/Iris_%C3%97_germanica"
+      },
+      {
+        "id": "s14",
+        "title": "Colorado Secretary of State, proposed rule attachment 2023-00037: 8 CCR 1206-2 Noxious Weed Act rules (Lists A, B, C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s12",
+        "s7"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s5",
+        "s6"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1",
+        "s8"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s8"
+      ],
+      "beneficialInsects": [
+        "s10",
+        "s11"
+      ],
+      "insectsNote": [
+        "s10",
+        "s11"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s3",
+        "s8",
+        "s9"
+      ],
+      "plantingMethods": [
+        "s4",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "planting": [
+        "s3",
+        "s4",
+        "s9",
+        "s1",
+        "s10",
+        "s7"
+      ]
+    },
+    "needsReview": [
+      "habitat: left null. I. germanica is a hybrid with no wild range or native habitat (NCSU, MOBOT, PBS).",
+      "bloomMonths: CSU 7.405 and 7.231 (Colorado) give May-June for 'Iris hybrids'; MOBOT gives May; Colorado Springs Utilities 'early summer'; NCSU 'Summer'. Used CSU's May-June. Dwarf/median cultivars bloom earlier than tall ones.",
+      "fallColor=false follows the convention 'herbaceous plant; NCSU structured attributes list no fall color'.",
+      "soilPreferences.fertility='rich' follows NCSU ('rich well-drained soil') and AIS ('don't starve your irises'), but MOBOT lists too much fertilizer as a cause of poor bloom and AIS wants low-nitrogen feeding. Owner may prefer 'average'. NCSU also lists high organic matter as a texture and says it struggles in heavy clay.",
+      "plantingMethods: bearded irises grow from rhizomes, not true bulbs (USU: 'thick, underground stems-called rhizomes'). Dormant/bare-root rhizomes planted in late summer are recorded as 'plant-bulb', consistent with the batch-18 Oncocyclus iris record (owner decision on rhizomes pending). 'transplant-seedling' covers potted divisions (Penn State: potted irises planted from the pot). Seed omitted: USU says seedlings take 2-3 years to bloom and are used chiefly by breeders.",
+      "firstSeasonBloom: left null. USU says rhizomes 'should bloom the next spring after planting'; AIS says 'there may or may not be bloom the first Spring', depending on rhizome maturity.",
+      "hostsBirds: left null. No bird food or cover is documented.",
+      "growthRate / seasonsToEstablish: left null. Not documented (clumps need dividing every 3-5 years per CSU/AIS/Penn State)."
+    ],
+    "notApplicable": []
+  },
+  "iris-orientalis": {
+    "researchScope": "species",
+    "nativeRange": "Greece and Turkey (RHS; PBS); Wikipedia: Asia Minor and western Turkey; naturalized in southern Italy (PBS) and the UK (Wikipedia). Not native to North America or Colorado.",
+    "habitat": [
+      "saline marshy ground",
+      "damp meadows",
+      "ditches and irrigation channels (150-1400 m)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy"
+      ],
+      "drainage": "Moist but well-drained (RHS).",
+      "pH": "Acid, neutral or alkaline (RHS); Wikipedia: prefers saline soils but tolerates many garden soils.",
+      "fertility": "rich"
+    },
+    "plantingMethods": [
+      "plant-bulb",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "About 1 in. deep (AIS guidance for spuria irises; I. orientalis is in section Spuria per PBS).",
+      "amendment": "RHS: moist, humus-rich soil in a sheltered spot. No mulch on spurias (AIS).",
+      "watering": "Keep newly planted rhizomes watered until new growth shows (AIS beardless guidance). Spuria-group irises want dry conditions during late-summer dormancy and are drought-resistant once established (SIS/AIS, group-level).",
+      "season": "Divide rhizomes midsummer to early autumn (RHS); AIS: beardless irises Aug-Oct, at least 4 weeks before hard freeze. Seed sown in pots in a cold frame in autumn or spring (RHS)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "notes": "Golden or Monnier's iris (RHS common names); RHS Award of Garden Merit. A robust, semi-evergreen spuria-section iris to about 1 m, with white flowers marked by a large yellow blotch on the falls; hardiness H6 (-20 to -15 C). PBS: very long-lived, forming large clumps, to 170 cm in one form ('Shelford Giant'/'Ochroleuca Gigantea'). Harmful if eaten (RHS). Weed status: the only Iris on Colorado's noxious weed lists is yellow flag iris (I. pseudacorus, List A, Rule 3.6.26) per the 8 CCR 1206-2 rule text (s6); this species is not listed (Watch List not checked). Japanese beetle: genus Iris not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN) -> both null. Self-check: re-read RHS (s1). Confirmed soil 'Clay, Loam', moisture 'Moist but well-drained', range 'Greece, Turkey', and flowering 'in late spring or early summer'.",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plants: Iris orientalis Mill.",
+        "url": "https://www.rhs.org.uk/plants/9324/iris-orientalis-mill/details"
+      },
+      {
+        "id": "s2",
+        "title": "Pacific Bulb Society wiki: Beardless Irises L-R",
+        "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/BeardlessIrisesTwo"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Iris orientalis (secondary/tertiary source)",
+        "url": "https://en.wikipedia.org/wiki/Iris_orientalis"
+      },
+      {
+        "id": "s4",
+        "title": "American Iris Society: Growing Beardless Iris (J. Morris)",
+        "url": "https://irises.org/growing-beardless-iris/"
+      },
+      {
+        "id": "s5",
+        "title": "Society for Spuria Iris (AIS section): Welcome Letter and Cultural Information (Spuria Iris Culture, F. Wickenkamp 1999; SIS Newsletter 2000)",
+        "url": "https://irises.org/wp-content/uploads/2025/01/SIS-Welcome-Web.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Secretary of State, proposed rule attachment 2023-00037: 8 CCR 1206-2 Noxious Weed Act rules (Lists A, B, C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "habitat": [
+        "s3"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1"
+      ],
+      "planting": [
+        "s4",
+        "s2",
+        "s1",
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "Identity: USDA PLANTS maps the name 'Iris orientalis' to two accepted names. I. orientalis Thunb. is a homonym of the Asian I. sanguinea. This record treats the plant as I. orientalis Mill. (syn. I. ochroleuca, I. gigantea; section Spuria), which matches the book's 2-3 ft size and the gallery photos.",
+      "bloomMonths: RHS says 'late spring or early summer', mapped to May-June; Wikipedia gives May-July. No Colorado source.",
+      "habitat: only Wikipedia found ('saline marshy lands, including damp meadows, and ditches, or irrigation channels'; 150-1400 m).",
+      "plantingMethods: dormant rhizome divisions (RHS: divide midsummer to early autumn) are recorded as 'plant-bulb', consistent with the other rhizomatous irises. 'transplant-seedling' covers seedlings raised in a cold frame (RHS).",
+      "planting.depth/watering use spuria-group guidance (AIS, SIS), not species-specific sources.",
+      "firstSeasonBloom: left null. SIS says spuria irises usually don't bloom the first year after planting, but that statement concerns garden spuria hybrids, so it isn't applied here.",
+      "beneficialInsects / hostsBirds / fallColor / growthRate / seasonsToEstablish: left null. Not documented."
+    ],
+    "notApplicable": []
+  },
+  "iris-pallida": {
+    "researchScope": "species",
+    "nativeRange": "Dalmatian coast of Croatia (former Yugoslavia) and the southern Alps (MOBOT; RHS range 'Alps'; PBS 'Dalmatian coast'); widely naturalized elsewhere. Not native to North America or Colorado.",
+    "habitat": [
+      "rocky places in the Mediterranean and sub-Mediterranean zone",
+      "montane sites in the south of its range (Montenegro)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Well-drained (RHS). MOBOT: established plants tolerate some dry conditions but do poorly in heavy, wet soils.",
+      "pH": "Neutral to slightly acid (RHS). CSU says bearded irises as a group do best in Colorado's alkaline soils.",
+      "fertility": "rich"
+    },
+    "plantingMethods": [
+      "plant-bulb",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Shallow, like other bearded irises: rhizome no deeper than 1 in., top third above the soil (CSU PlantTalk bearded iris guidance); AIS: at or just below the surface.",
+      "amendment": "RHS: well-drained, fertile soil; MOBOT: humusy, well-drained. Avoid heavy, wet soils (MOBOT).",
+      "watering": "Water well at planting until rooted (AIS bearded iris guidance); established plants tolerate some dry conditions (MOBOT).",
+      "season": "Late summer: MOBOT divide in late summer; bearded irises are planted or divided after bloom, no later than August in Colorado (CSU PlantTalk); AIS July-September."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "notes": "Dalmatian iris or sweet iris, a bearded iris. RHS: semi-evergreen and clump-forming, with scented lilac-blue flowers on stems to 1 m; hardiness H7. MOBOT: zones 5-9; tolerates deer and drought; more shade-tolerant than many irises; source of orris; susceptible to iris borer. Variegated forms ('Variegata'/'Aurea Variegata', 'Argentea Variegata') are the usual garden forms (PBS). Harmful if eaten (RHS). Weed status: the only Iris on Colorado's noxious weed lists is yellow flag iris (I. pseudacorus, List A, Rule 3.6.26) per the 8 CCR 1206-2 rule text (s9); this species is not listed (Watch List not checked). Japanese beetle: genus Iris not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN) -> both null. Self-check: re-read MOBOT (s1). Confirmed Bloom Time 'May to June', Zone '5 to 9', Tolerate 'Deer, Drought', and the culture text 'Established plants tolerate some dry conditions'.",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Missouri Botanical Garden Plant Finder: Iris pallida",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281278&isprofile=0"
+      },
+      {
+        "id": "s2",
+        "title": "RHS Plants: Iris pallida (Dalmatian iris)",
+        "url": "https://www.rhs.org.uk/plants/9326/iris-pallida/details"
+      },
+      {
+        "id": "s3",
+        "title": "Pacific Bulb Society wiki: Garden Bearded Irises",
+        "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/GardenBeardedIrises"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Iris pallida (secondary/tertiary source)",
+        "url": "https://en.wikipedia.org/wiki/Iris_pallida"
+      },
+      {
+        "id": "s5",
+        "title": "CSU Extension PlantTalk Colorado #1041: Iris",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1041-iris/"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension PlantTalk Colorado #1076: Divide bearded iris",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1076-divide-bearded-iris/"
+      },
+      {
+        "id": "s7",
+        "title": "American Iris Society: Growing Bearded Iris",
+        "url": "https://irises.org/growing-bearded-iris/"
+      },
+      {
+        "id": "s8",
+        "title": "Utah State University Extension Yard & Garden: Growing Iris (general iris guidance)",
+        "url": "https://extension.usu.edu/yardandgarden/research/growing-iris"
+      },
+      {
+        "id": "s9",
+        "title": "Colorado Secretary of State, proposed rule attachment 2023-00037: 8 CCR 1206-2 Noxious Weed Act rules (Lists A, B, C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "habitat": [
+        "s4"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s1"
+      ],
+      "grass": [
+        "s2"
+      ],
+      "soilPreferences": [
+        "s2",
+        "s1",
+        "s5"
+      ],
+      "plantingMethods": [
+        "s2",
+        "s1",
+        "s8",
+        "s7"
+      ],
+      "planting": [
+        "s5",
+        "s6",
+        "s7",
+        "s2",
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "habitat: only Wikipedia found ('prefers rocky places in the Mediterranean and Submediterranean zone ... montane regions ... Montenegro'). FloraVeg.EU and Pladias were unreachable (connection refused).",
+      "bloomMonths: no Colorado source. MOBOT gives May-June; RHS 'early summer'; Wikipedia 'May/June'.",
+      "soilPreferences.pH: RHS says 'neutral to slightly acid', which conflicts with CSU's general advice that bearded irises do best in Colorado's alkaline soils. fertility='rich' comes from RHS 'fertile' and MOBOT 'humusy'.",
+      "plantingMethods: bearded irises grow from rhizomes, not true bulbs (USU: 'thick, underground stems-called rhizomes'). Dormant/bare-root rhizomes planted in late summer are recorded as 'plant-bulb', consistent with the batch-18 Oncocyclus iris record (owner decision on rhizomes pending). 'transplant-seedling' covers potted divisions; RHS lists seed or division. Seed omitted: USU says seedlings take 2-3 years to bloom and are used chiefly by breeders.",
+      "planting: depth/season/watering are CSU/AIS bearded-iris group guidance; no species-specific planting source found.",
+      "beneficialInsects / hostsBirds / fallColor / growthRate / firstSeasonBloom / seasonsToEstablish: left null. Not documented for the species; USFS describes bumblebee pollination only for irises in general."
+    ],
+    "notApplicable": []
+  },
+  "iris-pumila": {
+    "researchScope": "species",
+    "nativeRange": "Central Europe to the Caucasus (RHS; PBS). Wikipedia: Austria through eastern Europe and the Balkans, the steppes of Ukraine and southern Russia into southern Siberia and northern Kazakhstan, and the Caucasus into Turkey. Not native to North America or Colorado.",
+    "habitat": [
+      "dry grassy areas",
+      "Eurasian steppe"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      3,
+      4,
+      5
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Very well-drained (RHS).",
+      "pH": "Slightly alkaline to neutral (RHS: 'very well-drained, slightly alkaline soil'; pH 'Alkaline or Neutral').",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "plant-bulb",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Shallow, like other bearded irises: rhizome no deeper than 1 in., top third above the soil (CSU PlantTalk bearded iris guidance); AIS: at or just below the surface.",
+      "amendment": "RHS: very well-drained, slightly alkaline soil (chalk, loam or sand); gravel or rock garden siting.",
+      "watering": "Water well at planting until rooted, then sparingly (AIS bearded iris guidance). USU: bearded irises survive severe droughts.",
+      "season": "Divide or plant after flowering, midsummer to late summer (RHS); bearded irises no later than August in Colorado (CSU PlantTalk)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "notes": "Dwarf bearded iris, about 10-15 cm tall. RHS: deciduous, hardiness H7, for gravel or rock gardens and containers; synonym I. attica subsp. pumila. PBS: a natural hybrid of I. pseudopumila x I. attica that persists for years after cultivation (WHZ 4-9). Standard dwarf bearded cultivars derive from it. Harmful if eaten (RHS). Weed status: the only Iris on Colorado's noxious weed lists is yellow flag iris (I. pseudacorus, List A, Rule 3.6.26) per the 8 CCR 1206-2 rule text (s8); this species is not listed (Watch List not checked). Japanese beetle: genus Iris not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN) -> both null. Self-check: re-read RHS (s1). Confirmed soil 'Chalk, Loam, Sand', moisture 'Well-drained', pH 'Alkaline or Neutral', range 'C Europe to Caucasus', and cultivation 'very well-drained, slightly alkaline soil'.",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plants: Iris pumila",
+        "url": "https://www.rhs.org.uk/plants/9336/iris-pumila/details"
+      },
+      {
+        "id": "s2",
+        "title": "Pacific Bulb Society wiki: Garden Bearded Irises",
+        "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/GardenBeardedIrises"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Iris pumila (secondary/tertiary source)",
+        "url": "https://en.wikipedia.org/wiki/Iris_pumila"
+      },
+      {
+        "id": "s4",
+        "title": "Utah State University Extension Yard & Garden: Growing Iris (general iris guidance)",
+        "url": "https://extension.usu.edu/yardandgarden/research/growing-iris"
+      },
+      {
+        "id": "s5",
+        "title": "CSU Extension PlantTalk Colorado #1041: Iris",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1041-iris/"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension PlantTalk Colorado #1076: Divide bearded iris",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1076-divide-bearded-iris/"
+      },
+      {
+        "id": "s7",
+        "title": "American Iris Society: Growing Bearded Iris",
+        "url": "https://irises.org/growing-bearded-iris/"
+      },
+      {
+        "id": "s8",
+        "title": "Colorado Secretary of State, proposed rule attachment 2023-00037: 8 CCR 1206-2 Noxious Weed Act rules (Lists A, B, C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "habitat": [
+        "s2",
+        "s3"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s4",
+        "s7"
+      ],
+      "planting": [
+        "s5",
+        "s6",
+        "s7",
+        "s1",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: no Colorado source. USU (Utah) says the dwarf species I. pumila and I. chamaeiris bloom 'in March, April and May'; RHS 'mid-spring'; Wikipedia says stalks grow in April and mature in May. Used USU's Mar-May. On the Front Range, Mar may be too early.",
+      "habitat: PBS 'prefers dry grassy areas'; 'Eurasian steppe' is from Wikipedia's range text. FloraVeg.EU and Pladias (Czech habitat databases) were unreachable.",
+      "plantingMethods: bearded irises grow from rhizomes, not true bulbs (USU: 'thick, underground stems-called rhizomes'). Dormant/bare-root rhizomes planted in late summer are recorded as 'plant-bulb', consistent with the batch-18 Oncocyclus iris record (owner decision on rhizomes pending). 'transplant-seedling' covers potted divisions; RHS lists seed or division after flowering. Seed omitted: USU says seedlings take 2-3 years to bloom and are used chiefly by breeders.",
+      "growthRate: left null. USU says dwarf irises 'spread quickly and form dense mats of foliage', which could support 'fast'.",
+      "planting: depth/watering are CSU/AIS bearded-iris group guidance.",
+      "beneficialInsects / hostsBirds / fallColor / firstSeasonBloom / seasonsToEstablish: left null. Not documented for the species."
+    ],
+    "notApplicable": []
+  },
+  "iris-spuria": {
+    "researchScope": "species",
+    "nativeRange": "Europe, northern Africa and southwestern Asia (NCSU; RHS 'Europe, SW Asia'); MOBOT: central and southern Europe and Algeria to Iran; PBS: Sweden to North Africa and east to Iran. Not native to North America or Colorado.",
+    "habitat": [
+      "seasonally damp grasslands and meadows",
+      "marshes and alluvial plains",
+      "saline soils and salt flats / coastal meadows"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6,
+      7
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "No fall color attribute on NCSU; NCSU says the leaves die back in late summer after seed set (summer-dormant).",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Butterflies: NCSU wildlife value 'Flowers attract butterflies'; MOBOT 'Attracts: Butterflies'.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Moist but well-drained (RHS); good drainage essential to avoid soft rot; no standing water (MOBOT, SIS). Wants dry soil during late-summer dormancy (SIS, AIS).",
+      "pH": "Neutral to slightly alkaline (SIS, MOBOT); NCSU 'Neutral (6.0-8.0)'; RHS acid, neutral or alkaline.",
+      "fertility": "rich"
+    },
+    "plantingMethods": [
+      "plant-bulb"
+    ],
+    "planting": {
+      "depth": "About 1 in. in heavy soil, 2 in. in light sandy soil (SIS); AIS 'about one inch deep'; MOBOT 'about 2 in.'.",
+      "amendment": "Heavy feeders: phosphorus-rich fertilizer, compost in heavy soil, no fresh manure (SIS). MOBOT: amend heavy clay or use raised beds. No mulch on spurias (AIS, MOBOT).",
+      "watering": "Water well at planting and keep roots moist until new growth shows (SIS, AIS); water in spring to push bloom; withhold water during late-summer dormancy (Jul-Aug). Drought-resistant once established (SIS).",
+      "season": "July-August in cold climates (SIS; MOBOT July-early September); AIS: beardless irises Aug-Oct, at least 4 weeks before hard freeze."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": false,
+    "seasonsToEstablish": "2",
+    "notes": "Tall (2-5 ft), beardless, rhizomatous iris of section Spuria; summer-dormant after bloom. NCSU common names: blue iris, butterfly iris, salt marsh iris, seashore iris. Most garden 'spuria irises' are hybrids within the section (with I. orientalis, I. crocea and others), so SIS and AIS culture advice refers to the group. Pests and diseases: iris borer, soft rot, mustard-seed fungus (MOBOT, SIS). Mildly toxic (NCSU). NCSU gives zones 5a-9b. Weed status: the only Iris on Colorado's noxious weed lists is yellow flag iris (I. pseudacorus, List A, Rule 3.6.26) per the 8 CCR 1206-2 rule text (s8); this species is not listed (Watch List not checked). Japanese beetle: genus Iris not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN) -> both null. Self-check: re-read NCSU (s1). Confirmed Growth Rate 'Medium', Soil pH 'Neutral (6.0-8.0)', Wildlife Value 'Flowers attract butterflies' and the flower text 'Blossoms May to July'.",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Iris spuria",
+        "url": "https://plants.ces.ncsu.edu/plants/iris-spuria/"
+      },
+      {
+        "id": "s2",
+        "title": "Missouri Botanical Garden Plant Finder: Iris spuria",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281088&isprofile=0"
+      },
+      {
+        "id": "s3",
+        "title": "RHS Plants: Iris spuria",
+        "url": "https://www.rhs.org.uk/plants/9366/iris-spuria/details"
+      },
+      {
+        "id": "s4",
+        "title": "Society for Spuria Iris (AIS section): Welcome Letter and Cultural Information (Spuria Iris Culture, F. Wickenkamp 1999; SIS Newsletter 2000)",
+        "url": "https://irises.org/wp-content/uploads/2025/01/SIS-Welcome-Web.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "American Iris Society: Growing Beardless Iris (J. Morris)",
+        "url": "https://irises.org/growing-beardless-iris/"
+      },
+      {
+        "id": "s6",
+        "title": "Pacific Bulb Society wiki: Beardless Irises S-Z",
+        "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/BeardlessIrisesThree"
+      },
+      {
+        "id": "s7",
+        "title": "Wikipedia: Iris spuria (secondary/tertiary source)",
+        "url": "https://en.wikipedia.org/wiki/Iris_spuria"
+      },
+      {
+        "id": "s8",
+        "title": "Colorado Secretary of State, proposed rule attachment 2023-00037: 8 CCR 1206-2 Noxious Weed Act rules (Lists A, B, C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "habitat": [
+        "s7"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s2",
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "fallColorNote": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s3",
+        "s1",
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "plantingMethods": [
+        "s4",
+        "s2",
+        "s1",
+        "s5"
+      ],
+      "planting": [
+        "s4",
+        "s5",
+        "s2"
+      ],
+      "growthRate": [
+        "s1"
+      ],
+      "firstSeasonBloom": [
+        "s4",
+        "s6"
+      ],
+      "seasonsToEstablish": [
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "habitat: only Wikipedia found ('seasonally damp grasslands, damp meadows, marshes, alluvial plains ... salty flats'; 'saline soils'). The habitat is moister than its garden use suggests; spurias are summer-dormant and drought-resistant once established (SIS).",
+      "bloomMonths: no Colorado source. MOBOT/NCSU 'May to July'; RHS 'early summer'. Used May-July.",
+      "plantingMethods: rhizomatous beardless iris. Dormant rhizomes planted in July-August are recorded as 'plant-bulb', consistent with the bearded irises and the batch-18 Oncocyclus record (NCSU recommends division and even lists Life Cycle 'Bulb'). RHS also lists seed; not included.",
+      "firstSeasonBloom=false and seasonsToEstablish='2' rest on SIS: spurias 'resent being transplanted and usually do not bloom the first year after planting. The second year you will be rewarded with several bloom stalks.' PBS gives one garden report of 3 years from division to bloom. SIS writes about garden spuria hybrids, not strictly the species.",
+      "soilPreferences.texture: RHS lists chalk, clay, loam and sand, but MOBOT advises amending heavy clay. fertility='rich' comes from SIS 'very heavy feeders', MOBOT 'rich, well-composted' and RHS 'any fertile'.",
+      "fallColor=false follows the NCSU no-fall-color convention.",
+      "hostsBirds: left null. Not documented."
+    ],
+    "notApplicable": []
+  },
+  "knautia-macedonica": {
+    "researchScope": "species",
+    "nativeRange": "Southeastern Europe: Balkan Peninsula (Albania, Bulgaria, Greece, North Macedonia) and SE Romania, into European Turkey (Kirklareli). Not native to Colorado or North America.",
+    "habitat": [
+      "scrubland",
+      "open woodland / open forest"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      7,
+      8
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "No fall color: foliage listed as green in autumn (KPU 'Colour in Fall: Green'; RHS colour table: autumn foliage green).",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "RHS 'Plants for Pollinators' (pollen/nectar for bees, butterflies, hoverflies); KPU: attracts beneficial insects and butterflies; Conservation Garden Park (UT): 'Pollinator Favorite'.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Well-drained (RHS, KPU, Conservation Garden Park); KPU: rocky/gravelly or dry soil, low water use.",
+      "pH": "Alkaline or neutral (RHS 'preferably alkaline'; Cambridge Univ. Botanic Garden: Knautia thrive in well-drained alkaline soils).",
+      "fertility": "average"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "Little or no organic matter: amend with inorganic material (e.g. squeegee) for lean, well-drained soil (Plant Select/DBG general guidance); RHS: moderately fertile, well-drained, preferably alkaline soil in full sun.",
+      "watering": "Establishment: ~1-2 in./month depending on water designation (Plant Select/DBG general guidance). Once established, about once per week (Colorado Springs Utilities, two-droplet rating).",
+      "season": "Seed sown in pots in a cold frame in spring; basal softwood cuttings in spring (RHS). No Front Range-specific transplant timing found."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plant Profile: Knautia macedonica (Macedonian scabious)",
+        "url": "https://www.rhs.org.uk/plants/61000/knautia-macedonica/details"
+      },
+      {
+        "id": "s2",
+        "title": "Colorado Springs Utilities, Water Wise Plants: Knautia (Knautia macedonica)",
+        "url": "https://www.csu.org/water-wise-plants/knautia"
+      },
+      {
+        "id": "s3",
+        "title": "Conservation Garden Park (Jordan Valley Water Conservancy District, UT): Knautia macedonica",
+        "url": "https://conservationgardenpark.jvwcd.gov/plants/43/knautia"
+      },
+      {
+        "id": "s4",
+        "title": "Kwantlen Polytechnic University School of Horticulture Plant Database: Knautia macedonica (crimson scabious)",
+        "url": "https://plantdatabase.kpu.ca/Plant/knma"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Knautia macedonica",
+        "url": "https://en.wikipedia.org/wiki/Knautia_macedonica"
+      },
+      {
+        "id": "s6",
+        "title": "Cambridge University Botanic Garden plant list: Knautia macedonica",
+        "url": "https://www.botanic.cam.ac.uk/the-garden/plant-list/knautia-macedonica/"
+      },
+      {
+        "id": "s7",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "Colorado Secretary of State, proposed rule attachment 2023-00037: 8 CCR 1206-2 Noxious Weed Act rules (Lists A, B, C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s5",
+        "s1",
+        "s6",
+        "s2"
+      ],
+      "habitat": [
+        "s5"
+      ],
+      "flowering": [
+        "s1",
+        "s4"
+      ],
+      "bloomMonths": [
+        "s2"
+      ],
+      "grass": [
+        "s1",
+        "s4"
+      ],
+      "fallColor": [
+        "s4",
+        "s1"
+      ],
+      "fallColorNote": [
+        "s4",
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s4",
+        "s3"
+      ],
+      "insectsNote": [
+        "s1",
+        "s4",
+        "s3"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s4",
+        "s3",
+        "s6"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s7"
+      ],
+      "planting": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "growthRate": [
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: Colorado Springs Utilities (regional) gives bloom time 'July' and says flowers add color 'in the late summer garden' -> used Jul-Aug. Others: Conservation Garden Park (UT) Jun-Aug ('early summer to frost' with deadheading); KPU peak Jul-Sep; RHS 'mid to late summer'.",
+      "fallColor: false is based on KPU/RHS listing autumn foliage as green (no change); not an explicit 'no fall color' statement.",
+      "plantingMethods: RHS propagates by seed in pots or basal cuttings (i.e. raised plants), and Plant Select/DBG recommends 1-quart perennials on the Front Range -> transplant-seedling. It self-sows readily in Colorado Springs (CSU.org), but no source recommends direct sowing, so direct-seed options were left out.",
+      "soilPreferences.fertility: 'average' from RHS 'moderately fertile'; Front Range xeric guidance favors lean soil.",
+      "growthRate: single source (KPU 'Fast').",
+      "habitat: from Wikipedia only (scrubland and open woodland/forest); POWO (bot check) and eFloras not used."
+    ],
+    "notApplicable": [],
+    "notes": "Colorado Springs Utilities (Water Wise Demonstration Garden): not a Colorado native, hardy to 6,500 ft, USDA zones 5-9, 18-24 in. tall; 'spreads readily by seed' (a 3-inch wood-mulch layer reduces spread) and staff occasionally remove unwanted seedlings. Wikipedia reports escapes/naturalization in Slovakia and the Czech Republic. Not on Colorado noxious weed Lists A, B or C (rule text in the 2023 SOS attachment; the CDA site returned HTTP 403 and the Watch List was not checked). Japanese beetle: genus Knautia not on any list in japanese_beetle_reference.json, so both null. RHS 'time to maturity 2-5 years' (not used for seasonsToEstablish). firstSeasonBloom/seasonsToEstablish: no source found. Self-check: re-opened the Colorado Springs Utilities page and confirmed bloom time 'July' and that the water-usage widget shows two filled droplets (= 'about once per week, once established'; a search-engine summary had wrongly said twice a week)."
+  },
+  "lamium-eriocephalum": {
+    "researchScope": "species",
+    "nativeRange": "Southern Turkey (Anatolian high mountains). Not native to Colorado or North America.",
+    "habitat": [
+      "rocks and scree in high mountains, ~1,800-3,700 m"
+    ],
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "rocky/gravelly"
+      ],
+      "drainage": "Sharp drainage: sunny rock crevices or scree, protected from winter wet (Rock Garden Plants database).",
+      "pH": null,
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Seed: barely cover (Rock Garden Plants database).",
+      "amendment": "Poor, well-drained (gritty) soil (Rock Garden Plants database); on the Front Range use inorganic amendment such as squeegee, not organic matter (Plant Select/DBG general guidance).",
+      "watering": "Establishment ~1-2 in./month depending on water designation, less afterwards (Plant Select/DBG general guidance); avoid winter wet (Rock Garden Plants database).",
+      "season": "Sow seed in spring (germinates in 1-3 months at 16-18 C); divide in spring; take cuttings in late summer (Rock Garden Plants database)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Rock Garden Plants database (P. Slaby, flora.kadel.cz): Lamium eriocephalum Benth.",
+        "url": "https://flora.kadel.cz/cl/kvCard8148.html"
+      },
+      {
+        "id": "s2",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s3",
+        "title": "Colorado Secretary of State, proposed rule attachment 2023-00037: 8 CCR 1206-2 Noxious Weed Act rules (Lists A, B, C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1"
+      ],
+      "habitat": [
+        "s1"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2"
+      ],
+      "planting": [
+        "s1",
+        "s2"
+      ]
+    },
+    "needsReview": [
+      "sources: almost everything comes from one secondary source, Pavel Slaby's Rock Garden Plants database (flora.kadel.cz). Turkiye Bitkileri returned 404 and the Lamiaceae Scratchpad and Euro+Med returned 403. POWO/eFloras were not used, and I found no Plant Select, DBG, NARGS or RHS species page. A reviewer with access to Flora of Turkey or a DBG/NARGS source should confirm.",
+      "nativeRange: the Rock Garden Plants database says 's. Turkey'. A search-engine summary said Flolape also lists Lebanon-Syria, but I did not open or verify that, so it is not included.",
+      "bloomMonths: left null; the only source says 'summer' without months.",
+      "flowering: 'showy' from the flower description (30-35 mm pinkish-purple flowers with a yellow tube and white woolly calyx, on a 10-20 cm plant).",
+      "soilPreferences.pH: left null. The Rock Garden Plants database shows 'Ca +' without a legend (possibly lime-tolerant).",
+      "plantingMethods: seed, spring division and late-summer cuttings are all nursery/propagation methods -> transplant-seedling; an alpine-house/scree plant is unlikely to be direct-sown, but no source says so."
+    ],
+    "notApplicable": [],
+    "notes": "Identity: Lamium eriocephalum Benth. (Lamiaceae), a woolly-headed alpine scree deadnettle; not the groundcover L. maculatum. Synonyms per the Rock Garden Plants database: L. glandulosidens Hub.-Mor. and L. eriocephalum subsp. glandulosidens (Hub.-Mor.) R.R.Mill. Leaves 4-15 mm, hirsute; plant 10-20 cm (data/plants.json: 2-6 in., alpine scree cushion). The database suggests sunny rock crevices or alpine-house culture, protected from winter wet. Not on Colorado noxious weed Lists A-C (2023 SOS rule attachment). Japanese beetle: Lamium not in japanese_beetle_reference.json, so both null. Pollinators, birds, fall color, growth rate and establishment: no source found. Self-check: re-opened the Rock Garden Plants page and confirmed habitat 'rocks and scree', altitude 1800-3700 m, 'Bloom: summer', and 'poor, drained soil, sun'."
+  },
+  "leuzea-conifera": {
+    "researchScope": "species",
+    "nativeRange": "Western and central Mediterranean: Portugal, Spain, Balearics, southern France, Corsica, Sardinia, Italy, Sicily, and NW Africa (Morocco, Algeria, Tunisia). Not native to Colorado or North America.",
+    "habitat": [
+      "garrigue and open pine woodland",
+      "dry rocky or stony ground",
+      "poor grassland, thickets and steppes",
+      "~500-2,600 m elevation"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "No fall color: RHS colour table lists autumn foliage as green/grey/silver (the felted grey-green leaves don't change). The ornamental feature in late summer is the flowerheads drying to pale papery 'cones'.",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Well-drained, avoid winter wet (RHS); deep, drained soil (Rock Garden Plants database); wild on dry rocky/stony ground (Provence Beyond).",
+      "pH": "Adaptable: acid, neutral or alkaline (RHS); chalk listed among soil types (RHS).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "Sharp drainage: inorganic amendment (e.g. squeegee) rather than organic matter (Plant Select/DBG general guidance); RHS: well-drained soil in full sun, protected from winter wet.",
+      "watering": "Establishment ~1-2 in./month depending on water designation, reduced afterwards (Plant Select/DBG general guidance); keep dry in winter (RHS 'protect from frost and winter wet').",
+      "season": "Sow seed or divide in spring (RHS). Rock Garden Plants database: seed in spring (germinates in ~1 month at 16-21 C); divide in early spring or fall."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plant Profile: Rhaponticum coniferum (syn. Leuzea conifera, Centaurea conifera)",
+        "url": "https://www.rhs.org.uk/plants/360635/rhaponticum-coniferum/details"
+      },
+      {
+        "id": "s2",
+        "title": "Cambridge University Botanic Garden plant list: Leuzea conifera",
+        "url": "https://www.botanic.cam.ac.uk/the-garden/plant-list/leuzea-conifera/"
+      },
+      {
+        "id": "s3",
+        "title": "Rock Garden Plants database (P. Slaby, flora.kadel.cz): Rhaponticum coniferum",
+        "url": "https://flora.kadel.cz/ci/kvCard8210.html"
+      },
+      {
+        "id": "s4",
+        "title": "Provence Beyond, Alpine and Mediterranean wildflowers: Leuzea conifera",
+        "url": "https://www.beyond.fr/flora/leuziacon.html"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF species record and synonyms: Leuzea conifera (L.) DC. (key 3142203)",
+        "url": "https://api.gbif.org/v1/species/3142203/synonyms"
+      },
+      {
+        "id": "s6",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "Colorado Secretary of State, proposed rule attachment 2023-00037: 8 CCR 1206-2 Noxious Weed Act rules (Lists A, B, C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s3",
+        "s2"
+      ],
+      "habitat": [
+        "s4",
+        "s3"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s3"
+      ],
+      "grass": [
+        "s1",
+        "s5"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s3",
+        "s6"
+      ],
+      "planting": [
+        "s1",
+        "s3",
+        "s6"
+      ]
+    },
+    "needsReview": [
+      "hardiness (not a schema field): RHS rates it H3 (hardy only in coastal/mild parts of the UK, -5 to 1 C) and advises protection 'from frost and winter wet'. It may be marginal on the Front Range unless the drainage is sharp and the site dry in winter. No Colorado source was found, although the plant comes from The Undaunted Garden (a Colorado-based book).",
+      "taxonomy: GBIF and WFO accept Leuzea conifera (L.) DC.; RHS and the Rock Garden Plants database use Rhaponticum coniferum (L.) Greuter (POWO also, per name_review; POWO not opened because of its bot check). Same species. Searched under both names.",
+      "bloomMonths: no Colorado source. Used RHS 'midsummer' plus Rock Garden Plants 'late spring, summer' -> Jun-Jul. In the wild in Provence it flowers May-Aug (Provence Beyond). The papery cone-like heads persist into late summer.",
+      "flowering: florets are 'predominantly hidden by the papery, convex, purple-tinged bracts' (Cambridge), but the cone-like heads are the ornamental feature -> showy.",
+      "soilPreferences.fertility: left null because sources conflict. Wild habitat includes poor grassland and dry stony ground (Provence Beyond), but the Rock Garden Plants database suggests 'rich, drained soil' for alpine-house culture.",
+      "sources: secondary pages only (a private rock-garden database and a Provence travel/wildflower site) for range, habitat and propagation details. eFloras/Flora Iberica and POWO were not used.",
+      "plantingMethods: RHS propagates by seed or spring division and notes it may self-seed; raised plants -> transplant-seedling. No direct-sowing guidance."
+    ],
+    "notApplicable": [],
+    "notes": "Asteraceae, tribe Cardueae (knapweed relatives); basionym Centaurea conifera L. Clump-forming, ~15-40 cm tall (RHS ~30 cm; data/plants.json 6-12 in.), grey felted leaves, cone-like brown-scaled heads used dried. RHS: generally pest- and disease-free, no pruning needed, may self-seed in good conditions. Not on Colorado noxious weed Lists A-C (2023 SOS rule attachment); Russian knapweed (Rhaponticum repens) is on List B, a different species, so not applied. Japanese beetle: Leuzea/Rhaponticum not in japanese_beetle_reference.json, so both null. No pollinator, bird, growth-rate or establishment data found. Self-check: re-read the RHS profile and confirmed 'midsummer' flowering, soil types Chalk/Loam/Sand, 'Well-drained', and 'protect from frost and winter wet' (hardiness H3)."
+  },
+  "manfreda-virginica-aka-agave-virginica": {
+    "researchScope": "species",
+    "nativeRange": "Eastern/south-central United States: Maryland to southern Ohio and southern Missouri/Illinois, south to Florida and Texas, plus northeastern Mexico. Not native to Colorado (no Colorado record in NPIN's state list).",
+    "habitat": [
+      "rocky glades and sandstone outcrops",
+      "dry uplands, dry thickets and open woods (incl. sandy open woods)",
+      "prairies",
+      "thin, rocky, often alkaline soils; sometimes sandy or cherty ground"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "No fall color recorded: NCSU's structured attributes list no fall color (convention used for herbaceous plants). Foliage habit is reported inconsistently (NPIN 'Evergreen'; NCSU says leaves appear in spring, common name 'Deciduous Agave').",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Hummingbird nectar: hummingbirds visit the flowers (Missouri Dept. of Conservation). No seed/cover use documented.",
+    "beneficialInsects": true,
+    "insectsNote": "Night-pollinated by sphinx and noctuid moths; bumblebees also visit/pollinate by day (NCSU, MDC, NPIN). NCSU tags it moth- and bat-friendly.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Good drainage; occasionally dry to very dry (NCSU). Dry soils (NPIN); rocky, well-drained dry sites (MDC).",
+      "pH": "Alkaline (>8.0) per NCSU; 'sometime alkaline' (NPIN); usually thin, rocky, alkaline soils (MDC).",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None/organic matter not needed: native to dry, sterile soils (NPIN); for Front Range xeric beds use inorganic amendment (squeegee) for drainage rather than compost (Plant Select/DBG general guidance).",
+      "watering": "Establishment ~1 in./month for xeric plants, then irrigate only in drought (Plant Select/DBG general guidance); very drought-tolerant once established (NCSU, NPIN).",
+      "season": null
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Agave virginica (syn. Manfreda virginica)",
+        "url": "https://plants.ces.ncsu.edu/plants/agave-virginica/"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Manfreda virginica (MAVI5)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=MAVI5"
+      },
+      {
+        "id": "s3",
+        "title": "Missouri Department of Conservation Field Guide: False Aloe (Manfreda virginica)",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/false-aloe"
+      },
+      {
+        "id": "s4",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Secretary of State, proposed rule attachment 2023-00037: 8 CCR 1206-2 Noxious Weed Act rules (Lists A, B, C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "habitat": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s3",
+        "s2"
+      ],
+      "grass": [
+        "s1",
+        "s2"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s2"
+      ],
+      "hostsBirds": [
+        "s3"
+      ],
+      "birdsNote": [
+        "s3"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "planting": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "growthRate": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: no Colorado source found. Used Jun-Aug (MDC 'June-August, sometimes to October'); NPIN May-Aug; NCSU 'summer into fall'.",
+      "fallColor: false by the NCSU no-fall-color convention only; sources also disagree on whether the leaves are evergreen (NPIN) or die back (NCSU 'leaves appear in spring', 'Deciduous Agave').",
+      "hostsBirds: true rests on one sentence (MDC: hummingbirds visit the flowers); the main pollinators are moths.",
+      "plantingMethods: NCSU recommends division or seed and NPIN says it can be grown from seed, but no source gives direct-sowing guidance; MDC advises buying nursery plants -> transplant-seedling only.",
+      "soilPreferences.fertility: 'lean' inferred from NPIN 'dry, sterile' soils and MDC 'thin, rocky' soils.",
+      "hardiness: NCSU lists USDA zones 6a-9b, so it may be marginal in colder Front Range sites (zone 5b); no Colorado performance source found."
+    ],
+    "notApplicable": [],
+    "notes": "Taxonomy: NCSU (and GBIF/WFO) list it as Agave virginica, with Manfreda virginica as a synonym; NPIN, USDA (MAVI5), ITIS and POWO use Manfreda virginica. Same species. Unlike true agaves, a rosette blooms repeatedly and doesn't die after flowering (NCSU, MDC). Flowers are sweetly fragrant (Easter-lily-like per MDC) on a 4-6 ft stalk. NCSU says hornworm caterpillars are the larvae of its main pollinator (sphinx moths) - not a larval host of this plant, so not counted. Not on Colorado noxious weed Lists A-C (2023 SOS rule attachment). Japanese beetle: neither Manfreda nor Agave is in japanese_beetle_reference.json, so both null. firstSeasonBloom/seasonsToEstablish: no source found. USDA PLANTS profile not opened (the API was down during prefill). Self-check: re-read the NCSU page and confirmed Growth Rate 'Medium', Soil pH 'Alkaline (>8.0)', Soil Texture 'Sand, Shallow Rocky', and no Fall Color attribute."
+  },
+  "nolina-microcarpa": {
+    "researchScope": "species",
+    "nativeRange": "Southwestern US and northern Mexico: Arizona, New Mexico and Chihuahua/Sonora, north to Washington Co., Utah (northern limit); western Texas disputed. Not native to Colorado: Weber & Wittmann's Catalog of the Colorado Flora lists the old Colorado report as 'Out of range', and GBIF has no Colorado occurrences (vs. 2,001 AZ and 396 NM records). Colorado's native Nolina is N. texana.",
+    "habitat": [
+      "rocky, well-drained slopes and hillsides (often steep)",
+      "high-desert / semidesert grasslands and dry plains",
+      "Madrean evergreen oak and oak-juniper woodlands, chaparral",
+      "Chihuahuan desertscrub; ~3,000-8,000 ft"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Evergreen (Conservation Garden Park, UT); no fall color change noted.",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Cover/habitat: FEIS says it is important in quail and wild turkey habitats (dominant in Montezuma quail habitat in SE Arizona; used by wintering wild turkeys in NM) and likely gives cover to birds and small mammals. Not found in quail crops, so no documented food use.",
+    "beneficialInsects": true,
+    "insectsNote": "Nolina flowers are insect-pollinated, likely by bees/wasps (Hymenoptera) and/or flies (Diptera) (FEIS, genus-level statement). Conservation Garden Park rates it not a 'Pollinator Favorite'.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "rocky/gravelly",
+        "loamy"
+      ],
+      "drainage": "Well-drained: rocky, well-drained slopes (NPIN); plant in well-drained, well-aerated soil (USDA). Dry soil, low water use (NPIN).",
+      "pH": "Tolerates calcareous soils: NPIN rates CaCO3 tolerance 'High'; grows on both limestone and noncalcareous soils (FEIS).",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Seed (nursery flats): sow at a depth equal to the seed's width, topped with a coarse layer of sand (USDA).",
+      "amendment": "No organic amendment: well-drained, well-aerated soil (USDA); Front Range xeric beds: inorganic amendment (squeegee) rather than compost (Plant Select/DBG general guidance).",
+      "watering": "After planting, water and let the surface dry between waterings; water through summer, for several years until well established (USDA). Very low water once established (Conservation Garden Park). Establishment ~1 in./month for xeric plants (Plant Select/DBG general guidance).",
+      "season": "Where the ground freezes (higher elevations), plant out when the ground thaws in spring; lower elevations, mid-to-late fall or early winter (USDA). Nursery seed sowing in spring (USDA) or late January in a cold frame (NPIN); offshoots taken in winter (NPIN)."
+    },
+    "growthRate": "slow",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "several",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Nolina microcarpa (NOMI)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=NOMI"
+      },
+      {
+        "id": "s2",
+        "title": "USDA NRCS Plant Guide: Beargrass (Nolina microcarpa)",
+        "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_nomi.pdf"
+      },
+      {
+        "id": "s3",
+        "title": "USFS Fire Effects Information System: Nolina microcarpa (Gucker 2007)",
+        "url": "https://www.fs.usda.gov/database/feis/plants/shrub/nolmic/all.html"
+      },
+      {
+        "id": "s4",
+        "title": "Weber & Wittmann, Catalog of the Colorado Flora: a Biodiversity Baseline (electronic version, 11 Mar 2000; Univ. of Colorado Museum)",
+        "url": "https://www.colorado.edu/cumuseum/sites/default/files/attached-files/vascular_plants.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF occurrence search API: Nolina microcarpa (taxonKey 2777014) - Colorado and US state facets",
+        "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2777014&country=US&facet=stateProvince&limit=0&facetLimit=30"
+      },
+      {
+        "id": "s6",
+        "title": "Conservation Garden Park (Jordan Valley Water Conservancy District, UT): Beargrass (Nolina microcarpa)",
+        "url": "https://conservationgardenpark.jvwcd.gov/plants/383/beargrass"
+      },
+      {
+        "id": "s7",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "Colorado Secretary of State, proposed rule attachment 2023-00037: 8 CCR 1206-2 Noxious Weed Act rules (Lists A, B, C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s3",
+        "s1",
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "habitat": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s6"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s6"
+      ],
+      "fallColorNote": [
+        "s6"
+      ],
+      "hostsBirds": [
+        "s3"
+      ],
+      "birdsNote": [
+        "s3"
+      ],
+      "beneficialInsects": [
+        "s3"
+      ],
+      "insectsNote": [
+        "s3",
+        "s6"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s2",
+        "s1",
+        "s7"
+      ],
+      "planting": [
+        "s2",
+        "s1",
+        "s6",
+        "s7"
+      ],
+      "growthRate": [
+        "s3"
+      ],
+      "seasonsToEstablish": [
+        "s2"
+      ]
+    },
+    "needsReview": [
+      "nativeRange: NPIN says 'reported for CO, OK & w. TX', but Weber & Wittmann's Catalog of the Colorado Flora (2000) lists Nolina microcarpa as 'Out of range' (a rejected report), and GBIF has 0 Colorado occurrences (none even inside a Colorado lat/long box). Recorded as not native to Colorado; the NPIN report probably reflects N. texana (one modern Colorado collection, Las Animas Co., per the same catalog). SEINet and SoRo record searches now require a login, and the USDA PLANTS state API returned HTTP 500, so neither could be checked.",
+      "flowering: 'showy' follows NPIN ('Conspicuous Flowers: yes'; dense white clusters on 3-5 ft stalks). Conservation Garden Park lists bloom color as 'Inconspicuous' and USDA calls the individual flowers 'minute and cream-tan'.",
+      "bloomMonths: no Colorado source. Used Conservation Garden Park (Utah garden) Jun-Jul; FEIS says May-June throughout its range; NPIN Mar-Sep.",
+      "beneficialInsects: rests on FEIS's genus-level 'likely' Hymenoptera/Diptera pollination; Conservation Garden Park says not a pollinator favorite.",
+      "hostsBirds: documented as habitat/cover only (quail, wild turkey), not food.",
+      "soilPreferences.texture: FEIS describes shallow rocky soils and also coarse loamy soils (NM); fertility 'lean' from FEIS 'unfertile'.",
+      "seasonsToEstablish: USDA only says to water 'for several years until well established'; no number given, so the value is 'several'.",
+      "plantingMethods: USDA establishes it by seed in nursery flats and plants out after 1.5 years; NPIN uses offshoots or cold-frame seed. No direct sowing -> transplant-seedling.",
+      "growthRate: FEIS 'Some describe sacahuista as slow growing' (single cited study)."
+    ],
+    "notApplicable": [],
+    "notes": "Not a grass: Asparagaceae (NPIN; USDA's older guide says Liliaceae) -> grass false. Mostly dioecious (FEIS). Evergreen, hardiness zones 5-10, deer tolerant, very low water once established (Conservation Garden Park, UT; also lists it as Utah native, where Washington Co. is the northern edge of its range per FEIS). FEIS notes that buds, blooms and seeds are toxic to domestic sheep, that it is browsed by mule and white-tailed deer, and that it resprouts from the caudex after fire. USDA: prune back in late winter or early spring if it looks matted. Not on Colorado noxious weed Lists A-C (2023 SOS rule attachment). Japanese beetle: Nolina not in japanese_beetle_reference.json, so both null. firstSeasonBloom: no source. Self-check: re-opened the Catalog of the Colorado Flora text and confirmed the entry 'Nolina microcarpa S. Watson - WEBER73. Out of range.'; re-ran the GBIF query and confirmed count 0 for stateProvince=Colorado."
+  },
+  "pardanthopsis-dichotoma": {
+    "researchScope": "species",
+    "nativeRange": "Northern China and Mongolia (RHS); PBS: Siberia, China and Mongolia; Wikipedia adds Korea and the Russian Far East (Lake Baikal, Chita, Amur). Not native to North America or Colorado.",
+    "habitat": [
+      "oak (Quercus) forests",
+      "sandy grasslands",
+      "dry sunny areas (200-2300 m)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      7,
+      8,
+      9
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "PBS shows a hover fly pollinating the flowers in situ (photo caption). Wikipedia also says honeybees visit; that claim was not verified.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "loamy"
+      ],
+      "drainage": "Medium moisture (Fine Gardening); well-drained (Wikipedia).",
+      "pH": null,
+      "fertility": "rich"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "Fertile, loamy soil in full sun; keep fertilized, especially if first-summer bloom is the goal (Fine Gardening).",
+      "watering": "Keep well watered, especially in the first summer (Fine Gardening). Wikipedia: drought-tolerant once established but prefers regular water.",
+      "season": "Sow seed in pots, refrigerate 4-6 weeks, then germinate; transplant seedlings outdoors after the threat of frost (Fine Gardening)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "notes": "Vesper iris; RHS common names: autumn iris, blue curls. Grows from a small rhizome with thick, swollen roots; much-branched stems 3-4 ft with many small (about 1 in.) white to violet flowers opening in late afternoon (PBS, Fine Gardening). One parent of the candy lily, x Pardancanda norrisii (with Iris domestica/Belamcanda) (PBS). Weed status: the only Iris on Colorado's noxious weed lists is yellow flag iris (I. pseudacorus, List A, Rule 3.6.26) per the 8 CCR 1206-2 rule text (s5); this species is not listed (Watch List not checked). Japanese beetle: genus Iris not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN) -> both null. Self-check: re-read Fine Gardening (s4). Confirmed 'high summer into early fall', 'bloom from seed started the same spring', Growth Rate 'Moderate', 'fertile, loamy soil' and the 4-6 week refrigeration step.",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plants: Iris dichotoma (syn. Pardanthopsis dichotoma)",
+        "url": "https://www.rhs.org.uk/plants/159381/iris-dichotoma/details"
+      },
+      {
+        "id": "s2",
+        "title": "Pacific Bulb Society wiki: Pardanthopsis (Iris dichotoma)",
+        "url": "https://www.pacificbulbsociety.org/pbswiki/index.php/Pardanthopsis"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Iris dichotoma (secondary/tertiary source; habitat cites Flora of China)",
+        "url": "https://en.wikipedia.org/wiki/Iris_dichotoma"
+      },
+      {
+        "id": "s4",
+        "title": "Fine Gardening plant guide: Vesper iris (Pardanthopsis dichotoma) (magazine, not extension)",
+        "url": "https://www.finegardening.com/plant/vesper-iris-pardanthopsis-dichotoma"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Secretary of State, proposed rule attachment 2023-00037: 8 CCR 1206-2 Noxious Weed Act rules (Lists A, B, C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "habitat": [
+        "s3"
+      ],
+      "flowering": [
+        "s4",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s2"
+      ],
+      "insectsNote": [
+        "s2",
+        "s3"
+      ],
+      "soilPreferences": [
+        "s4",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s4"
+      ],
+      "planting": [
+        "s4",
+        "s3"
+      ],
+      "growthRate": [
+        "s4"
+      ],
+      "firstSeasonBloom": [
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "Name: the accepted name is Iris dichotoma (POWO, WFO, ITIS, GBIF; RHS name status 'Correct'). USDA and SEINet still use Pardanthopsis dichotoma, the book name. Searched under both.",
+      "Sources are weak. No extension, NCSU or MOBOT page exists. The record rests on RHS (range only), PBS, Fine Gardening (magazine) and Wikipedia. eFloras/Flora of China returned 403.",
+      "bloomMonths: Fine Gardening says 'high summer into early fall', mapped to Jul-Sep. Wikipedia (citing Flora of China) gives July-early August in the wild; a PBS photo shows bloom on July 25 in Maryland. Each flower opens in late afternoon and lasts one day.",
+      "habitat: Wikipedia, citing Flora of China ('Quercus forests, sandy grasslands, and dry sunny areas', 200-2300 m). Not verified against Flora of China.",
+      "firstSeasonBloom=true is from seed, per Fine Gardening ('ability to bloom from seed started the same spring', given early sowing, water and fertilizer).",
+      "growthRate='medium' rests only on Fine Gardening's 'Moderate'.",
+      "plantingMethods: Fine Gardening's method is indoor sowing with 4-6 weeks of refrigeration (cold stratification), then setting out seedlings, so only 'transplant-seedling' is used. Direct fall sowing is plausible but no source states it.",
+      "hostsBirds: left null. Wikipedia says the flowers attract hummingbirds (citation not checked), which would count under the owner's nectar rule if confirmed.",
+      "Hardiness: Fine Gardening gives zones 6-11 and Wikipedia zones 6-10, so the Front Range (5b-6a) may be marginal. The plant is short-lived and sometimes behaves as a biennial (PBS; Fine Gardening 'Short-lived perennial'), so let it self-sow.",
+      "soilPreferences.pH: left null. Wikipedia's pH 6.5-7.5 claim was not traced to a primary source."
+    ],
+    "notApplicable": []
+  },
+  "petrorhagia-saxifraga-aka-tunica-saxifraga": {
+    "researchScope": "species",
+    "nativeRange": "Central and southern Europe, Turkey, the Caucasus and Iran (Wikipedia; RHS 'S & C Europe'). Introduced in the US and Canada. Not native to Colorado: the only Colorado records in GBIF are cultivated specimens from Denver Botanic Gardens' Rock Alpine Garden (1985).",
+    "habitat": [
+      "dry, warm hills and rock steppes (inner-alpine rock steppe, Stipo-Poion)",
+      "rock crevices",
+      "colline to montane (occasionally subalpine) zones"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Evergreen mat with no color change: RHS lists foliage as evergreen and green in autumn and winter (evergreen 'in milder areas').",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Insect-pollinated (entomophilous), and also self-pollinates (Pladias). No specific pollinator groups documented in the sources found.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Well-drained (RHS); dry soil (Chicago Botanic Garden; Info Flora moisture value 1+ = dry).",
+      "pH": "Adaptable: acid, neutral or alkaline (RHS); Info Flora reaction value 4 = neutral to basic (pH 5.5-8.5).",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "Poor to moderately fertile, well-drained soil (RHS); on the Front Range, inorganic amendment (e.g. squeegee) rather than organic matter (Plant Select/DBG general guidance).",
+      "watering": "Establishment ~1-2 in./month depending on water designation, less afterwards (Plant Select/DBG general guidance); drought resistant once established (RHS).",
+      "season": "Sow in pots in spring or autumn, harden off and plant out when risk of frost has passed (RHS)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plant Profile: Petrorhagia saxifraga (tunic flower, coat flower)",
+        "url": "https://www.rhs.org.uk/plants/12583/petrorhagia-saxifraga/details"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Petrorhagia saxifraga",
+        "url": "https://en.wikipedia.org/wiki/Petrorhagia_saxifraga"
+      },
+      {
+        "id": "s3",
+        "title": "Info Flora (Swiss national data centre): Petrorhagia saxifraga",
+        "url": "https://www.infoflora.ch/en/flora/petrorhagia-saxifraga.html"
+      },
+      {
+        "id": "s4",
+        "title": "Pladias - Database of the Czech Flora and Vegetation: Petrorhagia saxifraga factsheet",
+        "url": "https://pladias.cz/en/factsheet/default/3660"
+      },
+      {
+        "id": "s5",
+        "title": "New York Botanical Garden, Vascular Plants of the Northeastern US (Gleason & Cronquist manual text): Petrorhagia saxifraga",
+        "url": "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=5894"
+      },
+      {
+        "id": "s6",
+        "title": "Chicago Botanic Garden Plant Finder (archived): Petrorhagia saxifraga, tunic flower",
+        "url": "https://www.chicagobotanic.org/plant-information/plant-finder/petrorhagia-saxifraga-tunic-flower"
+      },
+      {
+        "id": "s7",
+        "title": "GBIF occurrence search API: Petrorhagia saxifraga (taxonKey 3085623), Colorado records and US state facets",
+        "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3085623&country=US&stateProvince=Colorado&limit=10"
+      },
+      {
+        "id": "s8",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s9",
+        "title": "Colorado Secretary of State, proposed rule attachment 2023-00037: 8 CCR 1206-2 Noxious Weed Act rules (Lists A, B, C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "s10",
+        "title": "Michigan Invasive Species Program: proposed additions to invasive plant lists (2026)",
+        "url": "https://www.michigan.gov/invasives/news/2026/01/09/proposed-additions-to-invasive-plants-lists"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s2",
+        "s1",
+        "s7"
+      ],
+      "habitat": [
+        "s3",
+        "s2"
+      ],
+      "flowering": [
+        "s1",
+        "s6"
+      ],
+      "bloomMonths": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "fallColorNote": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s4"
+      ],
+      "insectsNote": [
+        "s4"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s3",
+        "s6"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s8"
+      ],
+      "planting": [
+        "s1",
+        "s8"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: no Colorado source. Used Info Flora (native range) Jun-Sep; Pladias Jun-Aug; NYBG June-Oct; Chicago Botanic Garden May-Oct ('all summer long'); RHS late spring/early summer until late summer.",
+      "beneficialInsects: true rests only on Pladias's 'entomophily' (insect pollination; also self-pollinating). No bee/butterfly-specific source found, and RHS does not tag it 'Plants for Pollinators'.",
+      "flowering: individual flowers are tiny, but the plant is 'covered with dainty pink or white flowers all summer' (Chicago BG) and grown for its flowers (RHS) -> showy.",
+      "soilPreferences.texture: RHS lists loam and sand; rocky/gravelly added from its native rock-steppe habitat (Info Flora) and rock/gravel garden use (RHS, Chicago BG). fertility 'lean' from RHS 'poor to moderately fertile' plus Info Flora and Pladias nutrient value 2 (low).",
+      "habitat: 'rock crevices' comes from Wikipedia's note that the genus and species names refer to its natural habitat; the main habitat description is Info Flora's.",
+      "weediness: self-sows and escapes (NYBG: 'sporadically escaped ... sometimes as a weed of lawns or roadsides'; naturalized neophyte in Czechia per Pladias). I found no state noxious or invasive listing (not on Colorado Lists A-C; not among Michigan's six 2026 additions, although Michigan has most GBIF US records). USDA PLANTS was not opened (API down), so its invasive/noxious flags are not verified.",
+      "plantingMethods: RHS raises it from seed in pots (spring or autumn) and plants out after frost -> transplant-seedling. Not tested for direct sowing."
+    ],
+    "notApplicable": [],
+    "notes": "Synonyms: Tunica saxifraga, Gypsophila saxifraga (RHS); originally Dianthus saxifragus L. (Wikipedia). Mat-forming alpine/rock-garden perennial under ~10 cm per RHS; data/plants.json lists it at 6-10 in. Cut back after flowering for a second flush (RHS). Introduced range: escapes to lawns, roadsides, shorelines and sandy disturbed areas (Wikipedia, NYBG). GBIF US records are concentrated in Michigan (237 of 339). Japanese beetle: Petrorhagia/Tunica not in japanese_beetle_reference.json, so both null. growthRate, firstSeasonBloom, seasonsToEstablish: no source (RHS 'time to maturity 2-5 years' not used). Self-check: re-read the RHS profile and confirmed 'Grows best in poor to moderately fertile well-drained soil in full sun. Drought resistant once established', pH 'Acid or Alkaline or Neutral' and evergreen foliage."
+  }
+}
