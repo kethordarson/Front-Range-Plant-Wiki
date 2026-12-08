@@ -42,7 +42,9 @@ My recommendation:
 - Merge Gaura into Oenothera (perennial).
 - Rename Nectaroscordum to **Allium siculum (aka Nectaroscordum)** and keep it as its own entry, because it is a specific plant, not the generic onion.
 
-## B. Misapplied, misspelled or unknown names (6). Recommend fixing
+## B. Misapplied, misspelled or unknown names (6): ✅ DONE
+
+> **Decided 2026-12-08: fix all six.** Emilia: the owner asked which of *E. sonchifolia* var. *javanica* and *E. coccinea* fares best in a dry, sunny Colorado garden. *E. coccinea* is the cultivated tassel flower, "an ideal plant for hot dry areas" and drought tolerant once established (RHS, via Useful Tropical Plants). *E. sonchifolia* is a tropical field weed of moist ground that prefers 1,000–2,000 mm of rain a year. The title is *Emilia coccinea*, and the other names are in the notes.
 
 | Entry | Recommended name | Why |
 |---|---|---|
@@ -53,7 +55,13 @@ My recommendation:
 | Datura meteloides | **Datura innoxia** | 4 of 6 sources (USDA spells it *inoxia*). |
 | Emilia javanica | **Emilia coccinea**, *if* the book means the scarlet garden "tassel flower" | The name is accepted, but for an Asian weed. The garden annual sold under it is usually *E. coccinea*. ⚠ Your call. |
 
-## C. Sources split. Recommendation per the rule above (17)
+## C. Sources split (17): ✅ DONE
+
+> **Decided 2026-12-08: go with the majority (the name with the most votes); a tie goes to the Colorado source (SEINet).** This replaced the "keep" recommendations below.
+> - **Renamed:** Phlox hoodii subsp. muscoides, Prunus pumila var. besseyi, Eriocoma hymenoides, Escobaria missouriensis (tie), Baptisia alba var. macrophylla (tie), Polygonum baldschuanicum (3-way tie), Pelecyphora vivipara (3 of 6), Phlox caespitosa (tie), Berberis fremontii, Berberis haematocarpa, Draba podolica, Campanula saxifraga subsp. aucheri (first species of the Campanula entry).
+> - **Kept** (a tie the Colorado source broke, or the book name had the most votes): Holodiscus dumosus, Perovskia, Lavatera trimestris, Venidium fastuosum, Salvia lavandulifolia.
+> - Every entry's Status notes give the book name and the other current names.
+> - ⚠ Because of the voting rule, the two cacti end up in different genera: *Escobaria missouriensis* (a 3–3 tie) and *Pelecyphora vivipara* (a 3–2–1 plurality).
 
 | Entry | Recommendation | Source votes |
 |---|---|---|

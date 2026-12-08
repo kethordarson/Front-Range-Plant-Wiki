@@ -676,7 +676,10 @@
     "grass": false,
     "fallColor": false,
     "fallColorNote": "Evergreen; grey-silver-green foliage in every season in RHS's seasonal table. Purplish-red berries in summer (NPIN, RHS).",
-    "japaneseBeetle": null,
+    "japaneseBeetle": {
+      "attracts": false,
+      "resistant": true
+    },
     "hostsBirds": true,
     "birdsNote": "Fruit: Audubon lists it as thought to attract crows, magpies and jays; mockingbirds and thrashers; blackbirds and orioles; thrushes; waxwings; and woodpeckers. USFS WPSM: Oregon-grapes are of value for wildlife food and cover, and seeds are dispersed by birds and mammals (genus account).",
     "beneficialInsects": true,
@@ -757,6 +760,11 @@
         "id": "vt",
         "title": "Virginia Tech Dendrology fact sheet: red barberry, Mahonia haematocarpa",
         "url": "https://dendro.cnre.vt.edu/dendrology/syllabus/factsheet.cfm?ID=873"
+      },
+      {
+        "id": "s11",
+        "title": "Nebraska Extension in Lancaster County, Japanese Beetles - Turn off the Welcome Sign (2023): 'Plant for Resistance'",
+        "url": "https://lancaster.unl.edu/japanese-beetle-resistant-plants"
       }
     ],
     "fieldSources": {
@@ -820,18 +828,21 @@
       ],
       "seasonsToEstablish": [
         "csu7229"
+      ],
+      "japaneseBeetle": [
+        "s11"
       ]
     },
     "needsReview": [
       "Taxon (owner name review): researched as Mahonia haematocarpa (USDA, SEINet, NPIN, RHS) and Berberis haematocarpa (POWO, WFO, ITIS, FNA); GBIF uses Alloberberis haematocarpa. Not renamed.",
       "nativeRange / coNative: data/plants.json says coNative 'No', but FNA (via SEINet) and NPIN include Colorado in the range. GBIF shows only one wild Colorado specimen (south of Trinidad, Las Animas Co., 1902); the other CO records are cultivated plants at Denver Botanic Gardens. Owner should decide whether to mark it native to Colorado (far south only) - it is not native to the Front Range.",
       "bloomMonths: Feb-Jun from NPIN and FNA (desert Southwest range); no Colorado garden source. Front Range bloom is probably confined to the later part (spring).",
-      "japaneseBeetle: null. The reference has a genus-level 'barberry' (Berberis) resistant listing from UNL, mapped from a common name; it is not applied because this record is filed under Mahonia and the genus placement is under owner review. If the owner adopts Berberis haematocarpa, the genus rule would give resistant: true / attracts: false.",
       "soilPreferences.texture: NPIN/Audubon 'dry, rocky soils'; RHS lists chalk, clay, loam, sand. RHS's cultivation text (written for mahonias generally) says humus-rich moist soil and partial shade, which conflicts with the dry rocky native habitat; fertility left null.",
       "hostsBirds: Audubon says the bird families are 'thought to' be attracted (fruit); WPSM wildlife value is genus-level.",
       "plantingMethods: WPSM says red barberry seed usually germinates without pretreatment, so spring sowing is supported as well as fall sowing (genus nursery practice); transplant listed first per Plant Select's 1-gal shrub advice. RHS also propagates by semi-hardwood cuttings.",
       "growthRate: null - only a nursery (Las Pilitas, not used) says it is not fast-growing.",
-      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found.",
+      "japaneseBeetle: applied the reference's genus entry Berberis (UNL Lancaster 'Barberry' under 'Plant for Resistance') after the owner adopted Berberis haematocarpa (2026-12-08, majority of sources). The listing is mapped from the common name 'barberry', not a species-level test of this plant."
     ],
     "notApplicable": [],
     "notes": "Red barberry / algerita: stiff, rounded evergreen shrub usually 3-8 ft (to 12 ft) with spiny grey-green, holly-like leaflets, fragrant yellow flowers and juicy purplish-red berries 5-8 mm (NPIN, VT, SEINet); berries make good jelly (SEINet). FNA notes intermediates with B. fremontii and susceptibility to Puccinia graminis (wheat stem rust) - relevant because Berberis is a rust host. CSU 7.422 lists the related Mahonia fremontii and M. repens as Colorado native shrubs but not this species. Self-check: re-read the saved NPIN page ('USA: AZ, CA, CO, NM, NV, TX'; Bloom Time 'Feb, Mar, Apr, May, Jun'; 'Dry, rocky soils') and the SEINet FNA text ('Ariz., Calif., Colo., Nev., N.Mex, Tex.; Mexico (Sonora)') - both match."
