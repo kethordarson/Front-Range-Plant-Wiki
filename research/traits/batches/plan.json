@@ -185,7 +185,7 @@
     "gaillardia"
    ],
    "batch": "batch-09",
-   "status": "running",
+   "status": "merged",
    "natives": 16
   },
   {
@@ -208,7 +208,7 @@
     "rudbeckia"
    ],
    "batch": "batch-10",
-   "status": "running",
+   "status": "merged",
    "natives": 16
   },
   {
@@ -256,7 +256,7 @@
     "layia"
    ],
    "batch": "batch-12",
-   "status": "pending",
+   "status": "running",
    "natives": 6
   },
   {
@@ -276,7 +276,7 @@
     "dyssodia-tenuiloba"
    ],
    "batch": "batch-13",
-   "status": "pending",
+   "status": "running",
    "natives": 0
   },
   {
