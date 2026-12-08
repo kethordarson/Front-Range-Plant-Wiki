@@ -98,7 +98,7 @@
     "pinus-ponderosa"
    ],
    "batch": "batch-05",
-   "status": "running",
+   "status": "merged",
    "natives": 12
   },
   {
@@ -118,7 +118,7 @@
     "sphaeromeria-capitata"
    ],
    "batch": "batch-06",
-   "status": "running",
+   "status": "merged",
    "natives": 12
   },
   {
@@ -208,7 +208,7 @@
     "rudbeckia"
    ],
    "batch": "batch-10",
-   "status": "pending",
+   "status": "running",
    "natives": 16
   },
   {
@@ -232,7 +232,7 @@
     "cercocarpus"
    ],
    "batch": "batch-11",
-   "status": "pending",
+   "status": "running",
    "natives": 16
   },
   {
