@@ -516,7 +516,7 @@
     "gymnocladus-dioicus"
    ],
    "batch": "batch-25",
-   "status": "running",
+   "status": "merged",
    "natives": 0
   },
   {
@@ -599,7 +599,7 @@
     "dictamnus"
    ],
    "batch": "batch-29",
-   "status": "pending",
+   "status": "running",
    "natives": 0
   },
   {

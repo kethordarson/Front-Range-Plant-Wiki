@@ -1333,7 +1333,209 @@
           "taxon": "Euonymus europaeus"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Europe to western Asia (RHS): Britain and Scandinavia south to Spain, east through central and eastern Europe to the Urals and Caucasus, from lowlands to about 1,300 m (JRC atlas, NCSU). Not native to Colorado or North America; NCSU says it is also found in eastern Canada and the eastern US.",
+        "habitat": [
+          "forest margins, clearings and open woodlands",
+          "understory of mixed oak-hornbeam deciduous forests",
+          "scrub and hedgerows, usually on calcareous soils"
+        ],
+        "flowering": "inconspicuous",
+        "bloomMonths": [
+          5
+        ],
+        "grass": false,
+        "fallColor": true,
+        "fallColorNote": "Red to orange to purple (NCSU; RHS 'turning pink or red in autumn'; Morton 'yellow to reddish-purple'; UConn yellow to reddish-purple). NCSU notes it can also be a dull tan, and color is reduced in shade.",
+        "japaneseBeetle": {
+          "attracts": false,
+          "resistant": true
+        },
+        "hostsBirds": true,
+        "birdsNote": "Fruit/seeds: the orange arils are eaten by birds, which spread the seeds (NCSU, Morton, RHS). In Europe robins, blackbirds, blackcaps and song thrushes are the main dispersers (JRC atlas).",
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: RHS lists it among its 'Plants for Pollinators' (pollen and/or nectar beneficial to bees, butterflies and hoverflies). JRC notes it is the main overwintering host of the black bean aphid, a pest rather than a beneficial.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy",
+            "sandy"
+          ],
+          "drainage": "Well-drained but moist soil (NCSU, RHS 'moist but well-drained or well-drained'); Morton says it needs well-drained soil and is moderately drought tolerant once established, best with partial shade if dry.",
+          "pH": "Prefers alkaline: NCSU 'prefers a well-drained, alkaline, loamy soil' (pH attributes neutral and alkaline); JRC 'preferably alkaline soils'; Morton tolerates alkaline soil. RHS and UConn: pH adaptable.",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-mature"
+        ],
+        "planting": {
+          "depth": "Set the root flare at or slightly above grade: top of the root ball about 1 in. above grade for 1 in. caliper, about 2 in. for 2-4 in. caliper; set the root ball on undug soil in a saucer-shaped hole about 3 times its width (GN #633 allows 2 times with loosened sides); don't mistake a graft union for the root flare (CSU GN #636/#633, general tree guidance).",
+          "amendment": "Generally not needed: amending backfill to about 5% organic matter by volume is acceptable, but heavy (25-50%) amendment is a common mistake (CSU GN #633/#636, general).",
+          "watering": "Water daily for 1-2 weeks after planting, every 2-3 days through about 12 weeks, then weekly until established (about 1-1.5 gal per inch of caliper each time); in dry winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635, general).",
+          "season": "Container stock spring, summer or fall; balled-and-burlapped best in cool spring or fall weather; bare-root in early spring before leaf-out (CSU GN #633, general)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": "1–3",
+        "sources": [
+          {
+            "id": "ncsu",
+            "title": "NC State Extension Plant Toolbox: Euonymus europaeus",
+            "url": "https://plants.ces.ncsu.edu/plants/euonymus-europaeus/"
+          },
+          {
+            "id": "rhs",
+            "title": "RHS Plants: Euonymus europaeus (spindle)",
+            "url": "https://www.rhs.org.uk/plants/6977/euonymus-europaeus/details"
+          },
+          {
+            "id": "morton",
+            "title": "The Morton Arboretum: Spindle-tree (Euonymus europaeus)",
+            "url": "https://mortonarb.org/plant-and-protect/trees-and-plants/spindle-tree/"
+          },
+          {
+            "id": "uconn",
+            "title": "UConn Plant Database: Euonymus europaeus",
+            "url": "https://plantdatabase.uconn.edu/detail.php?pid=168"
+          },
+          {
+            "id": "jrc",
+            "title": "European Atlas of Forest Tree Species (EC JRC): Euonymus europaeus in Europe: distribution, habitat, usage and threats",
+            "url": "https://forest.jrc.ec.europa.eu/media/atlas/Euonymus_europaeus.pdf"
+          },
+          {
+            "id": "edd",
+            "title": "EDDMapS (UGA Center for Invasive Species and Ecosystem Health): European spindletree, invasive listing sources",
+            "url": "https://www.eddmaps.org/species/subject.cfm?sub=11547"
+          },
+          {
+            "id": "aphis",
+            "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (APHIS 81-25-003)",
+            "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+          },
+          {
+            "id": "cda2020",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (Ouray County-posted copy)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "rule2023",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 (Colorado Noxious Weed Act rules), adopted Mar 16, 2023, effective May 15, 2023",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          },
+          {
+            "id": "gn633",
+            "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+            "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+          },
+          {
+            "id": "gn635",
+            "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+            "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+          },
+          {
+            "id": "gn636",
+            "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+            "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "rhs",
+            "jrc",
+            "ncsu"
+          ],
+          "habitat": [
+            "jrc",
+            "ncsu"
+          ],
+          "flowering": [
+            "ncsu",
+            "morton",
+            "uconn"
+          ],
+          "bloomMonths": [
+            "uconn",
+            "ncsu",
+            "jrc"
+          ],
+          "grass": [
+            "ncsu"
+          ],
+          "fallColor": [
+            "ncsu",
+            "rhs",
+            "morton",
+            "uconn"
+          ],
+          "fallColorNote": [
+            "ncsu",
+            "rhs",
+            "morton",
+            "uconn"
+          ],
+          "japaneseBeetle": [
+            "aphis"
+          ],
+          "hostsBirds": [
+            "ncsu",
+            "morton",
+            "rhs",
+            "jrc"
+          ],
+          "birdsNote": [
+            "ncsu",
+            "morton",
+            "rhs",
+            "jrc"
+          ],
+          "beneficialInsects": [
+            "rhs"
+          ],
+          "insectsNote": [
+            "rhs",
+            "jrc"
+          ],
+          "soilPreferences": [
+            "ncsu",
+            "rhs",
+            "morton",
+            "jrc",
+            "uconn"
+          ],
+          "plantingMethods": [
+            "uconn"
+          ],
+          "planting": [
+            "gn633",
+            "gn635",
+            "gn636"
+          ],
+          "growthRate": [
+            "ncsu",
+            "uconn",
+            "morton"
+          ],
+          "seasonsToEstablish": [
+            "gn635"
+          ]
+        },
+        "needsReview": [
+          "Weed status: NOT on Colorado's noxious weed lists (absent from Lists A, B, C and the Watch List in the June 2020 CDA list and from the 2023 amended 8 CCR 1206-2). It is invasive in the northeastern US: EDDMapS lists the New Hampshire Invasive Plant Species Watch List, the New Jersey Invasive Species Strike Team list, the Rhode Island Natural History Survey, the NPS Mid-Atlantic list and Arlington/Alexandria (VA) lists; the JRC atlas and UConn call it invasive in the (northeastern) US. NCSU: 'weedy to invasive tendencies and should be avoided'. Birds spread the seed. Recommend caution or a native alternative.",
+          "Weed status vs data/plants.json: invasive 'Aggressive' fits. statusNotes 'Invasive in the Northeast and Midwest US' is well supported for the Northeast, but the only Midwest listing found is the City of Ann Arbor (MI); Morton (IL) says only 'invasive in some areas of the United States'. No state law listing was found (it is not on the Wisconsin NR 40 handout checked).",
+          "japaneseBeetle: resistant via the genus rule. APHIS '20 Woody Plants Resistant' lists 'Burning-bush Euonymus spp.'; the reference file treats this as a genus-level listing. The common name points to E. alatus, so applying it to E. europaeus depends on the owner-approved genus rule. attracts=false is by inference from 'resistant'.",
+          "bloomMonths: UConn 'blooms in May'; NCSU 'late April to June'; JRC (Europe) April-July. No Colorado source; used May.",
+          "plantingMethods: only UConn gives planting stock ('transplant from container or B&B'). RHS: propagate by seed or semi-hardwood cuttings.",
+          "habitat: the JRC atlas gives forest margins, clearings, open woods and oak-hornbeam understory; NCSU gives 'woods, scrub, and hedges of Europe, usually on calcareous soils'.",
+          "seasonsToEstablish and planting.* are CSU general tree guidance (GN #633/#635/#636), not species-specific. '1-3' covers typical 1-2 in. caliper stock (GN #635 Table 1: 1 in. caliper 1-1.5 yr, 2 in. 2-3 yr)."
+        ],
+        "notApplicable": [
+          "firstSeasonBloom"
+        ],
+        "notes": "Large shrub or small tree, 12-25 ft (NCSU, Morton); data/plants.json category 'Tree'. All parts are poisonous if eaten in quantity (NCSU, RHS). The showiest feature is the pink-red capsules opening to orange-arilled seeds in fall (NCSU, UConn). Scale (euonymus scale) is the main pest (NCSU, UConn). Japanese beetle: genus-level APHIS resistant listing applied (see needsReview). firstSeasonBloom not applicable (tree/large shrub). Self-check: re-read the APHIS handbook resistant list ('7. Burning-bush Euonymus spp.') and the UConn page ('blooms in May'; 'fast growth rate'): confirmed."
+      }
     },
     {
       "id": "juniperus-virginiana",
@@ -7030,7 +7232,157 @@
           "taxon": "Elaeagnus angustifolia"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southern Europe and central and western Asia (FEIS; USDA: Europe and western Asia). Not native to Colorado or North America. Widely planted on the Great Plains and in the West and naturalized there, including in Colorado, where it is a List B noxious weed.",
+        "habitat": [
+          "coasts",
+          "riparian areas and other moist sites",
+          "tamarisk-olive and cottonwood-olive woodlands",
+          "Haloxylon (saxaul) woodlands"
+        ],
+        "flowering": "inconspicuous",
+        "bloomMonths": [
+          5
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "None: USU Tree Browser 'Fall Color: No'. NCSU notes the silver-gray leaves 'hold late into fall'.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Fruit: eaten by native birds, especially game birds; European starlings eat it through the winter and spread the seed (USDA Plant Guide, FEIS; NCSU 'Fruits attract birds', attracts songbirds). Nesting: the endangered southwestern willow flycatcher nests in it where native riparian trees are gone (USDA Plant Guide).",
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators, minor: the flowers are insect-pollinated (FEIS) and it has been planted to provide pollen for honeybees (FEIS), but USDA says bees and other pollinators visit 'occasionally ... in low densities'.",
+        "soilHealth": "Nitrogen fixing: roots can form nodules with nitrogen-fixing Frankia bacteria (actinorhizal). FEIS says this happens 'depending on location and site conditions'; USDA says it lets the tree grow on poor mineral soils. It was historically planted for soil stabilization and windbreaks (FEIS, USDA).",
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay",
+            "rocky/gravelly"
+          ],
+          "drainage": "Wide range. It favors moderate to high soil moisture or a shallow water table (riparian, sub-irrigated sites) but also grows in uplands with as little as 8 in. of annual precipitation (USDA, FEIS). NCSU: good drainage, moist, occasional flooding. USU rates poor-drainage tolerance Low.",
+          "pH": "Tolerates alkaline and saline soils. FEIS calls it among the most alkali-tolerant shelterbelt trees; it does poorly on strongly acid sites. USU rates alkalinity tolerance High. USDA calls it one of the most salt-tolerant trees.",
+          "fertility": "lean"
+        },
+        "plantingMethods": null,
+        "planting": null,
+        "growthRate": "fast",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "cda2020",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (Ouray County-posted copy)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "rule2023",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 (Colorado Noxious Weed Act rules), adopted Mar 16, 2023, effective May 15, 2023",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          },
+          {
+            "id": "ncsu",
+            "title": "NC State Extension Plant Toolbox: Elaeagnus angustifolia",
+            "url": "https://plants.ces.ncsu.edu/plants/elaeagnus-angustifolia/"
+          },
+          {
+            "id": "feis",
+            "title": "USFS Fire Effects Information System (FEIS): Elaeagnus angustifolia (Zouhar 2005)",
+            "url": "https://www.fs.usda.gov/database/feis/plants/tree/elaang/all.html"
+          },
+          {
+            "id": "usu",
+            "title": "Utah State Univ. Extension Tree Browser: Russian-olive",
+            "url": "https://extension.usu.edu/treebrowser/catalog/russian-olive.php"
+          },
+          {
+            "id": "usdapg",
+            "title": "USDA NRCS Plant Guide: Russian olive, Elaeagnus angustifolia",
+            "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_elan.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "feis",
+            "usdapg",
+            "usu",
+            "cda2020",
+            "rule2023"
+          ],
+          "habitat": [
+            "feis"
+          ],
+          "flowering": [
+            "usu",
+            "ncsu",
+            "usdapg"
+          ],
+          "bloomMonths": [
+            "usu",
+            "ncsu",
+            "feis"
+          ],
+          "grass": [
+            "ncsu"
+          ],
+          "fallColor": [
+            "usu"
+          ],
+          "fallColorNote": [
+            "usu",
+            "ncsu"
+          ],
+          "hostsBirds": [
+            "usdapg",
+            "feis",
+            "ncsu"
+          ],
+          "birdsNote": [
+            "usdapg",
+            "feis",
+            "ncsu"
+          ],
+          "beneficialInsects": [
+            "feis",
+            "usdapg"
+          ],
+          "insectsNote": [
+            "feis",
+            "usdapg"
+          ],
+          "soilHealth": [
+            "feis",
+            "usdapg"
+          ],
+          "soilPreferences": [
+            "ncsu",
+            "feis",
+            "usu",
+            "usdapg"
+          ],
+          "growthRate": [
+            "ncsu",
+            "usu",
+            "feis"
+          ]
+        },
+        "needsReview": [
+          "WEED STATUS, DO NOT PLANT: Russian-olive is a Colorado List B noxious weed. It is on List B in the June 2020 CDA list and in 8 CCR 1206-2 4.1 as amended effective May 15, 2023. The amended rule 4.8.35 adds a state management plan: populations in public open space and within 100 ft of streams, ditches, ponds and reservoirs must be eliminated before seed development 'in 2028 and each year thereafter in all Colorado counties' (county exceptions follow, e.g. Adams). data/plants.json (invasive 'CO List B') agrees. USDA: it 'should not be cultivated, planted, or propagated and it is unlawful to do so in many states'; USU: 'should not be planted'. Recommend against planting.",
+          "plantingMethods and planting: deliberately left null because this is a Colorado List B noxious weed (same handling as earlier listed weeds). The owner may prefer notApplicable.",
+          "soilHealth: nitrogen fixation via Frankia is documented (FEIS, USDA), but FEIS says it occurs 'depending on location and site conditions'. In invaded riparian areas the added nitrogen is part of its impact, not a garden benefit.",
+          "flowering: 'inconspicuous' because USU rates its flowers as not ornamental (Ornamental 'Flowers: No') and NCSU lists flower value only as 'Fragrant'. The flowers are small (3/8 in.), petal-less, yellow and very fragrant.",
+          "bloomMonths: USU (Utah) 'open in May'; NCSU 'late spring to early summer April-June'; FEIS 'spring'. No Colorado source; used USU's May as the closest regional source.",
+          "growthRate: NCSU 'Rapid' and USU 'High', but FEIS cites claims from slow to rapid and says Great Plains dryland growth is probably about half the 4-5 ft/yr seen under good conditions. Used fast."
+        ],
+        "notApplicable": [
+          "firstSeasonBloom"
+        ],
+        "notes": "Invasion: forms dense stands along western rivers, irrigation ditches, pastures and saline sites, displacing cottonwood and willow (USDA, FEIS). USDA says it is on 46 state noxious weed lists. Birds spread the seed. Thorny (1-2 in. thorns). The olive-like fruit is silver, ripening tan to red, Aug-Oct (USU, NCSU). Japanese beetle: not on any reference list, so null. firstSeasonBloom not applicable (tree); seasonsToEstablish left null along with the planting fields. Self-check: re-read the USDA Plant Guide Habitat paragraph ('symbiotic nitrogen-fixing bacteria'; 'low fertility') and the 2023 rule's List B and 4.8.35 text: confirmed."
+      }
     },
     {
       "id": "tamarix-ramosissima",
@@ -7549,7 +7901,131 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/57278"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central China and Taiwan (FEIS: about 22-34 deg N). Not native to Colorado or North America; naturalized across much of the US, including Colorado, where it is a List C noxious weed (8 CCR 1206-2 as amended effective May 15, 2023; Watch List on the June 2020 list).",
+        "habitat": null,
+        "flowering": null,
+        "bloomMonths": [
+          5,
+          6
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "None: USU Tree Browser 'Fall Color: No'; NCSU 'Non-showy fall color'.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Minor: FEIS says wildlife use of the seeds is 'apparently light'; a few birds, including pine grosbeak and crossbills, eat the seeds.",
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: the strong-smelling flowers attract honey bees, other bees (large bees were the main pollinators in a Chicago study), flies and beetles (FEIS); FEIS calls it a food for honeybees worldwide. Foliar nectaries attract ants. NCSU notes it is a host of the invasive spotted lanternfly, which is a pest, not a beneficial.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy",
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Very wide tolerance, from dry, rocky soils and drought to permanently swampy sites (FEIS); NCSU 'Good Drainage, Occasionally Dry'; USU rates poor-drainage tolerance High.",
+          "pH": "Adaptable: NCSU lists acid, neutral and alkaline; USU rates alkalinity tolerance High; FEIS notes calcareous and limestone sites, but absence on very acid soils (pH 5.1 or lower) in one New York forest.",
+          "fertility": "rich"
+        },
+        "plantingMethods": null,
+        "planting": null,
+        "growthRate": "fast",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "cda2020",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (Ouray County-posted copy)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "rule2023",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 (Colorado Noxious Weed Act rules), adopted Mar 16, 2023, effective May 15, 2023",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          },
+          {
+            "id": "ncsu",
+            "title": "NC State Extension Plant Toolbox: Ailanthus altissima",
+            "url": "https://plants.ces.ncsu.edu/plants/ailanthus-altissima/"
+          },
+          {
+            "id": "feis",
+            "title": "USFS Fire Effects Information System (FEIS): Ailanthus altissima (Fryer 2010)",
+            "url": "https://www.fs.usda.gov/database/feis/plants/tree/ailalt/all.html"
+          },
+          {
+            "id": "usu",
+            "title": "Utah State Univ. Extension Tree Browser: Tree-of-heaven or Ailanthus",
+            "url": "https://extension.usu.edu/treebrowser/catalog/tree-of-heaven-ailanthus.php"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "feis",
+            "ncsu",
+            "cda2020",
+            "rule2023"
+          ],
+          "bloomMonths": [
+            "ncsu",
+            "usu",
+            "feis"
+          ],
+          "grass": [
+            "ncsu"
+          ],
+          "fallColor": [
+            "usu",
+            "ncsu"
+          ],
+          "fallColorNote": [
+            "usu",
+            "ncsu"
+          ],
+          "hostsBirds": [
+            "feis"
+          ],
+          "birdsNote": [
+            "feis"
+          ],
+          "beneficialInsects": [
+            "feis"
+          ],
+          "insectsNote": [
+            "feis",
+            "ncsu"
+          ],
+          "soilPreferences": [
+            "ncsu",
+            "usu",
+            "feis"
+          ],
+          "growthRate": [
+            "ncsu",
+            "usu",
+            "feis"
+          ]
+        },
+        "needsReview": [
+          "WEED STATUS, DO NOT PLANT: tree of heaven is a Colorado List C noxious weed. The 2023 amendment to 8 CCR 1206-2 (adopted Mar 16, 2023, effective May 15, 2023) added it to List C (5.1 'Tree of heaven (Ailanthus altissima)'); the June 2020 CDA list had it on the Watch List. data/plants.json (invasive 'CO List C') agrees. NCSU calls it 'Very invasive and difficult to eradicate', USU says it 'Rarely should be planted', and FEIS says it is not generally recommended even for site rehabilitation. Recommend against planting on the Front Range.",
+          "plantingMethods and planting: deliberately left null because this is a Colorado-listed noxious weed (same handling as earlier batches' listed weeds). It spreads by wind-dispersed seed and root suckers (FEIS, NCSU). The owner may prefer notApplicable.",
+          "flowering: left null because sources conflict. USU calls the flowers 'inconspicuous'; NCSU calls them 'Large showy 4-7 inch clusters of yellow-green flowers'. The flowers are insect-pollinated (FEIS).",
+          "bloomMonths: NCSU 'May-June'; USU 'blooming in June'; FEIS late spring, by region from Apr-May (Arkansas) to Jun-Jul (Illinois). No Colorado source; used May-June.",
+          "habitat: left null. FEIS says 'Little information is available on tree-of-heaven's original habitats in China' (elevation 4,900-5,900 ft there). In North America it invades disturbed sites, roadsides, urban lots and Southwest riparian zones (see notes).",
+          "soilPreferences.fertility: 'rich' follows the pilot convention (preference). FEIS: 'Best growth occurs on nutrient-rich, loamy soils, but tree-of-heaven establishes in nutrient-poor soils'.",
+          "hostsBirds: true rests on one FEIS line (a few birds eat the seeds; use 'apparently light'). Marginal."
+        ],
+        "notApplicable": [
+          "firstSeasonBloom"
+        ],
+        "notes": "Invasion: NCSU says it forms dense thickets that displace natives, is allelopathic and is reported invasive in natural areas in 30 states. FEIS calls it an 'aggressive' invader of disturbed sites and Southwest riparian zones; it spreads by root sprouts (one clone can cover over an acre) and wind-dispersed samaras. Dioecious; foul-smelling flowers and crushed leaves; weak, brittle wood (USU, NCSU). Japanese beetle: not on any reference list, so null. firstSeasonBloom not applicable (tree); seasonsToEstablish left null along with the planting fields. Self-check: re-read the 2023 rule (List C, 5.1) and the 2020 list (Watch List; the PDF text shifts names by one row): confirmed."
+      }
     },
     {
       "id": "gypsophila",
@@ -42654,7 +43130,168 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "East Asia; sources disagree: NCSU gives southeast China (Anhui), introduced in Japan and Korea; Morton Arboretum 'Japan and China'; UConn 'native to Japan'. Not native to Colorado or North America.",
+        "habitat": [
+          "forests, forest edges and hedgerows"
+        ],
+        "flowering": "inconspicuous",
+        "bloomMonths": [
+          5,
+          6
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Leaves hold late into fall; fall color is 'non-showy and mostly yellow' (NCSU) or absent ('no fall color (remains green)', UConn); Morton says leaves change to yellow.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Fruit: Morton Arboretum says 'The berries attract birds.' Fruiting is limited in gardens: the species is dioecious and most plants sold are female, so berries are rarely produced (NCSU, MoBot, UConn).",
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "sandy"
+          ],
+          "drainage": "Prefers moist, well-drained soil (Morton, NCSU) but tolerates dry sites and dry shade (Morton, UConn, MoBot).",
+          "pH": "Adaptable: NCSU lists acid, neutral and alkaline (>8.0); Morton and UConn note alkaline-soil tolerance.",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "transplant-mature"
+        ],
+        "planting": {
+          "depth": "Set the top of the root ball at or just above grade, after removing containers, wire, burlap and twine; score the root ball and straighten encircling roots (CSU PlantTalk #1711, general tree and shrub guidance).",
+          "amendment": "Usually unnecessary: amending backfill to about 5% organic matter by volume is acceptable, but 25-50% is a common mistake (CSU GN #633, general tree/shrub guidance). The shrub tolerates poor soils (NCSU, Morton, UConn).",
+          "watering": "Water as the hole is backfilled, then soak inside a soil dam (CSU PlantTalk #1711). Water regularly until roots establish: container stock can be planted spring to fall if irrigation continues until the ground freezes, plus monthly winter watering on mild days when the ground is unfrozen (CSU GN #635, written for trees). Drought tolerant once established (Morton).",
+          "season": "Container stock spring, summer or fall; balled-and-burlapped best in cool spring or fall weather (CSU GN #633, general)."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Eleutherococcus sieboldianus",
+            "url": "https://plants.ces.ncsu.edu/plants/eleutherococcus-sieboldianus/"
+          },
+          {
+            "id": "s2",
+            "title": "Missouri Botanical Garden Plant Finder: Eleutherococcus sieboldianus",
+            "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=246011"
+          },
+          {
+            "id": "s3",
+            "title": "The Morton Arboretum: Siebold's shrub-ginseng, Eleutherococcus sieboldianus",
+            "url": "https://mortonarb.org/plant-and-protect/trees-and-plants/siebolds-shrub-ginseng/"
+          },
+          {
+            "id": "s4",
+            "title": "UConn Plant Database: Eleutherococcus (Acanthopanax) sieboldianus",
+            "url": "https://plantdatabase.uconn.edu/detail.php?pid=12"
+          },
+          {
+            "id": "s5",
+            "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+            "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+          },
+          {
+            "id": "s6",
+            "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+            "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+          },
+          {
+            "id": "s7",
+            "title": "CSU Extension PlantTalk Colorado #1711, Planting Trees & Shrubs",
+            "url": "https://planttalk.colostate.edu/topics/trees-shrubs-vines/1711-planting-trees-shrubs/"
+          },
+          {
+            "id": "s8",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022)",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s3",
+            "s4"
+          ],
+          "habitat": [
+            "s1"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1",
+            "s3",
+            "s4"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s3",
+            "s4"
+          ],
+          "hostsBirds": [
+            "s3"
+          ],
+          "birdsNote": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s8"
+          ],
+          "planting": [
+            "s3",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "growthRate": [
+            "s3"
+          ]
+        },
+        "needsReview": [
+          "taxon: data/plants.json uses Eleutherococcus sieboldianus (book name Acanthopanax sieboldianus). USDA PLANTS sinks it into Eleutherococcus pentaphyllus (symbol ELPE6); POWO, WFO, ITIS, GBIF and SEINet accept E. sieboldianus. Sources used here (NCSU, MoBot, Morton, UConn) all use E. sieboldianus or Acanthopanax sieboldianus.",
+          "category: data/plants.json has 'Tree', but NCSU, MoBot, Morton and UConn all call it a deciduous shrub (6-10 ft; Morton 'Medium shrub... Large shrub'). The owner may want to change the category to Shrub. firstSeasonBloom marked notApplicable as for woody plants.",
+          "nativeRange: NCSU gives southeast China (Anhui) with Japan as introduced; Morton says Japan and China; UConn says Japan.",
+          "hostsBirds: true rests on one Morton line ('The berries attract birds'); garden plants are mostly female and rarely fruit, so real bird value on the Front Range may be small.",
+          "growthRate: 'medium' from Morton ('Moderate'); UConn says it 'can be a rampant grower on ideal sites'.",
+          "plantingMethods: NCSU recommends root or stem cuttings and says it is 'easy to transplant'; no seed-sowing guidance was found. Ranking smaller stock first follows Plant Select's recommendation of 1-gallon shrubs, which is general guidance.",
+          "planting.*: CSU general tree/shrub guidance; GN #635 watering and establishment guidance is written for trees.",
+          "beneficialInsects: no pollinator or insect use documented in the sources read; left null."
+        ],
+        "notApplicable": [
+          "firstSeasonBloom"
+        ],
+        "notes": "Araliaceae (not the genus Aralia). Upright, suckering deciduous shrub 6-10 ft tall and wide with arching, spiny stems and palmately compound leaves of 5-7 leaflets (NCSU, MoBot, Morton). Small greenish-white umbels in late spring to early summer, May-June (NCSU; MoBot 'May to June'; UConn 'May'); MoBot calls the flowers 'inconspicuous'. Very adaptable: tolerates drought, poor soil, alkaline and clay soils, road salt, urban pollution and heavy shade (NCSU, Morton, UConn: 'good for dry shade'); deer resistant (Morton). Hardy to zone 4 (NCSU 4a-9b, MoBot 4-9, Morton 4-8). Remove root suckers unless naturalizing (MoBot). No Colorado (CSU, Plant Select, DBG, Colorado Tree Coalition) or USU page was found. Weed status: not on the Colorado noxious weed list (2020 CDA list; 2023 rule amendments). MoBot's page links to an 'invasive in the US' atlas entry, which returned 404, so no invasiveness was confirmed. Japanese beetle: Eleutherococcus/Acanthopanax not on any reference list -> null. Self-check: re-opened s4 (UConn) and confirmed 'no fall color (remains green)' and 'Flowers May'."
+      }
     },
     {
       "id": "amelanchier-alnifolia",
@@ -42992,7 +43629,195 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Originally a small area of the central Mississippi Valley: SW Indiana, S Illinois, W Kentucky and Tennessee, SE Missouri and NE Arkansas (USU, NPIN, USDA). Widely planted and naturalized elsewhere in the eastern and central US. Not native to Colorado; the 'western' in its common name refers to its range west of southern catalpa.",
+        "habitat": [
+          "moist lowland woods and bottomlands",
+          "uplands (NPIN)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Poor: NPIN 'Fall color is poor; leaves often fall before turning'; USU 'Fall Color: No' (yellow-brown); USDA 'undistinguished yellow'; NCSU 'Insignificant yellow fall color'. Colorado Springs Utilities says the leaves turn yellow.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Insects and cover: NCSU says the catalpa sphinx and tersa sphinx caterpillars it hosts 'are important food sources for birds and bats' and tags it for wildlife cover/habitat. No documented fruit or seed use by birds.",
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: NPIN (Xerces) 'Special Value to Honey Bees'; USDA says the flowers are good for honey production; NCSU says it attracts bees and moths. Larval host for the catalpa sphinx and tersa sphinx moths (NCSU). Predators: USDA says extrafloral nectar from caterpillar-damaged leaves attracts ants, ladybird beetles and a parasitoid that attack catalpa sphinx eggs and larvae.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy"
+          ],
+          "drainage": "Prefers moist, deep, well-drained soil but adapts to dry or wet soils (USDA); NCSU good drainage, moist, occasionally wet; USU says tolerant of wet or dry sites (drought tolerance High, poor-drainage tolerance Medium).",
+          "pH": "Conflicting: USDA pH 5.5-7.0 and NPIN CaCO3 tolerance 'Low', but USU says it is tolerant of 'high pH soils' (alkalinity tolerance High) and 'Does well throughout most of Utah'.",
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "transplant-mature",
+          "transplant-seedling",
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": "Set the root flare at or slightly above grade: top of the root ball about 1 in. above grade for 1 in. caliper, about 2 in. for 2-4 in. caliper; set the root ball on undug soil in a saucer-shaped hole about 3 times its width (GN #633 allows 2 times with loosened sides); don't mistake a graft union for the root flare (CSU GN #636/#633, general tree guidance).",
+          "amendment": "Generally not needed: amending backfill to about 5% organic matter by volume is acceptable, but heavy (25-50%) amendment is a common mistake (CSU GN #633/#636, general).",
+          "watering": "Water daily for 1-2 weeks after planting, every 2-3 days through about 12 weeks, then weekly until established (about 1-1.5 gal per inch of caliper each time); in dry winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635, general).",
+          "season": "Container stock spring, summer or fall; balled-and-burlapped best in cool spring or fall weather; bare-root in early spring before leaf-out (CSU GN #633, general). Colorado Springs Utilities: best at lower elevations (hardy to about 6,500 ft) on sites sheltered from wind, because the large leaves tatter and suffer hail damage."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": "1–3",
+        "sources": [
+          {
+            "id": "npin",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Catalpa speciosa",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=CASP8"
+          },
+          {
+            "id": "ncsu",
+            "title": "NC State Extension Plant Toolbox: Catalpa speciosa",
+            "url": "https://plants.ces.ncsu.edu/plants/catalpa-speciosa/"
+          },
+          {
+            "id": "usdapg",
+            "title": "USDA NRCS Plant Guide: Northern catalpa, Catalpa speciosa",
+            "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_casp8.pdf"
+          },
+          {
+            "id": "usu",
+            "title": "Utah State Univ. Extension Tree Browser: Catalpa, Northern or Western",
+            "url": "https://extension.usu.edu/treebrowser/catalog/catalpa-northern-western.php"
+          },
+          {
+            "id": "csus",
+            "title": "Colorado Springs Utilities, Water Wise plants: Western Catalpa",
+            "url": "https://www.csu.org/water-wise-plants/western-catalpa"
+          },
+          {
+            "id": "csu7423",
+            "title": "CSU Extension fact sheet, Selecting Large Deciduous Trees (Hammond, Klett & Wilson; reviewed Aug 2025), Table 1",
+            "url": "https://extension.colostate.edu/resource/selecting-large-deciduous-trees/"
+          },
+          {
+            "id": "gn633",
+            "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+            "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+          },
+          {
+            "id": "gn635",
+            "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+            "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+          },
+          {
+            "id": "gn636",
+            "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+            "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "usu",
+            "npin",
+            "usdapg",
+            "csus"
+          ],
+          "habitat": [
+            "npin",
+            "usdapg"
+          ],
+          "flowering": [
+            "ncsu",
+            "npin",
+            "usu",
+            "csu7423"
+          ],
+          "bloomMonths": [
+            "csus",
+            "csu7423",
+            "usu",
+            "npin"
+          ],
+          "grass": [
+            "ncsu"
+          ],
+          "fallColor": [
+            "npin",
+            "usu",
+            "usdapg",
+            "ncsu"
+          ],
+          "fallColorNote": [
+            "npin",
+            "usu",
+            "usdapg",
+            "ncsu",
+            "csus"
+          ],
+          "hostsBirds": [
+            "ncsu"
+          ],
+          "birdsNote": [
+            "ncsu"
+          ],
+          "beneficialInsects": [
+            "npin",
+            "usdapg",
+            "ncsu"
+          ],
+          "insectsNote": [
+            "npin",
+            "usdapg",
+            "ncsu"
+          ],
+          "soilPreferences": [
+            "usdapg",
+            "ncsu",
+            "usu",
+            "npin"
+          ],
+          "plantingMethods": [
+            "npin",
+            "usu",
+            "usdapg"
+          ],
+          "planting": [
+            "gn633",
+            "gn635",
+            "gn636",
+            "csus"
+          ],
+          "growthRate": [
+            "csu7423",
+            "ncsu",
+            "usu",
+            "usdapg",
+            "npin"
+          ],
+          "seasonsToEstablish": [
+            "gn635"
+          ]
+        },
+        "needsReview": [
+          "growthRate: sources span slow to fast. CSU 'Selecting Large Deciduous Trees' rates it 's' (slow); NCSU 'Medium'; USDA 'moderate to fast ... rapidly when juvenile, but slows with maturity'; USU 'High'; NPIN 'Rapid growing'. Used medium as the middle value; the Colorado source says slow.",
+          "bloomMonths: Colorado Springs Utilities 'June' and CSU 'early summer' (regional); USU 'May to June'; NPIN Apr-Jun. Used June.",
+          "soilPreferences.pH: conflict between USDA/NPIN (pH 5.5-7.0, low CaCO3 tolerance) and USU (tolerates high pH; alkalinity High). Utah and Colorado plantings suggest it copes with alkaline soils.",
+          "hostsBirds: true rests only on NCSU (its sphinx caterpillars feed birds; wildlife cover). Weak.",
+          "nativeRange: USDA's 'Environmental Concerns' calls it 'an invasive, weedy tree which escapes cultivation easily', and USU says it is naturalized in the Midwest. It is not on Colorado's noxious weed lists.",
+          "seasonsToEstablish and planting.* are CSU general tree guidance (GN #633/#635/#636), not species-specific. '1-3' covers typical 1-2 in. caliper stock (GN #635 Table 1: 1 in. caliper 1-1.5 yr, 2 in. 2-3 yr)."
+        ],
+        "notApplicable": [
+          "firstSeasonBloom"
+        ],
+        "notes": "Weak, brittle wood and heavy litter (flowers, large leaves, 8-20 in. pods) (USDA, USU, NPIN). Colorado Springs Utilities: works best at lower elevations; large leaves tatter in wind and hail. USU: 'Rarely should be planted, though limited use in specific situations may be justified', yet 'Does well throughout most of Utah'. Propagation: NPIN 'Very easy to grow from seeds and transplant. Seeds require no pretreatment'; USDA says seed collected after overwintering in the pod germinates better. Japanese beetle: not on any reference list, so null. firstSeasonBloom not applicable (tree). Self-check: re-read the Colorado Springs Utilities page (Bloom time 'June'; 'hardy to 6,500 ft.') and the CSU table row (Catalpa speciosa: narrow upright, growth 's', water 'M'): confirmed."
+      }
     },
     {
       "id": "celtis-occidentalis",
@@ -43342,7 +44167,195 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/367960"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southeastern Europe and western Asia: the Balkan Peninsula, northern Turkey (Asia Minor) and the Caucasus, with outliers to Iran/Afghanistan (EUFORGEN 'parts of Afghanistan'; NCSU 'Europe to Iran'). Not native to Colorado.",
+        "habitat": [
+          "mixed deciduous forest stands, semi-shade tolerant",
+          "shallow to deep, nutrient-poor to rich soils on dry to wet sites"
+        ],
+        "flowering": "inconspicuous",
+        "bloomMonths": [
+          3
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Fall color is weak: USU 'yellow to purple in fall but not effective' (Fall Color: No); NCSU 'unremarkable yellow'; MoBot 'usually unexceptional shades of yellow'; Colorado Tree Coalition 'usually just a yellow-brown but a nice yellow color occurs periodically'.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy",
+            "sandy"
+          ],
+          "drainage": "Prefers well-drained soil; dislikes heavy clay that stays saturated (Colorado Tree Coalition); MoBot: tolerates average soils 'but not unamended heavy clays'. USU rates tolerance of poor drainage Medium.",
+          "pH": "Tolerates high soil pH: USU alkalinity tolerance High; Colorado Tree Coalition 'able to withstand somewhat alkaline soils'. NCSU and MoBot list acidic soils as preferred.",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "transplant-mature"
+        ],
+        "planting": {
+          "depth": "Set the root flare at or just above grade: top of the root ball about 1 in. above grade for 1 in. caliper trees, about 2 in. for 2-4 in. caliper; don't mistake a graft union for the flare (CSU GN #636; general tree guidance, not species-specific).",
+          "amendment": "Generally not needed: amending backfill to about 5% organic matter by volume is acceptable, but 25-50% is a common mistake; amending matters little compared with hole width and depth (CSU GN #633, general). MoBot notes it does not tolerate unamended heavy clay.",
+          "watering": "Needs supplemental water for the first few summers, then quite drought tolerant (Colorado Tree Coalition). General: water daily for 1-2 weeks, every 2-3 days through week 12, then weekly until established, about 1-1.5 gal per inch of caliper; water monthly in dry winters on days above 40 F when the ground is unfrozen (CSU GN #635).",
+          "season": "Container stock spring, summer or fall; balled-and-burlapped best in cool spring or fall weather; bare-root early spring before leaf-out (CSU GN #633, general)."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": "2–3",
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Utah State Univ. Extension Tree Browser: Filbert, Turkish or Turkish Hazel",
+            "url": "https://extension.usu.edu/treebrowser/catalog/filbert-turkish-hazel.php"
+          },
+          {
+            "id": "s2",
+            "title": "NC State Extension Plant Toolbox: Corylus colurna",
+            "url": "https://plants.ces.ncsu.edu/plants/corylus-colurna/"
+          },
+          {
+            "id": "s3",
+            "title": "Missouri Botanical Garden Plant Finder: Corylus colurna",
+            "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=277856"
+          },
+          {
+            "id": "s4",
+            "title": "Colorado Tree Coalition, Find the Right Tree: Turkish Filbert",
+            "url": "https://www.coloradotrees.org/find/filbertturkish"
+          },
+          {
+            "id": "s5",
+            "title": "Colorado Tree Coalition, Feature Tree: Turkish filbert (Corylus colurna)",
+            "url": "https://www.coloradotrees.org/feature-tree-archive/blog-post-title-one-a9heh-nk2kt-xpam3-h76tr-cmafg"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Springs Utilities Water Wise Plants: Turkish Filbert",
+            "url": "https://www.csu.org/water-wise-plants/turkish-filbert"
+          },
+          {
+            "id": "s7",
+            "title": "EUFORGEN (European forest genetic resources programme): Corylus colurna",
+            "url": "https://www.euforgen.org/species/corylus-colurna-no-gcus-maps"
+          },
+          {
+            "id": "s8",
+            "title": "Front Range Tree Recommendation List (ASLA/CNGA/CTC/CSU Extension, 2010), Adams County Extension copy",
+            "url": "https://adams.extension.colostate.edu/wp-content/uploads/sites/67/2021/06/Front-Range-Tree-Recommendation-List.pdf"
+          },
+          {
+            "id": "s9",
+            "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+            "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+          },
+          {
+            "id": "s10",
+            "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+            "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+          },
+          {
+            "id": "s11",
+            "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+            "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+          },
+          {
+            "id": "s12",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022)",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3",
+            "s7"
+          ],
+          "habitat": [
+            "s7"
+          ],
+          "flowering": [
+            "s3",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "bloomMonths": [
+            "s2",
+            "s3",
+            "s6"
+          ],
+          "grass": [
+            "s2"
+          ],
+          "fallColor": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s2",
+            "s4",
+            "s12"
+          ],
+          "planting": [
+            "s3",
+            "s4",
+            "s9",
+            "s10",
+            "s11"
+          ],
+          "growthRate": [
+            "s1",
+            "s2"
+          ],
+          "seasonsToEstablish": [
+            "s4",
+            "s11"
+          ]
+        },
+        "needsReview": [
+          "japaneseBeetle: left null per the reference rules (Corylus americana's species listing does not transfer to C. colurna). However, the NCSU Plant Toolbox page says 'Japanese beetles can defoliate portions of the tree'. That is evidence outside the reference lists; the owner may want to add it.",
+          "flowering: 'inconspicuous' because it is wind-pollinated (EUFORGEN) and MoBot ('Insignificant'), Colorado Tree Coalition ('Inconspicuous; typical catkins') and Colorado Springs Utilities ('the flowers are not that ornamental') agree. NCSU rates the male catkins 'Showy'. data/plants.json statusNotes lists 'Bark and catkins' as features.",
+          "fallColor: false because USU says 'not effective' (Fall Color: No) and NCSU/MoBot call it unremarkable. Colorado Tree Coalition says 'a nice yellow color occurs periodically'. Compare the pilot's Celtis (mild yellow -> true); the threshold is an owner decision.",
+          "bloomMonths: NCSU says catkins can bloom 'in February or March' (North Carolina) and give interest to 'the March landscape'; MoBot 'Bloom Time: March'; Colorado Springs Utilities 'early spring' with no month. No Front Range month source; Front Range bloom may run into April.",
+          "growthRate: USU (Utah) 'Medium' used; NCSU says 'Slow'.",
+          "soilPreferences.pH: USU and Colorado Tree Coalition say it tolerates alkaline soils; NCSU lists only 'Acid (<6.0)' and MoBot says 'Grow in acidic, organically rich' soil.",
+          "plantingMethods: transplanting is difficult (Colorado Tree Coalition 'somewhat difficult to transplant'; NCSU 'poor transplant survival rate'; USU transplanting tolerance Medium). Smaller stock listed first following Plant Select's general advice (1.5 in. caliper trees, fewer roots lost); this is not species-specific. NCSU also lists seed and stem cuttings for propagation.",
+          "seasonsToEstablish: '2-3' combines the Colorado Tree Coalition's 'supplemental watering for the first few summers' with CSU GN #635 (1 in. caliper 1-1.5 yr, 2 in. caliper 2-3 yr; general guidance).",
+          "planting.*: CSU general tree guidance, not species-specific.",
+          "hostsBirds: no bird use documented. NCSU says nuts are eaten by small mammals, especially squirrels; Colorado Tree Coalition 'nuts valued by wildlife'; EUFORGEN 'heavy seeds that are dispersed by animals'. Left null."
+        ],
+        "notApplicable": [
+          "firstSeasonBloom"
+        ],
+        "notes": "Betulaceae. Medium-sized pyramidal shade tree, about 40-50 ft tall by 20-30 ft wide in Colorado (Colorado Tree Coalition; Colorado Springs Utilities 30-45 x 20-25 ft); NCSU and MoBot give up to 80 ft in its native range. Features: mottled, flaking gray, orange and brown bark; edible nuts in frilly, spiny husks, which can make litter on paving. Colorado performance: copes well with temperature extremes (zone 4), snowstorms and windstorms; Boulder holds the state champion and plants several street trees a year; stays green when maples and lindens scorch; nearly pest- and disease-free (Colorado Tree Coalition). Best below about 6,500 ft (Colorado Springs Utilities, which reports it 'has performed very well' in its demonstration garden). Rated 'C - Potential/Unproven' on the 2010 Front Range Tree Recommendation List. USU tolerances: alkalinity High, drought Medium, salt Low, shade Low. EUFORGEN describes it as wind-pollinated, monoecious and drought tolerant thanks to a strong root system; wild populations are now small and fragmented after overexploitation for timber. Weed status: not on the Colorado noxious weed list (2020 CDA list; 2023 rule amendments). firstSeasonBloom not applicable (tree). Self-check: re-opened s1 (USU Tree Browser) and confirmed 'Growth Rate Medium', 'Alkalinity High' and the leaf note 'yellow to purple in fall but not effective'."
+      }
     },
     {
       "id": "crataegus-ambigua",
@@ -43406,7 +44419,217 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/51148"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southern Russia (USU Botanical Center; Colorado Springs Utilities 'Russia'); a 2024 study of Mangystau populations calls it 'endemic to Western Kazakhstan'. Not native to North America; introduced to American horticulture via the Cheyenne (WY) experiment station (Plant Select).",
+        "habitat": [
+          "bottoms of ravines and chalk and gypsum gorges in arid mountains",
+          "rocky slopes and damp places, alone or in small groups"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          5,
+          6
+        ],
+        "grass": false,
+        "fallColor": true,
+        "fallColorNote": "Yellow (golden per Plant Select), sometimes bronze and purplish (CSU PlantTalk #1767); the persistent red fruit ages to rusty red as leaves yellow (Colorado Springs Utilities). Several sources call it weak (see needsReview).",
+        "japaneseBeetle": {
+          "attracts": true,
+          "resistant": false
+        },
+        "hostsBirds": true,
+        "birdsNote": "Fruit: glistening red pomes ripening in fall are 'beloved by birds' (Plant Select), 'a favorite of birds' (USU), and eaten by birds and mammals (Colorado Tree Coalition). Fruit persists into late fall and winter.",
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: Plant Select 'Good for Pollination: Yes'; Colorado Tree Coalition 'Attracts pollinators in spring'.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy",
+            "sandy"
+          ],
+          "drainage": "Well-drained or moist but well-drained; 'Will not tolerate waterlogging' (RHS).",
+          "pH": "Adaptable, prefers alkaline soils (Colorado Tree Coalition); RHS: acid, alkaline or neutral.",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "transplant-mature",
+          "direct-seed-fall"
+        ],
+        "planting": {
+          "depth": "Set the root flare at or just above grade: top of the root ball about 1 in. above grade for 1 in. caliper trees, about 2 in. for 2-4 in. caliper; don't mistake a graft union for the flare (CSU GN #636; general tree guidance, not species-specific).",
+          "amendment": "Generally not needed: amending backfill to about 5% organic matter by volume is acceptable, but 25-50% is a common mistake; amending matters little compared with hole width and depth (CSU GN #633, general).",
+          "watering": "Water daily for 1-2 weeks after planting, every 2-3 days through week 12, then weekly until established, about 1-1.5 gal per inch of caliper per irrigation; water monthly in dry winters on days above 40 F when the ground is unfrozen (CSU GN #635, general). Plant Select rates water needs 'Moderate to xeric'; trees need regular long-term irrigation (Plant Select/DBG Western Best Practices).",
+          "season": "Container stock spring, summer or fall; balled-and-burlapped best in cool spring or fall weather; bare-root early spring before leaf-out (CSU GN #633, general). Seed: sow fresh seed in autumn (2024 Kazakh study)."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": "1–3",
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Plant Select: Russian hawthorn (Crataegus ambigua)",
+            "url": "https://plantselect.org/plant/crataegus-ambigua/"
+          },
+          {
+            "id": "s2",
+            "title": "CSU Extension PlantTalk Colorado #1767, Differences between Russian, Thornless Cockspur and Washington Hawthorns",
+            "url": "https://planttalk.colostate.edu/topics/trees-shrubs-vines/1767-differences-russian-thornless-cockspur-washington-hawthorns/"
+          },
+          {
+            "id": "s3",
+            "title": "Colorado Tree Coalition, Feature Tree: Russian hawthorn (Crataegus ambigua)",
+            "url": "https://www.coloradotrees.org/feature-tree-archive/blog-post-title-one-a9heh-nk2kt-xpam3-h76tr-8lpst-nlpk5-hje6l-6amtc-fp64h"
+          },
+          {
+            "id": "s4",
+            "title": "Colorado Springs Utilities Water Wise Plants: Russian Hawthorn",
+            "url": "https://www.csu.org/water-wise-plants/russian-hawthorn"
+          },
+          {
+            "id": "s5",
+            "title": "USU Extension Botanical Center, Trees of Varga Arboretum: Russian Hawthorn",
+            "url": "https://extension.usu.edu/botanicalcenter/trees-of-varga-arboretum/russian-hawthorn"
+          },
+          {
+            "id": "s6",
+            "title": "RHS Plants: Crataegus ambigua (Russian hawthorn)",
+            "url": "https://www.rhs.org.uk/plants/228764/crataegus-ambigua/details"
+          },
+          {
+            "id": "s7",
+            "title": "Study of the Floristic, Morphological, and Genetic Differences in Crataegus ambigua Populations in Mangistau (Kazakhstan), Plants (MDPI) 2024 (read via Europe PMC full text)",
+            "url": "https://europepmc.org/article/PMC/PMC11207986"
+          },
+          {
+            "id": "s8",
+            "title": "Front Range Tree Recommendation List (ASLA/CNGA/CTC/CSU Extension, 2010), Adams County Extension copy",
+            "url": "https://adams.extension.colostate.edu/wp-content/uploads/sites/67/2021/06/Front-Range-Tree-Recommendation-List.pdf"
+          },
+          {
+            "id": "s9",
+            "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (APHIS 81-25-003): Woody Plants Susceptible to Adult Japanese Beetle Feeding, Secondary",
+            "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+          },
+          {
+            "id": "s10",
+            "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+            "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+          },
+          {
+            "id": "s11",
+            "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+            "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+          },
+          {
+            "id": "s12",
+            "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+            "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+          },
+          {
+            "id": "s13",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022)",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s4",
+            "s5",
+            "s7"
+          ],
+          "habitat": [
+            "s7"
+          ],
+          "flowering": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "bloomMonths": [
+            "s2",
+            "s3",
+            "s4",
+            "s1",
+            "s5"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "japaneseBeetle": [
+            "s9"
+          ],
+          "hostsBirds": [
+            "s1",
+            "s3",
+            "s5"
+          ],
+          "birdsNote": [
+            "s1",
+            "s2",
+            "s3",
+            "s5"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s3"
+          ],
+          "insectsNote": [
+            "s1",
+            "s3"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s3",
+            "s6"
+          ],
+          "plantingMethods": [
+            "s6",
+            "s7",
+            "s13"
+          ],
+          "planting": [
+            "s1",
+            "s7",
+            "s10",
+            "s11",
+            "s12",
+            "s13"
+          ],
+          "growthRate": [
+            "s5"
+          ],
+          "seasonsToEstablish": [
+            "s12"
+          ]
+        },
+        "needsReview": [
+          "japaneseBeetle: attracts true / resistant false rests on a genus-level APHIS listing: 'Hawthorn - Crataegus spp.' on the 'Woody Plants Susceptible to Adult Japanese Beetle Feeding - Secondary' list (applied under the owner-approved genus rule). The species itself is not named, and APHIS lists are based on eastern US experience.",
+          "bloomMonths: Colorado sources disagree. CSU PlantTalk #1767 and Colorado Tree Coalition say late May-June, and Colorado Springs Utilities 'late May through early June'; Plant Select says 'April to May' and USU (Logan, UT) 'April to May'. Used May-June (majority of CO sources).",
+          "fallColor: true based on Plant Select ('golden fall color') and CSU PlantTalk ('yellow, bronze and purplish in fall'). Against: Colorado Tree Coalition 'Yellow, not notable' (though its filter tag says 'Fall Color: Good'), USU 'do not develop any appreciable fall color', RHS 'green and yellow' in autumn.",
+          "nativeRange: USU and Colorado Springs Utilities say (southern) Russia; the 2024 Kazakh study calls it endemic to Western Kazakhstan. Authors differ on species limits (C. volgensis and C. atrosanguinea are sometimes included), which may explain the gap. Habitat comes only from the Kazakh study.",
+          "plantingMethods: direct-seed-fall is from the Kazakh study ('Autumn sowing with freshly harvested seeds gives good results') and RHS (seeds need stratification and may take up to 18 months to germinate). Garden planting is normally nursery stock; smaller stock is listed first following Plant Select's general advice.",
+          "growthRate: only USU ('Medium') gives a rate.",
+          "planting.* and seasonsToEstablish are CSU general tree guidance (GN #635: 1 in. caliper 1-1.5 yr, 2 in. caliper 2-3 yr), not species-specific."
+        ],
+        "notApplicable": [
+          "firstSeasonBloom"
+        ],
+        "notes": "Rosaceae. Small tree, 15-25 ft tall by 10-16 ft wide in Colorado (Plant Select 16-20 x 12-16 ft; CSU PlantTalk 20-25 ft), with gnarled, irregular branching, ridged bark and sparse short thorns (3/8 in.). Leaves have 5-7 deep lobes. White, fragrant flower clusters in late spring; fruit is red, 1/2 in., aging to dark red-purple or rusty red and persisting into late fall and winter (CSU PlantTalk, Colorado Springs Utilities, Colorado Tree Coalition). Plant Select introduction (2011): zones 4-9, up to 7,500 ft, deer resistant, winter interest, water 'Moderate to xeric'; tip: pull or trim unwanted seedlings and trim basal suckers each summer. Colorado Springs Utilities: grows 'very well in the very low water zone' of its demonstration garden, 'A top choice for the Colorado Springs area', hardy to 9,500 ft. Rated 'A - Generally Recommended' on the 2010 Front Range Tree Recommendation List. Pests: less prone to hawthorn mealybug than thornless cockspur (CSU PlantTalk); Colorado Tree Coalition says it resists cedar-apple rust and fireblight, while RHS lists fireblight as possible. RHS: hardiness H7 (below -20 C); seeds are toxic. Weed status: not on the Colorado noxious weed list (2020 CDA list; 2023 rule amendments). firstSeasonBloom not applicable (tree). Self-check: re-opened s1 (Plant Select) and confirmed 'Flowering Season April to May', 'Soil Type Clay, Loam, Sandy' and 'Good for Pollination Yes'; re-opened s9 (APHIS PDF text) and confirmed 'Hawthorn ... Crataegus spp.' under 'Secondary'."
+      }
     },
     {
       "id": "gleditsia-triacanthos",
@@ -43469,7 +44692,201 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/54797"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central and eastern US, mainly the Midwest: from the west slope of the Appalachians to the eastern edge of the Great Plains, central Pennsylvania west to SE South Dakota, south to central and SE Texas and Alabama (USDA; NPIN: E. TX to e. SD, east to MS and OH). Not native to Colorado; FEIS notes a 20-year-old planting surviving at 6,900 ft in Colorado.",
+        "habitat": [
+          "moist, fertile bottomlands and floodplains near streams and lakes",
+          "upland woodlands and woodland borders",
+          "rocky hillsides",
+          "old fields and fencerows"
+        ],
+        "flowering": "inconspicuous",
+        "bloomMonths": [
+          5,
+          6
+        ],
+        "grass": false,
+        "fallColor": true,
+        "fallColorNote": "Yellow: USU 'nice yellow color in fall' (Fall Color: Yes); USDA 'showy yellow in the fall, typically dropping early'; NPIN Autumn Foliage: yes.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Seeds and pods: eaten by quail (including northern bobwhite), crows and starlings (FEIS, USDA); seeds are dispersed by birds and mammals (USDA, FEIS). Shelter: NPIN lists cover and nesting site.",
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: NPIN nectar for bees and butterflies; FEIS a source of pollen and nectar for honey; NCSU butterflies, bees and moths nectar at the flowers. Larval host for the silver-spotted skipper and the bicolored and bisected honey locust moths (NPIN, NCSU).",
+        "soilHealth": "Erosion control: often planted for erosion control and pioneers on strip-mine spoil banks; used in windbreaks and shelterbelts (FEIS, USDA). NOT nitrogen fixing: unlike most legumes it forms no Rhizobium root nodules and does not fix nitrogen (FEIS; USDA 'not a nitrogen fixer'; USU 'does not fix nitrogen').",
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy"
+          ],
+          "drainage": "Prefers well-drained, moist soil but very adaptable: rated highly flood tolerant and drought resistant (FEIS, USDA); USU poor-drainage and drought tolerance both High.",
+          "pH": "Tolerates acid and alkaline soils; best growth at pH 6.0-8.0 (FEIS). USU alkalinity tolerance High; NPIN circumneutral, CaCO3 tolerance Medium, 'high pH' tolerant. Somewhat salt tolerant.",
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "transplant-mature",
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": "Set the root flare at or slightly above grade: top of the root ball about 1 in. above grade for 1 in. caliper, about 2 in. for 2-4 in. caliper; set the root ball on undug soil in a saucer-shaped hole about 3 times its width (GN #633 allows 2 times with loosened sides); don't mistake a graft union for the root flare (CSU GN #636/#633, general tree guidance).",
+          "amendment": "Generally not needed: amending backfill to about 5% organic matter by volume is acceptable, but heavy (25-50%) amendment is a common mistake (CSU GN #633/#636, general).",
+          "watering": "Water daily for 1-2 weeks after planting, every 2-3 days through about 12 weeks, then weekly until established (about 1-1.5 gal per inch of caliper each time); in dry winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635, general).",
+          "season": "Container stock spring, summer or fall; balled-and-burlapped best in cool spring or fall weather; bare-root in early spring before leaf-out (CSU GN #633, general)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": "1–3",
+        "sources": [
+          {
+            "id": "npin",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Gleditsia triacanthos",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=GLTR"
+          },
+          {
+            "id": "ncsu",
+            "title": "NC State Extension Plant Toolbox: Gleditsia triacanthos",
+            "url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/"
+          },
+          {
+            "id": "usdapg",
+            "title": "USDA NRCS Plant Guide: Honey locust, Gleditsia triacanthos",
+            "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_gltr.pdf"
+          },
+          {
+            "id": "feis",
+            "title": "USFS Fire Effects Information System (FEIS): Gleditsia triacanthos (Sullivan 1994)",
+            "url": "https://www.fs.usda.gov/database/feis/plants/tree/gletri/all.html"
+          },
+          {
+            "id": "usu",
+            "title": "Utah State Univ. Extension Tree Browser: Honeylocust",
+            "url": "https://extension.usu.edu/treebrowser/catalog/honeylocust.php"
+          },
+          {
+            "id": "csu7423",
+            "title": "CSU Extension fact sheet, Selecting Large Deciduous Trees (Hammond, Klett & Wilson; reviewed Aug 2025), Table 1",
+            "url": "https://extension.colostate.edu/resource/selecting-large-deciduous-trees/"
+          },
+          {
+            "id": "gn633",
+            "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+            "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+          },
+          {
+            "id": "gn635",
+            "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+            "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+          },
+          {
+            "id": "gn636",
+            "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+            "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "usdapg",
+            "npin",
+            "feis"
+          ],
+          "habitat": [
+            "feis",
+            "usdapg",
+            "npin"
+          ],
+          "flowering": [
+            "usu",
+            "usdapg",
+            "ncsu"
+          ],
+          "bloomMonths": [
+            "npin",
+            "usdapg",
+            "feis"
+          ],
+          "grass": [
+            "ncsu"
+          ],
+          "fallColor": [
+            "usu",
+            "usdapg",
+            "npin"
+          ],
+          "fallColorNote": [
+            "usu",
+            "usdapg",
+            "npin"
+          ],
+          "hostsBirds": [
+            "feis",
+            "usdapg",
+            "npin"
+          ],
+          "birdsNote": [
+            "feis",
+            "usdapg",
+            "npin"
+          ],
+          "beneficialInsects": [
+            "npin",
+            "feis",
+            "ncsu"
+          ],
+          "insectsNote": [
+            "npin",
+            "feis",
+            "ncsu"
+          ],
+          "soilHealth": [
+            "feis",
+            "usdapg",
+            "usu"
+          ],
+          "soilPreferences": [
+            "ncsu",
+            "npin",
+            "feis",
+            "usdapg",
+            "usu"
+          ],
+          "plantingMethods": [
+            "npin",
+            "usu",
+            "feis"
+          ],
+          "planting": [
+            "gn633",
+            "gn635",
+            "gn636"
+          ],
+          "growthRate": [
+            "ncsu",
+            "usu",
+            "feis",
+            "npin",
+            "csu7423"
+          ],
+          "seasonsToEstablish": [
+            "gn635"
+          ]
+        },
+        "needsReview": [
+          "soilHealth: honeylocust is a legume that does NOT fix nitrogen; three sources agree (FEIS citing Burton 1972, USDA Plant Guide, USU). Don't tag it as a nitrogen fixer.",
+          "flowering: 'inconspicuous' per USU ('small, greenish-white or yellow; not showy'; Ornamental Flowers: No) and USDA (small greenish-yellow). NCSU lists flower value as both 'Fragrant' and 'Showy' but also 'Insignificant'.",
+          "growthRate: fast per NCSU 'Rapid', USU 'High', FEIS 'usually described as rapid-growing' and NPIN 'fast-growing'. CSU 'Selecting Large Deciduous Trees' rates the thornless cultivars (var. inermis) 'm' (moderate) on the Front Range.",
+          "plantingMethods: most landscape honeylocusts are thornless, podless grafted or budded cultivars (CSU table). Seed-grown trees are usually thorny: NPIN says 'Thornless forms come true about half of the time'. Seed needs scarification (acid or hot water), not cold stratification (NPIN, FEIS).",
+          "soilPreferences.fertility: 'rich' reflects where it grows best (USDA/FEIS 'most commonly found on moist, fertile soils'), but FEIS adds it 'grew better on low nitrogen sites than many other tree species'.",
+          "seasonsToEstablish and planting.* are CSU general tree guidance (GN #633/#635/#636), not species-specific. '1-3' covers typical 1-2 in. caliper stock (GN #635 Table 1: 1 in. caliper 1-1.5 yr, 2 in. 2-3 yr)."
+        ],
+        "notApplicable": [
+          "firstSeasonBloom"
+        ],
+        "notes": "Wild-type trees carry stout, branched thorns 3-12 in. long and 12-18 in. twisted pods (USU, NCSU). NPIN and NCSU note it can spread and become a weed problem in pastures, and mowing or cutting increases sprouts; it is not on Colorado's noxious weed lists. CSU 'Selecting Large Deciduous Trees' lists thornless honeylocust and its cultivars (Imperial, Northern Acclaim, Shademaster, Skyline, Sunburst) with moderate water needs. Japanese beetle: not on any reference list, so null. firstSeasonBloom not applicable (tree). Self-check: re-read the FEIS 'Unlike most leguminous species, honeylocust does not form Rhizobium nodules ... and does not fix nitrogen' and USU 'This species does not fix nitrogen': confirmed."
+      }
     },
     {
       "id": "gymnocladus-dioicus",
@@ -43529,7 +44946,196 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central and eastern North America, uncommon throughout: New York and Pennsylvania west to s. Ontario, Michigan and s. Minnesota and the Missouri River region of Nebraska and South Dakota, south to Virginia, n. Alabama, Arkansas and Oklahoma (NPIN, USDA). Not native to Colorado (Colorado Springs Utilities: 'Colorado Native: No').",
+        "habitat": [
+          "floodplains and moist bottomland woods",
+          "lower slopes and rocky, open wooded hillsides",
+          "often on limestone soils"
+        ],
+        "flowering": "inconspicuous",
+        "bloomMonths": [
+          5,
+          6
+        ],
+        "grass": false,
+        "fallColor": true,
+        "fallColorNote": "Yellow: USU 'yellow fall color' (Fall Color: Yes); USDA 'often a golden yellow, but the leaves drop early'; CSU 'Yellow fall color'; Colorado Springs Utilities 'leaves turn bright yellow'. NCSU also lists 'Insignificant'.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Larval host for the bicolored honey locust moth and the bisected honey locust moth (NPIN, NCSU). No pollinator value documented in the sources read.",
+        "soilHealth": "Soil stabilization: USDA says it has been planted on mine spoils for soil reclamation and stabilization. NOT nitrogen fixing: USDA says that 'Although a member of the legume family (Fabaceae), Kentucky coffeetree is not a nitrogen \"fixer\"'.",
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy",
+            "sandy"
+          ],
+          "drainage": "Prefers moist, well-drained soil but tolerates drought and occasional flooding (USDA, NCSU). Colorado Springs Utilities calls it 'a fabulous low water, large shade tree'; CSU rates water need L (low; can withstand drought).",
+          "pH": "Adaptable: NCSU lists acid, neutral and alkaline; USU alkalinity tolerance High; USDA says it tolerates chalk (limestone) and often grows on limestone soils. NPIN lists circumneutral.",
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "transplant-mature",
+          "transplant-seedling",
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": "Set the root flare at or slightly above grade: top of the root ball about 1 in. above grade for 1 in. caliper, about 2 in. for 2-4 in. caliper; set the root ball on undug soil in a saucer-shaped hole about 3 times its width (GN #633 allows 2 times with loosened sides); don't mistake a graft union for the root flare (CSU GN #636/#633, general tree guidance). From seed: scarify (acid or filing), sow in spring and cover with about 1 in. (2.5 cm) of firm soil (USDA).",
+          "amendment": "Generally not needed: amending backfill to about 5% organic matter by volume is acceptable, but heavy (25-50%) amendment is a common mistake (CSU GN #633/#636, general).",
+          "watering": "Water daily for 1-2 weeks after planting, every 2-3 days through about 12 weeks, then weekly until established (about 1-1.5 gal per inch of caliper each time); in dry winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635, general).",
+          "season": "Container stock spring, summer or fall; balled-and-burlapped best in cool spring or fall weather; bare-root in early spring before leaf-out (CSU GN #633, general)."
+        },
+        "growthRate": "slow",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": "1–3",
+        "sources": [
+          {
+            "id": "npin",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Gymnocladus dioicus",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=GYDI"
+          },
+          {
+            "id": "ncsu",
+            "title": "NC State Extension Plant Toolbox: Gymnocladus dioicus",
+            "url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/"
+          },
+          {
+            "id": "usdacs",
+            "title": "USDA NRCS Plant Guide (conservation sheet): Kentucky coffeetree, Gymnocladus dioicus",
+            "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/cs_gydi.pdf"
+          },
+          {
+            "id": "usu",
+            "title": "Utah State Univ. Extension Tree Browser: Coffeetree, Kentucky",
+            "url": "https://extension.usu.edu/treebrowser/catalog/coffeetree-kentucky.php"
+          },
+          {
+            "id": "csus",
+            "title": "Colorado Springs Utilities, Water Wise plants: Kentucky Coffeetree",
+            "url": "https://www.csu.org/water-wise-plants/kentucky-coffeetree"
+          },
+          {
+            "id": "csu7423",
+            "title": "CSU Extension fact sheet, Selecting Large Deciduous Trees (Hammond, Klett & Wilson; reviewed Aug 2025), Table 1",
+            "url": "https://extension.colostate.edu/resource/selecting-large-deciduous-trees/"
+          },
+          {
+            "id": "gn633",
+            "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+            "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+          },
+          {
+            "id": "gn635",
+            "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+            "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+          },
+          {
+            "id": "gn636",
+            "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+            "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "npin",
+            "usdacs",
+            "csus"
+          ],
+          "habitat": [
+            "npin",
+            "usdacs",
+            "ncsu"
+          ],
+          "flowering": [
+            "usdacs",
+            "usu",
+            "ncsu",
+            "csus"
+          ],
+          "bloomMonths": [
+            "usdacs",
+            "ncsu",
+            "npin",
+            "csus"
+          ],
+          "grass": [
+            "ncsu"
+          ],
+          "fallColor": [
+            "usu",
+            "usdacs",
+            "csu7423",
+            "csus"
+          ],
+          "fallColorNote": [
+            "usu",
+            "usdacs",
+            "csu7423",
+            "csus",
+            "ncsu"
+          ],
+          "beneficialInsects": [
+            "npin",
+            "ncsu"
+          ],
+          "insectsNote": [
+            "npin",
+            "ncsu"
+          ],
+          "soilHealth": [
+            "usdacs"
+          ],
+          "soilPreferences": [
+            "ncsu",
+            "npin",
+            "usdacs",
+            "usu",
+            "csus",
+            "csu7423"
+          ],
+          "plantingMethods": [
+            "usdacs",
+            "npin",
+            "usu"
+          ],
+          "planting": [
+            "gn633",
+            "gn635",
+            "gn636",
+            "usdacs"
+          ],
+          "growthRate": [
+            "csu7423",
+            "ncsu",
+            "npin",
+            "usu",
+            "usdacs"
+          ],
+          "seasonsToEstablish": [
+            "gn635"
+          ]
+        },
+        "needsReview": [
+          "soilHealth: Kentucky coffeetree is a legume that does NOT fix nitrogen (USDA). The only soil benefit found is USDA's note on mine-spoil reclamation and stabilization.",
+          "flowering: 'inconspicuous' per USDA ('inconspicous flowers') and USU ('not very conspicuous'; Ornamental Flowers: No). NCSU and Colorado Springs Utilities call the female flower clusters showy and fragrant. CS Utilities adds that its demonstration-garden trees 'have not flowered much'.",
+          "bloomMonths: USDA and NCSU May-June; NPIN June; Colorado Springs Utilities 'early summer'. Used May-June.",
+          "growthRate: slow per CSU ('s', regional), NCSU 'Slow' and NPIN 'slow-growing'; USU 'Medium'; USDA 'fast-growing ... when young with moderate to slow growth as the tree ages'.",
+          "hostsBirds: left null. USDA says toxic leaves and raw seeds mean 'little wildlife usage as a source of food'; no bird use was found.",
+          "plantingMethods: direct-seed-spring is based on USDA's nursery-row sowing of scarified seed in spring (no cold stratification). Seed coats are extremely hard and need acid scarification or filing (USDA, NPIN). Choose male (podless) cultivars to avoid pods (NCSU; CSU lists Decaf, Espresso, Skinny Latte).",
+          "seasonsToEstablish and planting.* are CSU general tree guidance (GN #633/#635/#636), not species-specific. '1-3' covers typical 1-2 in. caliper stock (GN #635 Table 1: 1 in. caliper 1-1.5 yr, 2 in. 2-3 yr)."
+        ],
+        "notApplicable": [
+          "firstSeasonBloom"
+        ],
+        "notes": "Dioecious; females bear thick leathery pods that persist into winter. Leaves, raw seeds and pulp are poisonous (USDA, NCSU). Late to leaf out and early to drop, with striking coarse winter branching (USDA, USU, CSU). Colorado Springs Utilities: hardy to about 7,500 ft; 'a fabulous low water, large shade tree for the Colorado Springs area'. USU: 'An excellent landscape tree that is seldom planted, but should be more often.' Japanese beetle: not on any reference list, so null. firstSeasonBloom not applicable (tree). Self-check: re-read USDA ('not a nitrogen \"fixer\"'; 'cover with about 2.5-cm of firm soil') and the CSU table row (Gymnocladus dioicus: growth 's', water 'L'): confirmed."
+      }
     },
     {
       "id": "juniperus-monosperma",
@@ -55046,7 +56652,157 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/78967"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Western United States: WA and OR east of the Cascades, CA, NV, s.w. ID, UT and AZ (Great Basin and adjacent deserts). Not native to Colorado.",
+        "habitat": [
+          "dry open slopes, flats and foothills on sandy, rocky or limestone soils",
+          "pinyon-juniper and sagebrush communities",
+          "chaparral and cool desert shrub",
+          "dry, open scabland"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          5,
+          6,
+          7
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Silver-gray aromatic leaves are kept through the winter (USDA); no fall color change is described.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Nectar and pollen for bees, butterflies and moths, e.g. white-lined sphinx moth (USDA Plant Guide); Xerces Society: 'Special Value to Native Bees' (NPIN); Utah's Conservation Garden Park lists it as a 'Pollinator Favorite'.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Dry, perfectly drained soils (NPIN); hot, dry, well-drained sites, do not overwater (Conservation Garden Park). Transplants under sprinkler irrigation on silt loam had high mortality (USDA).",
+          "pH": "Conflicting: USDA lists limestone soils in its native habitat, while NPIN gives 'CaCO3 Tolerance: None'.",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-fall"
+        ],
+        "planting": {
+          "depth": "Seed: 0.25-0.5 in. deep in a late-fall dormant seeding (USDA Plant Guide).",
+          "amendment": "Lean, well-drained soil: incorporate inorganic amendment (squeegee/crushed granite), or amend individual backfill with 50% squeegee, and mulch with 1-2 in. squeegee rather than organic matter or wood mulch (Plant Select/DBG Western Best Practices; general Front Range xeric guidance).",
+          "watering": "Xeric establishment: about 1 in. per month, then irrigation only in drought (Plant Select/DBG Western Best Practices, general); avoid overwatering (Conservation Garden Park; USDA notes losses under sprinkler irrigation).",
+          "season": "Transplant greenhouse-grown seedlings in early spring (March-May depending on frost risk); sow seed in late fall (November-December) (USDA Plant Guide)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "USDA NRCS Plant Guide: Purple sage, Salvia dorrii (Pavek 2010, Pullman PMC)",
+            "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_sado4.pdf"
+          },
+          {
+            "id": "s2",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Salvia dorrii",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=SADO4"
+          },
+          {
+            "id": "s3",
+            "title": "Conservation Garden Park (Jordan Valley Water Conservancy District, Utah): Desert Purple Sage, Salvia dorrii",
+            "url": "https://conservationgardenpark.jvwcd.gov/plants/266/desert-purple-sage"
+          },
+          {
+            "id": "s4",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022)",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s5",
+            "title": "Colorado Noxious Weed List effective June 2020 (CDA list, county copy, Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s6",
+            "title": "CDA Notice of rulemaking, amendments to Colorado Noxious Weed Act rules, 8 CCR 1206-2 (2023)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2"
+          ],
+          "habitat": [
+            "s1",
+            "s2"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "grass": [
+            "s2"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "fallColorNote": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s2"
+          ],
+          "planting": [
+            "s1",
+            "s3",
+            "s4"
+          ],
+          "growthRate": [
+            "s1",
+            "s3"
+          ],
+          "firstSeasonBloom": [
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: no Colorado source found. USDA Plant Guide says May-July; NPIN May-Jun; Conservation Garden Park (Salt Lake valley) 'Late Spring', 'Apr - Apr'. Used USDA's May-July range.",
+          "soilPreferences.pH: USDA gives limestone soils in its native habitat, but NPIN lists CaCO3 tolerance as 'None'. Front Range soils are alkaline, so this matters.",
+          "fallColor: false rests on USDA's statement that leaves are retained through winter. Conservation Garden Park is internally inconsistent: maintenance type 'Shrub - Evergreen' but attribute 'Evergreen: No'. data/plants.json says 'Semi-evergreen'.",
+          "firstSeasonBloom: true is from USDA Pullman PMC: transplanted one-year-old seedlings under irrigation 'produced seed during the first year'. That is a production field, not a garden in Colorado.",
+          "planting.amendment and planting.watering are general Plant Select/DBG Front Range xeric guidance, not specific to this species.",
+          "hostsBirds: no bird use (seed, cover or hummingbird nectar) documented in the sources read, so left null. USDA says it is undesirable as forage for wildlife."
+        ],
+        "notApplicable": [],
+        "notes": "Lamiaceae. Woody, many-branched subshrub, 8-32 in. tall (USDA); NPIN calls it a sub-shrub 2-3 ft tall with showy spike-like clusters of deep blue to blue-violet flowers and reddish-purple bracts. Adapted to 7-15 in. annual precipitation at 960-9,800 ft (USDA), comparable to Front Range rainfall; Conservation Garden Park gives zones 5-9, very low irrigation, deer tolerant. Resistant to deer and rabbit browsing (USDA, citing High Country Gardens). Seed: 1-6 weeks cold-moist stratification or GA3 improves germination (USDA); NPIN: 'Generally, a cold-moist stratification period is required for germination of Salvia seed'; also propagated from softwood or semi-hardwood cuttings. Plants 'establish and grow quickly' (USDA); 'Fast-growing' (Conservation Garden Park). No Plant Select, CSU or Denver Botanic Gardens page for this species was found (plantselect.org/plant/salvia-dorrii/ returned HTTP 500 and a site search found nothing). Weed status: not on the Colorado noxious weed list (2020 CDA list; 2023 rule amendments); the only Salvia listed is Mediterranean sage, S. aethiopis (List A). Japanese beetle: Salvia not on any reference list -> null. Self-check: re-opened s1 (USDA Plant Guide) and confirmed 'The plant blooms in spring through early summer (May through July)' and seed 'depth of 1.3 - 0.6 cm (0.5 - 0.25 in)'."
+      }
     },
     {
       "id": "salvia-lavandulifolia",
@@ -55113,7 +56869,138 @@
           "qualityGrade": "research"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Western Mediterranean: Spain (mountains of central and eastern Iberia) and southern France (RHS, EHU); Useful Temperate Plants also lists Morocco and northern Algeria. Not native to Colorado.",
+        "habitat": [
+          "Mediterranean scrub (matorral) on limestone in low-rainfall areas, from about 200-400 m up into the mountains",
+          "dry hills and slopes among shrubs"
+        ],
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Evergreen; RHS lists the foliage as green, grey or silver in every season. No fall color change is described.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "On the RHS Plants for Pollinators list. EHU describes insect pollination: insects push past a hinged stamen 'trapdoor' to reach nectar at the base of the corolla, which presses pollen onto them.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "loamy",
+            "sandy"
+          ],
+          "drainage": "Well-drained; 'usually overwinters if given full sun and good drainage'; drought tolerant (RHS).",
+          "pH": "RHS: acid, alkaline or neutral (soil types chalk, loam, sand); grows wild in scrub on limestone (EHU).",
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Lean, well-drained soil: incorporate inorganic amendment (squeegee/crushed granite), or amend individual backfill with 50% squeegee, rather than organic matter (Plant Select/DBG Western Best Practices; general Front Range xeric guidance). RHS: 'light, moderately fertile, well-drained soil'.",
+          "watering": "Xeric establishment: about 1 in. per month, then irrigation only in drought (Plant Select/DBG Western Best Practices, general; not species-specific).",
+          "season": "Plant out young plants in early summer; where the plant is near its hardiness limit, overwinter seedlings under glass and plant out in late spring of the following year (Useful Temperate Plants, UK-based advice)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "RHS Plants: Salvia lavandulifolia (lavender-leaved sage)",
+            "url": "https://www.rhs.org.uk/plants/16343/salvia-lavandulifolia/details"
+          },
+          {
+            "id": "s2",
+            "title": "Univ. of the Basque Country (EHU), Plantas de interes farmaceutico: 54. Salvia lavandulifolia, morfologia y ecologia (Renobales & Salles 2001)",
+            "url": "https://www.ehu.eus/documents/1686888/3913390/54.+Salvia+lavandulifolia.pdf"
+          },
+          {
+            "id": "s3",
+            "title": "Useful Temperate Plants database (K. Fern): Salvia lavandulifolia",
+            "url": "https://temperate.theferns.info/plant/Salvia+lavandulifolia"
+          },
+          {
+            "id": "s4",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022)",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s5",
+            "title": "Colorado Noxious Weed List effective June 2020 (CDA list, county copy, Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s6",
+            "title": "CDA Notice of rulemaking, amendments to Colorado Noxious Weed Act rules, 8 CCR 1206-2 (2023)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "habitat": [
+            "s2",
+            "s3"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "fallColorNote": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s3"
+          ],
+          "planting": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "taxon: under owner name review. POWO/WFO treat it as Salvia officinalis subsp. lavandulifolia; GBIF/SEINet (and RHS, EHU, Useful Temperate Plants) keep S. lavandulifolia. Only sources that name lavandulifolia were used; no S. officinalis data was applied. Useful Temperate Plants notes it is sometimes treated as S. officinalis subsp. lavandulifolia.",
+          "bloomMonths: left null because no source gives months. RHS says 'summer'; EHU says it flowers toward the end of spring (in Spain). No Colorado source found.",
+          "flowering: 'showy' inferred from RHS's description ('violet-blue flowers' in 'spike-like racemes'), its listing as a garden ornamental and Plants for Pollinators. No source uses the word 'showy'.",
+          "habitat: the second entry comes from Useful Temperate Plants (K. Fern), a secondary compilation; the first is from EHU (Spanish university fact sheet).",
+          "soilPreferences.fertility: 'average' from RHS ('moderately fertile'); Useful Temperate Plants says nitrogen-rich soils favor leaf growth over flowering.",
+          "planting.season is UK advice, and planting.amendment/watering are general Front Range xeric guidance; no Colorado species-specific planting advice was found.",
+          "hardiness: RHS rates it H5 (-15 to -10 C, about 5 to 14 F) and says it 'needs a sheltered position'; Useful Temperate Plants says about -10 C for short periods and that wet winters make it 'much more likely to succumb'. Front Range zone 5b lows (-15 to -10 F) are colder, so winter hardiness here is not documented by the sources read."
+        ],
+        "notApplicable": [],
+        "notes": "Lamiaceae. Compact woody-based evergreen subshrub to about 60 cm (RHS; EHU: much-branched shrublet to 50 cm, a chamaephyte), with narrow, grey-green, downy aromatic leaves and light blue to lilac or violet-blue flowers in spike-like whorls. Drought tolerant (RHS). RHS suggests gravel and Mediterranean-climate gardens and advises cutting back spent flower spikes to prolong flowering. Propagation: softwood or semi-ripe cuttings (RHS); seed sown in early to mid spring under glass, germinating in about 2 weeks (Useful Temperate Plants). Growth rate, first-season bloom and establishment time were not found. EHU notes that collecting wild plants is regulated in Andalusia. No Plant Select, CSU, DBG, NCSU or MoBot page for this taxon was found (a MoBot Plant Finder search returned no match). Weed status: not on the Colorado noxious weed list (2020 CDA list; 2023 rule amendments); the only Salvia listed is Mediterranean sage, S. aethiopis (List A). Japanese beetle: Salvia not on any reference list -> null. Self-check: re-opened s2 (EHU) and confirmed the habitat line 'Matorrales sobre calizas en lugares de clima mediterraneo poco lluvioso, a partir de una cierta altitud (200-400 m)'."
+      }
     },
     {
       "id": "salvia-officinalis",
@@ -55183,7 +57070,186 @@
           "taxon": "Salvia officinalis"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Northern Mediterranean (NCSU: native Albania and the Balkans to Greece, Italy, France, Spain, Switzerland and Germany); MoBot and RHS give 'Mediterranean and northern Africa'. Not native to Colorado.",
+        "habitat": [
+          "shrublands and grasslands on Mediterranean hillsides and mountains"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Evergreen gray-green foliage (NCSU, RHS); no fall color change is described.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Hummingbird nectar only: Wisconsin Extension says the flowers attract bees and butterflies 'and occasionally hummingbirds'. No seed, fruit or cover use is documented.",
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: NCSU 'Nectar in flowers is attractive to bees and butterflies'; MoBot 'attractive to bees and butterflies'; RHS Plants for Pollinators; RHS herb guide says the flowers attract pollinating insects, particularly bees.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "loamy",
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Well-drained, medium to dry; intolerant of wet or poorly drained soils, and 'wet soils can be fatal' (NCSU, MoBot). Needs very good drainage in winter to persist as a perennial (Illinois; RHS: protect from excess winter wet).",
+          "pH": "Neutral, 6.0-8.0 (NCSU); RHS: acid, alkaline or neutral.",
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": "Set so that only the top of the root system is lightly covered; space at least 12 in. apart (RHS). Seed: cover with only a thin layer of fine compost (RHS, indoor sowing).",
+          "amendment": "Lean, well-drained soil: on the Front Range incorporate inorganic amendment (squeegee/crushed granite), or amend individual backfill with 50% squeegee, rather than organic matter (Plant Select/DBG Western Best Practices, general xeric guidance); use a raised bed on poorly drained ground (RHS).",
+          "watering": "Water newly planted sage during dry spells in its first year; established plants in the ground are drought tolerant and 'shouldn't need additional watering' (RHS). Front Range xeric establishment: about 1 in. per month (Plant Select/DBG Western Best Practices, general).",
+          "season": "Plant in spring once the soil starts to warm (RHS). Seed: sow directly in the garden on the average last-frost date or start indoors 6-8 weeks earlier (Wisconsin Extension)."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Salvia officinalis",
+            "url": "https://plants.ces.ncsu.edu/plants/salvia-officinalis/"
+          },
+          {
+            "id": "s2",
+            "title": "Missouri Botanical Garden Plant Finder: Salvia officinalis",
+            "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=281464"
+          },
+          {
+            "id": "s3",
+            "title": "RHS Plants: Salvia officinalis (common sage)",
+            "url": "https://www.rhs.org.uk/plants/16356/salvia-officinalis/details"
+          },
+          {
+            "id": "s4",
+            "title": "RHS Grow Your Own: How to grow sage",
+            "url": "https://www.rhs.org.uk/herbs/sage/grow-your-own"
+          },
+          {
+            "id": "s5",
+            "title": "Univ. of Wisconsin-Madison Extension, Yard & Garden: Sage, Salvia officinalis (Mahr, rev. May 2026)",
+            "url": "https://hort.extension.wisc.edu/articles/sage-salvia-officinalis/"
+          },
+          {
+            "id": "s6",
+            "title": "Univ. of Illinois Extension, Herb Gardening: Sage",
+            "url": "https://extension.illinois.edu/herbs/sage"
+          },
+          {
+            "id": "s7",
+            "title": "Colorado Springs Utilities Water Wise Plants: Kitchen Sage (Salvia officinalis)",
+            "url": "https://www.csu.org/water-wise-plants/kitchen-sage"
+          },
+          {
+            "id": "s8",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022)",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s9",
+            "title": "Colorado Noxious Weed List effective June 2020 (CDA list, county copy, Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s10",
+            "title": "CDA Notice of rulemaking, amendments to Colorado Noxious Weed Act rules, 8 CCR 1206-2 (2023)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3",
+            "s7"
+          ],
+          "habitat": [
+            "s1"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s7",
+            "s2",
+            "s1",
+            "s5"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1",
+            "s3"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s3"
+          ],
+          "hostsBirds": [
+            "s5"
+          ],
+          "birdsNote": [
+            "s5"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3",
+            "s5",
+            "s6"
+          ],
+          "plantingMethods": [
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "planting": [
+            "s3",
+            "s4",
+            "s5",
+            "s8"
+          ],
+          "growthRate": [
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: June-July from Colorado Springs Utilities' Water Wise Demonstration Garden (regional). MoBot says June / 'late spring'; NCSU summer; RHS and Wisconsin early summer; Illinois mid-summer. All are within about a month.",
+          "hostsBirds: true rests only on hummingbird nectar ('occasionally hummingbirds', Wisconsin Extension), counted under the owner's hummingbird rule.",
+          "soilPreferences.fertility: 'average' from RHS ('moderately fertile soil') and MoBot ('average' soil); NCSU and Wisconsin say it tolerates poor soils. Illinois recommends soil 'well prepared with compost', which conflicts with the lean Front Range xeric guidance used in planting.amendment.",
+          "plantingMethods: transplant-seedling first because Illinois prefers cuttings ('seeds may take several years to produce harvestable plants') and RHS says buying plants or taking cuttings is quicker. Direct spring seeding is supported by Wisconsin Extension.",
+          "firstSeasonBloom: null. From seed, Wisconsin says plants 'may not flower the first year'; no source covers first-year bloom of nursery transplants.",
+          "planting.amendment and planting.watering mix general Front Range xeric guidance (Plant Select/DBG) with RHS herb guidance; not species-specific Colorado advice."
+        ],
+        "notApplicable": [],
+        "notes": "Lamiaceae. Aromatic, short-lived, semi-woody evergreen subshrub, 1-2.5 ft tall (NCSU, MoBot, Wisconsin). Hardiness: zones 4-8 and 'hardy to 6,000 ft.' (Colorado Springs Utilities, which calls it 'a good choice for a hot, dry area' in its demonstration garden); NCSU zones 4a-8b; Wisconsin 4a-10b. Colored-leaf cultivars ('Purpurascens', 'Tricolor', 'Icterina'/golden) are less hardy (Illinois: not dependably hardy in zone 5; Wisconsin: zone 5b-6). Plants become woody and straggly after 6-7 years; replace or propagate every few years (RHS, Wisconsin). Remove spent flower stalks to keep plants tidy and reduce seedlings (Colorado Springs Utilities). Deer and rabbits tend to avoid it (MoBot, NCSU tags). Weed status: not on the Colorado noxious weed list (2020 CDA list; 2023 rule amendments); the only Salvia listed is Mediterranean sage, S. aethiopis (List A). Japanese beetle: Salvia not on any reference list -> null. Self-check: re-opened s7 (Colorado Springs Utilities) and confirmed 'Bloom time June through July'."
+      }
     },
     {
       "id": "santolina",
