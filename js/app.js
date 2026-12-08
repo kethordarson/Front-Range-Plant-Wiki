@@ -65,6 +65,7 @@ import {
   togglePlantInList,
   validateListName,
 } from './lists.js';
+import { initLayout, renderSpeciesSplitter } from './layout.js';
 
 const RAW_MEDIA_BASE_URL = (
   document.querySelector('meta[name="media-base-url"]')?.getAttribute('content') || ''
@@ -1885,6 +1886,7 @@ function renderSpeciesPage(plant) {
 
     <div class="species-hero-grid">
       ${renderSpeciesGallery(plant)}
+      ${renderSpeciesSplitter()}
 
       <div class="species-summary">
         <h2 id="species-page-title" class="species-botanical" tabindex="-1">${formatBotanicalHtml(plant.botanical)}</h2>
@@ -3457,6 +3459,7 @@ function bindEvents() {
  * Fetches `data/plants.json` and initializes the application.
  */
 async function init() {
+  initLayout();
   bindEvents();
 
   try {

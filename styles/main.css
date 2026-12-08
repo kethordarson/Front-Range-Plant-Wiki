@@ -281,8 +281,14 @@ th.col-source {
   margin: 0 auto;
   padding: 1.25rem 1.5rem 2.5rem;
   display: grid;
-  grid-template-columns: 250px minmax(0, 1fr);
-  gap: 1.5rem;
+  /* Sidebar | splitter gutter | results. --sidebar-width is set by js/layout.js and
+     re-clamped here (200–480px, never over 40% of the viewport). */
+  grid-template-columns:
+    min(clamp(200px, var(--sidebar-width, 250px), 480px), 40vw)
+    1.5rem
+    minmax(0, 1fr);
+  column-gap: 0;
+  row-gap: 1.5rem;
   align-items: start;
 }
 
@@ -1131,6 +1137,128 @@ th.col-source {
 }
 
 /* ==========================================================================
+   Adjustable Layout (splitters & page-width mode, see js/layout.js)
+   ========================================================================== */
+
+.layout-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.layout-reset-btn {
+  font-size: 1.125rem;
+}
+
+.layout-reset-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.layout-reset-btn:disabled:hover {
+  background-color: transparent;
+  border-color: transparent;
+  color: var(--text-secondary);
+}
+
+/* The splitter fills its grid gutter; the visible hairline and grip are pseudo-elements. */
+.layout-splitter {
+  position: relative;
+  align-self: stretch;
+  min-width: 0;
+  cursor: col-resize;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Follows the sticky sidebar: as tall as the row, capped to the viewport like the sidebar. */
+.sidebar-splitter {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  height: 100%;
+  max-height: calc(100vh - 2rem);
+}
+
+.layout-splitter::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%);
+  border-radius: 1px;
+  background-color: transparent;
+  transition: background-color var(--transition-fast);
+}
+
+.layout-splitter::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 4px;
+  height: 2rem;
+  max-height: 100%;
+  transform: translate(-50%, -50%);
+  border-radius: 2px;
+  background-color: var(--border-strong);
+  transition: background-color var(--transition-fast), width var(--transition-fast);
+}
+
+.layout-splitter:hover::before {
+  background-color: var(--border-strong);
+}
+
+.layout-splitter:hover::after {
+  background-color: var(--text-muted);
+}
+
+/* The accent hairline + wider grip is the focus indicator (a box outline would span the page). */
+.layout-splitter:focus-visible {
+  outline: none;
+}
+
+.layout-splitter:focus-visible::before,
+.layout-splitter.is-dragging::before {
+  background-color: var(--accent);
+}
+
+.layout-splitter:focus-visible::after,
+.layout-splitter.is-dragging::after {
+  width: 6px;
+  background-color: var(--accent);
+}
+
+.is-resizing-layout,
+.is-resizing-layout * {
+  cursor: col-resize !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+@media (min-width: 901px) {
+  /* "Fit to screen": lift the fixed 1480px / 1120px caps and scale the side padding. */
+  :root[data-layout-width="fit"] .site-header-inner,
+  :root[data-layout-width="fit"] .app-layout,
+  :root[data-layout-width="fit"] .species-page {
+    max-width: none;
+    padding-left: clamp(1.5rem, 2.5vw, 3rem);
+    padding-right: clamp(1.5rem, 2.5vw, 3rem);
+  }
+}
+
+@media (max-width: 900px) {
+  /* Single-column layout: no splitters, and page width already fits the screen. */
+  .layout-splitter,
+  .layout-controls {
+    display: none;
+  }
+}
+
+/* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
 
@@ -1525,8 +1653,14 @@ th.col-source {
 
 .species-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  gap: 1.75rem;
+  /* Gallery | splitter gutter | summary. --species-split (gallery fraction, set by
+     js/layout.js) is re-clamped to 0.3–0.7; the 0.535 default matches the old 1.15fr/1fr. */
+  grid-template-columns:
+    minmax(0, calc((100% - 1.75rem) * clamp(0.3, var(--species-split, 0.535), 0.7)))
+    1.75rem
+    minmax(0, 1fr);
+  column-gap: 0;
+  row-gap: 1.75rem;
   align-items: start;
   margin-bottom: 2rem;
 }
@@ -2610,6 +2744,7 @@ th.col-source {
   .header-actions,
   .col-save,
   .save-btn,
+  .layout-splitter,
   .species-topbar,
   .gallery-header,
   .gallery-nav,

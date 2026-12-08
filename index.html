@@ -6,6 +6,26 @@
   <meta name="media-base-url" content="">
   <title>Front Range Plant Wiki</title>
   <link rel="stylesheet" href="styles/main.css">
+  <script>
+    // Apply saved layout (see js/layout.js) before first paint to avoid a width flash.
+    // CSS clamps these values; js/layout.js re-validates them on load.
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('undaunted-garden-layout-v1') || 'null');
+        if (!s || typeof s !== 'object') return;
+        var root = document.documentElement;
+        if (s.widthMode === 'fit') root.setAttribute('data-layout-width', 'fit');
+        if (typeof s.sidebarWidth === 'number' && isFinite(s.sidebarWidth)) {
+          root.style.setProperty('--sidebar-width', s.sidebarWidth + 'px');
+        }
+        if (typeof s.speciesSplit === 'number' && isFinite(s.speciesSplit)) {
+          root.style.setProperty('--species-split', String(s.speciesSplit));
+        }
+      } catch (e) {
+        // Storage unavailable or corrupt: keep the default layout.
+      }
+    })();
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -26,6 +46,10 @@
         <button id="copy-list-btn" class="btn btn-secondary" type="button">Copy List</button>
         <button id="export-csv-btn" class="btn btn-secondary" type="button">Export CSV</button>
         <button id="open-key-btn" class="btn btn-secondary" type="button">Key &amp; Notes</button>
+        <div class="layout-controls" role="group" aria-label="Page layout">
+          <button id="layout-fit-toggle" class="btn btn-secondary" type="button" aria-pressed="false" title="Use the full window width instead of a fixed maximum width">Fit to screen</button>
+          <button id="layout-reset-btn" class="btn-icon layout-reset-btn" type="button" aria-label="Reset layout" title="Reset layout (page width, sidebar width, photo split)" disabled>&#8634;</button>
+        </div>
       </div>
     </div>
   </header>
@@ -139,6 +163,21 @@
         </details>
       </form>
     </aside>
+
+    <div
+      id="sidebar-splitter"
+      class="layout-splitter sidebar-splitter"
+      data-splitter="sidebar"
+      role="separator"
+      tabindex="0"
+      aria-orientation="vertical"
+      aria-controls="filter-sidebar"
+      aria-label="Resize filter sidebar"
+      aria-valuemin="200"
+      aria-valuemax="480"
+      aria-valuenow="250"
+      title="Drag or use arrow keys to resize. Double-click to reset."
+    ></div>
 
     <main class="main-content">
       <div class="toolbar">
