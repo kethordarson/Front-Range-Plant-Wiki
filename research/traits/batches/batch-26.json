@@ -1,0 +1,2262 @@
+{
+  "koelreuteria-paniculata": {
+    "researchScope": "species",
+    "nativeRange": "Eastern Asia: central and eastern China north to Liaoning (southern Manchuria), northern Vietnam and the Korean Peninsula (native status in Korea debated); Japanese populations are probably long-ago introductions (Trees and Shrubs Online). NCSU/MoBot give China, Japan, Korea. Not native to Colorado or North America.",
+    "habitat": [
+      "dry mountain river valleys",
+      "open forests",
+      "rocky mountain slopes",
+      "well-drained riversides (0-3,000 m)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7
+    ],
+    "grass": false,
+    "fallColor": true,
+    "fallColorNote": "Yellow to orange but variable: MoBot 'Leaf: Good Fall' yet 'yellow (quality variable)'; NCSU 'inconsistent and not particularly showy'; USU ornamental 'Fall Color: No' despite 'yellow to orange fall color' in its description.",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "NCSU: 'Nectar from the flowers attracts bees'; Attracts: Bees, Pollinators (tags: bee friendly, nectar plant, pollinator plant).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Well-drained; dry to medium moisture (MoBot); NCSU drainage Good, Moist, Occasionally Dry, Very Dry; USU poor-drainage tolerance Medium.",
+      "pH": "Acid to alkaline (NCSU lists acid, neutral and alkaline >8.0); USU: 'Adaptable to many different soil conditions, including high pH', alkalinity tolerance High.",
+      "fertility": "average"
+    },
+    "plantingMethods": [
+      "transplant-mature",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Set the root ball slightly above grade with no backfill over it: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper (CSU GN #633/#636; general tree guidance, not species-specific).",
+      "amendment": "Generally not needed: backfill amended to ~5% organic matter by volume is acceptable, but 25-50% is a common mistake that keeps roots in the hole and holds excess water (CSU GN #633, general tree guidance).",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper); drought-tolerant species are not drought-tolerant until roots establish; in dry Colorado winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635, general tree guidance).",
+      "season": "Container stock spring, summer or fall; B&B best in cool spring or fall weather; bare-root only in early spring before leaf-out (CSU GN #633, general tree guidance). Late-summer/early-fall planting can succeed if irrigation is available until the ground freezes (CSU GN #635)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Koelreuteria paniculata",
+        "url": "https://plants.ces.ncsu.edu/plants/koelreuteria-paniculata/"
+      },
+      {
+        "id": "s2",
+        "title": "Utah State Univ. Extension Tree Browser: Goldenraintree",
+        "url": "https://extension.usu.edu/treebrowser/catalog/goldenraintree"
+      },
+      {
+        "id": "s3",
+        "title": "Missouri Botanical Garden Plant Finder: Koelreuteria paniculata",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=286815"
+      },
+      {
+        "id": "s4",
+        "title": "Colorado Tree Coalition, Find a Tree: Goldenraintree (Koelreuteria paniculata)",
+        "url": "https://www.coloradotrees.org/find/goldenraintree"
+      },
+      {
+        "id": "s5",
+        "title": "Trees and Shrubs Online (International Dendrology Society): Koelreuteria paniculata",
+        "url": "https://www.treesandshrubsonline.org/articles/koelreuteria/koelreuteria-paniculata/"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "s7",
+        "title": "Front Range Tree Recommendation List 2024 (ASLA/CNGA/Colorado Tree Coalition/CSU Extension/DBG/CSFS)",
+        "url": "https://www.coloradotrees.org/s/2024_FrontRangeTreeRecoList_Final3_digital_accessible.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s9",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s10",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      },
+      {
+        "id": "s11",
+        "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (county-hosted copy)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s5",
+        "s1",
+        "s3"
+      ],
+      "habitat": [
+        "s5"
+      ],
+      "flowering": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "bloomMonths": [
+        "s4",
+        "s2",
+        "s3",
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s3",
+        "s1",
+        "s2"
+      ],
+      "fallColorNote": [
+        "s3",
+        "s1",
+        "s2"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2",
+        "s8"
+      ],
+      "planting": [
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "growthRate": [
+        "s6",
+        "s2",
+        "s1"
+      ],
+      "seasonsToEstablish": [
+        "s9"
+      ]
+    },
+    "needsReview": [
+      "notes/invasive: data/plants.json has invasive=null and no statusNotes, but NCSU says it 'self-seeds easily', 'can escape cultivation and naturalize' and 'is currently on the National Park Service, Mid-Atlantic Exotic Plant Management Team Invasive Plant List'; the 2024 Front Range Tree Recommendation List comments 'Reseeds aggressively'. Consider flagging it (it is not on the 2020 Colorado noxious weed list incl. Watch List).",
+      "growthRate: CSU 7.229 'M' and USU 'Medium' (USU text: 'Fairly slow growing') vs NCSU 'Rapid' ('medium to fast growth rate'); chose medium (Colorado source).",
+      "fallColor: true rests on MoBot 'Good Fall'; NCSU and USU call it inconsistent/not ornamental. Borderline.",
+      "bloomMonths: Colorado Tree Coalition 'late June to early July'; USU early June-early July; MoBot June-July; NCSU July; used Jun-Jul.",
+      "hostsBirds: no source documents bird use; left null.",
+      "plantingMethods: ranking is judgment; sources only say the tree is nursery-planted/transplants (see notes). transplant-mature = B&B/large container, transplant-seedling = small container stock.",
+      "planting.* and seasonsToEstablish are CSU general tree guidance (GN #633/#635/#636; GN #635: 1-in. caliper establishes in 12-18 months, 4-in. in 4-6 years), not species data."
+    ],
+    "notApplicable": [
+      "firstSeasonBloom"
+    ],
+    "notes": "Sapindaceae; not on the Japanese beetle reference lists. Colorado Tree Coalition: did not show ill effects in the record 2002 drought in western Colorado; most trees seen in Colorado landscapes are seedlings; no serious pests observed. CSU 7.229 lists it among large xeriscape trees (30 x 30 ft, M). 2024 Front Range Tree Recommendation List: water need 'l' (low), comment 'Reseeds aggressively' (rating column could not be read reliably from the PDF text). NCSU: weak wood (storm/winter damage), Verticillium wilt possible; NCSU Problems: Weak Wood, Weedy. Not listed on the 2020 Colorado noxious weed list (incl. Watch List). Planting: NCSU 'transplants and self-seeds easily'; USU transplant tolerance Medium."
+  },
+  "maackia-amurensis": {
+    "researchScope": "species",
+    "nativeRange": "Northeast Asia: the Amur River region/Manchuria (USU 'Native to Manchuria'; Trees and Shrubs Online 'Native of Manchuria'); MoBot 'Russia, eastern Asia'; NCSU 'China, Japan, and Korea' (Trees and Shrubs Online treats the Japanese plant as var. buergeri). Not native to Colorado or North America.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "No fall color: NCSU 'Deciduous Leaf Fall Color: Insignificant ... No fall color'; MoBot 'produce no fall color'; USU 'fall color green or brown', ornamental Fall Color: No.",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": "Nitrogen-fixing legume (Fabaceae): NCSU 'has the ability to fix nitrogen in the soil'; USU 'Fixes nitrogen'.",
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Average, medium-moisture, loose, well-drained soil; does not tolerate extreme wet or dry sites (NCSU; MoBot); NCSU drainage Good Drainage, Occasionally Dry; USU poor-drainage tolerance Medium.",
+      "pH": "USU alkalinity tolerance High; NCSU/MoBot give no pH ('adapts to a wide range of soil conditions').",
+      "fertility": "average"
+    },
+    "plantingMethods": [
+      "transplant-mature",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Set the root ball slightly above grade with no backfill over it: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper (CSU GN #633/#636; general tree guidance, not species-specific).",
+      "amendment": "Generally not needed: backfill amended to ~5% organic matter by volume is acceptable, but 25-50% is a common mistake that keeps roots in the hole and holds excess water (CSU GN #633, general tree guidance).",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper); drought-tolerant species are not drought-tolerant until roots establish; in dry Colorado winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635, general tree guidance).",
+      "season": "Container stock spring, summer or fall; B&B best in cool spring or fall weather; bare-root only in early spring before leaf-out (CSU GN #633, general tree guidance). Late-summer/early-fall planting can succeed if irrigation is available until the ground freezes (CSU GN #635)."
+    },
+    "growthRate": "slow",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Maackia amurensis",
+        "url": "https://plants.ces.ncsu.edu/plants/maackia-amurensis/"
+      },
+      {
+        "id": "s2",
+        "title": "Utah State Univ. Extension Tree Browser: Maackia, Amur",
+        "url": "https://extension.usu.edu/treebrowser/catalog/maackia-amur"
+      },
+      {
+        "id": "s3",
+        "title": "Missouri Botanical Garden Plant Finder: Maackia amurensis",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=280635"
+      },
+      {
+        "id": "s4",
+        "title": "Trees and Shrubs Online (International Dendrology Society): Maackia amurensis",
+        "url": "https://www.treesandshrubsonline.org/articles/maackia/maackia-amurensis/"
+      },
+      {
+        "id": "s5",
+        "title": "Front Range Tree Recommendation List 2024 (ASLA/CNGA/Colorado Tree Coalition/CSU Extension/DBG/CSFS)",
+        "url": "https://www.coloradotrees.org/s/2024_FrontRangeTreeRecoList_Final3_digital_accessible.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s2",
+        "s4",
+        "s3",
+        "s1"
+      ],
+      "flowering": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s3",
+        "s2",
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "soilHealth": [
+        "s1",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2",
+        "s6"
+      ],
+      "planting": [
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "growthRate": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "seasonsToEstablish": [
+        "s7"
+      ]
+    },
+    "needsReview": [
+      "nativeRange: sources differ - USU/Trees and Shrubs Online say Manchuria, MoBot 'Russia, eastern Asia', NCSU adds Japan and Korea; Japanese plants may be var. buergeri. No native-habitat description found (habitat null).",
+      "bloomMonths: MoBot June; USU June-July; NCSU 'late spring, early summer'; no Colorado source; used Jun-Jul.",
+      "hostsBirds / beneficialInsects: no source documents wildlife use (flowers are fragrant pea flowers, but no pollinator statement found); left null.",
+      "soilPreferences.pH: only USU's 'Alkalinity: High' tolerance rating; no pH range found.",
+      "plantingMethods: ranking is judgment; sources only say the tree is nursery-planted/transplants (see notes). transplant-mature = B&B/large container, transplant-seedling = small container stock.",
+      "planting.* and seasonsToEstablish are CSU general tree guidance (GN #633/#635/#636; GN #635: 1-in. caliper establishes in 12-18 months, 4-in. in 4-6 years), not species data."
+    ],
+    "notApplicable": [
+      "firstSeasonBloom"
+    ],
+    "notes": "Fabaceae (legume); not on the Japanese beetle reference lists. Growth rate: NCSU 'Slow', USU 'Low', MoBot 'slow-to-moderate'. USU: tolerant of Utah valley conditions (poor soil, heat, some drought), transplanting tolerance High; NCSU 'transplants easily'. Prune in summer after flowering - winter pruning bleeds (NCSU, MoBot). 2024 Front Range Tree Recommendation List: water need 'l-m' (rating column not reliably readable from PDF text). No pest problems known (NCSU, MoBot). No invasiveness noted by any source consulted."
+  },
+  "morus-alba-m-rubra": {
+    "researchScope": "species",
+    "nativeRange": "Two species. M. alba (white mulberry): native to China (FEIS, MoBot), introduced to North America in the 1600s and now naturalized across almost all of the US, including eastern Colorado riparian forest (FEIS). M. rubra (red mulberry): eastern North America - Massachusetts and southern Ontario west to SE Minnesota, south to Iowa, SE Nebraska, central Kansas, western Oklahoma, central Texas and Florida (FEIS, NPIN). Neither is native to Colorado.",
+    "habitat": null,
+    "flowering": "inconspicuous",
+    "bloomMonths": [
+      3,
+      4,
+      5
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Not ornamental for either species: USU 'Fall Color: No' for both; M. alba 'an unattractive yellow' (MoBot), NCSU Cream/Tan, Colorado Tree Coalition 'yellow but is not particularly showy'; M. rubra yellow (NCSU, MoBot, USU 'light yellow').",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Both species: fruit eaten by many birds. M. rubra: wood ducks, bluebirds, indigo buntings, gray catbirds, kingbirds, towhees, orioles, thrashers, tanagers, woodpeckers and others (FEIS); NPIN Fruit-birds. M. alba: fruit eaten by birds; general cover, foraging and nesting habitat for many birds, recommended shelterbelt tree for Great Plains wildlife; birds glean insects from foliage (FEIS). Birds also spread the seed (FEIS).",
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Best in moist, well-drained soil (MoBot, NCSU for both); both tolerate drought and, per USU, poor drainage (tolerance High for both).",
+      "pH": "Wide: M. alba acid to alkaline (NCSU), 'including alkaline ones' (MoBot); M. rubra 'tolerates a wide range of soil pH' (FEIS), NPIN CaCO3 tolerance Medium; USU alkalinity tolerance High for both.",
+      "fertility": "rich"
+    },
+    "plantingMethods": [
+      "transplant-mature",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Set the root ball slightly above grade with no backfill over it: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper (CSU GN #633/#636; general tree guidance, not species-specific).",
+      "amendment": "Generally not needed: backfill amended to ~5% organic matter by volume is acceptable, but 25-50% is a common mistake that keeps roots in the hole and holds excess water (CSU GN #633, general tree guidance).",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper); drought-tolerant species are not drought-tolerant until roots establish; in dry Colorado winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635, general tree guidance).",
+      "season": "Container stock spring, summer or fall; B&B best in cool spring or fall weather; bare-root only in early spring before leaf-out (CSU GN #633, general tree guidance). Late-summer/early-fall planting can succeed if irrigation is available until the ground freezes (CSU GN #635)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Morus alba",
+        "url": "https://plants.ces.ncsu.edu/plants/morus-alba/"
+      },
+      {
+        "id": "s2",
+        "title": "NC State Extension Plant Toolbox: Morus rubra",
+        "url": "https://plants.ces.ncsu.edu/plants/morus-rubra/"
+      },
+      {
+        "id": "s3",
+        "title": "Utah State Univ. Extension Tree Browser: Mulberry, White",
+        "url": "https://extension.usu.edu/treebrowser/catalog/mulberry-white"
+      },
+      {
+        "id": "s4",
+        "title": "Utah State Univ. Extension Tree Browser: Mulberry, Red",
+        "url": "https://extension.usu.edu/treebrowser/catalog/mulberry-red"
+      },
+      {
+        "id": "s5",
+        "title": "Missouri Botanical Garden Plant Finder: Morus alba",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=282726"
+      },
+      {
+        "id": "s6",
+        "title": "Missouri Botanical Garden Plant Finder: Morus rubra",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=282738"
+      },
+      {
+        "id": "s7",
+        "title": "USFS Fire Effects Information System (FEIS): Morus alba (Stone 2009)",
+        "url": "https://www.fs.usda.gov/database/feis/plants/tree/moralb/all.html"
+      },
+      {
+        "id": "s8",
+        "title": "USFS Fire Effects Information System (FEIS): Morus rubra (Sullivan 1993)",
+        "url": "https://www.fs.usda.gov/database/feis/plants/tree/morrub/all.html"
+      },
+      {
+        "id": "s9",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Morus rubra",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=MORU2"
+      },
+      {
+        "id": "s10",
+        "title": "Colorado Tree Coalition, Find a Tree: Fruitless mulberry (Morus alba)",
+        "url": "https://www.coloradotrees.org/find/mulberryfruitless"
+      },
+      {
+        "id": "s11",
+        "title": "Front Range Tree Recommendation List 2024 (ASLA/CNGA/Colorado Tree Coalition/CSU Extension/DBG/CSFS)",
+        "url": "https://www.coloradotrees.org/s/2024_FrontRangeTreeRecoList_Final3_digital_accessible.pdf"
+      },
+      {
+        "id": "s12",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s13",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s14",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      },
+      {
+        "id": "s15",
+        "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (county-hosted copy)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s7",
+        "s5",
+        "s8",
+        "s9"
+      ],
+      "flowering": [
+        "s5",
+        "s6",
+        "s3",
+        "s4",
+        "s1"
+      ],
+      "bloomMonths": [
+        "s5",
+        "s6",
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "grass": [
+        "s1",
+        "s2"
+      ],
+      "fallColor": [
+        "s3",
+        "s4",
+        "s5",
+        "s10"
+      ],
+      "fallColorNote": [
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s1",
+        "s2",
+        "s10"
+      ],
+      "hostsBirds": [
+        "s7",
+        "s8",
+        "s9",
+        "s1",
+        "s2"
+      ],
+      "birdsNote": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s8",
+        "s9"
+      ],
+      "plantingMethods": [
+        "s3",
+        "s4",
+        "s12"
+      ],
+      "planting": [
+        "s12",
+        "s13",
+        "s14"
+      ],
+      "growthRate": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s7"
+      ],
+      "seasonsToEstablish": [
+        "s13"
+      ]
+    },
+    "needsReview": [
+      "notes/invasive: data/plants.json invasive='Aggressive', statusNotes 'M. alba self-seeds widely' - consistent with sources (NCSU: M. alba 'can become weedy', Wisconsin lists it as noxious/invasive and restricts it; FEIS: naturalized nationwide, concern over hybridization with native red mulberry). NCSU/MoBot also call M. rubra weedy/self-seeding. Neither is on the 2020 Colorado noxious weed list (incl. Watch List).",
+      "bloomMonths: M. alba Mar-Apr (MoBot, NCSU, USU); M. rubra Mar-Apr (MoBot) or Apr-May (NCSU); NPIN gives Mar-Aug for M. rubra. No Colorado source; used Mar-May to cover both species.",
+      "beneficialInsects: M. rubra is a larval host for mourning cloak (NPIN) and sometimes red admiral (NCSU), but nothing comparable was found for M. alba (wind-pollinated per FEIS; NCSU names only silkworm) - null under the multi-species rule.",
+      "soilHealth: MoBot says M. alba has been planted for erosion control and windbreaks, but FEIS says M. rubra 'is not noted as a soil stabilizer due to its shallow roots' - null under the multi-species rule.",
+      "habitat: native habitat of M. alba in China not found (sources describe only where it naturalizes); M. rubra: floodplain/cove forests, often understory (FEIS), shaded woods, stream banks, ravines (NPIN). Null under the multi-species rule.",
+      "fallColor: false = yellow but not ornamental for both; pilot set mild-yellow Celtis to true, so the threshold question applies here too.",
+      "soilPreferences.fertility: 'rich' from MoBot ('rich, moist, well-drained soils' for both) and NCSU (M. rubra 'does not do well in poor soil'); both tolerate a wide range of soils.",
+      "plantingMethods: ranking is judgment; sources only say the tree is nursery-planted/transplants (see notes). transplant-mature = B&B/large container, transplant-seedling = small container stock.",
+      "planting.* and seasonsToEstablish are CSU general tree guidance (GN #633/#635/#636; GN #635: 1-in. caliper establishes in 12-18 months, 4-in. in 4-6 years), not species data."
+    ],
+    "notApplicable": [
+      "firstSeasonBloom"
+    ],
+    "notes": "Multi-species entry; values given only where true for both. Moraceae; neither species is on the Japanese beetle reference lists. Growth: NCSU 'Rapid' and USU 'High' for both; FEIS/MoBot fast for M. alba. Both usually dioecious; male (fruitless) trees avoid messy, staining fruit (USU, MoBot, NCSU). In Colorado: Colorado Tree Coalition's fruitless mulberry page (male M. alba) - very tolerant of soil type, alkalinity and drought; well-established fruitless mulberries showed no ill effects in the 2002 drought; dense growth needs regular pruning. The 2024 Front Range Tree Recommendation List includes only M. alba 'Chaparral' (water need 'm'; comment 'Weeping form; some dieback') - M. rubra is not listed. M. alba hybridizes with M. rubra (FEIS, NCSU). USU: transplanting tolerance High for both."
+  },
+  "phellodendron-amurense": {
+    "researchScope": "species",
+    "nativeRange": "Northeast Asia: Russian Far East (Amur River region), northern and eastern China, Manchuria, Korea and Japan (NCSU; MoBot 'Northern China, Korea, Japan'; USU; Trees and Shrubs Online). Not native to Colorado or North America; introduced to the US in 1856 and invasive in parts of the Northeast and Midwest (NCSU).",
+    "habitat": [
+      "moist soils of river valleys (Amur River valley)"
+    ],
+    "flowering": "inconspicuous",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": true,
+    "fallColorNote": "Yellow (USU 'yellow fall color', ornamental Fall Color: Yes; NCSU 'yellow to bronze'), though MoBot calls it 'an undistinguished yellow'.",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Fruit: NCSU 'The drupes attract birds, squirrels, and other small mammals' (Attracts: Songbirds). Female trees only; the black drupes persist into winter (NCSU, MoBot, USU). Bird dispersal of these fruits is part of why it spreads.",
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Moist, well-drained soils preferred (NCSU; MoBot 'fertile, humusy, medium moisture, well-drained loams', 'prefers consistently moist soils'); drought-tolerant once established (NCSU, MoBot); USU drought tolerance High, poor-drainage tolerance Medium; NCSU also lists wet-soil tolerance.",
+      "pH": "Acid to alkaline (NCSU lists acid, neutral and alkaline >8.0); USU alkalinity tolerance High.",
+      "fertility": "rich"
+    },
+    "plantingMethods": [
+      "transplant-mature",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Set the root ball slightly above grade with no backfill over it: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper (CSU GN #633/#636; general tree guidance, not species-specific).",
+      "amendment": "Generally not needed: backfill amended to ~5% organic matter by volume is acceptable, but 25-50% is a common mistake that keeps roots in the hole and holds excess water (CSU GN #633, general tree guidance).",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper); drought-tolerant species are not drought-tolerant until roots establish; in dry Colorado winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635, general tree guidance).",
+      "season": "Container stock spring, summer or fall; B&B best in cool spring or fall weather; bare-root only in early spring before leaf-out (CSU GN #633, general tree guidance). Late-summer/early-fall planting can succeed if irrigation is available until the ground freezes (CSU GN #635)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Phellodendron amurense",
+        "url": "https://plants.ces.ncsu.edu/plants/phellodendron-amurense/"
+      },
+      {
+        "id": "s2",
+        "title": "Utah State Univ. Extension Tree Browser: Corktree, Amur",
+        "url": "https://extension.usu.edu/treebrowser/catalog/corktree-amur"
+      },
+      {
+        "id": "s3",
+        "title": "Missouri Botanical Garden Plant Finder: Phellodendron amurense",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=286760"
+      },
+      {
+        "id": "s4",
+        "title": "Trees and Shrubs Online (International Dendrology Society): Phellodendron amurense",
+        "url": "https://www.treesandshrubsonline.org/articles/phellodendron/phellodendron-amurense/"
+      },
+      {
+        "id": "s5",
+        "title": "Front Range Tree Recommendation List 2024 (ASLA/CNGA/Colorado Tree Coalition/CSU Extension/DBG/CSFS)",
+        "url": "https://www.coloradotrees.org/s/2024_FrontRangeTreeRecoList_Final3_digital_accessible.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      },
+      {
+        "id": "s9",
+        "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (county-hosted copy)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3",
+        "s2",
+        "s4"
+      ],
+      "habitat": [
+        "s1",
+        "s3"
+      ],
+      "flowering": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s2",
+        "s1",
+        "s3"
+      ],
+      "fallColorNote": [
+        "s2",
+        "s1",
+        "s3"
+      ],
+      "hostsBirds": [
+        "s1"
+      ],
+      "birdsNote": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s6"
+      ],
+      "planting": [
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "growthRate": [
+        "s1",
+        "s2"
+      ],
+      "seasonsToEstablish": [
+        "s7"
+      ]
+    },
+    "needsReview": [
+      "notes/invasive: data/plants.json invasive='Aggressive', statusNotes 'invasive in the Northeast US' - consistent and slightly understated: NCSU says it is 'reported as invasive in Illinois, New York, Pennsylvania, and Virginia' and 'listed as a noxious weed in the Midwest'; MoBot says it is a noxious weed in one or more Midwestern states and spreads into native hardwood forests in the Northeast. Not on the 2020 Colorado noxious weed list (incl. Watch List). Female trees seed; NCSU suggests male cultivars ('Macho', 'Shademaster').",
+      "habitat: only 'moist soils along the Amur River' (NCSU) / 'indigenous to moist soils in the valley of the Amur River' (MoBot); no fuller native-habitat description found.",
+      "fallColor: true on USU 'Fall Color: Yes'; MoBot calls it undistinguished. Borderline.",
+      "bloomMonths: NCSU May-June; MoBot May-June; USU late May-early June; no Colorado source.",
+      "soilPreferences.fertility: 'rich' from MoBot 'fertile, humusy'; NCSU says it is adaptable to different soil types.",
+      "plantingMethods: ranking is judgment; sources only say the tree is nursery-planted/transplants (see notes). transplant-mature = B&B/large container, transplant-seedling = small container stock.",
+      "planting.* and seasonsToEstablish are CSU general tree guidance (GN #633/#635/#636; GN #635: 1-in. caliper establishes in 12-18 months, 4-in. in 4-6 years), not species data."
+    ],
+    "notApplicable": [
+      "firstSeasonBloom"
+    ],
+    "notes": "Rutaceae; not on the Japanese beetle reference lists. Dioecious: only female trees fruit and self-seed (MoBot, NCSU); USU notes males are usually planted to avoid messy, strong-smelling fruit. NCSU: 'The shallow wide-spreading root system makes this tree easy to transplant'; reproduces by seed or resprouting. Corky bark gives winter interest. No serious pests (NCSU, MoBot, USU). 2024 Front Range Tree Recommendation List: water need 'm' (rating column not reliably readable from PDF text). Growth: NCSU and USU 'Medium'."
+  },
+  "picea-omorika": {
+    "researchScope": "species",
+    "nativeRange": "Endemic to a small area of the NW Balkans: western Serbia and eastern Bosnia and Herzegovina around the middle Drina River (Tara and neighbouring mountains), ~200 km2; rare and considered vulnerable (EUFORGEN) (Gymnosperm DB, EUFORGEN, MoBot, NCSU). Not native to Colorado or North America.",
+    "habitat": [
+      "steep, usually north-facing mountain slopes, cliffs and ravines (about 400-1,700 m)",
+      "chiefly limestone (calcareous) rocky soils; occasionally wet soils with alder",
+      "pure stands or mixed forest with Norway spruce, silver fir, Scots and black pine, and beech",
+      "cool, humid sites with frequent fog and deep snow cover"
+    ],
+    "flowering": "none",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Needled evergreen (NCSU 'Needled Evergreen'); USU Tree Browser 'Fall Color: No' - no color change.",
+    "japaneseBeetle": {
+      "attracts": false,
+      "resistant": true
+    },
+    "hostsBirds": true,
+    "birdsNote": "NCSU: 'The seed cones are a food source for birds and small mammals. The tree provides a habitat and nesting site' (play value: wildlife cover/habitat, food source, nesting; attracts songbirds). MoBot: 'Attracts: Birds'.",
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay"
+      ],
+      "drainage": "Well-drained (NCSU 'Good Drainage', also 'Moist'; MoBot 'average, medium moisture, well-drained soils'); Colorado Tree Coalition: 'Prefers a deep, moist, and well-drained soil'; USU poor-drainage tolerance Low.",
+      "pH": "Wide: NCSU lists acid, neutral and alkaline (>8.0); Colorado Tree Coalition: 'Unlike most evergreens, this spruce does well in alkaline soil as well as acidic'; native on limestone soils (MoBot, Gymnosperm DB); USU alkalinity tolerance Medium.",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "transplant-mature"
+    ],
+    "planting": {
+      "depth": "Set the root flare at or just above grade: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper; no backfill over the root ball (CSU GN #636/#633; CSU general tree guidance, not species-specific).",
+      "amendment": "Generally not needed: backfill amended to ~5% organic matter by volume is acceptable, 25-50% is a common mistake that 'helps containerize the roots' (CSU GN #633; CSU general tree guidance). Colorado Tree Coalition: 'Fertilization is not required'.",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper per irrigation); drought-tolerant species are not drought-tolerant until roots establish; in dry Colorado winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635; CSU general tree guidance). CSU 7.403 (all evergreens): avoid swales/soggy spots, mulch the whole planting area, keep it free of sod, and give supplemental water during winter dry spells. Colorado Tree Coalition: fall plantings need 'consistent weekly watering' to keep needles from drying, plus a good soaking before the ground freezes in late fall.",
+      "season": "Colorado Tree Coalition: planting 'is best accomplished in early spring'; early fall is acceptable with weekly watering. Container stock spring through early fall if irrigation can be provided until the ground freezes (CSU GN #635); B&B best in cool spring or fall; bare-root only in early spring and some evergreens transplant poorly bare-root (CSU GN #633; CSU general tree guidance)."
+    },
+    "growthRate": "slow",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Picea omorika",
+        "url": "https://plants.ces.ncsu.edu/plants/picea-omorika/"
+      },
+      {
+        "id": "s2",
+        "title": "Missouri Botanical Garden Plant Finder: Picea omorika",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=h220"
+      },
+      {
+        "id": "s3",
+        "title": "The Gymnosperm Database (conifers.org): Picea omorika",
+        "url": "https://www.conifers.org/pi/Picea_omorika.php"
+      },
+      {
+        "id": "s4",
+        "title": "EUFORGEN species page: Serbian spruce (Picea omorika)",
+        "url": "https://www.euforgen.org/species/picea-omorika"
+      },
+      {
+        "id": "s5",
+        "title": "Utah State Univ. Extension Tree Browser: Spruce, Serbian",
+        "url": "https://extension.usu.edu/treebrowser/catalog/spruce-serbian"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Tree Coalition, Find a Tree: Spruce, Serbian (Picea omorika)",
+        "url": "https://www.coloradotrees.org/find/serbianspruce"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension Fact Sheet 7.403, Evergreen Trees (Table 1, Recommended evergreen trees for Colorado; watering/maintenance text)",
+        "url": "https://extension.colostate.edu/resource/evergreen-trees/"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      },
+      {
+        "id": "s9",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s10",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s11",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook - '20 Woody Plants Resistant to Adult Japanese Beetle Feeding'",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s12",
+        "title": "Front Range Tree Recommendation List (CNGA/ASLA/Colorado Tree Coalition/CSU Extension, (c) 2010), Evergreen table",
+        "url": "https://adams.extension.colostate.edu/wp-content/uploads/sites/67/2021/06/Front-Range-Tree-Recommendation-List.pdf"
+      },
+      {
+        "id": "s13",
+        "title": "Front Range Tree Recommendation List 2024 (ASLA/CNGA/Colorado Tree Coalition/CSU Extension/DBG/CSFS)",
+        "url": "https://www.coloradotrees.org/s/2024_FrontRangeTreeRecoList_Final3_digital_accessible.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "habitat": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "flowering": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s5"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s5"
+      ],
+      "japaneseBeetle": [
+        "s11"
+      ],
+      "hostsBirds": [
+        "s1",
+        "s2"
+      ],
+      "birdsNote": [
+        "s1",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "plantingMethods": [
+        "s9",
+        "s10"
+      ],
+      "planting": [
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "growthRate": [
+        "s1",
+        "s5"
+      ],
+      "seasonsToEstablish": [
+        "s10"
+      ]
+    },
+    "needsReview": [
+      "growthRate: NCSU 'Slow' (tag 'slow growing') and USU Tree Browser 'Low'; the Gymnosperm DB (citing Johnson 1993) calls it 'fast-growing to a height of about 15 m'. No Colorado source gives a rate. Chose slow.",
+      "japaneseBeetle is a genus-level match (APHIS resistant list '14. Spruce Picea spp.'); attracts=false inferred from the resistant listing per owner rule.",
+      "soilPreferences: Front Range Tree Recommendation List (2010) rates Serbian spruce 'B' (conditionally recommended) with water need 'm-h' (medium-high) - it is not a low-water conifer; NCSU 'heat intolerant', prefers cool summers; Colorado Tree Coalition says plant on sites protected from winter wind.",
+      "soilPreferences.fertility null: Gymnosperm DB (Johnson 1993) says 'tolerant of poor soils' and CTC says fertilization is not required, but no source states a preference.",
+      "plantingMethods: nursery stock only; smaller stock is ranked first because CSU GN #635 gives shorter root establishment for small caliper (1 in.: 12-18 months vs 4 in.: 4-6 years). No source supports direct seeding in a garden (NCSU's 'Recommended Propagation Strategy: Seed' is nursery propagation), so seed methods are omitted.",
+      "seasonsToEstablish '1–3' and planting.* are CSU general tree guidance (GN #635: root establishment ~1-1.5 yr per inch of caliper; 1-2 in. caliper stock = 1-3 yr), not species data."
+    ],
+    "notApplicable": [
+      "bloomMonths",
+      "firstSeasonBloom"
+    ],
+    "notes": "Gymnosperm (Pinaceae): flowering 'none' (NCSU/MoBot 'Non-flowering'; NCSU pollination Apr-Jun refers to cones). Not covered in CSU 7.403 (Evergreen Trees) or CSU 7.229; the Front Range Tree Recommendation List (2010; s12) rates it B (Conditionally Recommended), water need m-h. Colorado Tree Coalition: does well in full sun to partial shade on sites protected from winter wind; too much shade makes it thin and leggy; white pine weevil is the notable pest (destroys the leader); aphids, mites, scale, budworm possible. NCSU/MoBot: monitor for aphids, spider mites, budworms, borers; may be susceptible to honey fungus; deer resistant, tolerates urban conditions, intolerant of salt spray; hardy zones 4-7. Endangered/protected in its native range (NCSU, Gymnosperm DB). Self-check: re-read NCSU (s1) - confirmed Growth Rate 'Slow', Soil pH 'Acid (<6.0) / Alkaline (>8.0) / Neutral (6.0-8.0)' and the wildlife-value sentence; re-read CTC (s6) - confirmed 'does well in alkaline soil as well as acidic' and early-spring planting. 2024 Front Range Tree Recommendation List: Serbian spruce listed, water need 'm-h' (rating column not reliably readable from PDF text). (s13)"
+  },
+  "pinus-leucodermis": {
+    "researchScope": "species",
+    "nativeRange": "Mountains of the Balkan Peninsula and southern Italy: Albania, Bosnia and Herzegovina, Bulgaria, Greece, Italy, Kosovo, Montenegro, North Macedonia and Serbia (Gymnosperm DB; NCSU 'Balkans, Italy and Greece'; MoBot). Not native to Colorado; CSU 7.403 lists Bosnian pine among recommended evergreen trees for Colorado.",
+    "habitat": [
+      "high mountains, about 900-2,500 m, up to the alpine timberline (often with mountain pine)",
+      "dry, sunny rocky slopes on calcareous (limestone, dolomite) or occasionally ultramafic soils",
+      "mixed stands with Scots, Macedonian and black pine, or with fir and beech (Italy); pure stands on steep dry rocky south slopes"
+    ],
+    "flowering": "none",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Needled evergreen (NCSU); USU Tree Browser 'Fall Color: No'; needles remain 5-6 years (USU).",
+    "japaneseBeetle": {
+      "attracts": false,
+      "resistant": true
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "NCSU: supports imperial moth (Eacles imperialis) larvae ('one brood per season ... April-October in the south'). Wind-pollinated; no nectar value.",
+    "soilHealth": "EUFORGEN: strong colonizing potential makes it suitable for reforesting extensive dry, high-altitude areas and for 'stabilizing soil in mountainous regions'.",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay",
+        "rocky/gravelly"
+      ],
+      "drainage": "Well-drained (NCSU 'Good Drainage'; MoBot 'moist, well-drained loams ... Avoid poorly-drained wet soils'); USU poor-drainage tolerance Low.",
+      "pH": "Alkaline-tolerant: native on limestone/dolomite soils (Gymnosperm DB, EUFORGEN 'rocky, calcareous soils', MoBot 'dry limestone soils'); USU alkalinity tolerance High. NCSU gives no pH attribute.",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "transplant-mature"
+    ],
+    "planting": {
+      "depth": "Set the root flare at or just above grade: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper; no backfill over the root ball (CSU GN #636/#633; CSU general tree guidance, not species-specific).",
+      "amendment": "Generally not needed: backfill amended to ~5% organic matter by volume is acceptable, 25-50% is a common mistake that 'helps containerize the roots' (CSU GN #633; CSU general tree guidance).",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper per irrigation); drought-tolerant species are not drought-tolerant until roots establish; in dry Colorado winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635; CSU general tree guidance). CSU 7.403 (all evergreens): avoid swales/soggy spots, mulch the whole planting area, keep it free of sod, and give supplemental water during winter dry spells.",
+      "season": "Container stock spring through early fall if irrigation can be provided until the ground freezes (CSU GN #635); B&B best in cool spring or fall; bare-root only in early spring and some evergreens transplant poorly bare-root (CSU GN #633; CSU general tree guidance)."
+    },
+    "growthRate": "slow",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Pinus heldreichii",
+        "url": "https://plants.ces.ncsu.edu/plants/pinus-heldreichii/"
+      },
+      {
+        "id": "s2",
+        "title": "Missouri Botanical Garden Plant Finder: Pinus heldreichii (Bosnian pine)",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=285051"
+      },
+      {
+        "id": "s3",
+        "title": "The Gymnosperm Database (conifers.org): Pinus heldreichii",
+        "url": "https://www.conifers.org/pi/Pinus_heldreichii.php"
+      },
+      {
+        "id": "s4",
+        "title": "EUFORGEN species page: Bosnian pine (Pinus heldreichii)",
+        "url": "https://www.euforgen.org/species/pinus-heldreichii"
+      },
+      {
+        "id": "s5",
+        "title": "Utah State Univ. Extension Tree Browser: Pine, Bosnian",
+        "url": "https://extension.usu.edu/treebrowser/catalog/pine-bosnian"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension Fact Sheet 7.403, Evergreen Trees (Table 1, Recommended evergreen trees for Colorado; watering/maintenance text)",
+        "url": "https://extension.colostate.edu/resource/evergreen-trees/"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s9",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s10",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook - '20 Woody Plants Resistant to Adult Japanese Beetle Feeding'",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s11",
+        "title": "Front Range Tree Recommendation List (CNGA/ASLA/Colorado Tree Coalition/CSU Extension, (c) 2010), Evergreen table",
+        "url": "https://adams.extension.colostate.edu/wp-content/uploads/sites/67/2021/06/Front-Range-Tree-Recommendation-List.pdf"
+      },
+      {
+        "id": "s12",
+        "title": "Front Range Tree Recommendation List 2024 (ASLA/CNGA/Colorado Tree Coalition/CSU Extension/DBG/CSFS)",
+        "url": "https://www.coloradotrees.org/s/2024_FrontRangeTreeRecoList_Final3_digital_accessible.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "habitat": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "flowering": [
+        "s2",
+        "s5"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s5"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s5"
+      ],
+      "japaneseBeetle": [
+        "s10"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilHealth": [
+        "s4"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "plantingMethods": [
+        "s8",
+        "s9"
+      ],
+      "planting": [
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "growthRate": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "seasonsToEstablish": [
+        "s9"
+      ]
+    },
+    "needsReview": [
+      "identity: data/plants.json botanical is Pinus heldreichii (book name P. leucodermis). MoBot: 'Pinus leucodermis is now considered to be synonymous with this species'; the Front Range Tree Recommendation List calls it 'Bosnian var. leucodermis'. All sources used are for P. heldreichii.",
+      "growthRate: NCSU 'Slow', USU 'Low', EUFORGEN 'slow-growing' - consistent; no Colorado rate found.",
+      "soilPreferences.fertility 'lean' is inferred from native-site descriptions (EUFORGEN 'poor soils', rocky calcareous sites); MoBot recommends 'moist, well-drained loams' in cultivation.",
+      "hostsBirds null: NCSU only tags 'Attracts: Songbirds' / 'wildlife friendly' with no documented food or cover use.",
+      "beneficialInsects rests only on NCSU's generic imperial-moth line (repeated on many NCSU pine pages; broods described 'in the south'); may not apply on the Front Range. Wind-pollinated; no nectar value.",
+      "japaneseBeetle is a genus-level match (APHIS resistant list '15. Pine Pinus spp.'); attracts=false inferred from the resistant listing per owner rule.",
+      "notes: CSU 2.915 says pine wilt mainly kills pines exotic to the US but names only Scots, Austrian and mugo; Bosnian pine's susceptibility is not stated.",
+      "plantingMethods: nursery stock only; smaller stock is ranked first because CSU GN #635 gives shorter root establishment for small caliper (1 in.: 12-18 months vs 4 in.: 4-6 years). No source supports direct seeding in a garden (NCSU's 'Recommended Propagation Strategy: Seed' is nursery propagation), so seed methods are omitted.",
+      "seasonsToEstablish '1–3' and planting.* are CSU general tree guidance (GN #635: root establishment ~1-1.5 yr per inch of caliper; 1-2 in. caliper stock = 1-3 yr), not species data."
+    ],
+    "notApplicable": [
+      "bloomMonths",
+      "firstSeasonBloom"
+    ],
+    "notes": "Gymnosperm (Pinaceae): flowering 'none' (MoBot 'Non-flowering'; USU 'Flowers: No'). NCSU's 'Flower Value To Gardener: Showy' and flower colors describe the purple-blue seed cones and yellow pollen cones (noted for 'decorative purple cones'), not flowers. Front Range: CSU 7.403 lists the species (20' x 12') and cultivars 'Emerald Arrow', 'Iseli Fastigiate' and 'Mint Truffle'; the Front Range Tree Recommendation List (2010; s11) rates it A (Generally Recommended), water need m. USU: 'Not common in Utah, but should be planted more; tough'; salt tolerance High, drought tolerance High, shade intolerant. Hardiness: NCSU zones 6a-8b, MoBot 3-8, USU 5-7, Gymnosperm DB zone 5. Problems (NCSU/MoBot): tip blight, rusts, rots; pine needle scale; sawflies, moths, beetles, bagworms, borers; wind damage. Very long-lived (a tree in Pollino NP, Italy, dated >1,200 years; Gymnosperm DB). Self-check: re-read NCSU (s1) - confirmed Growth Rate 'Slow', Soil Texture 'Clay / Loam (Silt) / Sand / Shallow Rocky' and the imperial moth line; re-read EUFORGEN (s4) - confirmed 'slow-growing' and 'stabilizing soil in mountainous regions'. 2024 Front Range Tree Recommendation List: Pinus heldreichii (Bosnian) and 'Emerald Arrow' listed, water need 'm', comment 'often listed as P. leucodermis (synonym)'. (s12)"
+  },
+  "pinus-mugo": {
+    "researchScope": "species",
+    "nativeRange": "Mountains of central and southern Europe: the Alps, Carpathians, Pyrenees and Balkan ranges, from France and Germany to Ukraine, Romania and Bulgaria (Gymnosperm DB, EUFORGEN, NCSU, MoBot). Not native to Colorado; naturalized in parts of Canada and the northern US (Gymnosperm DB).",
+    "habitat": [
+      "high subalpine zone at and above timberline (about 1,400-2,500 m, to 2,700 m), forming extensive low scrub",
+      "exposed alpine and subalpine slopes, rocky and snowy sites, avalanche tracks",
+      "peat bogs, sand dunes and poor soils"
+    ],
+    "flowering": "none",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Needled evergreen; needles persist many years and 'may become yellow-green in winter' (NCSU); USU Tree Browser 'Fall Color: No'.",
+    "japaneseBeetle": {
+      "attracts": false,
+      "resistant": true
+    },
+    "hostsBirds": true,
+    "birdsNote": "Cover only: NCSU 'This plant provides shelter for mammals and birds' (play value: wildlife cover/habitat).",
+    "beneficialInsects": true,
+    "insectsNote": "NCSU: supports imperial moth (Eacles imperialis) larvae ('one brood per season ... April-October in the south'). Wind-pollinated; no nectar value.",
+    "soilHealth": "Used to protect soil against erosion and retard avalanching in its native range (NCSU, Gymnosperm DB); EUFORGEN: its extensive root system resists avalanches and rockslides and it plays 'a crucial role in ... soil stabilization' in high mountains.",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay"
+      ],
+      "drainage": "Well-drained: NCSU 'moist, well-drained loam or sandy soils ... avoid wet or poorly drained soils'; MoBot likewise; USU poor-drainage tolerance Medium. CSU 7.414 rates mugo cultivars for low soil moisture ('L').",
+      "pH": "Wide: NCSU lists acid, neutral and alkaline (>8.0); USU alkalinity tolerance High.",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "transplant-mature"
+    ],
+    "planting": {
+      "depth": "Set the root flare at or just above grade: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper; no backfill over the root ball (CSU GN #636/#633; CSU general tree guidance, not species-specific).",
+      "amendment": "Generally not needed: backfill amended to ~5% organic matter by volume is acceptable, 25-50% is a common mistake that 'helps containerize the roots' (CSU GN #633; CSU general tree guidance). CSU 7.414 (evergreen shrub beds): where soils are mostly clay, or too sandy, mix coarse organic matter (3-5 cu yd per 1,000 sq ft) 8-10 in. deep, and mulch after planting.",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper per irrigation); drought-tolerant species are not drought-tolerant until roots establish; in dry Colorado winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635; CSU general tree guidance). CSU 7.403 (all evergreens): avoid swales/soggy spots, mulch the whole planting area, keep it free of sod, and give supplemental water during winter dry spells. Once established CSU 7.414 rates mugo cultivars low soil moisture; most evergreen shrubs still benefit from winter watering in dry spells (CSU 7.414).",
+      "season": "Container stock spring through early fall if irrigation can be provided until the ground freezes (CSU GN #635); B&B best in cool spring or fall; bare-root only in early spring and some evergreens transplant poorly bare-root (CSU GN #633; CSU general tree guidance). Easy to transplant; normally no taproot (NCSU)."
+    },
+    "growthRate": "slow",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Pinus mugo",
+        "url": "https://plants.ces.ncsu.edu/plants/pinus-mugo/"
+      },
+      {
+        "id": "s2",
+        "title": "Missouri Botanical Garden Plant Finder: Pinus mugo",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=284978"
+      },
+      {
+        "id": "s3",
+        "title": "The Gymnosperm Database (conifers.org): Pinus mugo",
+        "url": "https://www.conifers.org/pi/Pinus_mugo.php"
+      },
+      {
+        "id": "s4",
+        "title": "EUFORGEN species page: Mountain pine (Pinus mugo)",
+        "url": "https://www.euforgen.org/species/pinus-mugo"
+      },
+      {
+        "id": "s5",
+        "title": "Utah State Univ. Extension Tree Browser: Pine, Mugo or Swiss Mountain",
+        "url": "https://extension.usu.edu/treebrowser/catalog/pine-mugo-swiss-mountain"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension Fact Sheet 7.414, Evergreen Shrubs (Table 1, narrow-leaved evergreen shrubs; drainage and soil text)",
+        "url": "https://extension.colostate.edu/resource/evergreen-shrubs/"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension Fact Sheet 7.403, Evergreen Trees (Table 1, Recommended evergreen trees for Colorado; watering/maintenance text)",
+        "url": "https://extension.colostate.edu/resource/evergreen-trees/"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs (Table 4, shrubs for xeriscapes)",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "s9",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      },
+      {
+        "id": "s10",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s11",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s12",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook - '20 Woody Plants Resistant to Adult Japanese Beetle Feeding'",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s13",
+        "title": "CSU Extension Fact Sheet 2.915, Pine Wilt Disease (Atkins, Davis, Stewart; reviewed Aug 2025)",
+        "url": "https://extension.colostate.edu/resource/pine-wilt-disease/"
+      },
+      {
+        "id": "s14",
+        "title": "Front Range Tree Recommendation List (CNGA/ASLA/Colorado Tree Coalition/CSU Extension, (c) 2010), Evergreen table",
+        "url": "https://adams.extension.colostate.edu/wp-content/uploads/sites/67/2021/06/Front-Range-Tree-Recommendation-List.pdf"
+      },
+      {
+        "id": "s15",
+        "title": "Front Range Tree Recommendation List 2024 (ASLA/CNGA/Colorado Tree Coalition/CSU Extension/DBG/CSFS)",
+        "url": "https://www.coloradotrees.org/s/2024_FrontRangeTreeRecoList_Final3_digital_accessible.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "habitat": [
+        "s3",
+        "s4"
+      ],
+      "flowering": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s5"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s5"
+      ],
+      "japaneseBeetle": [
+        "s12"
+      ],
+      "hostsBirds": [
+        "s1"
+      ],
+      "birdsNote": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilHealth": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s5",
+        "s6"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s10",
+        "s11"
+      ],
+      "planting": [
+        "s1",
+        "s6",
+        "s7",
+        "s9",
+        "s10",
+        "s11"
+      ],
+      "growthRate": [
+        "s1",
+        "s4",
+        "s6"
+      ],
+      "seasonsToEstablish": [
+        "s11"
+      ]
+    },
+    "needsReview": [
+      "growthRate: CSU 7.414 (Colorado) rates all five listed mugo cultivars 'S' (slow), but these are dwarf cultivars, not the species; NCSU 'Slow' and EUFORGEN 'one of the slowest growing trees in Europe' agree; USU Tree Browser says 'Medium'. Chose slow.",
+      "notes: CSU 2.915 (Pine Wilt) names mugo among 'popular landscape pines ... susceptible to infection by the nematode'; NCSU/MoBot add pine needle scale, sawflies, tip blight, rust and rot.",
+      "soilPreferences.fertility 'lean' is inferred from native-site descriptions (EUFORGEN 'poor soils'; Gymnosperm DB 'growth on strongly nutrient-limited sites' for the P. mugo complex); NCSU tags it 'poor soil tolerant' but recommends moist loam.",
+      "planting.amendment: CSU 7.414's bed amendment for shrubs (3-5 cu yd organic matter per 1,000 sq ft) differs from CSU GN #633's tree advice not to heavily amend backfill; choose by whether it is planted as a shrub bed or a single tree.",
+      "beneficialInsects rests only on NCSU's generic imperial-moth line (repeated on many NCSU pine pages; broods described 'in the south'); may not apply on the Front Range. Wind-pollinated; no nectar value.",
+      "japaneseBeetle is a genus-level match (APHIS resistant list '15. Pine Pinus spp.'); attracts=false inferred from the resistant listing per owner rule.",
+      "plantingMethods: nursery stock only; smaller stock is ranked first because CSU GN #635 gives shorter root establishment for small caliper (1 in.: 12-18 months vs 4 in.: 4-6 years). No source supports direct seeding in a garden (NCSU's 'Recommended Propagation Strategy: Seed' is nursery propagation), so seed methods are omitted.",
+      "seasonsToEstablish '1–3' and planting.* are CSU general tree guidance (GN #635: root establishment ~1-1.5 yr per inch of caliper; 1-2 in. caliper stock = 1-3 yr), not species data."
+    ],
+    "notApplicable": [
+      "bloomMonths",
+      "firstSeasonBloom"
+    ],
+    "notes": "Gymnosperm (Pinaceae): flowering 'none' (NCSU 'No flowers'; MoBot 'Non-flowering'). Very variable: dwarf cultivars 2-5 ft (NCSU) to trees to ~25 ft or more; the database record is category Tree. Front Range: listed in CSU 7.229 xeriscape shrubs ('Many forms and growth habits'), CSU 7.414 (cultivars 'Big Tuna', 'Mops', 'Pumilio', 'Slowmound', 'White Bud': growth S, soil moisture L, sun) and CSU 7.403 (species 'Variable', 'Tannenbaum' 12' x 6'); Front Range Tree Recommendation List (2010; s14) rates mugo ('Big Tuna', 'Tannenbaum') A, water need l-m. Pine wilt: CSU 2.915 (s13) lists mugo as susceptible to the pine wilt nematode, a threat in eastern and western Colorado. Other problems (NCSU/MoBot): pine needle scale, sawflies, moths, borers, tip blight, rust, rot; wind damage. Prune annually in late winter to keep it compact (NCSU, MoBot). Deer resistant; tolerates drought, pollution and salt (NCSU). Self-check: re-read NCSU (s1) - confirmed Growth Rate 'Slow', 'provides shelter for mammals and birds' and 'protects the soil from erosion'; re-read CSU 7.414 (s6) - confirmed mugo cultivars 'S / L / S'. 2024 Front Range Tree Recommendation List: mugo 'Tannenbaum' listed, water need 'l-m'. (s15)"
+  },
+  "pinus-nigra": {
+    "researchScope": "species",
+    "nativeRange": "Southern Europe, NW Africa and Asia Minor: from Spain, France (incl. Corsica) and Italy through Austria and the Balkans to Romania, Ukraine (Crimea), Cyprus and Turkey, plus Morocco and Algeria; several subspecies (Gymnosperm DB, NCSU, EUFORGEN). Not native to Colorado; naturalized in parts of the eastern US (Gymnosperm DB).",
+    "habitat": [
+      "mainly lower montane zones (about 100-1,900 m depending on subspecies), often in mountains and hills",
+      "pure or mixed stands, especially with Scots pine; with Lebanon cedar in the Taurus",
+      "soils from acidic to basic, very tolerant of chalk/limestone; subsp. salzmannii on sandy or rocky well-drained soils",
+      "dry, cold and windy sites (wind- and drought-resistant)"
+    ],
+    "flowering": "none",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Needled evergreen; needles retained up to 4 years (NCSU); USU Tree Browser 'Fall Color: No'.",
+    "japaneseBeetle": {
+      "attracts": false,
+      "resistant": true
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "NCSU: supports imperial moth (Eacles imperialis) larvae ('one brood per season ... April-October in the south'). Wind-pollinated; no nectar value.",
+    "soilHealth": "EUFORGEN: because of its resistance to pollution and soil erosion it is frequently used in reforestation as a windbreak 'or to control soil erosion and landslides'.",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay"
+      ],
+      "drainage": "Well-drained (NCSU 'Good Drainage', 'Moist', 'Occasionally Dry'; MoBot 'deep, moist, well-drained soils'); tolerates clay (NCSU, MoBot) and heavy soils (CSFS Westminster study); USU poor-drainage tolerance Low.",
+      "pH": "Wide, alkaline-tolerant: NCSU lists acid, neutral and alkaline (>8.0); USU alkalinity tolerance High; 'generally very tolerant of chalk and limestone' and native soils 'from acidic to basic' (Gymnosperm DB).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "transplant-mature"
+    ],
+    "planting": {
+      "depth": "Set the root flare at or just above grade: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper; no backfill over the root ball (CSU GN #636/#633; CSU general tree guidance, not species-specific).",
+      "amendment": "Generally not needed: backfill amended to ~5% organic matter by volume is acceptable, 25-50% is a common mistake that 'helps containerize the roots' (CSU GN #633; CSU general tree guidance).",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper per irrigation); drought-tolerant species are not drought-tolerant until roots establish; in dry Colorado winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635; CSU general tree guidance). CSU 7.403 (all evergreens): avoid swales/soggy spots, mulch the whole planting area, keep it free of sod, and give supplemental water during winter dry spells.",
+      "season": "Container stock spring through early fall if irrigation can be provided until the ground freezes (CSU GN #635); B&B best in cool spring or fall; bare-root only in early spring and some evergreens transplant poorly bare-root (CSU GN #633; CSU general tree guidance). Easy to transplant (NCSU); 'tolerates transplanting, heavy soil types and urban conditions slightly better than the native ponderosa' (CSFS Westminster study)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Pinus nigra",
+        "url": "https://plants.ces.ncsu.edu/plants/pinus-nigra/"
+      },
+      {
+        "id": "s2",
+        "title": "Missouri Botanical Garden Plant Finder: Pinus nigra",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=284999"
+      },
+      {
+        "id": "s3",
+        "title": "The Gymnosperm Database (conifers.org): Pinus nigra",
+        "url": "https://www.conifers.org/pi/Pinus_nigra.php"
+      },
+      {
+        "id": "s4",
+        "title": "EUFORGEN species page: Black pine (Pinus nigra)",
+        "url": "https://www.euforgen.org/species/pinus-nigra"
+      },
+      {
+        "id": "s5",
+        "title": "Utah State Univ. Extension Tree Browser: Pine, Austrian",
+        "url": "https://extension.usu.edu/treebrowser/catalog/pine-austrian"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado State Forest Service (Wood & Poulson 2017), Growth Rates of Common Urban Trees in Westminster, Colorado (Table 3, evergreens)",
+        "url": "https://csfs.colostate.edu/wp-content/uploads/2017/08/FINAL-Growth-Rate-Study-2016-02Aug2017.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension Fact Sheet 2.915, Pine Wilt Disease (Atkins, Davis, Stewart; reviewed Aug 2025)",
+        "url": "https://extension.colostate.edu/resource/pine-wilt-disease/"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension Fact Sheet 7.403, Evergreen Trees (Table 1, Recommended evergreen trees for Colorado; watering/maintenance text)",
+        "url": "https://extension.colostate.edu/resource/evergreen-trees/"
+      },
+      {
+        "id": "s9",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      },
+      {
+        "id": "s10",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s11",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s12",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook - '20 Woody Plants Resistant to Adult Japanese Beetle Feeding'",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s13",
+        "title": "Front Range Tree Recommendation List (CNGA/ASLA/Colorado Tree Coalition/CSU Extension, (c) 2010), Evergreen table",
+        "url": "https://adams.extension.colostate.edu/wp-content/uploads/sites/67/2021/06/Front-Range-Tree-Recommendation-List.pdf"
+      },
+      {
+        "id": "s14",
+        "title": "Colorado State Forest Service news (Sept 12, 2017), Study Identifies Fastest-Growing Trees for Front Range",
+        "url": "https://csfs.colostate.edu/2017/09/12/study-identifies-fastest-growing-trees-front-range/"
+      },
+      {
+        "id": "s15",
+        "title": "Front Range Tree Recommendation List 2024 (ASLA/CNGA/Colorado Tree Coalition/CSU Extension/DBG/CSFS)",
+        "url": "https://www.coloradotrees.org/s/2024_FrontRangeTreeRecoList_Final3_digital_accessible.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "habitat": [
+        "s3",
+        "s4"
+      ],
+      "flowering": [
+        "s2",
+        "s5"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s5"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s5"
+      ],
+      "japaneseBeetle": [
+        "s12"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilHealth": [
+        "s4"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s10",
+        "s11"
+      ],
+      "planting": [
+        "s1",
+        "s6",
+        "s8",
+        "s9",
+        "s10",
+        "s11"
+      ],
+      "growthRate": [
+        "s1",
+        "s5",
+        "s6",
+        "s14"
+      ],
+      "seasonsToEstablish": [
+        "s11"
+      ]
+    },
+    "needsReview": [
+      "growthRate: NCSU and USU say 'Medium'. Colorado: the CSFS Westminster study (24 yr, Front Range) says Austrian and ponderosa pines 'grew quickly' (0.40 in. diameter/yr, pooled; 'no significant difference' between them) and the CSFS news release says Austrian pine 'ranked high in the evergreen category as a fast-growing tree'; EUFORGEN calls it 'fast-growing'. CSU 7.229 rates ponderosa 'M', so medium was kept; owner may prefer fast.",
+      "notes: Pine wilt - CSU 2.915 says susceptible hosts are 'typically ... Scots pine (P. sylvestris) and Austrian pine (P. nigra)', which can die within ~3 weeks of symptoms, and advises to 'limit future planting of the highly susceptible Austrian and Scots pines'. Diplodia - CSU 2.915 says Diplodia tip blight 'commonly affects the same host species' but 'has rarely been observed in Colorado' (contrary to the brief's expectation); NCSU/MoBot list Sphaeropsis (Diplodia) tip blight and Dothistroma needle blight as major problems elsewhere.",
+      "hostsBirds null: NCSU tags 'Attracts: Songbirds' and MoBot 'Attracts: Birds', but no source documents a specific food or cover use.",
+      "beneficialInsects rests only on NCSU's generic imperial-moth line (repeated on many NCSU pine pages; broods described 'in the south'); may not apply on the Front Range. Wind-pollinated; no nectar value.",
+      "japaneseBeetle is a genus-level match (APHIS resistant list '15. Pine Pinus spp.'); attracts=false inferred from the resistant listing per owner rule.",
+      "plantingMethods: nursery stock only; smaller stock is ranked first because CSU GN #635 gives shorter root establishment for small caliper (1 in.: 12-18 months vs 4 in.: 4-6 years). No source supports direct seeding in a garden (NCSU's 'Recommended Propagation Strategy: Seed' is nursery propagation), so seed methods are omitted.",
+      "seasonsToEstablish '1–3' and planting.* are CSU general tree guidance (GN #635: root establishment ~1-1.5 yr per inch of caliper; 1-2 in. caliper stock = 1-3 yr), not species data."
+    ],
+    "notApplicable": [
+      "bloomMonths",
+      "firstSeasonBloom"
+    ],
+    "notes": "Gymnosperm (Pinaceae): flowering 'none' (MoBot 'Non-flowering'; USU 'Flowers: No'); NCSU 'Flower Bloom Time: Spring' / 'late April to May' refers to pollen and seed cones. Front Range: CSU 7.403 lists Austrian pine and cultivars 'Arnold Sentinel', 'Frank', 'Oregon Green'; Front Range Tree Recommendation List (2010; s13) rates it A, water need m (that list predates current pine-wilt advice). CSFS Westminster study (s6): grew about as fast as ponderosa over 24 years; 'pine wilt nematode has been documented in this area since 2008 and could impact growth and survival of exotic pines, including Austrian'. CSU 2.915 (s7): pine wilt is lethal and 'a threat in both eastern and western Colorado'; Austrian is one of the most susceptible hosts; CSU advises limiting new plantings unless trees can be protected by injections; Diplodia tip blight 'has rarely been observed in Colorado'. USU: widely planted in the West and 'fairly disease- and insect-free in Utah'; salt and drought tolerance High. Other pests (NCSU): Zimmerman pine moth, pine needle scale, sawflies, adelgids, aphids, spruce mites. Self-check: re-read NCSU (s1) - confirmed Growth Rate 'Medium' and soil pH acid/neutral/alkaline; re-read CSU 2.915 (s7) - confirmed 'limit future planting of the highly susceptible Austrian and Scots pines' and 'Diplodia tip blight, as well, has rarely been observed in Colorado'. 2024 Front Range Tree Recommendation List: Austrian pine 'Oregon Green' (comment 'Some Zimmerman pine moth') and columnar 'Arnold's Sentinel', 'Frank' listed, water need 'm'; the species itself is not listed. (s15)"
+  },
+  "pinus-parviflora": {
+    "researchScope": "species",
+    "nativeRange": "Japan (Honshu, Shikoku, Kyushu; var. pentaphylla in S Hokkaido and N-central Honshu) and Korea (Ulleung Island) (Gymnosperm DB; NCSU 'Japan and Korea'; MoBot text). Not native to Colorado or North America.",
+    "habitat": [
+      "mountain forests at about 200-1,800 m (type variety) and 300-2,500 m in Honshu (var. pentaphylla)",
+      "subalpine zones of Japan, where it is a characteristic pine with Korean pine",
+      "sunny rocky slopes (var. pentaphylla, 60-800 m in Hokkaido)"
+    ],
+    "flowering": "none",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Needled evergreen (NCSU; MoBot 'Leaf: Evergreen'); USU Tree Browser 'Fall Color: No'.",
+    "japaneseBeetle": {
+      "attracts": false,
+      "resistant": true
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "NCSU: supports imperial moth (Eacles imperialis) larvae ('one brood per season ... April-October in the south'). Wind-pollinated; no nectar value.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Good drainage essential: NCSU 'Good Drainage' and 'relatively few problems when planted in an area with cooler temperatures and good drainage'; MoBot 'medium moisture, well-drained soils ... Tolerant of a variety of soil types, including poor soils, as long as the drainage is good'; USU poor-drainage tolerance Low.",
+      "pH": "NCSU tags 'acidic soils tolerant' and 'alkaline soils tolerant'; USU alkalinity tolerance Medium.",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "transplant-mature"
+    ],
+    "planting": {
+      "depth": "Set the root flare at or just above grade: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper; no backfill over the root ball (CSU GN #636/#633; CSU general tree guidance, not species-specific).",
+      "amendment": "Generally not needed: backfill amended to ~5% organic matter by volume is acceptable, 25-50% is a common mistake that 'helps containerize the roots' (CSU GN #633; CSU general tree guidance).",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper per irrigation); drought-tolerant species are not drought-tolerant until roots establish; in dry Colorado winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635; CSU general tree guidance). CSU 7.403 (all evergreens): avoid swales/soggy spots, mulch the whole planting area, keep it free of sod, and give supplemental water during winter dry spells.",
+      "season": "Container stock spring through early fall if irrigation can be provided until the ground freezes (CSU GN #635); B&B best in cool spring or fall; bare-root only in early spring and some evergreens transplant poorly bare-root (CSU GN #633; CSU general tree guidance)."
+    },
+    "growthRate": "slow",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Pinus parviflora",
+        "url": "https://plants.ces.ncsu.edu/plants/pinus-parviflora/"
+      },
+      {
+        "id": "s2",
+        "title": "Missouri Botanical Garden Plant Finder: Pinus parviflora",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=284968"
+      },
+      {
+        "id": "s3",
+        "title": "The Gymnosperm Database (conifers.org): Pinus parviflora",
+        "url": "https://www.conifers.org/pi/Pinus_parviflora.php"
+      },
+      {
+        "id": "s4",
+        "title": "Utah State Univ. Extension Tree Browser: Pine, Japanese White",
+        "url": "https://extension.usu.edu/treebrowser/catalog/pine-japanese-white"
+      },
+      {
+        "id": "s5",
+        "title": "CSU Extension Fact Sheet 7.403, Evergreen Trees (Table 1, Recommended evergreen trees for Colorado; watering/maintenance text)",
+        "url": "https://extension.colostate.edu/resource/evergreen-trees/"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s9",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook - '20 Woody Plants Resistant to Adult Japanese Beetle Feeding'",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s10",
+        "title": "Front Range Tree Recommendation List 2024 (ASLA/CNGA/Colorado Tree Coalition/CSU Extension/DBG/CSFS)",
+        "url": "https://www.coloradotrees.org/s/2024_FrontRangeTreeRecoList_Final3_digital_accessible.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "habitat": [
+        "s3"
+      ],
+      "flowering": [
+        "s2",
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s4"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "japaneseBeetle": [
+        "s9"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "plantingMethods": [
+        "s7",
+        "s8"
+      ],
+      "planting": [
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "growthRate": [
+        "s1",
+        "s4"
+      ],
+      "seasonsToEstablish": [
+        "s8"
+      ]
+    },
+    "needsReview": [
+      "growthRate: NCSU 'Slow' and USU 'Low' agree; no Colorado source covers this species (not in CSU 7.403, CSU 7.229 or the Front Range Tree Recommendation List).",
+      "nativeRange: MoBot's summary line says 'Southern and central Japan, China' but its own text, NCSU and the Gymnosperm DB say Japan and Korea; China not used.",
+      "hostsBirds null: NCSU's only bird attribute is 'Attracts: Hummingbirds', which is implausible for a wind-pollinated pine and is not explained; ignored.",
+      "soilPreferences.texture null: NCSU gives no texture attribute and MoBot only says tolerant of 'a variety of soil types'.",
+      "beneficialInsects rests only on NCSU's generic imperial-moth line (repeated on many NCSU pine pages; broods described 'in the south'); may not apply on the Front Range. Wind-pollinated; no nectar value.",
+      "japaneseBeetle is a genus-level match (APHIS resistant list '15. Pine Pinus spp.'); attracts=false inferred from the resistant listing per owner rule.",
+      "notes: CSU 2.915 says pine wilt mainly kills pines exotic to the US but names only Scots, Austrian and mugo; Japanese white pine's susceptibility is not stated.",
+      "plantingMethods: nursery stock only; smaller stock is ranked first because CSU GN #635 gives shorter root establishment for small caliper (1 in.: 12-18 months vs 4 in.: 4-6 years). No source supports direct seeding in a garden (NCSU's 'Recommended Propagation Strategy: Seed' is nursery propagation), so seed methods are omitted.",
+      "seasonsToEstablish '1–3' and planting.* are CSU general tree guidance (GN #635: root establishment ~1-1.5 yr per inch of caliper; 1-2 in. caliper stock = 1-3 yr), not species data."
+    ],
+    "notApplicable": [
+      "bloomMonths",
+      "firstSeasonBloom"
+    ],
+    "notes": "Gymnosperm (Pinaceae): flowering 'none' (MoBot 'Non flowering'; USU 'Flowers: No'); NCSU flower attributes describe the cones. Five-needle (white) pine; reddish-brown cones persist up to 6-7 years (MoBot, USU). Prefers cool-summer climates; dislikes heat and humidity of the deep South (NCSU, MoBot); hardy zones 4-7 (NCSU, USU), 5-7 (MoBot). NCSU tags drought-, salt- and urban-tolerant, deer resistant; wind damage prone. USU: 'Desirable and could be planted more in Utah'; salt tolerance High, drought tolerance Medium. Many glaucous cultivars ('Glauca', 'Brevifolia', 'Kokonoe' etc.); popular bonsai. No Colorado-specific source found. Self-check: re-read NCSU (s1) - confirmed Growth Rate 'Slow', Soil Drainage 'Good Drainage' and the 'acidic soils tolerant alkaline soils tolerant' tags; re-read USU (s4) - confirmed Growth Rate 'Low', Alkalinity 'Medium'. Not on the 2024 Front Range Tree Recommendation List. (s10)"
+  },
+  "pinus-sylvestris": {
+    "researchScope": "species",
+    "nativeRange": "Across northern Eurasia, the world's most widespread pine: from Scotland, Scandinavia and Spain east through Europe, Turkey and the Caucasus to Siberia, Mongolia and NE China (Gymnosperm DB, JRC Atlas, NCSU). Not native to Colorado; widely naturalized in the northeastern and north-central US and Canada (NCSU, Gymnosperm DB).",
+    "habitat": [
+      "boreal and montane pine forests, from sea level in the north to about 2,400-2,600 m in southern mountains",
+      "sunny to partly shaded, usually nutrient-poor sites, including the poorest sandy soils",
+      "pioneer on recently disturbed ground; also acid highland moors",
+      "dry slopes and sandy soils (var. mongolica in Mongolia/Siberia)"
+    ],
+    "flowering": "none",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Needled evergreen; needles stay ~3 years and may turn yellow-green in winter (USU); USU Tree Browser 'Fall Color: No'.",
+    "japaneseBeetle": {
+      "attracts": false,
+      "resistant": true
+    },
+    "hostsBirds": true,
+    "birdsNote": "NCSU: 'Birds and small mammals enjoy this tree as a habitat and as a source of food'; pine grosbeaks feed on the buds (play value: wildlife cover/habitat, food source; tag 'bird friendly').",
+    "beneficialInsects": true,
+    "insectsNote": "NCSU: supports imperial moth (Eacles imperialis) larvae ('one brood per season ... April-October in the south'). Wind-pollinated; no nectar value.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay"
+      ],
+      "drainage": "Well-drained (NCSU 'Good Drainage', 'Occasionally Dry'; MoBot 'as long as the drainage is good'); USU poor-drainage tolerance Low and chlorosis 'when overwatered'.",
+      "pH": "Prefers acidic: NCSU lists only 'Acid (<6.0)' and says best in 'well-drained, acidic soil'; MoBot 'moist, acidic, well-drained soils'. USU alkalinity tolerance Medium - 'shows some chlorosis ... when planted on our highest pH (most alkaline) soils'.",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "transplant-mature"
+    ],
+    "planting": {
+      "depth": "Set the root flare at or just above grade: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper; no backfill over the root ball (CSU GN #636/#633; CSU general tree guidance, not species-specific).",
+      "amendment": "Generally not needed: backfill amended to ~5% organic matter by volume is acceptable, 25-50% is a common mistake that 'helps containerize the roots' (CSU GN #633; CSU general tree guidance).",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper per irrigation); drought-tolerant species are not drought-tolerant until roots establish; in dry Colorado winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635; CSU general tree guidance). CSU 7.403 (all evergreens): avoid swales/soggy spots, mulch the whole planting area, keep it free of sod, and give supplemental water during winter dry spells. USU: avoid overwatering (chlorosis).",
+      "season": "Container stock spring through early fall if irrigation can be provided until the ground freezes (CSU GN #635); B&B best in cool spring or fall; bare-root only in early spring and some evergreens transplant poorly bare-root (CSU GN #633; CSU general tree guidance). Easily transplanted (NCSU)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Pinus sylvestris",
+        "url": "https://plants.ces.ncsu.edu/plants/pinus-sylvestris/"
+      },
+      {
+        "id": "s2",
+        "title": "Missouri Botanical Garden Plant Finder: Pinus sylvestris",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=285005"
+      },
+      {
+        "id": "s3",
+        "title": "The Gymnosperm Database (conifers.org): Pinus sylvestris",
+        "url": "https://www.conifers.org/pi/Pinus_sylvestris.php"
+      },
+      {
+        "id": "s4",
+        "title": "European Atlas of Forest Tree Species (EC JRC): Pinus sylvestris in Europe - distribution, habitat, usage and threats (Houston Durrant, de Rigo, Caudullo)",
+        "url": "https://forest.jrc.ec.europa.eu/media/atlas/Pinus_sylvestris.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "Utah State Univ. Extension Tree Browser: Pine, Scotch or Scots",
+        "url": "https://extension.usu.edu/treebrowser/catalog/pine-scotch-scots.php"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension Fact Sheet 2.915, Pine Wilt Disease (Atkins, Davis, Stewart; reviewed Aug 2025)",
+        "url": "https://extension.colostate.edu/resource/pine-wilt-disease/"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension Fact Sheet 7.403, Evergreen Trees (Table 1, Recommended evergreen trees for Colorado; watering/maintenance text)",
+        "url": "https://extension.colostate.edu/resource/evergreen-trees/"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      },
+      {
+        "id": "s9",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s10",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s11",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook - '20 Woody Plants Resistant to Adult Japanese Beetle Feeding'",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "s12",
+        "title": "Front Range Tree Recommendation List (CNGA/ASLA/Colorado Tree Coalition/CSU Extension, (c) 2010), Evergreen table",
+        "url": "https://adams.extension.colostate.edu/wp-content/uploads/sites/67/2021/06/Front-Range-Tree-Recommendation-List.pdf"
+      },
+      {
+        "id": "s13",
+        "title": "Front Range Tree Recommendation List 2024 (ASLA/CNGA/Colorado Tree Coalition/CSU Extension/DBG/CSFS)",
+        "url": "https://www.coloradotrees.org/s/2024_FrontRangeTreeRecoList_Final3_digital_accessible.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "habitat": [
+        "s3",
+        "s4"
+      ],
+      "flowering": [
+        "s2",
+        "s5"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s5"
+      ],
+      "fallColorNote": [
+        "s5"
+      ],
+      "japaneseBeetle": [
+        "s11"
+      ],
+      "hostsBirds": [
+        "s1"
+      ],
+      "birdsNote": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s9",
+        "s10"
+      ],
+      "planting": [
+        "s1",
+        "s5",
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "growthRate": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "seasonsToEstablish": [
+        "s10"
+      ]
+    },
+    "needsReview": [
+      "growthRate: NCSU 'Rapid' and MoBot 'fast-growing'; USU Tree Browser (intermountain West) says 'Medium'. No Colorado rate found. Chose fast.",
+      "soilPreferences.pH: NCSU and MoBot say it prefers acidic soil, while Front Range soils are alkaline; USU reports chlorosis on the most alkaline soils. Treat as a site risk.",
+      "soilPreferences.fertility 'lean' is from the native-habitat description (JRC: 'usually nutrient-poor sites'; outcompeted on fertile sites), not a garden recommendation; NCSU says it 'will tolerate ... poor soils and dry sites'.",
+      "notes: Pine wilt - CSU 2.915 says susceptible hosts are 'typically ... Scots pine (P. sylvestris) and Austrian pine (P. nigra)' and advises to 'limit future planting of the highly susceptible Austrian and Scots pines'. Diplodia - CSU 2.915 says it 'has rarely been observed in Colorado' (contrary to the brief's expectation); NCSU/MoBot list Sphaeropsis (Diplodia) tip blight as a problem elsewhere.",
+      "beneficialInsects rests only on NCSU's generic imperial-moth line (repeated on many NCSU pine pages; broods described 'in the south'); may not apply on the Front Range. Wind-pollinated; no nectar value.",
+      "japaneseBeetle is a genus-level match (APHIS resistant list '15. Pine Pinus spp.'); attracts=false inferred from the resistant listing per owner rule.",
+      "plantingMethods: nursery stock only; smaller stock is ranked first because CSU GN #635 gives shorter root establishment for small caliper (1 in.: 12-18 months vs 4 in.: 4-6 years). No source supports direct seeding in a garden (NCSU's 'Recommended Propagation Strategy: Seed' is nursery propagation), so seed methods are omitted.",
+      "seasonsToEstablish '1–3' and planting.* are CSU general tree guidance (GN #635: root establishment ~1-1.5 yr per inch of caliper; 1-2 in. caliper stock = 1-3 yr), not species data."
+    ],
+    "notApplicable": [
+      "bloomMonths",
+      "firstSeasonBloom"
+    ],
+    "notes": "Gymnosperm (Pinaceae): flowering 'none' (MoBot 'Non-flowering'; USU 'Flowers: No'); NCSU flower attributes describe the pollen and seed cones. Front Range: CSU 7.403 lists Scotch pine (40' x 25') and 'Fastigiata'; Front Range Tree Recommendation List (2010; s12) rates it B (Conditionally Recommended), water need m. Pine wilt: CSU 2.915 (s6) - Scots and Austrian are the typical highly susceptible hosts in Colorado, sometimes dying within 3 weeks of symptoms; CSU advises limiting new plantings unless preventive injections are practical; Diplodia tip blight 'has rarely been observed in Colorado'. Other pests (NCSU/MoBot): sawflies, moths, scale. Naturalized in the northeastern/north-central US (NCSU); MoBot's page carries an 'Invasive: Where is this species invasive in the US?' link. Distinctive orange upper bark; common Christmas tree. Self-check: re-read NCSU (s1) - confirmed Growth Rate 'Rapid', Soil pH 'Acid (<6.0)' and 'Birds and small mammals enjoy this tree as a habitat and as a source of food'; re-read JRC Atlas (s4) - confirmed 'usually nutrient-poor sites' and 'can grow on the poorest sandy soils'. 2024 Front Range Tree Recommendation List: Scotch pine listed, water need 'm', comment 'Pine wilt nematode (PWN)'. (s13)"
+  },
+  "pyrus-ussuriensis": {
+    "researchScope": "species",
+    "nativeRange": "Northeast Asia: NE China, Korea and the Ussuri region of the Russian Far East (Trees and Shrubs Online); USU 'Korea, China, and Japan' (Trees and Shrubs Online treats the Japanese plant as a variety). Not native to Colorado or North America.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "grass": false,
+    "fallColor": true,
+    "fallColorNote": "Red to reddish-purple, orange or yellow: Colorado Tree Coalition 'reddish-purple in the fall'; USU 'red-purple fall color', ornamental Fall Color: Yes; CSU 7.229 'turn yellow in fall'; NDSU 'orange to yellow'.",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "NDSU: 'Used for food by a wide variety of birds and mammals. Nesting site for songbirds.' (Fruit is a hard 1-1.5 in. pome; USU notes it is eaten by deer.)",
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "loamy"
+      ],
+      "drainage": "Requires well-drained soils, medium water (NDSU); USU poor-drainage tolerance Medium, drought tolerance High.",
+      "pH": "NDSU: pH 5.0-7.5, does not tolerate saline soils; but USU rates alkalinity tolerance High and the Colorado sources list no pH problem.",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-mature",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Set the root ball slightly above grade with no backfill over it: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper (CSU GN #633/#636; general tree guidance, not species-specific).",
+      "amendment": "Generally not needed: backfill amended to ~5% organic matter by volume is acceptable, but 25-50% is a common mistake that keeps roots in the hole and holds excess water (CSU GN #633, general tree guidance).",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper); drought-tolerant species are not drought-tolerant until roots establish; in dry Colorado winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635, general tree guidance).",
+      "season": "Container stock spring, summer or fall; B&B best in cool spring or fall weather; bare-root only in early spring before leaf-out (CSU GN #633, general tree guidance). Late-summer/early-fall planting can succeed if irrigation is available until the ground freezes (CSU GN #635)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Utah State Univ. Extension Tree Browser: Pear, Ussurian",
+        "url": "https://extension.usu.edu/treebrowser/catalog/pear-ussurian"
+      },
+      {
+        "id": "s2",
+        "title": "Colorado Tree Coalition, Find a Tree: Ussurian Pear (Pyrus ussuriensis)",
+        "url": "https://www.coloradotrees.org/find/pearussurian"
+      },
+      {
+        "id": "s3",
+        "title": "NDSU Extension, North Dakota Tree Handbook: Ussurian or Harbin Pear (III-91)",
+        "url": "https://www.ag.ndsu.edu/trees/handbook/th-3-91.pdf"
+      },
+      {
+        "id": "s4",
+        "title": "Trees and Shrubs Online (International Dendrology Society): Pyrus ussuriensis",
+        "url": "https://www.treesandshrubsonline.org/articles/pyrus/pyrus-ussuriensis/"
+      },
+      {
+        "id": "s5",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "s6",
+        "title": "Front Range Tree Recommendation List 2024 (ASLA/CNGA/Colorado Tree Coalition/CSU Extension/DBG/CSFS)",
+        "url": "https://www.coloradotrees.org/s/2024_FrontRangeTreeRecoList_Final3_digital_accessible.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s9",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s4",
+        "s1",
+        "s3"
+      ],
+      "flowering": [
+        "s5",
+        "s2",
+        "s1"
+      ],
+      "bloomMonths": [
+        "s2",
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s2",
+        "s1",
+        "s5",
+        "s3"
+      ],
+      "fallColorNote": [
+        "s2",
+        "s1",
+        "s5",
+        "s3"
+      ],
+      "hostsBirds": [
+        "s3"
+      ],
+      "birdsNote": [
+        "s3",
+        "s1"
+      ],
+      "soilPreferences": [
+        "s3",
+        "s1"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s7"
+      ],
+      "planting": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "growthRate": [
+        "s5",
+        "s1",
+        "s2"
+      ],
+      "seasonsToEstablish": [
+        "s8"
+      ]
+    },
+    "needsReview": [
+      "soilPreferences.pH: NDSU gives pH 5.0-7.5 and no saline tolerance, while USU rates alkalinity tolerance High; texture 'loamy' is from NDSU 'clay loam to sandy loam'.",
+      "japaneseBeetle: the reference lists only Pyrus communis (UNL, resistant); per the species rule it is not applied to P. ussuriensis.",
+      "habitat: no native-habitat description found (no NCSU, MoBot or NPIN page); left null.",
+      "bloomMonths: Colorado Tree Coalition 'April-May'; USU April-May. CTC adds that trees 'do not bloom fully for approximately 10 years'.",
+      "plantingMethods: ranking is judgment; sources only say the tree is nursery-planted/transplants (see notes). transplant-mature = B&B/large container, transplant-seedling = small container stock.",
+      "planting.* and seasonsToEstablish are CSU general tree guidance (GN #633/#635/#636; GN #635: 1-in. caliper establishes in 12-18 months, 4-in. in 4-6 years), not species data."
+    ],
+    "notApplicable": [
+      "firstSeasonBloom"
+    ],
+    "notes": "Rosaceae. Hardiest pear (zone 3; USU, CTC, NDSU); least susceptible of the pears to fireblight (CTC, USU). Colorado Tree Coalition: annual growth 12-18 in.; fruit small, greenish-yellow, grainy. CSU 7.229 lists it among small xeriscape trees (25 x 20 ft, M) and names 'Prairie Gem' (an NDSU selection, 'MorDak'). 2024 Front Range Tree Recommendation List: 'Prairie Gem', 'Mt. Frost', water need 'l-m', comment 'More cold hardy than P. calleryana' (rating column not reliably readable from PDF text). USU transplanting tolerance High. NDSU: used in farmstead/field windbreaks and riparian plantings; protect from rabbit, mouse and deer girdling/browsing. No invasiveness noted by any source consulted."
+  },
+  "quercus-macrocarpa": {
+    "researchScope": "species",
+    "nativeRange": "Central and eastern North America: Saskatchewan east to New Brunswick, southwest to Texas and north to Montana (NPIN); the most widely distributed North American oak, ranging farthest north (FEIS). Not native to Colorado: Colorado Tree Coalition says it 'is often thought to be native to Colorado, but Harrington's Manual of the Plants of Colorado does not include it'.",
+    "habitat": [
+      "prairie edges & oak savannas",
+      "open woods & woodlands",
+      "sandy ridges & dry calcareous/gravelly uplands",
+      "stream edges & floodplain terraces"
+    ],
+    "flowering": "inconspicuous",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Not ornamental: NCSU 'no fall color' (attributes Brown/Copper, Gold/Yellow); MoBot 'an undistinguished yellow-brown'; USU 'yellow to brown', ornamental Fall Color: No. NPIN marks 'Autumn Foliage: yes'.",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Acorns, cover and nest sites: acorns eaten by wild turkeys and woodpeckers (red-headed woodpeckers leave Kansas when crops fail); cover/roosting for sharp-tailed grouse and turkeys; cavities used by mountain bluebirds, white-breasted nuthatches and northern flickers; preferred by winter-foraging birds (FEIS). NPIN: songbirds, ground birds, substrate-insectivorous birds, Fruit-birds. NCSU: protection and nesting for numerous birds.",
+    "beneficialInsects": true,
+    "insectsNote": "Larval host for Edwards' hairstreak and Horace's duskywing (NPIN); NCSU adds banded, gray and white-M hairstreaks, Juvenal's duskywing and imperial moth (southern/eastern data); FEIS: bur oak savannas support rich moth communities.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Well-drained (NCSU Good Drainage; MoBot 'average, dry to medium, well-drained'); NPIN dry, moist or wet; FEIS: seedlings grow better in well-drained than saturated soil; USU drought tolerance High.",
+      "pH": "Neutral to alkaline: CSU 7.229 'Adapts to alkaline soils'; NCSU neutral and alkaline (>8.0), 'more tolerant of alkaline soils than most oaks'; NPIN 'usually found on limestone or calcareous clay', caliche and limestone-based soils; USU alkalinity tolerance High.",
+      "fertility": "average"
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "transplant-mature",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": "Set the root ball slightly above grade with no backfill over it: top of root ball ~1 in. above grade for 1 in. caliper, ~2 in. for 2-4 in. caliper (CSU GN #633/#636; general tree guidance, not species-specific). From seed: plant acorns right after collection, outdoors or in deep containers for the long taproot (NPIN).",
+      "amendment": "Generally not needed: backfill amended to ~5% organic matter by volume is acceptable, but 25-50% is a common mistake that keeps roots in the hole and holds excess water (CSU GN #633, general tree guidance).",
+      "watering": "Water daily 1-2 weeks after planting, every 2-3 days through ~12 weeks, then weekly until established (~1-1.5 gal per inch of caliper); drought-tolerant species are not drought-tolerant until roots establish; in dry Colorado winters water monthly on days above 40 F when the ground is unfrozen (CSU GN #635, general tree guidance).",
+      "season": "Container stock spring, summer or fall; B&B best in cool spring or fall weather; bare-root only in early spring before leaf-out (CSU GN #633, general tree guidance). Late-summer/early-fall planting can succeed if irrigation is available until the ground freezes (CSU GN #635). Acorns: sow immediately in fall; they lose viability in storage (NPIN, FEIS)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "1–3",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Quercus macrocarpa",
+        "url": "https://plants.ces.ncsu.edu/plants/quercus-macrocarpa/"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Quercus macrocarpa",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=QUMA2"
+      },
+      {
+        "id": "s3",
+        "title": "USFS Fire Effects Information System (FEIS): Quercus macrocarpa (Gucker 2011)",
+        "url": "https://www.fs.usda.gov/database/feis/plants/tree/quemac/all.html"
+      },
+      {
+        "id": "s4",
+        "title": "Utah State Univ. Extension Tree Browser: Oak, Bur",
+        "url": "https://extension.usu.edu/treebrowser/catalog/oak-bur"
+      },
+      {
+        "id": "s5",
+        "title": "Missouri Botanical Garden Plant Finder: Quercus macrocarpa",
+        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=280704"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Tree Coalition, Find a Tree: Bur Oak (Quercus macrocarpa)",
+        "url": "https://www.coloradotrees.org/find/oakbur"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "s8",
+        "title": "Front Range Tree Recommendation List 2024 (ASLA/CNGA/Colorado Tree Coalition/CSU Extension/DBG/CSFS)",
+        "url": "https://www.coloradotrees.org/s/2024_FrontRangeTreeRecoList_Final3_digital_accessible.pdf"
+      },
+      {
+        "id": "s9",
+        "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+        "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+      },
+      {
+        "id": "s10",
+        "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+        "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+      },
+      {
+        "id": "s11",
+        "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+        "url": "https://extension.colostate.edu/resource/tree-planting-steps"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s2",
+        "s3",
+        "s6",
+        "s1"
+      ],
+      "habitat": [
+        "s2",
+        "s3"
+      ],
+      "flowering": [
+        "s5",
+        "s1",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s2",
+        "s5",
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1",
+        "s5",
+        "s4"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s5",
+        "s4",
+        "s2"
+      ],
+      "hostsBirds": [
+        "s3",
+        "s2",
+        "s1"
+      ],
+      "birdsNote": [
+        "s3",
+        "s2",
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s2",
+        "s1",
+        "s3"
+      ],
+      "insectsNote": [
+        "s2",
+        "s1",
+        "s3"
+      ],
+      "soilPreferences": [
+        "s7",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2",
+        "s3",
+        "s9"
+      ],
+      "planting": [
+        "s9",
+        "s10",
+        "s11",
+        "s2",
+        "s3"
+      ],
+      "growthRate": [
+        "s7",
+        "s4",
+        "s1"
+      ],
+      "seasonsToEstablish": [
+        "s10"
+      ]
+    },
+    "needsReview": [
+      "japaneseBeetle: left null per the batch instruction and the reference's conflict rule - UMN lists 'oak' (genus) as usually not damaged but APHIS lists Quercus palustris as primary susceptible; no source names bur oak.",
+      "growthRate: CSU 7.229 'M', USU 'Medium', NCSU 'Medium' (text 'reasonably fast-growing') vs Colorado Tree Coalition 'grows slowly' and NPIN 'Slow growing' / 'reasonably fast-growing for an oak'; chose medium.",
+      "fallColor: false rests on NCSU 'no fall color', USU Fall Color: No and MoBot 'undistinguished'; NPIN's 'Autumn Foliage: yes' disagrees.",
+      "plantingMethods: NCSU says the long taproot 'makes it difficult to transplant', so small stock is ranked first. direct-seed-fall: NPIN says no pretreatment is needed and acorns germinate as soon as they fall (sow immediately), though NPIN also says 30-60 days at 41 F 'may be beneficial' and FEIS reports North Dakota acorns needing 90-120 days stratification. Fall sowing is right either way; whether it counts as 'cold stratification needed' is unclear.",
+      "bloomMonths: NPIN Mar-May (rangewide incl. Texas); MoBot April; NCSU 'spring as leaves emerge'; no Colorado source; used Apr-May.",
+      "soilHealth: FEIS documents a deep taproot (to 14 ft in North Dakota clay) and wide laterals, but no source states a soil benefit; left null.",
+      "notes: the 2024 Front Range Tree Recommendation List comment for bur oak reads 'Susceptible to galls' in -raw text extraction but sits beside 'Susceptible to gamble oak borer' in -layout extraction; check the PDF.",
+      "planting.* and seasonsToEstablish are CSU general tree guidance (GN #633/#635/#636; GN #635: 1-in. caliper establishes in 12-18 months, 4-in. in 4-6 years), not species data."
+    ],
+    "notApplicable": [
+      "firstSeasonBloom"
+    ],
+    "notes": "Fagaceae (white oak group). Colorado: CSU 7.229 lists it among large xeriscape trees (70 x 60 ft, M; 'Adapts to alkaline soils'); Colorado Tree Coalition calls it 'a stalwart tree for plains communities even though it grows slowly', increasingly planted as a street tree, with fine old specimens in Englewood. 2024 Front Range Tree Recommendation List: water need 'l-m'; comment galls / Gambel oak borer (see needsReview). USU: one of the best non-native trees for Utah, adapted to high pH, drought, heat, cold and wind. MoBot: may take up to 35 years to bear its first acorn crop. Not native in Colorado despite the common belief (CTC). FEIS: Northern Great Plains bur oaks may carry past hybridization with Gambel oak."
+  }
+}
