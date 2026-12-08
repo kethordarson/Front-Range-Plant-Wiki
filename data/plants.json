@@ -5216,7 +5216,136 @@
           "taxon": "Euphorbia myrsinites"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southern Europe to northern Iran (NCSU); RHS 'S Europe, Asia Minor'; WA NWCB 'Eastern Europe and Western Asia'. NOT native to Colorado: an introduced, escaped ornamental (NCSU lists it introduced in CO, CA, ID, MT, NM, OR, UT, WA, WI, WY) and a Colorado List A noxious weed.",
+        "habitat": [
+          "rocky or grassy areas (NCSU)",
+          "dry grassland and rock/scree (FloraVeg)",
+          "oromediterranean and Balkan-Anatolian submontane genistoid scrub (FloraVeg EUNIS S34)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Broadleaf evergreen (NCSU); no fall color change noted by NCSU or RHS. Foliage can be damaged by cold and wind (NCSU).",
+        "japaneseBeetle": null,
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly",
+            "clay"
+          ],
+          "drainage": "Dry, well-drained (NCSU: Good Drainage, Occasionally Dry; 'if the soil is too wet, fungal or bacterial rot can occur'). CSU El Paso: 'does well in poor, rocky, or sandy soils'.",
+          "pH": "Acid, neutral or alkaline (NCSU); wild habitat alkaline (FloraVeg).",
+          "fertility": "lean"
+        },
+        "plantingMethods": null,
+        "planting": null,
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s2",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed Lists A, B, C (List A: Myrtle spurge, Rule 3.6.11)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension El Paso County, Year Round Gardening: Myrtle Spurge (J. Nusbaum, Colorado Master Gardener, Mar 2019)",
+            "url": "https://sam.extension.colostate.edu/wp-content/uploads/sites/44/2019/03/March-2-2019-Myrtle-Spurge.pdf"
+          },
+          {
+            "id": "s4",
+            "title": "NC State Extension Plant Toolbox: Euphorbia myrsinites (myrtle spurge)",
+            "url": "https://plants.ces.ncsu.edu/plants/euphorbia-myrsinites/"
+          },
+          {
+            "id": "s5",
+            "title": "RHS Plants: Euphorbia myrsinites (broad-leaved glaucous spurge)",
+            "url": "https://www.rhs.org.uk/plants/7073/euphorbia-myrsinites/details"
+          },
+          {
+            "id": "s6",
+            "title": "Washington State Noxious Weed Control Board: Myrtle Spurge (Euphorbia myrsinites), Class B",
+            "url": "https://www.nwcb.wa.gov/weeds/myrtle-spurge"
+          },
+          {
+            "id": "s7",
+            "title": "FloraVeg.eu / Pladias factsheet: Euphorbia myrsinites (PDF export)",
+            "url": "https://floraveg.eu/factsheet/default/114304"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s4",
+            "s5",
+            "s6",
+            "s1",
+            "s2"
+          ],
+          "habitat": [
+            "s4",
+            "s7"
+          ],
+          "flowering": [
+            "s4",
+            "s6"
+          ],
+          "bloomMonths": [
+            "s3",
+            "s4",
+            "s7"
+          ],
+          "grass": [
+            "s4"
+          ],
+          "fallColor": [
+            "s4",
+            "s5"
+          ],
+          "fallColorNote": [
+            "s4",
+            "s5"
+          ],
+          "soilPreferences": [
+            "s4",
+            "s3",
+            "s7"
+          ],
+          "growthRate": [
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "WEED STATUS: Colorado List A noxious weed. It is on the CDA 2020 list and the 2023 amended rule (3.1, Rule 3.6.11), and CSU El Paso says it requires 'eradication on all lands public and private'. data/plants.json (invasive 'CO List A'; 'Must be eradicated; do not plant') agrees. Planting it is not appropriate on the Front Range.",
+          "plantingMethods and planting deliberately left null because this is a List A weed that must be eradicated. Horticultural sources (NCSU, RHS) describe propagation by seed, division and cuttings. The owner may prefer to mark these fields notApplicable.",
+          "bloomMonths: used the Colorado source, CSU El Paso Master Gardener ('yellow-green flower-like bracts that appear from March to August'). NCSU says 'March to April' and FloraVeg (wild) April-June. Peak bloom is early spring; the Colorado range is long.",
+          "flowering='showy' refers to the bracts: WA NWCB says 'Flowers are inconspicuous, yellow and are surrounded by a showy yellow-green bract'; NCSU 'Flower Value To Gardener: Showy'.",
+          "beneficialInsects left null: RHS shows a 'Plants for Pollinators' badge, but given its weed status and no other source, it was not used as the only basis. The owner may set true from RHS.",
+          "soilPreferences.fertility 'lean': NCSU (tolerates poor soils), CSU El Paso ('poor, rocky, or sandy soils') and FloraVeg (oligotrophic)."
+        ],
+        "notApplicable": [],
+        "notes": "COLORADO LIST A NOXIOUS WEED: do not plant. It must be eradicated (CDA 2020 list; 8 CCR 1206-2 as amended 2023, Rule 3.6.11). It is also WA Class B and on the Washington quarantine list. It invades rocky Front Range natural areas, displacing native vegetation and reducing forage for wildlife (CSU El Paso). It reproduces by seed, which it can project up to 15 ft, and seeds stay viable about 8 years (CSU El Paso, WA NWCB). IRRITANT / TOXIC SAP: WA NWCB says the caustic latex can cause blindness in the eyes, causes skin redness, swelling and blisters, and causes nausea, vomiting and diarrhea if eaten. CSU El Paso warns that reactions may need urgent care, so wear rubber gloves and long sleeves when pulling it. Milky latex sap in all parts: NCSU says it 'can cause mild to severe contact dermatitis', that sap in the eyes 'can cause temporary to permanent damage to the cornea', and that eating it causes blistering of the lips and mouth (toxic principle: diterpene esters). Keep away from children and pets, and wear gloves and eye protection when handling. Japanese beetle: Euphorbia not on any reference list, so null. Self-check: re-read the 2023 rule text and confirmed 'Myrtle spurge (Euphorbia myrsinites) [Rule 3.6.11.]' under 3.1 List A; re-read NCSU and confirmed Growth Rate 'Medium'."
+      }
     },
     {
       "id": "salvia-aethiopis",
@@ -6517,7 +6646,122 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/55910"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Both are European natives (FloraVeg/Pladias: 'Origin in Europe: Native'); neither is native to Colorado or North America. H. waldsteinii: NW Balkan Peninsula (Rock Garden Plants database). H. tomentosum (the book's H. lanatum): 'Southern Europe' (Plant Delights archive page, nursery).",
+        "habitat": [
+          "sparsely vegetated rock and scree (both species; FloraVeg)",
+          "H. tomentosum: dry, alkaline, nutrient-poor rock-crevice vegetation (Asplenietea trichomanis)",
+          "H. waldsteinii: temperate ultramafic (serpentine) inland cliffs (FloraVeg); stony grassland (Rock Garden Plants database)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "rocky/gravelly"
+          ],
+          "drainage": "Well-drained, dry. H. waldsteinii: 'sunny site with a deep, drained soil' (Rock Garden Plants database); H. lanatum: 'sunny well drained rock garden setting' (Plant Delights); H. tomentosum: substrate humidity 'Dry' (FloraVeg).",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": null,
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "FloraVeg.eu / Pladias factsheet: Hieracium tomentosum (PDF export)",
+            "url": "https://floraveg.eu/factsheet/default/118683"
+          },
+          {
+            "id": "s2",
+            "title": "FloraVeg.eu / Pladias factsheet: Hieracium waldsteinii (PDF export)",
+            "url": "https://floraveg.eu/factsheet/default/118808"
+          },
+          {
+            "id": "s3",
+            "title": "Rock Garden Plants database (P. Slabý, flora.kadel.cz): Hieracium waldsteinii Tausch - hobbyist rock-garden database",
+            "url": "https://flora.kadel.cz/ca/kvCard8034.html"
+          },
+          {
+            "id": "s4",
+            "title": "Plant Delights Nursery archive page: Hieracium lanatum, silver hawkweed (nursery copy)",
+            "url": "https://www.plantdelights.com/products/hieracium-lanatum"
+          },
+          {
+            "id": "s5",
+            "title": "GBIF species API: Hieracium lanatum Waldst. & Kit. ex Willd. (key 8360497)",
+            "url": "https://api.gbif.org/v1/species/8360497"
+          },
+          {
+            "id": "s6",
+            "title": "GBIF species API: Hieracium waldsteinii Tausch (key 3136333)",
+            "url": "https://api.gbif.org/v1/species/3136333"
+          },
+          {
+            "id": "s7",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s8",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed Lists A, B, C",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "habitat": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "flowering": [
+            "s3",
+            "s4"
+          ],
+          "grass": [
+            "s5",
+            "s6"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "Identity: name_review renames the book's 'Hieracium lanatum' to H. tomentosum (POWO/WFO/SEINet; H. lanatum Vill.). But GBIF accepts a different homonym, 'Hieracium lanatum Waldst. & Kit. ex Willd., 1803' (remark: 'Possible variant of Hieracium lanatum Brot., 1804'). Nursery 'H. lanatum' (Plant Delights, 'Southern Europe') cannot be tied to one author. Sources for H. tomentosum (FloraVeg) may not describe the plant sold as H. lanatum.",
+          "flowering: 'showy' rests on hobbyist and nursery copy only: capitula 4-7, to 3 cm across, yellow (Rock Garden Plants database, H. waldsteinii); 'In early summer, the clumps are topped with 18\" spikes of yellow composite like flowers' (Plant Delights, H. lanatum). The plants are grown mainly for their silvery woolly foliage.",
+          "bloomMonths: null because the sources differ and none is regional. FloraVeg H. tomentosum 'April-August'; Rock Garden Plants database H. waldsteinii 'summer'; Plant Delights H. lanatum 'early summer'.",
+          "soilPreferences: texture rocky/gravelly is from habitat (both species occur in 'Sparsely vegetated (incl. rock and scree)', FloraVeg) plus rock-garden use, not from a garden soil rating. pH and fertility are null because FloraVeg gives 'Alkaline' and 'Oligotrophic' for H. tomentosum only; H. waldsteinii is diagnostic of ultramafic (serpentine) cliffs and has no reaction value.",
+          "Weed status: data/plants.json (invasive 'Genus has listed spp.'; statusNotes 'Orange hawkweed is CO List A; meadow hawkweed is on the Watch List') matches the CDA list effective June 2020 (List A: orange hawkweed, H. aurantiacum; Watch List: meadow hawkweed, H. caespitosum). The 2023 amended rule (8 CCR 1206-2 Lists A/B/C) keeps orange hawkweed on List A and lists no other Hieracium; it does not cover the Watch List. Neither H. tomentosum, H. lanatum nor H. waldsteinii appears on any Colorado list. Both species in this entry have wind-dispersed seed (FloraVeg 'Anemochory'). Given the genus's weedy reputation in the West, the owner may want to note this.",
+          "plantingMethods/planting: null. Only H. waldsteinii has propagation notes ('seed in spring, barely covered ... division in spring; cuttings in late summer', Rock Garden Plants database); nothing found for H. tomentosum.",
+          "Sources: no extension, RHS, NCSU, NPIN or Colorado source was found for either species. The record rests on Pladias/FloraVeg (academic database), a hobbyist rock-garden database and a nursery page."
+        ],
+        "notApplicable": [],
+        "notes": "Asteraceae (tribe Cichorieae); rosette-forming perennial hemicryptophytes with woolly or hairy leaves (Rock Garden Plants database: H. waldsteinii leaves 'densely finely hirsute', 25-50 cm). Plant Delights: silvery, spoon-shaped leaves in rosettes; zones 3a-8b; 'our favorite member of the hawkweed family, many of which are downright weeds'. Weed status (see needsReview): orange hawkweed (H. aurantiacum) is Colorado List A and meadow hawkweed (H. caespitosum) was on the 2020 Watch List; the two species in this entry are not listed anywhere. data/plants.json agrees. Japanese beetle: genus not in the reference lists. Self-check: re-opened the FloraVeg H. tomentosum export (s1) and confirmed 'Flowering period: April-August', 'Substrate reaction relationship: Alkaline', 'Occurrence in broad habitats: Sparsely vegetated (incl. rock and scree)'."
+      }
     },
     {
       "id": "hypericum",
@@ -17125,7 +17369,174 @@
           "taxon": "Digitalis lanata leucophaea"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central and southern (SE) Europe (MDA); RHS gives the range as 'E Turkey, N Iran, Caucasus'. Not native to Colorado or North America; escaped ornamental that is invasive/prohibited in Minnesota and Wisconsin and reported invasive in Kansas.",
+        "habitat": [
+          "thermophilous oak forest and forest margins (FloraVeg: broad habitat 'Forest', diagnostic of Quercetea pubescentis)",
+          "Balkan-Anatolian submontane genistoid scrub (FloraVeg EUNIS S34)",
+          "dry, alkaline, nutrient-poor sites (FloraVeg indicators); MDA: 'hot, dry Mediterranean sites to cool, moist, high-altitude sites'"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Evergreen rosette; RHS lists foliage as green in autumn and winter (no fall color change).",
+        "japaneseBeetle": {
+          "attracts": false,
+          "resistant": true
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Bee-pollinated (MDA: 'pollinated primarily by bees'); RHS 'Plants for Pollinators' listing.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Moist but well-drained or well-drained (RHS); 'will grow in almost any soil or situation except very wet or very dry' (RHS). Wild habitat dry (FloraVeg).",
+          "pH": "Acid, neutral or alkaline (RHS); wild populations on alkaline substrates (FloraVeg).",
+          "fertility": "lean"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Front Range xeric/dry-garden guidance (Plant Select/DBG, general): avoid organic matter; work ~3 in. inorganic 'squeegee' into the top 6 in., or amend individual backfill with 50% squeegee.",
+          "watering": "No species-specific Front Range guidance. Plant Select/DBG general establishment: 1 in./month for dry-designated plants, 2 in./month for moderate (RHS: avoid very wet or very dry sites).",
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": false,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "RHS Plants: Digitalis lanata (Grecian foxglove)",
+            "url": "https://www.rhs.org.uk/plants/30581/digitalis-lanata/details"
+          },
+          {
+            "id": "s2",
+            "title": "Minnesota Dept. of Agriculture, Noxious Weed List: Grecian Foxglove (Prohibited - Eradicate)",
+            "url": "https://www.mda.state.mn.us/plants/pestmanagement/weedcontrol/noxiouslist/foxglove"
+          },
+          {
+            "id": "s3",
+            "title": "University of Minnesota Extension, Grecian foxglove (invasive species)",
+            "url": "https://extension.umn.edu/natural-resources/forestry-and-wildlife/invasive-species/grecian-foxglove"
+          },
+          {
+            "id": "s4",
+            "title": "Minnesota Wildflowers (K. Chayka): Digitalis lanata (Grecian Foxglove) - regional flora site, not extension",
+            "url": "https://minnesotawildflowers.info/flower/grecian-foxglove"
+          },
+          {
+            "id": "s5",
+            "title": "Wisconsin DNR, Invasive species: Grecian foxglove (Digitalis lanata) - Prohibited",
+            "url": "https://dnr.wisconsin.gov/topic/Invasives/fact/GrecianFoxglove"
+          },
+          {
+            "id": "s6",
+            "title": "FloraVeg.eu / Pladias factsheet: Digitalis lanata (PDF export; habitat & ecological indicators)",
+            "url": "https://floraveg.eu/factsheet/default/112751"
+          },
+          {
+            "id": "s7",
+            "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook ('20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding')",
+            "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+          },
+          {
+            "id": "s8",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s9",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s10",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed Lists A, B, C",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s2",
+            "s1",
+            "s5"
+          ],
+          "habitat": [
+            "s6",
+            "s2"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s4",
+            "s3",
+            "s1"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "fallColorNote": [
+            "s1"
+          ],
+          "japaneseBeetle": [
+            "s7"
+          ],
+          "beneficialInsects": [
+            "s2",
+            "s1"
+          ],
+          "insectsNote": [
+            "s2",
+            "s1"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s6"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s8"
+          ],
+          "planting": [
+            "s8",
+            "s1"
+          ],
+          "firstSeasonBloom": [
+            "s2",
+            "s3"
+          ]
+        },
+        "needsReview": [
+          "nativeRange: MDA says 'native to central and southern Europe'; RHS 'Plant Range' says 'E Turkey, N Iran, Caucasus'. FloraVeg confirms it is native in Europe. Used MDA's wording and quoted RHS.",
+          "bloomMonths: no Colorado source. Minnesota Wildflowers gives 'June - August', UMN Extension 'Blooms in June', RHS 'summer'. Used Jun-Aug.",
+          "japaneseBeetle: genus rule. APHIS lists 'Foxglove, Digitalis spp.' among herbaceous plants resistant to adult feeding, so resistant=true and attracts=false. It is not a species-level listing.",
+          "soilPreferences.fertility 'lean' rests on FloraVeg's wild-habitat indicator ('Nutrient relationship: Oligotrophic'), not on a horticultural source.",
+          "firstSeasonBloom=false is from seed: MDA and UMN say it forms a rosette in year one and flowers from the second year. Bloom in the first year after planting a nursery plant is undocumented.",
+          "invasive/statusNotes: data/plants.json has invasive=null and no statusNotes. Grecian foxglove is NOT on Colorado's 2020 list (incl. Watch List) or the 2023 Lists A/B/C, but it is a Prohibited (Eradicate) noxious weed in Minnesota and Prohibited in Wisconsin, and Wisconsin DNR says it is listed invasive in Kansas. Owner may want a statusNotes warning.",
+          "planting: depth and season left null; no species source. Watering is generic Plant Select/DBG guidance, and the plant has no Front Range water designation."
+        ],
+        "notApplicable": [],
+        "notes": "TOXIC: all parts are poisonous, fresh or dried. It contains cardiac glycosides (digoxin, digitoxin), and contact through the skin may also be harmful (MDA). RHS: 'TOXIC if eaten', wear gloves. Life cycle: perennial forming a rosette and flowering in the 2nd+ year (MDA, UMN); FloraVeg: 'biennial or short-lived perennial'. Reproduces only by seed and seeds prolifically (MDA). Colorado weed status: not on the CDA 2020 list (A, B, C or Watch List) or the 2023 amended rule 8 CCR 1206-2 Lists A/B/C. Out of state: Minnesota Prohibited-Eradicate, Wisconsin Prohibited. growthRate and seasonsToEstablish are null (no source). Sites: NCSU has no Digitalis lanata page (404). Self-check: re-read the MDA page; confirmed 'Grecian foxglove is native to central and southern Europe', 'pollinated primarily by bees', and that it forms a rosette in the first year and flowers in the second and later years."
+      }
     },
     {
       "id": "digitalis-obscura",
@@ -17189,7 +17600,180 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/358069"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Spain (RHS, NCSU origin); NCSU also lists Morocco. Not native to Colorado or North America.",
+        "habitat": [
+          "scrub; diagnostic of western basiphilous garrigue on limy soils (FloraVeg EUNIS S61)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Semi-evergreen; RHS lists foliage as green in autumn and winter. No fall color is noted by NCSU or Plant Select (Plant Select: 'evergreen, willow-like foliage', winter interest).",
+        "japaneseBeetle": {
+          "attracts": false,
+          "resistant": true
+        },
+        "hostsBirds": true,
+        "birdsNote": "Hummingbird nectar: NCSU says it 'attracts a variety of hummingbirds and bees' (Attracts: Hummingbirds). No seed, fruit or cover value documented.",
+        "beneficialInsects": true,
+        "insectsNote": "NCSU: attracts bees and butterflies ('Wildlife Value: Attracts bees, butterflies and hummingbirds'); Plant Select 'Good for Pollination: Yes'; RHS 'Plants for Pollinators'.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy",
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Well-drained is essential. Plant Select: 'Requires well-drained soil'. NCSU: prefers gritty, well-drained soil, tolerates most soils except wet clay, and 'wet soils in winter can be fatal'.",
+          "pH": "Neutral 6.0-8.0 (NCSU); acid, alkaline or neutral (RHS). Wild habitat is basiphilous garrigue (FloraVeg).",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Front Range guidance (Plant Select/DBG, general): avoid organic matter and wood mulch; work ~3 in. inorganic 'squeegee' into the top 6 in., or amend individual backfill with 50% squeegee; mulch 1-2 in. squeegee. Plant Select: requires well-drained soil.",
+          "watering": "Plant Select water needs 'Moderate to dry'. Plant Select/DBG establishment: 1-2 in. per month; after establishment, natural precipitation plus irrigation to total ~1-2 in./month. NCSU: 'water deeply but not too frequently'.",
+          "season": null
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1: Digitalis obscura, Sunset)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          },
+          {
+            "id": "s2",
+            "title": "Plant Select: SUNSET foxglove, Digitalis obscura 'Sunset' (introduced 2004)",
+            "url": "https://plantselect.org/plant/digitalis-obscura-sunset/"
+          },
+          {
+            "id": "s3",
+            "title": "NC State Extension Plant Toolbox: Digitalis obscura (willow leaf foxglove)",
+            "url": "https://plants.ces.ncsu.edu/plants/digitalis-obscura/"
+          },
+          {
+            "id": "s4",
+            "title": "RHS Plants: Digitalis obscura (sunset foxglove)",
+            "url": "https://www.rhs.org.uk/plants/5859/digitalis-obscura/details"
+          },
+          {
+            "id": "s5",
+            "title": "FloraVeg.eu / Pladias factsheet: Digitalis obscura (PDF export)",
+            "url": "https://floraveg.eu/factsheet/default/112756"
+          },
+          {
+            "id": "s6",
+            "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook ('20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding')",
+            "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+          },
+          {
+            "id": "s7",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s8",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s9",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed Lists A, B, C",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s4",
+            "s3"
+          ],
+          "habitat": [
+            "s5"
+          ],
+          "flowering": [
+            "s3",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "grass": [
+            "s3"
+          ],
+          "fallColor": [
+            "s4",
+            "s2"
+          ],
+          "fallColorNote": [
+            "s4",
+            "s2",
+            "s3"
+          ],
+          "japaneseBeetle": [
+            "s6"
+          ],
+          "hostsBirds": [
+            "s3"
+          ],
+          "birdsNote": [
+            "s3"
+          ],
+          "beneficialInsects": [
+            "s3",
+            "s2",
+            "s4"
+          ],
+          "insectsNote": [
+            "s3",
+            "s2",
+            "s4"
+          ],
+          "soilPreferences": [
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "plantingMethods": [
+            "s2",
+            "s7",
+            "s4"
+          ],
+          "planting": [
+            "s2",
+            "s7",
+            "s3"
+          ],
+          "growthRate": [
+            "s3"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: used CSU 7.405 (Colorado), June-July; Plant Select also says 'Summer'. NCSU says 'May through June' and RHS 'late spring to midsummer'.",
+          "japaneseBeetle: genus rule from APHIS 'Foxglove, Digitalis spp.' (resistant), giving attracts=false. NCSU, however, lists Japanese beetle among 'potential insect pests' of D. obscura. The owner may prefer null.",
+          "hostsBirds=true rests on hummingbird nectar only (NCSU), counted per the owner's rule.",
+          "soilPreferences.fertility left null: NCSU calls it 'a good choice for drier climates and poor soils', but RHS says the ideal site has 'humus-rich soil in partial shade'.",
+          "Hardiness: RHS rates it only H3 (half-hardy in the UK). Plant Select gives zones 4b-9 (to 6,200 ft) and NCSU 4a-8b. Plant Select's Colorado rating is the relevant one.",
+          "plantingMethods: transplant only. RHS propagation is seed sown in pots in a cold frame, or division; no source supports direct seeding. NCSU and RHS note it self-seeds if spikes are left.",
+          "planting.depth and season left null: no species source."
+        ],
+        "notApplicable": [],
+        "notes": "TOXIC: NCSU says it 'has high severity poison characteristics'. Leaves are highly toxic and the toxic principle is glycosides; all parts (flowers, leaves, roots, stems) are poisonous, and symptoms include cardiac arrhythmia and can be fatal. RHS: 'TOXIC if eaten'. Plant Select introduced 'Sunset' in 2004. Its maintenance advice is to shear back to the ground in spring and cut back in July for prolonged bloom; it is long-lived. RHS: 'A perennial but often treated as a biennial'. Colorado weed status: not on the CDA 2020 list (A, B, C or Watch List) or the 2023 amended Lists A/B/C; data/plants.json invasive=null agrees. Self-seeds if spikes are left (NCSU). Self-check: re-read CSU 7.405 Table 1 and confirmed 'Digitalis obscura / Foxglove / Orange-Red / June-July / 1-2.5' / Sunset(R) / ... Plant Select(R); C'."
+      }
     },
     {
       "id": "dracocephalum",
@@ -18080,7 +18664,151 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/77049"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Western North America: southern California north to British Columbia, east to the Rocky Mountains and Great Basin (NPIN states CA, ID, MT, NV, OR, UT, WA, WY; BC). Not native to Colorado - neither NPIN's state list nor the USDA Plant Guide's range (east only to NW Utah, W Wyoming, W Montana) includes CO.",
+        "habitat": [
+          "open or brushy dry areas to moist, shady banks",
+          "rocky areas along roadsides",
+          "coulees, bluffs and canyons",
+          "dry grassland, thickets and forests",
+          "dry, rocky or sandy soils from sea level to 10,000 ft with at least 10 in. annual precipitation"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Attracts beetles, syrphid flies, bees, moths and butterflies; butterfly visitors include orange sulphur, red admiral, comma and skippers; nectar source for the endangered Fender's blue (Oregon); pollinated by cavity-nesting Osmia bees (USDA Plant Guide). Larval host for the painted lady butterfly (USDA Fact Sheet). Xerces Society: 'Special Value to Native Bees' (NPIN).",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Dry soils: NPIN 'Soil Moisture: Dry', 'Dry, sandy soil', drought tolerance high; USDA: adapted to dry, rocky or sandy soil.",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-fall"
+        ],
+        "planting": {
+          "depth": "Seed 0.25-0.5 in. deep, drilled into a weed-free seedbed in fall (USDA Plant Guide); space transplants 6-18 in. apart (USDA).",
+          "amendment": "None documented for the species beyond dry, rocky or sandy soil (USDA). Front Range xeric guidance: avoid organic matter; work ~3 in. inorganic 'squeegee' into the top 6 in. or use 50% squeegee in the backfill (Plant Select/DBG, general).",
+          "watering": "Front Range dry/xeric establishment ~1 in. per month, then irrigation only during drought (Plant Select/DBG, general); NPIN rates drought tolerance high.",
+          "season": "Sow seed in fall: needs ~90 days of cold-moist stratification (USDA); Front Range fall seeding lets winter provide the stratification (Plant Select/DBG, general). Seedlings raised in containers are stratified over winter and transplanted after 2-4 weeks of hardening off (USDA)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Eriophyllum lanatum (ERLA6)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=ERLA6"
+          },
+          {
+            "id": "s2",
+            "title": "USDA NRCS Plant Guide: Common woolly sunflower, Eriophyllum lanatum (Pavek 2011, Pullman PMC)",
+            "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_erla6.pdf"
+          },
+          {
+            "id": "s3",
+            "title": "USDA NRCS Plant Fact Sheet: Common woolly sunflower, Eriophyllum lanatum (Pavek 2012)",
+            "url": "https://plants.usda.gov/DocumentLibrary/factsheet/pdf/fs_erla6.pdf"
+          },
+          {
+            "id": "s4",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s5",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed Lists A, B, C",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2"
+          ],
+          "habitat": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2"
+          ],
+          "grass": [
+            "s1",
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "firstSeasonBloom": [
+            "s2"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: no Colorado source. USDA Plant Guide/Fact Sheet (Pacific Northwest) say May-July; NPIN says Jun-Sep. Used the union May-Sep.",
+          "plantingMethods/planting.season: USDA Plant Guide says seed needs ~90 days cold-moist stratification (0% germination unstratified in Pullman PMC trials), but NPIN says 'No pretreatment is necessary'. Followed USDA, so direct-seed-fall, not spring. transplant-seedling ranked first on Plant Select's small-stock (1-qt perennial) advice.",
+          "firstSeasonBloom: true is from seed. USDA Plant Guide: 'Most Eriophyllum lanatum plants will flower and produce seed in their first year of growth' (production-field context).",
+          "growthRate: left null. USDA says only that it is 'quick to establish' for rangeland revegetation, which is not a growth-rate rating.",
+          "Duration: NPIN lists Duration 'Annual'; USDA says annual, biennial, or short- or long-lived perennial depending on site. data/plants.json treats it as a perennial. Not a schema field, but worth knowing.",
+          "Very variable species (12 varieties, several ploidy levels; USDA). NPIN advises choosing material from a habitat that matches the site. Garden behaviour on the Front Range may depend on the seed source."
+        ],
+        "notApplicable": [],
+        "notes": "Asteraceae; native forb/subshrub of western North America, not Colorado (data/plants.json coNative 'No' agrees). USDA: prolific seed producer that 'will rapidly spread to any surrounding open ground'; remove flower heads before seed ripens to limit spread. Insects may damage foliage and seed. Weed status: not on the Colorado noxious weed lists A/B/C or the Watch List (CDA list effective June 2020; amended 8 CCR 1206-2, 2023 notice). This matches data/plants.json (invasive null, statusNotes null). Japanese beetle: genus not in the reference lists, so null. No bird use documented, so hostsBirds is null. fallColor null: no source mentions it. Self-check: re-opened the USDA Plant Guide (s2) and confirmed seed depth '0.6 to 1.25 cm (0.25 to 0.5 in)', the 90-day cold-moist stratification, and first-year flowering. The Fact Sheet (s3) gives 0.25 in. only."
+      }
     },
     {
       "id": "eryngium",
@@ -18354,7 +19082,152 @@
           "taxon": "Euphorbia epithymoides"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central and southeastern Europe to NW Turkey (NCSU; native in Albania, Austria, Bulgaria, Czechia/Slovakia, Germany, Greece, Hungary, Italy, Romania, Turkey, Ukraine, former Yugoslavia). RHS: 'Europe, N Africa'. Not native to Colorado; NCSU lists it as introduced in NY and VT.",
+        "habitat": [
+          "dry grassland (FloraVeg: non-alpine grassland)",
+          "scrub and thermophilous oak forest (FloraVeg; diagnostic of Quercetea pubescentis)",
+          "rock and scree (FloraVeg: sparsely vegetated)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          4,
+          5
+        ],
+        "grass": false,
+        "fallColor": true,
+        "fallColorNote": "CSU 7.405: 'red fall color'. NCSU: leaves 'transition to shades of red, purple, or orange in the fall' (fall color Orange, Purple/Lavender, Red/Burgundy).",
+        "japaneseBeetle": null,
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "RHS 'Plants for Pollinators' listing. NCSU names no specific insects.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "rocky/gravelly",
+            "clay"
+          ],
+          "drainage": "Well-drained. NCSU prefers 'loose, well-drained, light-texture sandy to gravelly soil'; drainage attributes are Good Drainage, Moist, Occasionally Dry. RHS: moist but well-drained or well-drained.",
+          "pH": "Acid, neutral or alkaline (NCSU); wild habitat alkaline (FloraVeg).",
+          "fertility": "lean"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Front Range xeric guidance (Plant Select/DBG, general): avoid organic matter; work ~3 in. inorganic 'squeegee' into the top 6 in., or amend individual backfill with 50% squeegee. RHS: 'will grow in any reasonable garden soil'.",
+          "watering": "CSU 7.405 rates it X (xeric: adapted to low water once established). Plant Select/DBG establishment for xeric plants: ~1 in. per month, then irrigate only during drought (general guidance).",
+          "season": null
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1: Euphorbia polychroma, cushion spurge)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          },
+          {
+            "id": "s2",
+            "title": "NC State Extension Plant Toolbox: Euphorbia epithymoides (cushion spurge)",
+            "url": "https://plants.ces.ncsu.edu/plants/euphorbia-epithymoides/"
+          },
+          {
+            "id": "s3",
+            "title": "RHS Plants: Euphorbia epithymoides (cushion spurge; syn. E. polychroma)",
+            "url": "https://www.rhs.org.uk/plants/7053/euphorbia-epithymoides/details"
+          },
+          {
+            "id": "s4",
+            "title": "FloraVeg.eu / Pladias factsheet: Euphorbia epithymoides (PDF export)",
+            "url": "https://floraveg.eu/factsheet/default/114214"
+          },
+          {
+            "id": "s5",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s7",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed Lists A, B, C",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s2",
+            "s3"
+          ],
+          "habitat": [
+            "s4"
+          ],
+          "flowering": [
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "grass": [
+            "s2"
+          ],
+          "fallColor": [
+            "s1",
+            "s2"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s3"
+          ],
+          "insectsNote": [
+            "s3",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s2",
+            "s3",
+            "s5"
+          ],
+          "planting": [
+            "s5",
+            "s1",
+            "s3"
+          ],
+          "growthRate": [
+            "s2"
+          ]
+        },
+        "needsReview": [
+          "flowering='showy': the true flowers are 'insignificant' (no petals), but they sit within showy yellow bracts. NCSU 'Flower Value To Gardener: Showy'.",
+          "bloomMonths: used CSU 7.405 (Colorado), April-May. NCSU says 'April to June' and FloraVeg (wild, Europe) March-June.",
+          "taxonomy: NCSU notes POWO treats E. polychroma as a synonym of E. epithymoides subsp. epithymoides rather than of the whole species. CSU lists it as 'Euphorbia polychroma'. name_review keeps E. epithymoides.",
+          "soilPreferences.fertility 'lean': based on NCSU (tolerates poor soil, prefers light sandy-gravelly soil) and FloraVeg's oligotrophic wild-habitat indicator.",
+          "plantingMethods: NCSU lists division, seed and stem cuttings, and RHS division or basal cuttings. No source describes direct sowing outdoors, so the record has transplanting only. NCSU says it self-seeds and recommends deadheading.",
+          "beneficialInsects=true rests only on RHS's 'Plants for Pollinators' badge."
+        ],
+        "notApplicable": [],
+        "notes": "IRRITANT / TOXIC SAP: Milky latex sap in all parts: NCSU says it 'can cause mild to severe contact dermatitis', that sap in the eyes 'can cause temporary to permanent damage to the cornea', and that eating it causes blistering of the lips and mouth (toxic principle: diterpene esters). Keep away from children and pets, and wear gloves and eye protection when handling. CSU 7.405 also says 'sap may be a skin irritant'. NCSU poison severity 'Low', but it causes contact dermatitis. Colorado weed status: not itself on the CDA 2020 list (A, B, C or Watch List) or the 2023 amended rule 8 CCR 1206-2 Lists A/B/C. The listed spurges are myrtle spurge E. myrsinites (List A), cypress spurge E. cyparissias (List A) and leafy spurge E. esula (List B). The existing invasive='Genus has listed spp.' and statusNotes in data/plants.json agree with the 2020/2023 lists. Japanese beetle: Euphorbia not on any reference list, so null. Self-seeds; deadhead (NCSU). RHS hardiness H6, drought resistant. Self-check: re-read CSU 7.405 Table 1 and confirmed 'Euphorbia polychroma / Cushion spurge / Chartreuse-Yellow / April-May / 1.5-2' / Bonfire / Neat green mounds; red fall color; sap may be a skin irritant; X'."
+      }
     },
     {
       "id": "euphorbia-nicaeensis",
@@ -18432,7 +19305,132 @@
           "qualityGrade": "research"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Mediterranean region (RHS 'Plant Range: Mediterranean'); native in Europe (FloraVeg), reaching into continental steppe habitats. Not native to Colorado or North America.",
+        "habitat": [
+          "continental dry rocky steppic grassland and dwarf scrub on chalk outcrops (FloraVeg EUNIS R15)",
+          "true steppe and low steppic scrub (FloraVeg R1B, S36)",
+          "western basiphilous garrigue (FloraVeg S61)",
+          "rock and scree (FloraVeg: sparsely vegetated)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          5,
+          6,
+          7
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Semi-evergreen; RHS lists foliage as blue/grey/silver in autumn and winter (no fall color change).",
+        "japaneseBeetle": null,
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "RHS 'Plants for Pollinators' listing; no specific insects named.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "loamy",
+            "sandy"
+          ],
+          "drainage": "Well-drained (RHS); wild habitat dry (FloraVeg).",
+          "pH": "Acid, alkaline or neutral (RHS); wild populations on alkaline/chalk substrates (FloraVeg).",
+          "fertility": "lean"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Front Range xeric guidance (Plant Select/DBG, general): avoid organic matter; work ~3 in. inorganic 'squeegee' into the top 6 in., or amend individual backfill with 50% squeegee. RHS: well-drained soil in full sun.",
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "RHS Plants: Euphorbia nicaeensis (Nice spurge)",
+            "url": "https://www.rhs.org.uk/plants/32740/euphorbia-nicaeensis/details"
+          },
+          {
+            "id": "s2",
+            "title": "FloraVeg.eu / Pladias factsheet: Euphorbia nicaeensis (PDF export)",
+            "url": "https://floraveg.eu/factsheet/default/114307"
+          },
+          {
+            "id": "s3",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s4",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s5",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed Lists A, B, C",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2"
+          ],
+          "habitat": [
+            "s2"
+          ],
+          "flowering": [
+            "s1"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "fallColorNote": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s1"
+          ],
+          "insectsNote": [
+            "s1"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s3"
+          ],
+          "planting": [
+            "s3",
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "Thin sourcing: no Colorado, extension or NCSU page exists (NCSU returns 404), so the record rests on RHS and FloraVeg. The plant has no common name in data/plants.json; RHS calls it 'Nice spurge'.",
+          "bloomMonths: RHS says 'from late spring to midsummer', taken as May-July; FloraVeg (wild) April-July. No Colorado source.",
+          "flowering='showy': per RHS, yellow-green flowerheads in terminal clusters up to 12 cm wide. As in all euphorbias the colour comes from bracts. No NCSU 'Flower Value' attribute exists to confirm.",
+          "soilPreferences.fertility 'lean' rests only on FloraVeg's wild-habitat indicator ('Oligotrophic').",
+          "taxonomy: RHS also has separate pages for subsp. glareosa and its var. lasiocarpa. It is unclear which subspecies is in the trade; the record uses the species page.",
+          "planting.watering left null: no Front Range water designation; RHS gives 'Drought Resistance: Yes'."
+        ],
+        "notApplicable": [],
+        "notes": "IRRITANT SAP: RHS says 'IRRITANT to skin/eye; harmful if eaten', so wear gloves; Euphorbia milky sap is described under the genus. Colorado weed status: not itself on the CDA 2020 list (A, B, C or Watch List) or the 2023 amended rule 8 CCR 1206-2 Lists A/B/C. The listed spurges are myrtle spurge E. myrsinites (List A), cypress spurge E. cyparissias (List A) and leafy spurge E. esula (List B). The existing invasive='Genus has listed spp.' and statusNotes in data/plants.json agree with the 2020/2023 lists. Japanese beetle: Euphorbia not on any reference list, so null. RHS: H5, drought resistant, clump-forming. Propagate by division in early spring or by basal cuttings, dipping cut surfaces in charcoal or lukewarm water to stop bleeding; cut flowering shoots to the ground in late summer or autumn. USDA PLANTS has no symbol for this species. Self-check: re-read the RHS page and confirmed 'From late spring to midsummer it produces yellow-green flowerheads', 'Plant Range | Mediterranean' and 'Soil Types | Loam, Sand'."
+      }
     },
     {
       "id": "euphorbia-rigida",
@@ -18506,7 +19504,146 @@
           "taxon": "Euphorbia rigida"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Northwest Africa and southern Europe to Iran (NCSU); RHS 'S Europe, SW Asia, NW Africa'. Not native to Colorado or North America.",
+        "habitat": [
+          "dry grassland and scrub (FloraVeg)",
+          "rock and scree (FloraVeg: sparsely vegetated; diagnostic of Thlaspietea rotundifolii scree vegetation)",
+          "Mediterranean montane Cedrus forest (FloraVeg EUNIS T38)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          4,
+          5,
+          6
+        ],
+        "grass": false,
+        "fallColor": true,
+        "fallColorNote": "NCSU: 'The foliage turns an interesting red to bronze color in the fall' (fall color Brown/Copper, Red/Burgundy). It is evergreen, and RHS lists the foliage as blue-green year-round.",
+        "japaneseBeetle": null,
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "NCSU 'Attracts: Bees'; RHS 'Plants for Pollinators' listing.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Well-drained, occasionally dry (NCSU; grows in poor, sandy and rocky well-drained loam). RHS: 'does best in well-drained soil in a sunny position'.",
+          "pH": "Acid, neutral or alkaline (NCSU); wild habitat alkaline (FloraVeg).",
+          "fertility": "lean"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Front Range xeric guidance (Plant Select/DBG, general): avoid organic matter; work ~3 in. inorganic 'squeegee' into the top 6 in., or amend individual backfill with 50% squeegee. NCSU: poor, sandy, rocky well-drained soils.",
+          "watering": null,
+          "season": null
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Euphorbia rigida (rigid / gopher spurge)",
+            "url": "https://plants.ces.ncsu.edu/plants/euphorbia-rigida/"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plants: Euphorbia rigida (upright myrtle spurge; syn. E. biglandulosa)",
+            "url": "https://www.rhs.org.uk/plants/7087/euphorbia-rigida/details"
+          },
+          {
+            "id": "s3",
+            "title": "FloraVeg.eu / Pladias factsheet: Euphorbia rigida (PDF export)",
+            "url": "https://floraveg.eu/factsheet/default/114361"
+          },
+          {
+            "id": "s4",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s5",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed Lists A, B, C",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2"
+          ],
+          "habitat": [
+            "s3"
+          ],
+          "flowering": [
+            "s1"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "planting": [
+            "s4",
+            "s1"
+          ],
+          "growthRate": [
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "HARDINESS CONFLICT: NCSU gives USDA zones 7-11 ('winter hardy in USDA Hardiness Zones 7 to 11'), which would not be hardy on the Front Range (zone 5b-6a). RHS rates it H6 (hardy to about -20 to -15 C). No Colorado source was found. The owner should check whether it is reliably perennial here.",
+          "NAME CONFUSION / WEED RISK: USDA PLANTS and RHS use the common name 'upright myrtle spurge', which is easily confused with Colorado List A myrtle spurge (E. myrsinites). E. rigida itself is NOT on the Colorado 2020 or 2023 lists. NCSU notes it self-seeds, 'can become weedy' in undisturbed areas and is 'considered a weed' in parts of its native range.",
+          "bloomMonths: NCSU says 'April-June' and RHS 'late spring and early summer'; used Apr-Jun. FloraVeg (wild, Mediterranean) gives January-April. No Colorado source.",
+          "fallColor=true rests on NCSU's red-to-bronze autumn foliage. RHS lists blue-green foliage in every season.",
+          "soilPreferences.fertility 'lean' follows NCSU (poor soils tolerant). FloraVeg's wild indicator is 'Mesotrophic' (average).",
+          "planting.watering left null: no Front Range water designation; NCSU calls it drought tolerant, RHS 'Drought Resistance: Yes'."
+        ],
+        "notApplicable": [],
+        "notes": "IRRITANT / TOXIC SAP: Milky latex sap in all parts: NCSU says it 'can cause mild to severe contact dermatitis', that sap in the eyes 'can cause temporary to permanent damage to the cornea', and that eating it causes blistering of the lips and mouth (toxic principle: diterpene esters). Keep away from children and pets, and wear gloves and eye protection when handling. RHS: 'IRRITANT to skin/eye; harmful if eaten'. Colorado weed status: not itself on the CDA 2020 list (A, B, C or Watch List) or the 2023 amended rule 8 CCR 1206-2 Lists A/B/C. The listed spurges are myrtle spurge E. myrsinites (List A), cypress spurge E. cyparissias (List A) and leafy spurge E. esula (List B). The existing invasive='Genus has listed spp.' and statusNotes in data/plants.json agree with the 2020/2023 lists. Japanese beetle: Euphorbia not on any reference list, so null. RHS Award of Garden Merit (per NCSU). Stems die back after flowering (NCSU); deadhead to prevent self-seeding. Self-check: re-read NCSU and confirmed 'winter hardy in USDA Hardiness Zones 7 to 11', 'Growth Rate: Medium' and the fall color 'red to bronze'."
+      }
     },
     {
       "id": "ferula",
@@ -18902,7 +20039,176 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/207815"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "All Eurasian or otherwise non-native, none native to Colorado. G. cinereum: Pyrenees (RHS). G. sanguineum: Europe and N Turkey (RHS); 'Europe to Caucasus' (NCSU). G. subcaulescens: SE Europe (RHS). G. sessiliflorum 'Nigricans': a cultivar that RHS now files as G. brevicaule 'Nigricans' and gives no wild range for.",
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": false,
+          "resistant": true
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "RHS lists all four (G. cinereum, G. sanguineum, G. subcaulescens and G. brevicaule [syn. sessiliflorum] 'Nigricans') as 'Plants for Pollinators'. NCSU (G. sanguineum): nectar attracts butterflies and bees, and the genus Geranium supports the specialist bee Andrena (Ptilandrena) distans.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy"
+          ],
+          "drainage": "Well-drained for all four; none tolerate waterlogging. RHS: G. cinereum and G. sanguineum 'moist but well-drained or well-drained'; G. subcaulescens 'well-drained', grow in 'sharply drained soil'; 'Nigricans' 'moist but well-drained', 'apart from waterlogged soils'.",
+          "pH": "Tolerant: RHS lists acid, alkaline or neutral for all four (NCSU gives neutral 6.0-8.0 for G. sanguineum).",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Front Range guidance for xeric plants: avoid organic matter; work ~3 in. inorganic 'squeegee' into the top 6 in. or use 50% squeegee in the backfill (Plant Select/DBG, general). RHS wants good to sharp drainage for all four; for G. subcaulescens it suggests humus-rich but sharply drained soil.",
+          "watering": "Front Range establishment: ~1 in. per month for dry/xeric plants, 2 in. per month for moderate-water plants (Plant Select/DBG, general). CSU 7.405 rates G. cinereum 'X' (xeric once established) and G. sanguineum 'M' (prefers moist soils), so water needs differ within this group.",
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "RHS Plants: Geranium cinereum (ashy cranesbill)",
+            "url": "https://www.rhs.org.uk/plants/7866/geranium-cinereum/details"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plants: Geranium sanguineum (bloody cranesbill)",
+            "url": "https://www.rhs.org.uk/plants/7926/geranium-sanguineum/details"
+          },
+          {
+            "id": "s3",
+            "title": "RHS Plants: Geranium subcaulescens (grey cranesbill)",
+            "url": "https://www.rhs.org.uk/plants/33512/geranium-subcaulescens/details"
+          },
+          {
+            "id": "s4",
+            "title": "RHS Plants: Geranium brevicaule 'Nigricans' (syn. G. sessiliflorum 'Nigricans')",
+            "url": "https://www.rhs.org.uk/plants/502222/geranium-brevicaule-nigricans/details"
+          },
+          {
+            "id": "s5",
+            "title": "NC State Extension Plant Toolbox: Geranium sanguineum",
+            "url": "https://plants.ces.ncsu.edu/plants/geranium-sanguineum/"
+          },
+          {
+            "id": "s6",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          },
+          {
+            "id": "s7",
+            "title": "Nebraska Extension in Lancaster County, Japanese Beetles - Turn off the Welcome Sign ('Plant for Resistance')",
+            "url": "https://lancaster.unl.edu/japanese-beetles-turn-welcome-sign/"
+          },
+          {
+            "id": "s8",
+            "title": "University of Minnesota Extension, Japanese beetles in yards and gardens ('Plants usually not damaged')",
+            "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/japanese-beetles"
+          },
+          {
+            "id": "s9",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering, plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s10",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s11",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed Lists A, B, C",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "flowering": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "grass": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "japaneseBeetle": [
+            "s7",
+            "s8"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s9"
+          ],
+          "planting": [
+            "s3",
+            "s6",
+            "s9"
+          ]
+        },
+        "needsReview": [
+          "Identity: the book's G. sessiliflorum 'Nigricans' is listed by RHS as Geranium brevicaule 'Nigricans' (synonyms G. sessiliflorum 'Nigricans' and G. sessiliflorum subsp. novae-zelandiae 'Nigricans'). It is a bronze-leaved, white-flowered plant that wants moist but well-drained soil, unlike the three grey-leaved or magenta-flowered dry-garden species. RHS also lists G. cinereum subsp. subcaulescens as a synonym of G. subcaulescens. Consider whether this multi-species entry should be split.",
+          "bloomMonths: null because the four species differ. CSU 7.405 (Colorado): G. cinereum June-Aug; G. sanguineum May-June. NCSU: G. sanguineum May-June with summer rebloom. RHS: G. sanguineum June-August; G. subcaulescens 'late spring and early summer'; 'Nigricans' summer into autumn.",
+          "fallColor: null because the four species differ. G. sanguineum has red fall color (CSU 7.405 'foliage has red fall color'; NCSU 'turns red after a frost'). RHS colour tables show autumn foliage of G. cinereum and G. subcaulescens as green/grey/silver, and 'Nigricans' bronze/purple all year (evergreen).",
+          "japaneseBeetle: applied the reference's genus entry 'Geranium' (UNL Lancaster 'Plant for Resistance': 'geranium'; UMN 'Plants usually not damaged': 'geranium'). Both lists give the common name only, and the reference compiler mapped it to the genus. UNL's list sits among bedding annuals (Ageratum, Begonia, Celosia, Lantana), so 'geranium' may mean Pelargonium (zonal or bedding geranium), not hardy Geranium. attracts=false is inferred from the resistant listing (owner-approved rule). No Colorado source. Owner may prefer null.",
+          "soilPreferences.texture: intersection of the RHS soil types for all four (each lists loam and sand; chalk has no schema value). G. sanguineum (RHS, NCSU) and 'Nigricans' (RHS) also take clay; G. cinereum and G. subcaulescens are not listed for clay.",
+          "soilPreferences.fertility: null. RHS says 'moderately fertile' for G. sanguineum and 'Nigricans' and 'humus-rich' for G. subcaulescens, and gives nothing for G. cinereum.",
+          "plantingMethods: transplant-seedling rests on Plant Select's 1-qt perennial advice and on RHS propagation by division or cuttings for all four. Only G. cinereum and G. sanguineum are listed as seed-propagated (RHS), so direct seeding was not included.",
+          "growthRate: null. Only G. sanguineum is rated (NCSU 'Medium').",
+          "habitat: null. No source opened gives native habitat for all four species."
+        ],
+        "notApplicable": [],
+        "notes": "Geraniaceae (hardy cranesbills, not Pelargonium). Low rock-garden and groundcover plants. RHS: G. cinereum H5, mat-forming, deciduous; G. sanguineum H7, rhizomatous, deciduous, native to GB/Ireland; G. subcaulescens H4, evergreen, flagged RHS Recommended; 'Nigricans' H5, evergreen, name status 'Not established'. CSU 7.405 notes that shearing G. cinereum in mid-summer may promote rebloom. Pests (RHS): vine weevil, capsid bug, sawflies, slugs and snails; diseases: downy and powdery mildews. NCSU: G. sanguineum tolerates clay, heat, deer and rabbits, and may self-seed. Weed status: no Geranium species is on the Colorado noxious weed lists A/B/C or the Watch List (CDA list effective June 2020; amended 8 CCR 1206-2, 2023 notice). This matches data/plants.json (invasive null). Self-check: re-opened CSU 7.405 (s6) and confirmed G. cinereum 'June-Aug.', 'X' and G. sanguineum 'May-June', 'foliage has red fall color; M'."
+      }
     },
     {
       "id": "goniolimon-tataricum",
@@ -18965,7 +20271,144 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "South-east Europe and southern Russia (NCSU origin attribute, which also lists 'NE Africa'); confirmed wild in Serbia (Buzurovic et al. 2013). Eurasian; not native to Colorado.",
+        "habitat": [
+          "xerophilous (dry) pastures",
+          "rocky ground, including Festuco-Brometea dry grassland",
+          "all rock types: limestone, dolomite, marble, silicate and serpentine (Serbia, 280-850 m)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          7,
+          8
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: NCSU 'Flowers attract pollinators', attracts bees and butterflies (bee- and butterfly-friendly tags); Invasive Species Council of BC 'Pollinator friendly'. No larval-host or predator information found.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "loamy",
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Good drainage essential; will not like wet winter soils; crown and root rot are the main problems (NCSU). Invasive Species Council of BC: needs well-drained soil; drought-tolerant.",
+          "pH": "Wide in the wild: grows on limestone, dolomite and marble as well as silicate and serpentine (Buzurovic et al. 2013). NCSU's attribute lists acid (<6.0) only.",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "No species-specific amendment advice; NCSU stresses well-drained soil and good air circulation. Front Range xeric guidance: avoid organic matter; work ~3 in. inorganic 'squeegee' into the top 6 in. or use 50% squeegee in the backfill (Plant Select/DBG, general).",
+          "watering": "Drought-tolerant once established (NCSU; BC Invasives 'good choice for hot, dry areas and xeriscape gardens'). Front Range dry/xeric establishment ~1 in. per month, then irrigation only during drought (Plant Select/DBG, general).",
+          "season": null
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Goniolimon tataricum (German statice)",
+            "url": "https://plants.ces.ncsu.edu/plants/goniolimon-tataricum/"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plants: Goniolimon tataricum (statice, Tartarian statice; syn. Limonium tataricum)",
+            "url": "https://www.rhs.org.uk/plants/33618/goniolimon-tataricum/details"
+          },
+          {
+            "id": "s3",
+            "title": "Buzurovic U. et al. 2013, On the distribution of Goniolimon tataricum (Plumbaginaceae) in Serbia. Botanica Serbica 37(2):167-172",
+            "url": "https://botanicaserbica.bio.bg.ac.rs/arhiva/pdf/2013_37_2_591_full.pdf"
+          },
+          {
+            "id": "s4",
+            "title": "Invasive Species Council of British Columbia, PlantWise 'Grow Me Instead': German statice",
+            "url": "https://bcinvasives.ca/play-your-part/plantwise/grow-me-instead/german-statice/"
+          },
+          {
+            "id": "s5",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering, plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s7",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed Lists A, B, C",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s3"
+          ],
+          "habitat": [
+            "s3"
+          ],
+          "flowering": [
+            "s1"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s4"
+          ],
+          "grass": [
+            "s1",
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s4"
+          ],
+          "insectsNote": [
+            "s1",
+            "s4"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s3",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s5"
+          ],
+          "planting": [
+            "s1",
+            "s4",
+            "s5"
+          ],
+          "growthRate": [
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: no Colorado source for this species. Invasive Species Council of BC says July-August; NCSU says 'Summer'/'midsummer'. CSU 7.405 (June-Sept.) and 7.231 (Jul-Sep) list 'Limonium latifolium, sea lavender', which was NOT used: NCSU gives L. latifolium as a synonym of G. tataricum, but RHS lists only Limonium tataricum as a synonym, and L. latifolium is normally a different sea lavender.",
+          "soilPreferences.pH: NCSU's attribute says 'Acid (<6.0)', which conflicts with the wild substrates (limestone, dolomite, marble; Buzurovic et al. 2013). Recorded both rather than choosing.",
+          "plantingMethods: NCSU says the plant 'develops a long taproot, so do not disturb established plantings', and lists propagation by seed or root cuttings in late fall. transplant-seedling (small container stock, as Plant Select advises) is the only method included. No source describes direct seeding in the garden.",
+          "nativeRange: NCSU's 'NE Africa' was not confirmed elsewhere. The 'German' in the common name does not mean it is native to Germany."
+        ],
+        "notApplicable": [],
+        "notes": "Plumbaginaceae. Rosette-forming perennial with dense, many-branched panicles of small white, pink or lavender flowers that are prized for drying (NCSU: cut just before the flowers open and hang upside down). NCSU: drought and deer tolerant; crown and root rot and botrytis in wet conditions; zones 4a-10b. The Invasive Species Council of BC promotes German statice as a 'Grow Me Instead' substitute for baby's breath. Baby's breath (Gypsophila paniculata) is itself on Colorado's Watch List (CDA 2020). Weed status: Goniolimon is not on the Colorado noxious weed lists A/B/C or the Watch List (CDA list effective June 2020; amended 8 CCR 1206-2, 2023 notice). This matches data/plants.json (invasive null). Japanese beetle: genus not in the reference lists. The RHS page holds only names and family, no cultivation data. Self-check: re-opened NCSU (s1) and confirmed Growth Rate 'Medium', Soil Texture 'Loam (Silt)', 'Sand', 'Shallow Rocky', Soil pH 'Acid (<6.0)', Soil Drainage 'Good Drainage'."
+      }
     },
     {
       "id": "gutierrezia-sarothrae",
@@ -19678,7 +21121,149 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Endemic to the Western Alps and French Préalpes (Ley et al. 2018); 'Southeast France to Italy' (NCSU); 'SW Europe' (RHS). Not native to Colorado.",
+        "habitat": [
+          "thermophilic dry grassland (600-2300 m)",
+          "open subalpine larch (Larix) and Scots pine forest",
+          "warm alpine Sesleria grassland"
+        ],
+        "flowering": "inconspicuous",
+        "bloomMonths": [
+          6
+        ],
+        "grass": true,
+        "fallColor": false,
+        "fallColorNote": "Evergreen to semi-evergreen blue-grey foliage. RHS shows the autumn and winter foliage as blue/grey/silver. NCSU notes the leaves decline and turn brown or tan in colder climates, and the seed heads ripen to a golden wheat color in fall.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Well-drained, medium to dry; drier soils give the bluest foliage; tolerates clay if it is not wet through winter, and wet or poorly drained soils cause crown rot (NCSU). RHS: moist but well-drained or well-drained.",
+          "pH": "Neutral to alkaline (NCSU: neutral 6.0-8.0 and alkaline >8.0; RHS: alkaline or neutral). The four Alpine Helictotrichon taxa incl. this one are \"strongly basiphilic and usually grow on limestone or dolomite\" (Ley et al. 2018).",
+          "fertility": "lean"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "None: RHS 'poor to moderately fertile, neutral to alkaline, well-drained soil'. Front Range xeric guidance: avoid organic matter; work ~3 in. inorganic 'squeegee' into the top 6 in. or use 50% squeegee in the backfill (Plant Select/DBG, general).",
+          "watering": "CSU lists it among 'Ornamental grasses for dry conditions'; NCSU says drought tolerant. Front Range dry/xeric establishment ~1 in. per month, then about 1 in. per month total or irrigation only in drought (Plant Select/DBG, general).",
+          "season": "Spring. CSU: 'Plant ornamental grasses in the spring'; container-grown grasses can be planted all season, stopping a month before first frost; late planting of divisions is not recommended. Divide in mid-spring (RHS; NCSU: division in spring)."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Helictotrichon sempervirens (blue oat grass)",
+            "url": "https://plants.ces.ncsu.edu/plants/helictotrichon-sempervirens/"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plants: Helictotrichon sempervirens",
+            "url": "https://www.rhs.org.uk/plants/8555/helictotrichon-sempervirens/details"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension, Ornamental Grasses (C.R. Wilson; pub. May 2025), Table 1 'Ornamental grasses for dry conditions' and 'Design and Care'",
+            "url": "https://extension.colostate.edu/resource/ornamental-grasses/"
+          },
+          {
+            "id": "s4",
+            "title": "Ley A.C., Nissen J., Wölk A., Röser M. 2018, Glacial refugia and speciation in a group of wind-pollinated and -dispersed, endemic Alpine species of Helictotrichon (Poaceae). PLoS ONE (PMC6188759)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6188759/"
+          },
+          {
+            "id": "s5",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering, plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s7",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed Lists A, B, C",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "habitat": [
+            "s4"
+          ],
+          "flowering": [
+            "s1",
+            "s4"
+          ],
+          "bloomMonths": [
+            "s3"
+          ],
+          "grass": [
+            "s1",
+            "s2"
+          ],
+          "fallColor": [
+            "s1",
+            "s2"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s2",
+            "s3",
+            "s5"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s3",
+            "s5"
+          ],
+          "growthRate": [
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: CSU (Colorado) says 'One-sided seed heads in June begin white then turn golden'; NCSU says flowers appear 'in mid to late summer'; RHS says 'Summer'. Used CSU's June.",
+          "flowering: 'inconspicuous' by the owner's grass rule. NCSU rates the flowers 'Showy', and the plumes on stems up to 1.4 m (RHS) are ornamental; the species is wind-pollinated (Ley et al. 2018).",
+          "fallColor: false because the foliage is evergreen/semi-evergreen with no autumn color change (RHS colour table). NCSU's attribute 'Deciduous Leaf Fall Color: Brown/Copper' describes winter browning, not ornamental color.",
+          "nativeRange: CSU's table says 'From central Europe', which conflicts with NCSU (SE France to Italy), RHS (SW Europe) and Ley et al. (Western Alps and French Préalpes). Used the latter three.",
+          "plantingMethods: only transplant-seedling (divisions or small containers). NCSU says it can be 'grown from seed', but no source gives garden seeding timing or stratification, so no seeding method was included.",
+          "beneficialInsects/hostsBirds: null. Wind-pollinated (Ley et al. 2018) and no wildlife value documented in the sources opened. CSU names other grasses (e.g. June grass) as butterfly larval hosts but not this one."
+        ],
+        "notApplicable": [],
+        "notes": "Poaceae, cool-season clump-forming ornamental grass (grass=true). Plumes: CSU says one-sided seed heads appear in June, start white and turn golden; RHS describes small straw-coloured spikelets in large open panicles on erect stems to 1.4 m; NCSU says bluish-brown flowers ripen to golden wheat color. CSU: hardy to zone 4; 2.5 ft; sun to light shade; semi-evergreen; grows to 9,000 ft. NCSU: heat- and humidity-intolerant; deer and rabbit resistant; salt tolerant; rust can occur in wet, humid climates; remove dead foliage and spent flower stems in spring (RHS likewise). Weed status: Helictotrichon is not on the Colorado noxious weed lists A/B/C or the Watch List (CDA list effective June 2020; amended 8 CCR 1206-2, 2023 notice). This matches data/plants.json (invasive null; winterInterest 'Evergreen'). Japanese beetle: genus not in the reference lists. Self-check: re-opened CSU Ornamental Grasses (s3) and confirmed the Helictotrichon row: '4 - cool', '2.5', 'One-sided seed heads in June begin white then turn golden ... Semi-evergreen. From central Europe. To 9,000 ft.'"
+      }
     },
     {
       "id": "heliopsis",
@@ -20079,7 +21664,127 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central Asia: Pamir-Alay (Missouri Botanical Garden, Ornamental plants from Russia); 'Central Asia to Afghanistan' (RHS). Not native to Colorado.",
+        "habitat": [
+          "sandy and rocky slopes at 700-2,500 m (Pamir-Alay)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Dry: 'Can grow without watering for a long time' (MBG). Genus-level: all Incarvillea are 'intolerant of excess moisture, especially during winter' (SRGC).",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": [
+          "direct-seed-fall",
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": "Drought tolerant: 'Can grow without watering for a long time, in sunny places or light shade' (MBG). Avoid excess winter moisture (SRGC, genus-level). Front Range xeric establishment ~1 in. per month, then irrigation only during drought (Plant Select/DBG, general).",
+          "season": "Sow seed 'just before the winter' or divide 'in early spring' (MBG). SRGC (genus-level) advises delaying sowing until winter has set in; seed germinates as the weather warms in spring."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Missouri Botanical Garden Research, Ornamental plants of horticultural value from Russia: Incarvillea (I. olgae)",
+            "url": "https://mobot.org/MOBOT/research/russia/incarvillea.shtml"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plants: Incarvillea olgae",
+            "url": "https://www.rhs.org.uk/plants/9165/incarvillea-olgae/details"
+          },
+          {
+            "id": "s3",
+            "title": "Scottish Rock Garden Club, The Archibald Archive - Genus Guides: Incarvillea (genus-level notes)",
+            "url": "https://www.srgc.net/filessub/archibald/genus/INCARVILLEA.pdf"
+          },
+          {
+            "id": "s4",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s5",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed Lists A, B, C",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2"
+          ],
+          "habitat": [
+            "s1"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1"
+          ],
+          "grass": [
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s3"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s3",
+            "s4"
+          ],
+          "planting": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: only source is MBG's 'Fl - mid-summer, for a month or longer, June-August in St. Petersburg' (Russia). No Colorado or US data.",
+          "plantingMethods: MBG lists propagation 'by seed, sown just before the winter or by division in early spring'; SRGC says seed is 'the only satisfactory method' for the genus. direct-seed-fall is ranked first because seed is the documented route and MBG calls the plant 'poorly known in cultivation', so nursery stock may be scarce. No source says cold stratification is required; it is implied by the before-winter sowing. transplant-seedling covers spring divisions and small container plants.",
+          "firstSeasonBloom: null. SRGC says that, for the genus in general, seedlings 'should start flowering after 2-3 years if kept well fed', but this is not specific to I. olgae.",
+          "planting.amendment: null. SRGC calls Incarvillea 'quite greedy plants' (genus-level), which conflicts with Front Range lean-soil xeric practice; no species-specific advice found.",
+          "Sources: no NCSU, NPIN, USDA plant guide, CSU or Plant Select information exists for this species. The RHS page gives only family and range."
+        ],
+        "notApplicable": [],
+        "notes": "Bignoniaceae (hardy gloxinia relative). Unlike the familiar tuberous I. delavayi, MBG describes I. olgae as a tall perennial with 'Stems 100-150 cm, woody at the base, branched in upper part', pinnate leaves, and sparse panicles of large (2.5-3.5 cm) pink-purple flowers, 'very numerous at the height of flowering'. Fruit Sept-Oct. Hardiness 'Z 6 (5)'; grows in sun or light shade. SRGC notes that the woody-based Central Asian species come from dry regions. Weed status: Incarvillea is not on the Colorado noxious weed lists A/B/C or the Watch List (CDA list effective June 2020; amended 8 CCR 1206-2, 2023 notice). This matches data/plants.json (invasive null). Japanese beetle: genus not in the reference lists. MBG's research site (mobot.org) loaded fine by curl, although the MBG Plant Finder failed in the pilot. Self-check: re-opened MBG (s1) and confirmed 'Central Asia (Pamiro Alay). Sandy and rocky slopes at 700-2,500 m.' and 'June-August in St. Petersburg'."
+      }
     },
     {
       "id": "ipomoea-leptophylla",
