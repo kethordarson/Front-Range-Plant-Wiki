@@ -1,5 +1,5 @@
 {
- "note": "Research batch plan (natives first). status: pending|running|done|merged",
+ "note": "Research batch plan (natives first). status: pending|running|done|merged | 2026-12-08: gaura, jurinella, lesquerella removed (merged into oenothera-perennial, jurinea, physaria per owner).",
  "batches": [
   {
    "kind": "species",
@@ -182,8 +182,7 @@
     "eriogonum",
     "erysimum",
     "festuca",
-    "gaillardia",
-    "gaura"
+    "gaillardia"
    ],
    "batch": "batch-09",
    "status": "pending",
@@ -196,7 +195,6 @@
     "heliopsis",
     "hymenoxys",
     "hypericum",
-    "lesquerella",
     "linum",
     "oenothera-perennial",
     "opuntia",
@@ -619,7 +617,6 @@
     "iberis",
     "iris",
     "jurinea",
-    "jurinella",
     "kniphofia",
     "lavatera",
     "limonium"
