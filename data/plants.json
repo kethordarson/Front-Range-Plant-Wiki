@@ -4575,7 +4575,142 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/119137"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Asia: Himalayas to Southeast Asia (NCSU); India and China (Missouri Dept. of Conservation); Southeast Asia (Indiana IPAC assessment). Not native to Colorado; naturalized and invasive in the eastern US.",
+        "habitat": null,
+        "flowering": null,
+        "bloomMonths": [
+          8,
+          9,
+          10
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy"
+          ],
+          "drainage": "Good drainage, tolerates occasionally wet soil (NCSU attributes); 'rich, moist to dry soil' (NCSU).",
+          "pH": null,
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": "Sow shallowly or cover lightly; light is required for germination (Johnny's Selected Seeds, commercial).",
+          "amendment": null,
+          "watering": null,
+          "season": "Direct seed in spring after the last frost (Johnny's, commercial)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Perilla frutescens",
+            "url": "https://plants.ces.ncsu.edu/plants/perilla-frutescens/"
+          },
+          {
+            "id": "s2",
+            "title": "Missouri Department of Conservation Field Guide: Beefsteak Plant (Perilla Mint)",
+            "url": "https://mdc.mo.gov/discover-nature/field-guide/beefsteak-plant-perilla-mint"
+          },
+          {
+            "id": "s3",
+            "title": "Purdue University SIPAC Toxic Plants: Perilla Mint (Beefsteak Plant)",
+            "url": "https://ag.purdue.edu/department/arge/PACs/sipac/toxic-plants/perilla-mint.html"
+          },
+          {
+            "id": "s4",
+            "title": "Indiana Invasive Species Council / IPAC, Non-native Plant Invasiveness Ranking Form: Perilla frutescens (2019)",
+            "url": "https://ag.purdue.edu/department/entm/iisc/_docs/plants/perilla_frutescens.pdf"
+          },
+          {
+            "id": "s5",
+            "title": "UF/IFAS Assessment of Non-native Plants, Weed Risk Assessment (US): Perilla frutescens",
+            "url": "https://assessment.ifas.ufl.edu/site/assets/files/4408/perilla_frutescens_us.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "Johnny's Selected Seeds, Shiso: Key Growing Information (commercial)",
+            "url": "https://www.johnnyseeds.com/growers-library/herbs/shiso/shiso-key-growing-information.html"
+          },
+          {
+            "id": "s7",
+            "title": "GBIF Backbone species match: Perilla frutescens (family Lamiaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Perilla%20frutescens&kingdom=Plantae"
+          },
+          {
+            "id": "s8",
+            "title": "Colorado Noxious Weeds (including Watch List), effective June 2020: Colorado Dept. of Agriculture list as posted by Ouray County",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s9",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 Parts 3-5 (Lists A, B, C; effective May 15, 2023)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "bloomMonths": [
+            "s2",
+            "s1",
+            "s3"
+          ],
+          "grass": [
+            "s7"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s6"
+          ],
+          "plantingMethods": [
+            "s6",
+            "s1",
+            "s5"
+          ],
+          "planting": [
+            "s6"
+          ],
+          "growthRate": [
+            "s1"
+          ],
+          "firstSeasonBloom": [
+            "s5",
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "notes (invasive/toxic): invasive in the eastern US. NCSU: 'listed as invasive in VA WV, TN and KY' and 'classified as invasive by the NC Invasive Plant Council'; it 'will self-seed prolifically' and spreads into natural areas. Missouri Dept. of Conservation: 'a nonnative, invasive species that should not be planted'; Missouri banned its sale in 2025. Toxic to cattle, other ruminants and horses (perilla ketones; 'panting disease', acute respiratory distress). Purdue SIPAC: the flowering seedhead and seeds are most toxic, leaves less so; risk is July-October. It is NOT on the Colorado noxious weed list (absent from the 2020 list incl. Watch List and from the 2023 Lists A-C). Recommend against planting near pasture or horse property.",
+          "flowering: null. NCSU's description says 'It has showy flowers', but its flower attributes give small (<1 in.), white, bell-shaped flowers that 'resemble nettles', and MDC describes 'small, white or light purple' flowers in spikes; the plant is grown for its foliage. Owner to choose 'showy' (NCSU wording) or 'inconspicuous'.",
+          "bloomMonths: Missouri DOC 'Blooms August-October' used; NCSU 'late summer through mid-fall'; Purdue SIPAC 'July to October'. No Colorado source.",
+          "habitat: null. No source opened describes the native Asian habitat. Introduced-range habitat (Missouri): 'moist or dry wooded bottomlands, open valley pastures, and along trails, railroads, and roadsides'.",
+          "soilPreferences: texture 'sandy' and the planting fields rest on Johnny's Selected Seeds (commercial seed company; 'medium to rich, sandy soils'). NCSU's texture attribute is only 'High Organic Matter'. Fertility 'rich' from NCSU ('rich, moist to dry soil', tag 'rich soils') and Johnny's; but NCSU also lists resistance to 'Poor Soil' and Indiana's assessment says it germinates 'readily in disturbed, fertile soil'.",
+          "plantingMethods / planting: from Johnny's (commercial): 'Direct seed (recommended)... Sow in spring after the last frost... cover lightly, as light is required for germination.' NCSU: propagation by seed; UF/IFAS: 'commercially propagated by seed'. No extension planting guide found.",
+          "beneficialInsects / hostsBirds: null. No pollinator or bird value documented in sources opened; UF/IFAS (citing PROSEA) says 'Perilla is predominantly self-pollinating'.",
+          "japaneseBeetle null: Perilla not in japanese_beetle_reference.json."
+        ],
+        "notApplicable": [],
+        "notes": "Lamiaceae (GBIF). Annual, 1-3 ft (NCSU). Grown for purple-red or green aromatic, edible leaves (shiso; var. crispa). NCSU: very resistant to heat and drought; pinch off flowers before seed to slow spread of its 'wind-dispersed seeds'; 'It can be toxic to cattle.' UF/IFAS (citing USDA PLANTS/PROSEA): annual; seeds mature about 6 weeks after flowering; undisturbed plants start flowering about 4 months after sowing (basis for firstSeasonBloom true, from seed). MDC: introduced to the US in the mid-1800s; handling can cause skin rash. data/plants.json invasive flag 'Aggressive' and statusNotes ('Invasive in the eastern US; toxic to livestock') are supported. Self-check: re-read the MDC page (s2) and confirmed 'Blooms August-October.' and the toxicity to 'cattle and other ruminants, plus horses'."
+      }
     },
     {
       "id": "salvia-sclarea",
@@ -4648,7 +4783,153 @@
           "taxon": "Salvia sclarea"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Mediterranean region of southern Europe to Central Asia (NCSU); Washington State Noxious Weed Control Board: native to Asia and Europe. In North America it has escaped from cultivation (Gleason & Cronquist via SEINet) and is a Class A noxious weed in Washington. Not native to Colorado.",
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "NCSU: 'Flowers attract native bees and butterflies'; 'Attracts: Bees; Butterflies; Pollinators; Specialized Bees'. RHS lists it among 'Plants for Pollinators'. No larval-host information found.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Good drainage, occasionally to very dry (NCSU attributes). NCSU: 'does well in light, gravelly, dry or sandy soils. Wet soil in winter should be avoided.' RHS: 'moist but well-drained'.",
+          "pH": "Neutral to alkaline (NCSU: 6.0-8.0 and >8.0); RHS: acid, alkaline or neutral.",
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-spring",
+          "direct-seed-fall"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "None needed: plant in average, well-drained soil; 'Rich, excessively fertilized soils produce tall plants with few flowers' (NCSU). RHS suggests 'light, moderately fertile, humus-rich' soil. MSU: produces more oil under low fertility and moisture.",
+          "watering": "Drought tolerant; avoid wet soil in winter (NCSU). MSU: 'adapted to a dry climate'.",
+          "season": "Sow seed in pots in a cold frame in spring, or sow in situ in spring (RHS). Montana trial: sown in a greenhouse in mid-April and transplanted to the field in mid-May (MSU). Fall-sown plants bloom the next year after vernalization (MSU)."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": false,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Salvia sclarea",
+            "url": "https://plants.ces.ncsu.edu/plants/salvia-sclarea/"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plants: Salvia sclarea (clary)",
+            "url": "https://www.rhs.org.uk/plants/41249/salvia-sclarea/details"
+          },
+          {
+            "id": "s3",
+            "title": "Washington State Noxious Weed Control Board: Clary sage (Salvia sclarea)",
+            "url": "https://www.nwcb.wa.gov/weeds/clary-sage"
+          },
+          {
+            "id": "s4",
+            "title": "CSU Extension PlantTalk Colorado #1058, Salvia",
+            "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1058-salvia/"
+          },
+          {
+            "id": "s5",
+            "title": "Montana State University Western Agricultural Research Center: Clary sage (herbs and oils research)",
+            "url": "https://agresearch.montana.edu/warc/research_current/research_past/herbsandoils/clary_sage.html"
+          },
+          {
+            "id": "s6",
+            "title": "SEINet: Salvia sclarea (Gleason & Cronquist 1991 description)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Salvia%20sclarea"
+          },
+          {
+            "id": "s7",
+            "title": "Colorado Noxious Weeds (including Watch List), effective June 2020: Colorado Dept. of Agriculture list as posted by Ouray County",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s8",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 Parts 3-5 (Lists A, B, C; adopted March 2023, effective May 15, 2023)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s3",
+            "s6"
+          ],
+          "flowering": [
+            "s1"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s6"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s2",
+            "s5"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s5"
+          ],
+          "growthRate": [
+            "s1"
+          ],
+          "firstSeasonBloom": [
+            "s1",
+            "s5"
+          ]
+        },
+        "needsReview": [
+          "notes (weed status): the Washington State Noxious Weed Control Board lists clary sage as a 'Weed class: A' noxious weed (listed 1998). It is also on the Washington quarantine list (WAC 16-752), which bans its sale and transport in the state. It is NOT on the Colorado noxious weed list: it is absent from Lists A, B, C and the Watch List in the CDA list effective June 2020 (county-posted copy), and from Lists A-C in the 2023 rule amendments (8 CCR 1206-2, effective May 15, 2023). The only Salvia on the Colorado list is S. aethiopis (Mediterranean sage, List A). The live CDA species page (ag.colorado.gov) returned HTTP 403, so a Watch List change after 2020 was not checked. CSU PlantTalk warns 'it readily self-sows'.",
+          "habitat: null. No source opened describes the native (Mediterranean/Central Asian) habitat. The WA weed board gives only introduced-range habitat: slopes with ponderosa pine in eastern Washington, well-drained soil, less well-drained meadow sites, roadsides and other disturbed places.",
+          "bloomMonths: second-year bloom. Used NCSU 'June to August'; Gleason & Cronquist (NE US) give June-July and RHS 'late spring and summer'. No Colorado source gives months.",
+          "plantingMethods: transplant-seedling and direct-seed-spring follow RHS (cold-frame pots or in-situ sowing in spring) and the MSU Montana trial (greenhouse seedlings transplanted in May). direct-seed-fall rests on MSU's 'Fall sown plants will bloom the next year, after vernalization'. That cold period triggers flowering in the biennial; it is not a stated seed-stratification need.",
+          "soilPreferences.fertility: 'average' from NCSU ('average, well-drained soils'; rich soils give few flowers) and RHS ('moderately fertile'). RHS's 'humus-rich, moist' wording is richer than NCSU's 'light, gravelly, dry or sandy'.",
+          "fallColor: false follows the pilot convention (herbaceous plant; NCSU structured attributes list no fall color)."
+        ],
+        "notApplicable": [],
+        "notes": "Lamiaceae; biennial or short-lived perennial (NCSU, MSU, RHS). firstSeasonBloom false: MSU says it 'forms a rosette of large, velvety leaves the first year', with flower stalks the second year; RHS says it 'often dies after flowering' and 'self-seeds freely if flower heads are not removed'. Hardy to USDA zone 5 (CSU PlantTalk; NCSU zones 5a-9b; RHS H5). Deer and rabbit resistant (NCSU). Cut faded flower stalks back to encourage a second flush (NCSU). Washington weed board: it invades rangeland, threatening forage production and biodiversity, and spreads by seed. Previously known as Salvia turkestanica (NCSU). Japanese beetle: Salvia is not on any list in the reference, so both values are null. hostsBirds null: no bird use found. planting.depth null: no source gives seed depth. No NPIN page (non-native). Self-check: re-opened the WA Noxious Weed Control Board page (s3) and confirmed 'Weed class: A', 'Year Listed: 1998', 'Native to: Asia and Europe'."
+      }
     },
     {
       "id": "silybum-marianum",
@@ -4852,7 +5133,114 @@
           "taxon": "Salvia aethiopis"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southern and southeastern Europe, north to the former Czechoslovakia and south-central Russia, east through Turkey into Iran (WA Noxious Weed Control Board written findings); CDA: 'native to the Mediterranean region and northern Africa'. Not native to Colorado: a Colorado List A noxious weed that must be eradicated.",
+        "habitat": [
+          "dry soils and disturbed ground in its native range, such as roadside banks and abandoned fields"
+        ],
+        "flowering": null,
+        "bloomMonths": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "rocky/gravelly"
+          ],
+          "drainage": "Well-drained; 'prefers south-facing slopes in loose, gravelly, well drained soils' (CDA). Outside its native range it favors soils 14-16 in. deep with good drainage and 12-24 in. of annual precipitation (WA written findings).",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": null,
+        "growthRate": null,
+        "firstSeasonBloom": false,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Colorado Dept. of Agriculture, Mediterranean sage: Identification and Management (List A species fact sheet, updated 01/09; Pitkin County copy)",
+            "url": "https://www.pitkincounty.com/DocumentCenter/View/779/Mediterranean-Sage-PDF?bidId="
+          },
+          {
+            "id": "s2",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 Parts 3-5 (List A incl. Mediterranean sage, Rule 3.6.9; effective May 15, 2023)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          },
+          {
+            "id": "s3",
+            "title": "Colorado Noxious Weeds (including Watch List), effective June 2020: Colorado Dept. of Agriculture list as posted by Ouray County",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s4",
+            "title": "Washington State Noxious Weed Control Board, Written Findings: Salvia aethiopis (updated December 1999)",
+            "url": "https://www.nwcb.wa.gov/images/weeds/Salvia-aethiopis-1999.pdf"
+          },
+          {
+            "id": "s5",
+            "title": "Washington State Noxious Weed Control Board: Mediterranean Sage (Salvia aethiopis)",
+            "url": "https://www.nwcb.wa.gov/weeds/mediterranean-sage"
+          },
+          {
+            "id": "s6",
+            "title": "GBIF Backbone species match: Salvia aethiopis (family Lamiaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Salvia%20aethiopis&kingdom=Plantae"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s4",
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "habitat": [
+            "s4",
+            "s5"
+          ],
+          "bloomMonths": [
+            "s4"
+          ],
+          "grass": [
+            "s6"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s4"
+          ],
+          "firstSeasonBloom": [
+            "s4",
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "NOXIOUS WEED, DO NOT PLANT: confirmed as a Colorado List A noxious weed. The CDA fact sheet says it 'is designated as a \"List A\" species in the Colorado Noxious Weed Act. It is required to be eradicated wherever found in the State.' It appears on List A in the CDA list effective June 2020 (county-posted copy) and in 8 CCR 1206-2 Part 3, List A, as amended effective May 15, 2023 ('Mediterranean sage (Salvia aethiopis) [Rule 3.6.9.]'). The live CDA pages (ag.colorado.gov) returned HTTP 403. It is also a Class A noxious weed and a quarantine-listed (sale-prohibited) species in Washington. Recommend removing it from the plant list or flagging it prominently; planting fields are deliberately left null.",
+          "flowering: null. Flowers are white to yellowish, about 1/2 in., in woolly whorls of 4-6 on a much-branched, candelabra-like stem (WA); it was introduced as a garden ornamental. No source rates the flowers as showy or inconspicuous; owner to decide.",
+          "bloomMonths: 'Flowers are produced from May to August' (WA written findings, eastern Washington/Oregon context). No Colorado source gives months.",
+          "firstSeasonBloom false: first year is a basal rosette; plants bolt and flower in the second year (CDA, WA); some stay vegetative 2 years or more, since size rather than age triggers flowering (WA).",
+          "habitat: native-range habitat from the WA written findings (citing Bogavac 1972). Introduced-range habitat: rangeland, dry pastures, drained riparian areas, roadsides and forests, often south-facing slopes; also sagebrush/cheatgrass communities (CDA, WA).",
+          "plantingMethods / planting / growthRate: intentionally null; it must not be planted in Colorado.",
+          "japaneseBeetle null: Salvia not in japanese_beetle_reference.json."
+        ],
+        "notApplicable": [],
+        "notes": "Lamiaceae (GBIF). Erect, coarse biennial or short-lived perennial with a stout taproot, to about 3 ft; first-year rosettes blue-green to gray-green and covered in woolly white hairs; leaves smell pungent/sage-like when crushed (CDA, WA). The flowering stem breaks off at an abscission line in fall and tumbles like a tumbleweed, scattering seed; one plant can produce up to about 100,000 seeds (CDA, WA). Unpalatable to livestock and most grazing animals; invades rangeland, pasture, riparian areas, roadsides and forests and displaces native vegetation; spreads into undisturbed sites (CDA). In Colorado it 'remained a stable colony for about 40 years before it began to spread rapidly' (WA findings citing Roche & Wilson 1998). CDA: monitor sites for at least 10 years after the last flowering plants are removed; biocontrol is not part of the state plan for List A species. Introduced to English gardens in 1570 and to the US as an ornamental and as an alfalfa-seed contaminant (WA). Self-check: re-read the Pitkin-hosted CDA sheet (s1) and confirmed 'It is required to be eradicated wherever found in the State', and re-checked List A in the 2023 rule text (s2)."
+      }
     },
     {
       "id": "elaeagnus-angustifolia",
@@ -51623,7 +52011,129 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/50171"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southern California deserts: 'Deserts of s. CA' (NPIN); 'endemic (limited) to the Mojave and Sonoran Deserts in California' (Calscape). Not native to Colorado (CSU lists it among non-native wildflowers in seed mixes).",
+        "habitat": [
+          "dry, sandy places below 4,000 ft in the southern California deserts"
+        ],
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Xerces Society: 'Special Value to Native Bees' (via NPIN). Calscape's pollinator model lists many native bee and butterfly visitors (e.g. painted lady confirmed), mostly predicted rather than observed.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Dry, well-drained (NPIN: 'Well-drained, sandy or gravelly soil'; Calscape: fast to medium drainage, sandy or decomposed granite).",
+          "pH": "Circumneutral, pH 6.8-7.2 (NPIN).",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "direct-seed-fall",
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": "Sow on the soil surface; light is needed for germination; no seed treatment necessary (NPIN).",
+          "amendment": "Native habitat is lean sand/gravel (NPIN). CSU general wildflower guidance: rake/loosen soil before sowing; only on compacted or heavy clay soil work organic matter into the top 6 in.",
+          "watering": "CSU general wildflower guidance: water in spring to germinate fall-sown seed if winter moisture is insufficient; for spring seeding, water to germinate if rains are insufficient. Low water need once growing (Calscape).",
+          "season": "Late summer or early fall (NPIN); Calscape: scatter seed after the autumn rains begin. Colorado: mid to late fall is a good time to sow wildflower seed (CSU general wildflower guidance); spring sowing is also possible."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Phacelia campanularia (PHCA3)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=PHCA3"
+          },
+          {
+            "id": "s2",
+            "title": "Calscape (California Native Plant Society): Phacelia campanularia, Desertbells",
+            "url": "https://calscape.org/plant/2843/Phacelia-campanularia-(Desertbells)"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension Fact Sheet 7.233, Wildflowers in Colorado (Table 3, non-native wildflowers; rev. 10/14; Boulder County copy)",
+            "url": "https://boulder.extension.colostate.edu/wp-content/uploads/sites/7/2020/05/07233.pdf"
+          },
+          {
+            "id": "s4",
+            "title": "GBIF Backbone species match: Phacelia campanularia (family Hydrophyllaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Phacelia%20campanularia&kingdom=Plantae"
+          },
+          {
+            "id": "s5",
+            "title": "SEINet: Phacelia campanularia (family Boraginaceae; no description)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Phacelia%20campanularia"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "habitat": [
+            "s1"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "grass": [
+            "s4"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "firstSeasonBloom": [
+            "s1",
+            "s2"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: null. Native-range months are Feb-Apr (NPIN 'Bloom Time: Feb, Mar, Apr'; Calscape 'February through April in the desert'), which does not fit Front Range garden timing. CSU 7.233 gives only 'SP/SU' (spring/summer) for Colorado wildflower plantings. Owner to decide whether to record spring/early-summer months.",
+          "plantingMethods: direct-seed-fall ranked first because NPIN says 'Sow seeds in late summer or early fall' and CSU 7.233 says mid to late fall is a good time to sow wildflower seed in Colorado. NPIN also says 'No special treatment is necessary', so cold stratification is NOT needed; the fall sowing is about timing/moisture (like cornflower). direct-seed-spring rests on CSU 7.233's general spring-seeding instructions, not a species-specific source.",
+          "planting.amendment/watering: CSU 7.233 is general wildflower-seeding guidance, not species-specific. Its compost advice for heavy clay may be too rich for a desert annual adapted to dry sand and gravel.",
+          "Taxonomy: family is Hydrophyllaceae in GBIF and Calscape but Boraginaceae in NPIN and SEINet (APG treats Hydrophyllaceae within Boraginaceae). Name accepted 6/6 in name_review.json.",
+          "firstSeasonBloom true: annual (NPIN 'Duration: Annual'; Calscape 'easy-to-grow annual wildflower'); blooms in its first season from seed (fall-sown seed blooms the following spring).",
+          "japaneseBeetle null: Phacelia not in japanese_beetle_reference.json."
+        ],
+        "notApplicable": [],
+        "notes": "Hydrophyllaceae (GBIF) / Boraginaceae (NPIN). 8-16 in. annual with 1 in., bell-shaped, deep blue flowers with protruding golden anthers (NPIN). NPIN: 'Hairs on the stems and leaves give some people a mild rash.' Calscape: low water, full sun; 'Once established, it will self propagate'; allow plants to drop seed for next year's flowers. CSU 7.233 lists it as 'California bluebell' (annual, blue, sun, dry). Self-check: re-read NPIN (s1) and confirmed 'Native Habitat: Dry, sandy places below 4000 ft.' and 'Sow on top of soil as light is needed for germination.'"
+      }
     },
     {
       "id": "phlox-drummondii",
@@ -51690,7 +52200,142 @@
           "taxon": "Phlox drummondii"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Texas: 'Native to TX; introduced in s.e. U.S.' (NPIN), chiefly east and central Texas. NCSU gives 'Central and Southeastern United States'. Not native to Colorado.",
+        "habitat": [
+          "grasslands and open woodlands on well-drained, neutral to moderately acid sandy soils (east and central Texas)",
+          "grasslands and meadows"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          5,
+          6
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Hummingbird nectar: NCSU says the blooms 'provide a nectar source for bees, butterflies, and hummingbirds' (Attracts: Hummingbirds). No seed or cover value documented.",
+        "beneficialInsects": true,
+        "insectsNote": "Nectar for bees and butterflies (NCSU; NPIN 'Attracts: Butterflies', 'Nectar Source: yes'). NCSU: 'pollinated almost exclusively by Battus philenor, the pipevine swallowtail'.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay",
+            "rocky/gravelly"
+          ],
+          "drainage": "Well-drained (NPIN: 'Well-drained sand'; NCSU: good drainage, moist to occasionally dry; poorly drained soil can cause crown rot). Low water use, dry soil moisture (NPIN).",
+          "pH": "Acidic to circumneutral (NPIN: pH <6.8 to 6.8-7.2; NCSU: acid to neutral), but NPIN says it 'can be established in a variety of well-drained soils, including alkaline substrates'.",
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-fall"
+        ],
+        "planting": {
+          "depth": "Rake seed into loosened topsoil for good seed/soil contact (NPIN). CSU general annual guidance: cover to the depth on the seed packet.",
+          "amendment": "Prefers sandy, fertile soil (NPIN). CSU general annual guidance: add organic matter only if a soil test indicates it.",
+          "watering": "Provide fall, winter and spring watering if seasonal rains are sparse (NPIN). CSU general annual guidance: keep the seedbed moist at all times.",
+          "season": "Colorado: start indoors 6 weeks, or in a cold frame 4 weeks, before the average frost-free date (CSU 7.409 Table 1, 'Phlox (annual)'). Texas: plant seed in fall; no seed pretreatment required (NPIN)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Phlox drummondii",
+            "url": "https://plants.ces.ncsu.edu/plants/phlox-drummondii/"
+          },
+          {
+            "id": "s2",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Phlox drummondii (PHDR)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=PHDR"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension Fact Sheet 7.409, Growing Annual Plants from Seed (Table 1)",
+            "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+          },
+          {
+            "id": "s4",
+            "title": "GBIF Backbone species match: Phlox drummondii (family Polemoniaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Phlox%20drummondii&kingdom=Plantae"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s2",
+            "s1"
+          ],
+          "habitat": [
+            "s2",
+            "s1"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2"
+          ],
+          "grass": [
+            "s4"
+          ],
+          "hostsBirds": [
+            "s1"
+          ],
+          "birdsNote": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s3",
+            "s2",
+            "s1"
+          ],
+          "planting": [
+            "s2",
+            "s3"
+          ],
+          "growthRate": [
+            "s1"
+          ],
+          "firstSeasonBloom": [
+            "s1",
+            "s2"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: used NCSU ('blooms May to June and occasionally again in the fall'); NPIN (Texas) gives Mar-Jun. No Colorado source; on the Front Range, plants started in spring will likely bloom later than either.",
+          "plantingMethods: transplant-seedling first because CSU 7.409 gives indoor/cold-frame start times for annual phlox and does not mark it as best suited for direct seeding. direct-seed-fall rests on NPIN's Texas advice to 'Plant seed in the fall'; NPIN says 'Seeds require no pretreatment', so the fall sowing is about timing, not cold stratification. Whether fall-sown seed survives a Front Range winter was not found.",
+          "soilPreferences.pH: both NCSU and NPIN describe acid to neutral soil as preferred; NPIN adds that it tolerates alkaline substrates. Front Range soils are typically alkaline.",
+          "soilPreferences.fertility 'rich': NPIN 'prefers sandy, fertile soil'; NCSU 'humusy' soil. No source says lean.",
+          "hostsBirds true rests only on hummingbird nectar (owner rule).",
+          "japaneseBeetle null: Phlox not in japanese_beetle_reference.json."
+        ],
+        "notApplicable": [],
+        "notes": "Polemoniaceae (GBIF). Annual, 6-12 in. (to 20 in.), flowers pink, red, white, lavender, often with a pale eye; fragrant, good cut flower (NCSU, NPIN). NCSU: moderate to high drought tolerance; deer resistant (NPIN says not deer resistant); pinch to branch and deadhead to prolong bloom; reseeds; watch for spider mites and powdery mildew. NPIN: dies back after going to seed, so pair with summer/fall bloomers; let it reseed. firstSeasonBloom true: annual, blooms from seed in its first season. Self-check: re-read NPIN (s2) and confirmed 'Native Distribution: Native to TX; introduced in s.e. U.S.' and 'Seeds require no pretreatment'."
+      }
     },
     {
       "id": "portulaca-grandiflora",
@@ -51752,7 +52397,131 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "South America: Argentina, southern Brazil and Uruguay (UW-Madison Extension; NCSU: Brazil, Argentina, Uruguay). Not native to Colorado; naturalized on roadsides and waste places in parts of the US.",
+        "habitat": [
+          "hot, dry plains (Argentina, southern Brazil, Uruguay)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": false,
+          "resistant": true
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Well-drained is essential: 'needs to be planted in well-drained sandy or rocky soils' (NCSU); 'most soil types as long as they are well-drained'; stem or root rots in wet soils (UW-Madison).",
+          "pH": "Acid to neutral (NCSU attributes: <6.0 and 6.0-8.0).",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "direct-seed-spring",
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": "Just barely cover the tiny seeds; mixing them with sand helps scatter them evenly (UW-Madison).",
+          "amendment": "None needed: 'a good choice for lean, sandy, gravelly or rocky areas' (UW-Madison).",
+          "watering": "Front Range: annuals needing only 1/4-1/2 in. of additional water per week (CSU 7.231). Lusher growth and more flowers with sufficient moisture (UW-Madison).",
+          "season": "Frost tender: sow or transplant after the danger of frost has passed and the soil has warmed; or start indoors 4-8 weeks before the average last frost (UW-Madison). Seed germinates in 1.5-2 weeks."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Portulaca grandiflora",
+            "url": "https://plants.ces.ncsu.edu/plants/portulaca-grandiflora/"
+          },
+          {
+            "id": "s2",
+            "title": "University of Wisconsin-Madison Extension (Wisconsin Horticulture): Moss rose, Portulaca grandiflora",
+            "url": "https://hort.extension.wisc.edu/articles/moss-rose-portulaca-grandiflora/"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers (annuals needing 1/4-1/2 in. additional water per week)",
+            "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+          },
+          {
+            "id": "s4",
+            "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook, '20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding' (no. 17, Moss-rose, Portulaca grandiflora)",
+            "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+          },
+          {
+            "id": "s5",
+            "title": "GBIF Backbone species match: Portulaca grandiflora (family Portulacaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Portulaca%20grandiflora&kingdom=Plantae"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s2",
+            "s1"
+          ],
+          "habitat": [
+            "s2"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s3"
+          ],
+          "grass": [
+            "s5"
+          ],
+          "japaneseBeetle": [
+            "s4"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s2"
+          ],
+          "planting": [
+            "s2",
+            "s3"
+          ],
+          "firstSeasonBloom": [
+            "s2",
+            "s3"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: CSU 7.231 (Colorado) 'Jul-Oct' used. NCSU lists spring, summer and fall; UW-Madison 'bloom all summer long'.",
+          "plantingMethods: direct-seed-spring first because NCSU warns 'They don't take well to transplanting and care should be given when handling seedlings'; UW-Madison allows either direct sowing or starting indoors 4-8 weeks early (and garden centers sell bedding plants).",
+          "soilPreferences.fertility null: sources pull both ways. UW-Madison calls it 'a good choice for lean, sandy, gravelly or rocky areas' but says plants 'produce more lush growth and flowers when provided sufficient moisture and rich soils'. pH from NCSU only (acid to neutral); no source discusses alkaline soil.",
+          "japaneseBeetle: APHIS lists moss-rose as resistant to adult feeding (exact species listing; attracts=false by the owner-approved rule). No Colorado source.",
+          "beneficialInsects / hostsBirds: null. No pollinator or bird value documented in sources opened.",
+          "Taxon: UW-Madison notes that in the trade moss rose 'may be listed as P. oleracea, P. umbraticola or P. grandiflora, but many cultivars are likely hybrids'; flat-leaved types (e.g. 'Fairy Tale') involve P. oleracea. Name accepted 6/6 in name_review.json."
+        ],
+        "notApplicable": [],
+        "notes": "Portulacaceae (GBIF). Low (3-8 in.) mat-forming, semi-succulent annual; rose-like 1-3 in. flowers in white and warm colors that close at night and on cloudy days (many newer hybrids stay open) (NCSU, UW-Madison). High heat and drought tolerance; deer resistant; aphids and slugs occasional; crown rot in poorly drained soil. Self-seeds, NCSU says 'without becoming invasive'; deadheading reduces reseeding. CSU 7.231 lists it as 'Tender', 6-8 in. firstSeasonBloom true: annual, blooms the same summer from seed. Self-check: re-read the UW-Madison page (s2) and confirmed 'native to hot, dry plains in Argentina, southern Brazil, and Uruguay' and 'Just barely cover the tiny seeds'."
+      }
     },
     {
       "id": "rudbeckia-hirta",
@@ -52055,7 +52824,138 @@
           "taxon": "Rudbeckia triloba"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central and eastern US: 'NY to GA, s. to s. MN, w. IA, e. NE & OK; escaping northeastward' (NPIN); Gleason & Cronquist: Conn. to Mich., Iowa and Nebr., south to Fla. and Tex. Not native to Colorado (NPIN lists CO among states where it occurs, but not in its native distribution).",
+        "habitat": [
+          "open, moist woods",
+          "woods and moist soil"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Seed: 'Songbirds, especially American Goldfinches, eat the seeds in the fall' (NCSU); NPIN 'Attracts: Birds'.",
+        "beneficialInsects": true,
+        "insectsNote": "Nectar and pollen for bees, butterflies and other pollinators; larval host of silvery checkerspot (Chlosyne nycteis) and wavy-lined emerald moth (Synchlora aerata) (NCSU).",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy"
+          ],
+          "drainage": "Average, moist, well-drained soils; tolerates occasionally dry soil (NCSU). NPIN: dry to moist soil, high drought tolerance.",
+          "pH": null,
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "direct-seed-spring",
+          "transplant-seedling",
+          "direct-seed-fall"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "None needed: grows easily in average soil and 'tolerates... a wide range of soils' (NCSU).",
+          "watering": null,
+          "season": "Start seed indoors in early spring or sow directly after the last frost; set out seedlings after danger of frost (NCSU). NPIN: 'Propagates very easily from seed sown in fall or spring'; divide large plants in late winter or early spring."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Rudbeckia triloba",
+            "url": "https://plants.ces.ncsu.edu/plants/rudbeckia-triloba/"
+          },
+          {
+            "id": "s2",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Rudbeckia triloba (RUTR2)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=RUTR2"
+          },
+          {
+            "id": "s3",
+            "title": "SEINet: Rudbeckia triloba (Flora of North America vol. 21; Gleason & Cronquist 1991 descriptions)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Rudbeckia%20triloba"
+          },
+          {
+            "id": "s4",
+            "title": "GBIF Backbone species match: Rudbeckia triloba (family Asteraceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Rudbeckia%20triloba&kingdom=Plantae"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s2",
+            "s3",
+            "s1"
+          ],
+          "habitat": [
+            "s2",
+            "s3"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "grass": [
+            "s4"
+          ],
+          "hostsBirds": [
+            "s1",
+            "s2"
+          ],
+          "birdsNote": [
+            "s1",
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s1"
+          ],
+          "insectsNote": [
+            "s1"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s2"
+          ],
+          "planting": [
+            "s1",
+            "s2"
+          ]
+        },
+        "needsReview": [
+          "Life cycle: a biennial or short-lived perennial (NCSU; Gleason & Cronquist; NPIN 'short-lived perennial'), not a true annual, though data/plants.json files it as Annual/Biennial. It self-seeds and 'can re-emerge in the spring garden regardless of the survival of the original plant' (NCSU). firstSeasonBloom left null: no source says whether spring-sown plants bloom the first year.",
+          "bloomMonths: used NCSU 'Blooms from July to October'; NPIN and Gleason & Cronquist give Jun-Oct. No Colorado source found.",
+          "nativeRange: NPIN's state list includes CO, while its native distribution stops at e. Nebraska and Oklahoma; presumably an escape in Colorado. data/plants.json says coNative 'No'.",
+          "plantingMethods: direct-seed-spring and transplant-seedling from NCSU; direct-seed-fall from NPIN ('seed sown in fall or spring'). No source says cold stratification is required, so the fall option is about timing.",
+          "soilPreferences: texture from NCSU attributes (clay, high organic matter, loam); NCSU calls it 'somewhat weedy' and tolerant of 'a wide range of soils'. pH not given by any source opened.",
+          "growthRate: null (not given by NCSU or NPIN).",
+          "japaneseBeetle null: Rudbeckia not in japanese_beetle_reference.json."
+        ],
+        "notApplicable": [],
+        "notes": "Asteraceae (GBIF). Brown-eyed Susan; 3-5 ft, much-branched; 2-3 in. heads with yellow rays and a dark purple-brown disk. Sources disagree on the comparison with R. hirta: NCSU says R. hirta has 'smaller, but more numerous, flowers', while NPIN says R. triloba has 'More numerous flowers than R. hirta'. Basal rosette persists through winter as a ground cover (NCSU). Tolerates heat, drought, deer and light shade; may need support in shade; powdery mildew; slugs on young plants (NCSU). Good cut flower. Self-check: re-read the NCSU page (s1) and confirmed 'Songbirds, especially American Goldfinches, eat the seeds in the fall' and 'Blooms from July to October.'"
+      }
     },
     {
       "id": "salvia-annual-biennial",
@@ -52286,7 +53186,156 @@
           "taxon": "Salvia coccinea"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southeastern US coastal plain (South Carolina to Florida, west to Texas) and Mexico (NCSU, NPIN); Wisconsin Extension extends the range through Central America into northern South America. Introduced in Hawaii (NPIN native status HI (I)). Not native to Colorado.",
+        "habitat": [
+          "sandy soils in thickets and chaparral",
+          "open woods and woodland edges"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Hummingbird nectar: NCSU 'Flowers attract hummingbirds and butterflies'; NPIN 'Nectar-Hummingbirds'; Wisconsin Extension 'highly attractive to hummingbirds'. Seeds: 'Goldfinches and other birds may visit the plants to pick out the seeds' (Wisconsin Extension).",
+        "beneficialInsects": true,
+        "insectsNote": "Nectar for bees, butterflies and other insects: NPIN 'Nectar-Bees, Nectar-insects' and 'Attracts: Butterflies'; NCSU attracts butterflies; Wisconsin 'also visited by butterflies and bees'. No larval-host information found.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Good drainage (NCSU); 'best grown ... in sandy, fertile soil but will tolerate clay soil with good drainage' (NCSU); dry to moist soils (NPIN).",
+          "pH": "Acid, neutral or alkaline (NCSU: <6.0, 6.0-8.0 and >8.0); NPIN lists caliche-type soils among suitable soils.",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": "Cover seed to the depth on the seed packet, generally no more than four times the seed's diameter (CSU 7.409, general annual guidance).",
+          "amendment": "Spade new beds 6-10 in. deep and add organic matter only if a soil test indicates it (CSU 7.409, general annual guidance). NCSU: best in sandy, fertile soil; tolerates clay with good drainage.",
+          "watering": "Tolerates drought but flowers more abundantly with watering during dry spells (NCSU); 'will not flower well if not watered at all' (Wisconsin Extension).",
+          "season": "Start seed indoors 6-8 weeks before the average last spring frost (Wisconsin; CSU 7.409 lists 'Salvia' at 6 weeks indoors or 4 weeks in a cold frame before the frost-free date). Set plants out after all danger of frost has passed and the soil has warmed (Wisconsin, Iowa State)."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Salvia coccinea",
+            "url": "https://plants.ces.ncsu.edu/plants/salvia-coccinea/"
+          },
+          {
+            "id": "s2",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Salvia coccinea (SACO5)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=SACO5"
+          },
+          {
+            "id": "s3",
+            "title": "University of Wisconsin-Madison Extension (Wisconsin Horticulture): Scarlet Sage, Salvia coccinea",
+            "url": "https://hort.extension.wisc.edu/articles/scarlet-sage-salvia-coccinea/"
+          },
+          {
+            "id": "s4",
+            "title": "Iowa State University Extension Yard and Garden: Annual Salvias or Sages",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/annual-salvias-or-sages"
+          },
+          {
+            "id": "s5",
+            "title": "CSU Extension Fact Sheet 7.409, Growing Annual Plants from Seed (Table 1)",
+            "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "habitat": [
+            "s2"
+          ],
+          "flowering": [
+            "s2",
+            "s3"
+          ],
+          "bloomMonths": [
+            "s1"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "hostsBirds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "birdsNote": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "planting": [
+            "s1",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "growthRate": [
+            "s1"
+          ],
+          "firstSeasonBloom": [
+            "s3"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: no Colorado source found (not in CSU 7.231). Used NCSU 'blooms continuously from early summer to the first frost' = Jun-Oct; the October end is an interpretation of 'first frost'. NPIN gives Feb-Oct for the native range (Texas/Gulf Coast), which starts far earlier.",
+          "growthRate: NCSU says 'Medium'; Wisconsin Extension calls it 'fast growing' (a good bedding plant where not hardy). Used NCSU.",
+          "plantingMethods: transplant-seedling only. CSU 7.409 does not mark 'Salvia' as suited to direct seeding (that row probably means bedding salvia in general, not this species). No source found that recommends direct sowing outdoors, although NCSU and NPIN say it reseeds easily.",
+          "fertility: null. NCSU says it is best in 'sandy, fertile soil'; NPIN lists everything from caliche and sand to clay. No source gives a lean/average/rich preference.",
+          "fallColor: false follows the pilot convention (herbaceous plant; NCSU structured attributes list no fall color)."
+        ],
+        "notApplicable": [],
+        "notes": "Lamiaceae. Perennial in warm climates (NCSU zones 8a-10b) and annual where winters freeze (NCSU). firstSeasonBloom: from seed. Wisconsin: 'Seeds will germinate and plants will bloom any time of the year'; it is grown as a bedding annual in cold areas. Reseeds easily (NCSU, NPIN). Deer resistant (NPIN 'High'). Prone to powdery mildew; give it air circulation (Wisconsin). Name caution: 'scarlet sage' is also used for S. splendens, and 'Texas sage' for other species (Wisconsin, NPIN). The genus note in data/plants.json (Mediterranean sage, S. aethiopis, is Colorado List A) concerns a different species. Japanese beetle: Salvia is not on any list in the reference, so both values are null. seasonsToEstablish left null because it is grown as an annual and no source gives an establishment period. USDA PLANTS (SACO5) not re-opened; the API was down when prefill ran. Self-check: re-opened NCSU (s1) and confirmed 'Growth Rate: Medium' and Distribution 'Coastal; South Carolina to Florida; west to Texas.'"
+      }
     },
     {
       "id": "salvia-columbariae",
@@ -52350,7 +53399,142 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/53200"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southwestern North America: the coastal and inner coast ranges of California from Mendocino County south to Baja California, through southern California into adjacent Nevada, Arizona, Utah and northwestern Mexico (USDA Plant Guide); NPIN: 'S. CA to extreme s.w. UT, AZ & Sonoran Desert' (NPIN state list AZ, CA, NM, NV, UT). Not native to Colorado.",
+        "habitat": [
+          "foothill woodland, coastal sage scrub & chaparral",
+          "open grassy areas of woodlands",
+          "sandy washes, dry open plains & hillsides",
+          "gravelly, disturbed open sites"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Seeds: 'Many species of birds, small mammals, and insects eat the seeds' (USDA Plant Guide); self-sowing depends on seeds surviving 'predation by birds, mice and ants' (USDA). NPIN 'Attracts: Birds, Butterflies, Hummingbirds' (hummingbirds, presumably nectar).",
+        "beneficialInsects": true,
+        "insectsNote": "'Chia flowers are an important source of nectar for bees and butterflies'; several bee species pollinate it (USDA). NPIN: 'Popular with bees'; Xerces Society 'Special Value to Native Bees'. No larval-host information found.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Dry, well-drained soils (NPIN); needs 'good drainage and only enough water to become established' (USDA).",
+          "pH": null,
+          "fertility": "lean"
+        },
+        "plantingMethods": [
+          "direct-seed-fall",
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": "Broadcast seed on the soil surface and rake in lightly (USDA). In flats, cover with fine soil no deeper than twice the seed's diameter (USDA).",
+          "amendment": "None documented for the species: USDA says it is 'adapted to arid conditions and soils of low fertility' and needs good drainage. Front Range seeding: inorganic amendment is not required; on heavy clay or poor soil top-dress 1/2-1 in. of garden topsoil or compost (Plant Select/DBG, general seeding guidance).",
+          "watering": "Only enough water to become established; once established 'quite drought tolerant' and 'should not be watered frequently'. Do not plant near lawns or other frequently watered plants (USDA). Front Range seeding: keep the seedbed consistently moist for about 2 weeks until emergence, then water 1-2 times a week in the first season (Plant Select/DBG, general seeding guidance).",
+          "season": "Broadcast seed in autumn (USDA). Fall seeding on the Front Range lets winter provide cold stratification (Plant Select/DBG, general). Seed pretreatment varies with seed origin, so ask the supplier (USDA); NPIN: 'dry storage and a period of stratification aids germination'. Alternatively, sow in flats in early spring and transplant (USDA)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "USDA NRCS Plant Guide: Chia (Salvia columbariae)",
+            "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_saco6.pdf"
+          },
+          {
+            "id": "s2",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Salvia columbariae (SACO6)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=SACO6"
+          },
+          {
+            "id": "s3",
+            "title": "SEINet: Salvia columbariae (SW Field Guide description)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Salvia%20columbariae"
+          },
+          {
+            "id": "s4",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022): Front Range seeding",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2"
+          ],
+          "habitat": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "flowering": [
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "hostsBirds": [
+            "s1",
+            "s2"
+          ],
+          "birdsNote": [
+            "s1",
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s2"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "firstSeasonBloom": [
+            "s1",
+            "s2"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: native-range timing only. NPIN Mar-Jun and USDA 'March through June in California'; SEINet's SW Field Guide gives March-July. No Colorado source found. A Front Range planting will probably bloom later than this, but no source says when.",
+          "plantingMethods: direct-seed-fall ranked first because USDA says to broadcast seed in autumn and NPIN says a period of stratification aids germination. USDA also says pretreatment 'may vary depending on the origin of the seeds', so cold stratification is not a firm requirement. transplant-seedling rests on USDA's 'if necessary' option of sowing in flats in early spring.",
+          "planting: the Plant Select/DBG seeding steps (1-2 waterings a week in the first season) are general Front Range guidance and are wetter than USDA's advice for chia (only enough water to establish, not frequently). Owner may prefer the USDA wording.",
+          "flowering: 'showy' rests on NPIN 'Conspicuous Flowers: yes'. The individual flowers are small, but they sit in dense blue whorls with burgundy bracts (USDA)."
+        ],
+        "notApplicable": [],
+        "notes": "Lamiaceae; a cool-season annual of California and the Southwest (NPIN Duration: Annual). firstSeasonBloom: from seed, as an annual it completes its cycle in one season. Self-sows freely if seed escapes predation (USDA). Can self-pollinate, and hybridizes freely with other Salvia species (USDA). A 'fire following' species that increases after fire; grows mostly below 1,200 m but up to 2,100 m (USDA). Not the commercial chia seed, which is the Mexican S. hispanica (NPIN). Height 3-60 cm depending on moisture (USDA). fallColor null: no source. growthRate and seasonsToEstablish null: no source. Japanese beetle: Salvia is not on any list in the reference, so both values are null. No NCSU page. USDA PLANTS profile API was down; the two USDA PDFs (plant guide and fact sheet) carry the same text, so only the plant guide is cited. Self-check: re-opened NPIN SACO6 (s2) and confirmed 'Bloom Time: Mar, Apr, May, Jun' (matches bloomMonths 3-6)."
+      }
     },
     {
       "id": "salvia-farinacea",
@@ -52412,7 +53596,158 @@
           "taxon": "Salvia farinacea"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "South-central US to northeastern Mexico: Oklahoma, Texas and NE Mexico (NCSU); NPIN gives central and west Texas and New Mexico. Not native to Colorado.",
+        "habitat": [
+          "prairies, plains & meadows",
+          "pastures & savannas",
+          "woodland edges & openings",
+          "dry calcareous (limestone) substrates"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Hummingbird nectar (NCSU; NPIN 'Nectar-Hummingbirds'). Seeds: 'Goldfinches enjoy eating the small, dried brown fruits that appear after the flowers fade' (NCSU).",
+        "beneficialInsects": true,
+        "insectsNote": "Nectar for bees and butterflies (NCSU 'Attracts: Bees; Butterflies; Hummingbirds; Pollinators'; NPIN 'Nectar-Bees'). Xerces Society: 'Special Value to Native Bees' (via NPIN). CSU PlantTalk: salvias 'attract bees, butterflies and hummingbirds' (genus-level). No larval-host information found.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Well-drained. NCSU: 'prefers well-drained, moist soil but tolerates dry clay soil'. NPIN: dry soil, low water use; 'Wet soil will make the plant leggy and weak'.",
+          "pH": "Sources conflict: NPIN lists alkaline (pH >7.2) and limestone, calcareous and caliche soils; NCSU lists only acid (<6.0).",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": "Cover seed to the depth on the seed packet, generally no more than four times the seed's diameter (CSU 7.409, general annual guidance). NPIN: this species needs light to germinate.",
+          "amendment": "Spade new beds 6-10 in. deep and add organic matter only if a soil test indicates it (CSU 7.409, general annual guidance). Native to limestone soils; wet soil makes it leggy (NPIN).",
+          "watering": "Needs 1/2 to 1 in. of additional water per week (CSU 7.231 annuals table). NPIN rates water use 'Low'.",
+          "season": "Start seed indoors about 6 weeks, or in a cold frame about 4 weeks, before the average frost-free date (CSU 7.409, listed as 'Salvia'). Plant out after the threat of frost has passed (Iowa State). NPIN: Salvia seed generally needs cold-moist stratification, and this species needs light to germinate."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Salvia farinacea",
+            "url": "https://plants.ces.ncsu.edu/plants/salvia-farinacea/"
+          },
+          {
+            "id": "s2",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Salvia farinacea (SAFA2)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=SAFA2"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers (annuals needing 1/2-1 in. additional water per week)",
+            "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+          },
+          {
+            "id": "s4",
+            "title": "CSU Extension PlantTalk Colorado #1058, Salvia",
+            "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1058-salvia/"
+          },
+          {
+            "id": "s5",
+            "title": "CSU Extension Fact Sheet 7.409, Growing Annual Plants from Seed (Table 1)",
+            "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+          },
+          {
+            "id": "s6",
+            "title": "Iowa State University Extension Yard and Garden: Annual Salvias or Sages",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/annual-salvias-or-sages"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2"
+          ],
+          "habitat": [
+            "s1",
+            "s2"
+          ],
+          "flowering": [
+            "s2"
+          ],
+          "bloomMonths": [
+            "s3",
+            "s4"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "hostsBirds": [
+            "s1",
+            "s2"
+          ],
+          "birdsNote": [
+            "s1",
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s5"
+          ],
+          "planting": [
+            "s2",
+            "s3",
+            "s5",
+            "s6"
+          ],
+          "growthRate": [
+            "s1"
+          ],
+          "firstSeasonBloom": [
+            "s3",
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: used CSU 7.231 (Colorado) Jul-Oct; CSU PlantTalk says 'from midsummer to frost'. NCSU ('Blooms from April to October') and NPIN (Apr-Oct) give native-range or southern timing, which starts about 3 months earlier.",
+          "soilPreferences.pH: NPIN says alkaline/limestone soils, and NCSU's attribute says acid (<6.0). NPIN fits the species' native calcareous habitat and Front Range soils; the NCSU attribute may reflect NC garden soils.",
+          "plantingMethods: transplant-seedling only. CSU 7.409 lists 'Salvia' for starting indoors or in a cold frame and does not mark it for direct seeding. NPIN says Salvia seed generally needs cold-moist stratification, which could support fall sowing, but no source recommends direct sowing for this species.",
+          "fallColor: false follows the pilot convention (herbaceous plant; NCSU structured attributes list no fall color)."
+        ],
+        "notApplicable": [],
+        "notes": "Lamiaceae; tender herbaceous perennial (NCSU zones 8-10) grown as an annual elsewhere. CSU 7.231 rates it 'Half hardy' among Colorado annuals; CSU PlantTalk: 'widely grown as an annual in containers and beds'. firstSeasonBloom: grown as an annual in Colorado, it blooms the year it is planted (CSU 7.231 Jul-Oct; PlantTalk 'midsummer to frost'). Deer resistant (NCSU; NPIN 'High'). Cut back after a long bloom to keep it compact (NCSU, NPIN). Susceptible to downy mildew, powdery mildew and damping-off (NCSU). Previously known as Salvia amabilis and S. earlei (NCSU). Japanese beetle: Salvia is not on any list in the reference, so both values are null. seasonsToEstablish left null because it is grown as an annual and no source gives an establishment period. Self-check: re-opened CSU 7.231 (s3) and confirmed Salvia farinacea, Mealycup Sage: 'Jul-Oct', 'Half hardy', in the 1/2-1 in. additional water per week table."
+      }
     },
     {
       "id": "sanvitalia-procumbens",
@@ -52476,7 +53811,150 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/147996"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Mexico and Central America (NCSU: 'Mexico, Guatemala'; Flora of North America via SEINet: 'Mexico; Central America'). Only sporadically introduced in the US: California, Maryland and Texas; FNA says it 'probably is not a resident'. Not native to Colorado.",
+        "habitat": [
+          "rocky, dry hills"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "RHS lists it among 'Plants for Pollinators' (plants with pollen and/or nectar particularly beneficial to bees, butterflies and hoverflies). NCSU gives no wildlife or 'Attracts' attribute. No larval-host information found.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy"
+          ],
+          "drainage": "Good drainage; tolerates occasionally dry and occasionally wet soil (NCSU). RHS: well-drained.",
+          "pH": "Acid, alkaline or neutral (RHS).",
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "direct-seed-spring",
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": "Cover lightly to the depth on the seed packet. Some annual seeds need light and are covered with only about 1/8 in. of soil (Iowa State, general direct-seeding guidance). CSU 7.409 (general): no more than four times the seed's diameter.",
+          "amendment": "Moderately fertile, well-drained soil (RHS). CSU 7.409 (general annual guidance): spade new beds 6-10 in. deep and add organic matter only if a soil test indicates it.",
+          "watering": "Needs 1/4 to 1/2 in. of additional water per week (CSU 7.231 annuals table). Drought and dry-soil tolerant (NCSU).",
+          "season": "Direct-seed after the threat of frost is past and the soil has warmed (Iowa State, general guidance for annuals; Iowa State lists creeping zinnia among annuals that can be direct-seeded). RHS: sow in situ in autumn or spring (UK)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": true,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Sanvitalia procumbens",
+            "url": "https://plants.ces.ncsu.edu/plants/sanvitalia-procumbens/"
+          },
+          {
+            "id": "s2",
+            "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers (annuals needing 1/4-1/2 in. additional water per week)",
+            "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+          },
+          {
+            "id": "s3",
+            "title": "SEINet: Sanvitalia procumbens (Flora of North America vol. 21, J.L. Strother)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Sanvitalia%20procumbens"
+          },
+          {
+            "id": "s4",
+            "title": "RHS Plants: Sanvitalia procumbens",
+            "url": "https://www.rhs.org.uk/plants/156451/sanvitalia-procumbens/details"
+          },
+          {
+            "id": "s5",
+            "title": "Iowa State University Extension Yard and Garden: Direct Seeding Vegetables and Annuals - Preparation and Care",
+            "url": "https://yardandgarden.extension.iastate.edu/how-to/direct-seeding-vegetables-and-annuals-preparation-and-care"
+          },
+          {
+            "id": "s6",
+            "title": "UMass Extension Landscape, Nursery and Urban Forestry Program, Plant Identification: Creeping Zinnia (Sanvitalia procumbens)",
+            "url": "https://www.umass.edu/agriculture-food-environment/landscape/publications-resources/plant-identification/creeping-zinnia--sanvitalia-procumbens"
+          },
+          {
+            "id": "s7",
+            "title": "CSU Extension Fact Sheet 7.409, Growing Annual Plants from Seed",
+            "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s3"
+          ],
+          "habitat": [
+            "s1"
+          ],
+          "flowering": [
+            "s1"
+          ],
+          "bloomMonths": [
+            "s2",
+            "s1"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s4"
+          ],
+          "insectsNote": [
+            "s4",
+            "s1"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s5",
+            "s4",
+            "s6"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s7"
+          ],
+          "firstSeasonBloom": [
+            "s1",
+            "s2",
+            "s6"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: used CSU 7.231 (Colorado) Jun-Sep. NCSU says 'summer to the first frost' and RHS 'summer to early autumn', both consistent within a month.",
+          "plantingMethods: direct-seed-spring first, because Iowa State lists creeping zinnia among annuals that can be direct-seeded and RHS says to sow in situ. transplant-seedling rests on UMass calling it a 'hardy bedding plant' that works in planters. RHS's autumn sowing (UK) was not added: CSU 7.231 rates it 'Tender' in Colorado, and no source says fall-sown seed overwinters here. A web-search summary claimed NCSU says it 'does not transplant well'; the NCSU page opened in this task does not say that, so it was not used.",
+          "beneficialInsects: true rests only on the RHS 'Plants for Pollinators' badge.",
+          "soilPreferences.texture: NCSU lists Sand and High Organic Matter; RHS lists chalk, loam and sand. Clay is not listed by either source.",
+          "fallColor: false follows the pilot convention (herbaceous plant; NCSU structured attributes list no fall color)."
+        ],
+        "notApplicable": [],
+        "notes": "Asteraceae; low mat-forming annual, 3-6 in. tall and up to 18-20 in. wide (NCSU). firstSeasonBloom: from seed or transplants; an annual (NCSU, UMass) that blooms the same summer (CSU 7.231 Jun-Sep). CSU 7.231 rates it 'Tender' among Colorado annuals. UMass: 'flourishes in hot, sunny locations'. Drought tolerant (NCSU). Ruderal where introduced, 10-1,000 m (FNA). growthRate and seasonsToEstablish null: no source. hostsBirds null: no bird use found. Japanese beetle: Sanvitalia is not on any list in the reference, so both values are null. No NPIN page (non-native). Self-check: re-opened RHS (s4) and confirmed 'Propagate by seed sown in situ in autumn or spring'."
+      }
     },
     {
       "id": "senecio-cineraria",
@@ -52546,7 +54024,128 @@
           "taxon": "Jacobaea maritima"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Western and central Mediterranean: Algeria, Corsica, East Aegean Islands, France, Greece, Italy, Morocco, NW Balkan Peninsula, Sardinia, Sicily, Spain, Tunisia and Turkey (NCSU). NCSU lists introductions in parts of northern and eastern Europe, Atlantic islands, India and the Caribbean and Central America. Not native to Colorado.",
+        "habitat": [
+          "Mediterranean coasts",
+          "rocky slopes"
+        ],
+        "flowering": "inconspicuous",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "NCSU: 'Attracts pollinators such as bees, flies, beetles, and wasps' (when it flowers; usually from about the second year). No larval-host information found.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Moist, well-drained soil; tolerates occasional dryness. Overwatering or poor drainage can cause root or stem rot (NCSU).",
+          "pH": "NCSU lists only acid (<6.0); no source checked for alkaline-soil tolerance.",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Spade new beds 6-10 in. deep and add organic matter only if a soil test indicates it (CSU 7.409, general annual guidance). Tolerates poor soils once established (NCSU).",
+          "watering": "Needs 1/4 to 1/2 in. of additional water per week (CSU 7.231 annuals table). Drought tolerant once established; avoid overwatering, which causes root and stem rot (NCSU).",
+          "season": "Start seed indoors 10-15 weeks before the last frost date, or (as most people do) buy new plants in spring (NCSU)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": false,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Jacobaea maritima (dusty miller; syn. Senecio bicolor subsp. cineraria)",
+            "url": "https://plants.ces.ncsu.edu/plants/jacobaea-maritima/"
+          },
+          {
+            "id": "s2",
+            "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers (Senecio cineraria in annuals needing 1/4-1/2 in. additional water per week)",
+            "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+          },
+          {
+            "id": "s3",
+            "title": "SEINet: Senecio bicolor subsp. cineraria (redirected from Senecio cineraria DC.)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Senecio%20cineraria"
+          },
+          {
+            "id": "s4",
+            "title": "CSU Extension Fact Sheet 7.409, Growing Annual Plants from Seed",
+            "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+          },
+          {
+            "id": "s5",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 Parts 3-5 (Lists A, B, C; effective May 15, 2023) - cited in notes for the tansy ragwort genus note",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1"
+          ],
+          "habitat": [
+            "s1"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s1"
+          ],
+          "insectsNote": [
+            "s1"
+          ],
+          "soilPreferences": [
+            "s1"
+          ],
+          "plantingMethods": [
+            "s1"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "growthRate": [
+            "s1"
+          ],
+          "firstSeasonBloom": [
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "Taxon/name: the book name is Senecio cineraria; data/plants.json now uses Jacobaea maritima (name_review: 4 of 6 authorities). NCSU files it as Jacobaea maritima (previously known as Othonna maritima and Senecio bicolor subsp. cineraria). SEINet redirects Senecio cineraria DC. to Senecio bicolor subsp. cineraria. CSU 7.231 and USDA (SECI2) still use Senecio cineraria. All refer to the same dusty miller.",
+          "japaneseBeetle: null. The reference has no Senecio or Jacobaea entry. APHIS's 'dusty-miller' (resistant) is mapped to Centaurea cineraria, with a second dusty-miller entry for rose campion (Lychnis coronaria); both are different species and were not applied (species-level rule).",
+          "bloomMonths: null. CSU 7.231 (Colorado) gives bloom time 'N/A' (grown for white-silver foliage). NCSU says flowers 'may appear from June to September' but 'usually appear after the plant is about 2 years old', which applies to perennial plantings in zones 7-10. Grown as an annual on the Front Range, it normally does not flower.",
+          "flowering: 'inconspicuous' from NCSU's 'Insignificant' flower attributes and CSU's 'N/A' bloom time. NCSU's text also describes 1.5 in. yellow daisy-like heads and recommends removing blooms to favor foliage, so 'showy' could be argued.",
+          "soilPreferences.pH: NCSU's attribute lists only acid (<6.0). No source checked addresses Front Range alkaline soils; treat as unverified for this region.",
+          "fallColor: false. NCSU describes an evergreen herbaceous perennial grown for silver foliage and lists no fall color."
+        ],
+        "notApplicable": [],
+        "notes": "Asteraceae. Tender perennial (NCSU zones 7-10) grown as an annual for its silvery, woolly, finely divided foliage. CSU 7.231 rates it 'Hardy' among Colorado annuals, 8-12 in. tall. firstSeasonBloom false: NCSU says flowers usually appear only once the plant is about 2 years old. Heat, drought, poor-soil, deer, rabbit and fire resistant (NCSU). Leggy in heavy shade (NCSU). TOXIC: all parts contain pyrrolizidine alkaloids that can cause serious liver damage, and contact can cause minor dermatitis (NCSU: poison severity 'High'; a problem for children, cats, dogs and horses). Genus note in data/plants.json: tansy ragwort (Senecio jacobaea) is Colorado List A (confirmed in the 2023 rule amendments to 8 CCR 1206-2); it is a different species from dusty miller. Japanese beetle: see needsReview. seasonsToEstablish null: no source. hostsBirds null: no bird use found. No NPIN page (non-native). Self-check: re-opened NCSU (s1) and confirmed 'Growth Rate: Rapid' and that flowers 'usually appear after the plant is about 2 years old'."
+      }
     },
     {
       "id": "silene-armeria",

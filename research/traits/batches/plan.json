@@ -336,7 +336,7 @@
     "senecio-cineraria"
    ],
    "batch": "batch-16",
-   "status": "running",
+   "status": "merged",
    "natives": 0
   },
   {
@@ -416,7 +416,7 @@
     "incarvillea-olgae"
    ],
    "batch": "batch-20",
-   "status": "pending",
+   "status": "running",
    "natives": 0
   },
   {
