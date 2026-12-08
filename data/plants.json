@@ -1995,7 +1995,223 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/56088"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Robinia pseudoacacia (black locust): native to the eastern US in two areas, the Appalachians (central Pennsylvania and southern Ohio to NE Alabama, N Georgia, NW South Carolina) and the Ozark Plateau and Ouachita Mountains (S Missouri, N Arkansas, E Oklahoma) (FEIS); now planted in all 48 contiguous states. 'Idaho' (Idaho locust, R. x ambigua 'Idaho'/'Idahoensis') is a cultivated hybrid of black locust with R. hispida or R. viscosa and has no wild range (USU, NCSU). Neither is native to Colorado; FEIS lists Colorado in black locust's nonnative range.",
+        "habitat": [
+          "cove and mixed-mesophytic forests, best on moist slopes below ~3,400 ft (R. pseudoacacia native range; FEIS)",
+          "forest openings, edges and other early-successional sites, old fields and logged areas (FEIS)",
+          "woods, thickets and fence rows (NPIN)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          5,
+          6
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "No notable fall color. USU Tree Browser rates 'Fall Color: No' for both black locust and Idaho locust (leaves turn yellow-green). NCSU calls black locust's fall color 'uneventful yellow'; NCSU gives Idaho locust yellow fall foliage.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Black locust: important cover for nesting and roosting; persistent snags provide cavities for woodpeckers and other cavity nesters; birds such as magpie, western kingbird, oriole and Swainson's hawk nest in it outside its native range (FEIS); flowers visited by hummingbirds (FEIS, NPIN); buds eaten by birds (NCSU). Idaho locust: NCSU lists it as attractive to birds and songbirds.",
+        "beneficialInsects": true,
+        "insectsNote": "Black locust: Xerces Society 'special value' to native bees and honey bees (NPIN); insect-pollinated (FEIS); larval host for silver-spotted skipper, clouded sulphur and Zarucco duskywing (NCSU). Idaho locust: NCSU lists it as attractive to bees and butterflies. Pests include locust borer (USU, NCSU).",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "clay"
+          ],
+          "drainage": "Well-drained to moist; tolerates occasionally dry soil (NCSU, both taxa); USU rates poor-drainage tolerance 'Medium' and drought tolerance 'High' for both.",
+          "pH": "Adaptable: acid, neutral or alkaline (NCSU, both); USU rates alkalinity tolerance 'High' for both; NPIN: black locust CaCO3 tolerance high.",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-mature"
+        ],
+        "planting": {
+          "depth": "Set the top of the root ball 1 in. above grade for 1-in. caliper trees (about 2 in. for 2-4 in. caliper) on undug soil, with no backfill over the root ball; find the root flare and don't mistake a graft union for it (CSU GN #633/#636, general tree guidance).",
+          "amendment": "Usually unnecessary: amending backfill to about 5% organic matter by volume is acceptable, but amending matters little compared with correct hole width and depth (CSU GN #636, general).",
+          "watering": "Water daily for 1-2 weeks after planting, every 2-3 days through week 12, then weekly until established; in dry Colorado winters water monthly on days above 40 F when the ground is not frozen (CSU GN #635, general).",
+          "season": "Container stock can be planted spring, summer or fall; spring or early summer gives a longer rooting period, and late-summer/early-fall planting works if irrigation continues until the ground freezes (CSU GN #633/#635, general)."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": "1–2",
+        "sources": [
+          {
+            "id": "s1",
+            "title": "USFS Fire Effects Information System (FEIS): Robinia pseudoacacia",
+            "url": "https://www.fs.usda.gov/database/feis/plants/tree/robpse/all.html"
+          },
+          {
+            "id": "s2",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Robinia pseudoacacia",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=ROPS"
+          },
+          {
+            "id": "s3",
+            "title": "NC State Extension Plant Toolbox: Robinia pseudoacacia",
+            "url": "https://plants.ces.ncsu.edu/plants/robinia-pseudoacacia/"
+          },
+          {
+            "id": "s4",
+            "title": "NC State Extension Plant Toolbox: Robinia x ambigua 'Idahoensis' (Idaho locust)",
+            "url": "https://plants.ces.ncsu.edu/plants/robinia-x-ambigua-idahoensis/"
+          },
+          {
+            "id": "s5",
+            "title": "Utah State Univ. Extension Tree Browser: Locust, Black",
+            "url": "https://extension.usu.edu/treebrowser/catalog/locust-black"
+          },
+          {
+            "id": "s6",
+            "title": "Utah State Univ. Extension Tree Browser: Locust, Idaho Flowering (Robinia x ambigua)",
+            "url": "https://extension.usu.edu/treebrowser/catalog/locust-idaho-flowering"
+          },
+          {
+            "id": "s7",
+            "title": "CSU Extension GardenNotes #633, The Science of Planting Trees",
+            "url": "https://extension.colostate.edu/resource/the-science-of-planting-trees/"
+          },
+          {
+            "id": "s8",
+            "title": "CSU Extension GardenNotes #635, Care of Recently Planted Trees",
+            "url": "https://extension.colostate.edu/resource/care-of-recently-planted-trees/"
+          },
+          {
+            "id": "s9",
+            "title": "CSU Extension GardenNotes #636, Tree Planting Steps",
+            "url": "https://extension.colostate.edu/resource/tree-planting-steps/"
+          },
+          {
+            "id": "s10",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s11",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 Parts 3-5 (noxious weed Lists A, B, C; 2023)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          },
+          {
+            "id": "s12",
+            "title": "Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides",
+            "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s4"
+          ],
+          "habitat": [
+            "s1",
+            "s2"
+          ],
+          "flowering": [
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "bloomMonths": [
+            "s5",
+            "s6",
+            "s1",
+            "s2",
+            "s12"
+          ],
+          "grass": [
+            "s3",
+            "s4"
+          ],
+          "fallColor": [
+            "s5",
+            "s6",
+            "s3",
+            "s4"
+          ],
+          "fallColorNote": [
+            "s5",
+            "s6",
+            "s3",
+            "s4"
+          ],
+          "hostsBirds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "birdsNote": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "beneficialInsects": [
+            "s2",
+            "s1",
+            "s3",
+            "s4"
+          ],
+          "insectsNote": [
+            "s2",
+            "s1",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "soilPreferences": [
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s7",
+            "s9"
+          ],
+          "planting": [
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "growthRate": [
+            "s5",
+            "s6",
+            "s3",
+            "s4",
+            "s1"
+          ],
+          "seasonsToEstablish": [
+            "s8"
+          ]
+        },
+        "needsReview": [
+          "Identity: the entry is 'Robinia pseudoacacia, R. x 'Idaho''. USU Tree Browser calls Idaho locust Robinia x ambigua ('Probably a hybrid of black locust (R. pseudoacacia) and bristly locust (R. hispida) or R. viscosa'), and NCSU lists it as Robinia x ambigua 'Idahoensis' (black locust x R. hispida). The owner may want the botanical name written as R. x ambigua 'Idaho'. Note that R. x ambigua is properly R. pseudoacacia x R. viscosa, so the parentage is uncertain.",
+          "soilHealth left null under the multi-species rule. Black locust is well documented as nitrogen-fixing (FEIS: 'Black locust is a nitrogen-fixing species'; USU: 'Nitrogen fixer'; NCSU) and was widely planted for erosion control and mine reclamation because its extensive root system holds soil (FEIS, NPIN). No source I opened confirms nitrogen fixation for the Idaho hybrid, although both parents are Robinia legumes. If the owner accepts genus-level inference, soilHealth could read 'nitrogen-fixing legume; erosion control'.",
+          "growthRate: conflict. USU Tree Browser rates both black locust and Idaho locust 'Medium'; NCSU rates both 'Rapid'; FEIS stresses black locust's 'rapid juvenile growth rate'. Used USU (Intermountain West, closest to Front Range conditions) for the shared value.",
+          "bloomMonths: USU black locust 'May to early June', Idaho locust 'late spring (May to June)'; NPIN Apr-Jun; FEIS nonnative Great Plains 'mostly from May to June'. CSU's 2018 Colorado slides note EAB emerging in late May 'about the time when black locust is flowering'. Used May-June.",
+          "soilPreferences.texture: limited to the textures NCSU lists for both taxa (black locust clay, high organic matter, loam, sand; Idaho locust clay, sand, shallow rocky). Loam is very likely fine for both but is not listed for Idaho by NCSU. NPIN says black locust grows in 'moist, rich to dry, rocky soils'.",
+          "fallColor=false: USU's structured 'Fall Color: No' for both, with NCSU 'uneventful yellow'. Owner threshold question (mild yellow) applies.",
+          "plantingMethods/planting use CSU's general tree-planting GardenNotes, not species-specific text. NCSU says Idaho locust can be propagated by hardwood cuttings or fall-sown seed, but a named cultivar won't come true from seed, so seeding was not listed.",
+          "seasonsToEstablish '1-2' applies CSU GN #635's caliper rule to typical small nursery stock (1-in. caliper: 12-18 months); larger trees take longer (4-in. caliper: 4-6 years).",
+          "Weed status: not on Colorado's noxious weed Lists A, B, C or the Watch List (CDA list effective June 2020; 2023 amended rule; current Watch List as posted by Weld County). FEIS describes black locust as invasive in many nonnative areas (pine barrens, sand prairies, oak savannas; e.g., listed in a Massachusetts invasive plant guide), and NPIN warns it 'is considered an invasive weed in many of its non-native areas'. data/plants.json ('Aggressive'; 'Suckers; invasive in parts of the West') is consistent with this."
+        ],
+        "notApplicable": [
+          "firstSeasonBloom"
+        ],
+        "notes": "Two taxa: black locust (R. pseudoacacia; white, fragrant flowers) and Idaho locust (pink to rose flowers, more open habit, 'popular in the semiarid West' per USU). Black locust suckers aggressively from wide-spreading roots, has paired thorns and brittle wood, and is prone to locust borer (USU, NCSU, NPIN). NCSU does not recommend black locust for home landscapes because it is weedy, suckering, thorny and brittle. TOXIC: NCSU rates black locust poison severity 'High' (bark, leaves, seeds; can be fatal to people, livestock and pets) and Idaho locust 'Low'. Both are very drought-, salt- and alkalinity-tolerant (USU). Japanese beetle: Robinia is not on any reference list, so both values are null. Self-check: re-read the USU Tree Browser pages and confirmed 'Growth Rate: Medium' and 'Fall Color: No' for both taxa, and re-read FEIS for 'Black locust is a nitrogen-fixing species'."
+      }
     },
     {
       "id": "berberis-thunbergii-atropurpurea-aurea",
@@ -3454,7 +3670,160 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/75995"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Eastern North America from Indiana, Ohio and New Jersey south to Florida and eastern Texas, and north to South Dakota (NPIN); NCSU: central and eastern/southeastern US. NOT native to Colorado (Colorado Springs Utilities: 'Colorado Native: No'). NPIN's state list includes CO, but its native-distribution text does not, so the CO record is presumably introduced.",
+        "habitat": [
+          "climbing in trees of moist woods (NPIN)",
+          "fence rows in old fields (NPIN)",
+          "swamps, forests and thickets (NCSU)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "grass": false,
+        "fallColor": true,
+        "fallColorNote": "Leaves turn yellow in fall (NCSU 'Deciduous Leaf Fall Color: Gold/Yellow'); NPIN 'Autumn Foliage: yes'. Probably modest.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Hummingbird nectar: hummingbirds are the principal pollinator (NCSU; NPIN 'Pollinated by hummingbirds and long tongued bees'); Colorado Springs Utilities: 'It also attracts hummingbirds'. NCSU also tags songbirds.",
+        "beneficialInsects": true,
+        "insectsNote": "Pollinated by long-tongued bees as well as hummingbirds; nectar source (NPIN). Larval host of the plebeian (trumpet vine) sphinx moth, Paratrea plebeja (NPIN, NCSU).",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Various well-drained soils (NPIN); NCSU lists good drainage, moist and occasionally dry. Drought tolerance high (NPIN).",
+          "pH": "Circumneutral, with high CaCO3 (lime) tolerance; grows on limestone-based and caliche soils (NPIN). NCSU: acid, neutral or alkaline.",
+          "fertility": "lean"
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-fall"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Not needed: best planted in lean-to-average soils (NCSU).",
+          "watering": "Once established, water about once per week (Colorado Springs Utilities, two-droplet rating). To keep it lush in drought, water deeply now and then (NPIN).",
+          "season": "Plant in a warm, protected location for best success and flowering (Colorado Springs Utilities). Seed needs 30-60 days of cold stratification (NPIN), so outdoor sowing would be in fall."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Campsis radicans",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=CARA2"
+          },
+          {
+            "id": "s2",
+            "title": "NC State Extension Plant Toolbox: Campsis radicans",
+            "url": "https://plants.ces.ncsu.edu/plants/campsis-radicans/"
+          },
+          {
+            "id": "s3",
+            "title": "Colorado Springs Utilities, Water-Wise Plants: Trumpet Vine (Campsis radicans)",
+            "url": "https://www.csu.org/water-wise-plants/trumpet-vine"
+          },
+          {
+            "id": "s4",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s5",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 Parts 3-5 (noxious weed Lists A, B, C; 2023)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "habitat": [
+            "s1",
+            "s2"
+          ],
+          "flowering": [
+            "s2",
+            "s1",
+            "s3"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "grass": [
+            "s2"
+          ],
+          "fallColor": [
+            "s2",
+            "s1"
+          ],
+          "fallColorNote": [
+            "s2",
+            "s1"
+          ],
+          "hostsBirds": [
+            "s2",
+            "s1",
+            "s3"
+          ],
+          "birdsNote": [
+            "s2",
+            "s1",
+            "s3"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s3"
+          ],
+          "planting": [
+            "s2",
+            "s3",
+            "s1"
+          ],
+          "growthRate": [
+            "s2",
+            "s3"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: NPIN Jun-Sep; NCSU 'June to September'. The only Colorado source, Colorado Springs Utilities, says 'summer' / 'bloom throughout the summer' and notes it needs 'a warm, protected location to flower'.",
+          "plantingMethods: transplant-seedling ranked first because NPIN says it is commercially available and propagated from semi-hardwood or root cuttings; no source explicitly ranks the methods. direct-seed-fall is inferred from NPIN's 30-60 day cold stratification; Colorado Springs Utilities says it 'grows easily from seed' (that is, it self-sows).",
+          "soilPreferences.fertility 'lean': NCSU says it is 'best planted in lean-to-average soils'. The owner may prefer 'average'.",
+          "fallColor=true rests on NCSU 'leaves turn yellow in the fall' and NPIN 'Autumn Foliage: yes'. Owner threshold question (modest yellow) applies.",
+          "Weed status: not on Colorado's Lists A, B, C or the Watch List (CDA 2020 list; 2023 rule; Weld County Watch List page). NCSU flags it as 'Weedy' and an 'aggressive spreader' that 'sucker[s] profusely from underground runners and freely self-seed[s]'. data/plants.json ('Aggressive'; 'Suckers and self-seeds') agrees."
+        ],
+        "notApplicable": [],
+        "notes": "Vigorous woody vine that clings with aerial rootlets and needs a sturdy structure, because mature plants are heavy (NCSU, Colorado Springs Utilities). It suckers from underground runners and self-seeds; NCSU suggests planting it near concrete or a mowable area so suckers can be mowed. At the Colorado Springs Water Wise Demonstration Garden it was 'a vigorous grower' and 'virtually trouble-free'. It dies back partway in winter, so trim dead parts after leaves emerge (Colorado Springs Utilities, hardy to 7,000 ft). CAUTION: the sap and leaves can cause skin redness and itching (NCSU 'cow-itch vine'; NPIN). NCSU rates it high flammability, so keep it out of a home's defensible space. Japanese beetle: not on any reference list, so null. Self-check: re-read NPIN and confirmed 'Bloom Time: Jun, Jul, Aug, Sep' and the larval host plebeian sphinx."
+      }
     },
     {
       "id": "humulus-lupulus",
@@ -3733,7 +4102,156 @@
           "taxon": "Fallopia aubertii"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Tibet to northern and central China (NCSU, under Fallopia aubertii); Go Botany (under Fallopia baldschuanica): Western China, Tibet and Tajikistan; Colorado Springs Utilities: western China, introduced to America in the late 1800s. Not native to Colorado.",
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": [
+          7,
+          8,
+          9
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "NCSU: 'Has no significant fall color' (new growth is reddish).",
+        "japaneseBeetle": {
+          "attracts": true,
+          "resistant": false
+        },
+        "hostsBirds": true,
+        "birdsNote": "Weak evidence: NCSU lists 'Wildlife Value: Birds and Butterflies' and 'Wildlife Cover/Habitat', with no specifics. Presumably cover in its dense growth.",
+        "beneficialInsects": true,
+        "insectsNote": "Weak evidence: NCSU lists butterflies under wildlife value; the flowers are fragrant and borne in large panicles (NCSU). It is also a Japanese beetle uber-host in Colorado (a pest, not a benefit).",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy"
+          ],
+          "drainage": "Moist, well-drained (NCSU: good drainage, moist); drought tolerant (NCSU). Colorado Springs Utilities: grows fairly well without much additional water.",
+          "pH": "Acid, neutral or alkaline (NCSU).",
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": null,
+          "watering": "Once established, water about once per week (Colorado Springs Utilities, two-droplet rating).",
+          "season": null
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Fallopia aubertii (syn. Polygonum aubertii), silver lace vine",
+            "url": "https://plants.ces.ncsu.edu/plants/fallopia-aubertii/"
+          },
+          {
+            "id": "s2",
+            "title": "Colorado Springs Utilities, Water-Wise Plants: Silver Lace Vine (Polygonum aubertii)",
+            "url": "https://www.csu.org/water-wise-plants/silver-lace-vine"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension PlantTalk Colorado 1727: Vines for Colorado",
+            "url": "https://planttalk.colostate.edu/topics/trees-shrubs-vines/1727-vines-colorado/"
+          },
+          {
+            "id": "s4",
+            "title": "Go Botany (Native Plant Trust): Fallopia baldschuanica",
+            "url": "https://gobotany.nativeplanttrust.org/species/fallopia/baldschuanica/"
+          },
+          {
+            "id": "s5",
+            "title": "Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides",
+            "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s7",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 Parts 3-5 (noxious weed Lists A, B, C; 2023)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s4",
+            "s2"
+          ],
+          "flowering": [
+            "s1",
+            "s3",
+            "s4"
+          ],
+          "bloomMonths": [
+            "s2",
+            "s3",
+            "s1"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "fallColorNote": [
+            "s1"
+          ],
+          "japaneseBeetle": [
+            "s5",
+            "s1"
+          ],
+          "hostsBirds": [
+            "s1"
+          ],
+          "birdsNote": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s1"
+          ],
+          "insectsNote": [
+            "s1",
+            "s5"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s1"
+          ],
+          "planting": [
+            "s2"
+          ],
+          "growthRate": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "NAME (owner review pending; not renamed): researched as Polygonum aubertii = Fallopia aubertii (NCSU, which lists Polygonum aubertii and Tiniaria aubertii as synonyms) and as Fallopia baldschuanica / Polygonum baldschuanicum (GBIF and USDA accepted names). Taxonomists disagree: NCSU and POWO keep F. aubertii (China/Tibet) separate from F. baldschuanica (Central Asia), while GBIF and USDA lump them. Go Botany's F. baldschuanica text gives a combined range (Western China, Tibet, Tadzhikistan). The garden 'silver lace vine' sold in Colorado is labeled Polygonum aubertii (Colorado Springs Utilities, CSU PlantTalk).",
+          "japaneseBeetle attracts=true. CSU's 2018 Colorado slides list 'Silver lace**' under 'Uber-host Plants Favored by Japanese Beetle Adults in CO'; the reference compiler mapped that common name to Fallopia baldschuanica (GBIF's accepted name for P. aubertii). The listing is by common name, and 'silver lace vine' is this entry's common name, so the species listing applies to this plant under either taxonomy. Independently, NCSU (F. aubertii) says 'Susceptible to Japanese beetles'.",
+          "bloomMonths: Colorado Springs Utilities 'mid- to late summer'; CSU PlantTalk 'summer through fall'; NCSU 'June to October'. Used Jul-Sep from the Colorado sources; it may start in June and run into October.",
+          "habitat left null: no source I could open describes its native habitat in China/Central Asia (eFloras/Flora of China returns 403; POWO has a bot check). Introduced-range habitat: anthropogenic sites and forest edges (Go Botany).",
+          "hostsBirds and beneficialInsects=true rest only on NCSU's nonspecific 'Wildlife Value: Birds and Butterflies' tag. The owner may prefer null.",
+          "soilPreferences.fertility 'rich' from NCSU 'moist, well-drained, fertile soil'. Colorado Springs Utilities reports it grows fairly well without much extra water, so fertile soil is probably not required.",
+          "Weed status: not on Colorado's Lists A, B, C or the Watch List (CDA 2020; 2023 rule; Weld Watch List page). Don't confuse it with the List A knotweeds, which are related Fallopia species: Japanese knotweed F. japonica, giant knotweed F. sachalinensis and Bohemian knotweed F. x bohemica. NCSU: 'considered invasive in the midwestern and northeastern United States'. data/plants.json ('Aggressive'; 'Very vigorous vine') agrees."
+        ],
+        "notApplicable": [],
+        "notes": "Very fast twining woody vine: Go Botany says it can add 15-25 ft in a year, and NCSU says it creates a screening effect in several weeks. Spreads by rhizomes and needs sturdy support such as a chain-link fence. Flowers on new wood, so prune hard in late winter or early spring (NCSU); Colorado Springs Utilities says it may be cut to the ground in late winter to control it and that removing dead growth from a fence each spring is time-consuming. It 'grows well throughout the Colorado Springs area' and is hardy to 9,000 ft (Colorado Springs Utilities). NCSU: easily propagated by division, cuttings, seed or layering, and easily transplanted. Self-check: re-read NCSU and confirmed 'Susceptible to Japanese beetles', 'Has no significant fall color' and 'Growth Rate: Rapid'."
+      }
     },
     {
       "id": "wisteria-floribunda-w-sinensis",
@@ -3800,7 +4318,166 @@
           "taxon": "Wisteria floribunda"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Wisteria floribunda (Japanese wisteria): Japan. W. sinensis (Chinese wisteria): China (FEIS, NCSU). Neither is native to North America or Colorado; both are naturalized and invasive mainly in the southeastern and mid-Atlantic US (FEIS).",
+        "habitat": null,
+        "flowering": "showy",
+        "bloomMonths": [
+          4,
+          5
+        ],
+        "grass": false,
+        "fallColor": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Hummingbirds have been observed feeding on Chinese wisteria nectar (FEIS); USU says Japanese wisteria flowers attract hummingbirds, and FEIS lists Japanese wisteria as a minor winter food for bobwhite quail in Alabama. Large heavy seeds limit use by other birds (FEIS, NCSU).",
+        "beneficialInsects": true,
+        "insectsNote": "Japanese wisteria: flowers attract bees and butterflies (USU CWEL). Chinese wisteria: attracts butterflies and pollinators (NCSU).",
+        "soilHealth": "Nitrogen-fixing legume: USU Extension says 'Wisteria have nitrogen-fixing capabilities and do not usually need additional nitrogen'; USU CWEL says Japanese wisteria 'is a legume capable of fixing atmospheric nitrogen'.",
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Well-drained; tolerates moist soil (NCSU, both species; USU). Excess watering or poorly drained soil can cause root rot (USU).",
+          "pH": "Slightly acidic to neutral preferred (USU CWEL: ideally pH 6.0-7.0 for W. floribunda; NCSU: W. sinensis prefers slightly acidic soil). Prone to iron chlorosis in high-pH, alkaline soil (USU); EDDHA chelated iron or sulfur can help.",
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": "Set at the same depth it grew in the container, in a hole 1.5-2 times wider than the root ball; loosen circling roots (USU CWEL, written for W. floribunda).",
+          "amendment": "Backfill with native soil (USU CWEL). In low-organic, alkaline soils, adding compost or other organic matter improves structure and iron availability (USU CWEL, Utah).",
+          "watering": "Water thoroughly after planting and keep the root ball moist for the first few weeks (USU CWEL). Established vines are moderately drought tolerant but need periodic deep watering in summer and fall, and moist soil when flower buds form in Aug-Sep (USU).",
+          "season": "Early spring or fall, in at least 6 hours of direct sun (USU CWEL); harden off greenhouse-grown plants for 2-4 days first."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "USFS Fire Effects Information System (FEIS): Wisteria floribunda, W. sinensis",
+            "url": "https://www.fs.usda.gov/database/feis/plants/vine/wisspp/all.html"
+          },
+          {
+            "id": "s2",
+            "title": "NC State Extension Plant Toolbox: Wisteria floribunda",
+            "url": "https://plants.ces.ncsu.edu/plants/wisteria-floribunda/"
+          },
+          {
+            "id": "s3",
+            "title": "NC State Extension Plant Toolbox: Wisteria sinensis",
+            "url": "https://plants.ces.ncsu.edu/plants/wisteria-sinensis/"
+          },
+          {
+            "id": "s4",
+            "title": "Utah State Univ. Extension, Wisteria in the Garden (fact sheet, 2015)",
+            "url": "https://extension.usu.edu/yardandgarden/research/wisteria-in-the-garden"
+          },
+          {
+            "id": "s5",
+            "title": "Utah State Univ. Extension CWEL, Vines in the Landscape: Japanese Wisteria (2026)",
+            "url": "https://extension.usu.edu/cwel/research/vines-in-the-landscape-japanese-wisteria"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s7",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 Parts 3-5 (noxious weed Lists A, B, C; 2023)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          },
+          {
+            "id": "s8",
+            "title": "Weld County Weed Management: Watch List Species (Colorado state Watch List)",
+            "url": "https://www.weld.gov/Government/Departments/Public-Works/Weed-Management/Identifying-Plants/Watch-List-Species"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "flowering": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s5",
+            "s2",
+            "s3"
+          ],
+          "grass": [
+            "s2",
+            "s3"
+          ],
+          "hostsBirds": [
+            "s1",
+            "s5"
+          ],
+          "birdsNote": [
+            "s1",
+            "s5",
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s5",
+            "s3"
+          ],
+          "insectsNote": [
+            "s5",
+            "s3"
+          ],
+          "soilHealth": [
+            "s4",
+            "s5"
+          ],
+          "soilPreferences": [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s1"
+          ],
+          "plantingMethods": [
+            "s4",
+            "s5"
+          ],
+          "planting": [
+            "s5",
+            "s4"
+          ],
+          "growthRate": [
+            "s2",
+            "s3",
+            "s5"
+          ]
+        },
+        "needsReview": [
+          "soilHealth (nitrogen fixing): USU's 'Wisteria in the Garden' states it for wisteria generally, covering both Japanese and Chinese wisteria (written as 'Wisteria chinensis' in the fact sheet), and USU CWEL states it for W. floribunda. No species-specific study was opened for W. sinensis; a 2023 Korean study isolated bacteria from W. floribunda root nodules.",
+          "planting: depth, amendment and season come from USU CWEL's Japanese wisteria fact sheet (northern Utah, semi-arid). They are generic container-planting steps that should apply to both species, but strictly they are sourced for W. floribunda only. Watering combines that sheet with USU's genus-level 'Wisteria in the Garden'.",
+          "bloomMonths: FEIS 'flowering occurs in spring (April-May)' for both; USU 'mid to late spring'. No Colorado source; Front Range bloom is probably May, and late frosts can damage buds (NCSU W. sinensis).",
+          "fallColor left null under the multi-species rule: USU CWEL says Japanese wisteria leaves 'turn a bright golden-yellow in fall', but no source gives fall color for W. sinensis.",
+          "firstSeasonBloom left null: NCSU says W. sinensis may not flower until 'the 2nd or 3rd year after planting, sometimes much longer'; USU says seed-grown wisteria takes up to 15 years and grafted named cultivars are 'the most reliable bloomers'. No first-year statement exists for W. floribunda. A value of false is very likely for both.",
+          "soilPreferences.pH: important for the Front Range. Both USU sheets warn of iron chlorosis in alkaline soil, and NCSU lists only acid pH for W. floribunda. fertility 'rich': USU CWEL 'fertile, well-drained soils' and FEIS (Chinese wisteria 'prefers deep, rich soil'); USU's other sheet says it 'tolerates a wide range of soil conditions'.",
+          "habitat left null: FEIS and NCSU give only introduced-range sites (forest edges, disturbed areas, riparian zones, roadsides) and no native-range habitat for Japan or China.",
+          "Weed status: not on Colorado's Lists A, B, C or the Watch List (CDA 2020; 2023 rule; Weld Watch List page). NCSU calls both invasive in North Carolina ('This plant is problematic and alternatives should be considered'), and FEIS covers both as invasive in the eastern US. USU CWEL notes Japanese wisteria is 'invasive in many humid eastern U.S. states' but not a noxious weed in arid Utah. data/plants.json ('Aggressive'; 'Invasive in the eastern US') agrees."
+        ],
+        "notApplicable": [],
+        "notes": "Two species: Japanese wisteria twines clockwise and opens its 12-18 in. racemes from base to tip; Chinese wisteria twines counterclockwise and blooms all at once (NCSU, FEIS, USU). Both are heavy, long-lived (50-100+ years, FEIS) woody vines that need very sturdy support, such as 6x6 posts or steel; USU warns they can destroy lattice and get under siding and gutters. Prune twice a year, before leaf-out and after flowering (USU), and flowers form on 1-year-old wood. In a 2023-2025 USU trial at Logan, UT, 1-gallon Japanese wisteria grew vigorously with as few as two irrigations per season once established, suggesting it 'can perform well in a semiarid, high-elevation landscape' (USU CWEL). TOXIC: seeds and pods are poisonous (NCSU, FEIS). Japanese beetle: Wisteria is not on any reference list, so null. Native North American alternatives noted by USU: Kentucky wisteria (W. macrostachya, 'Blue Moon', Zone 3) and American wisteria (W. frutescens, Zone 5). Self-check: re-read USU 'Wisteria in the Garden' and confirmed 'Wisteria have nitrogen-fixing capabilities' and 'Susceptible to iron chlorosis at high soil pH'; re-read FEIS for 'flowering occurs in spring (April-May)'."
+      }
     },
     {
       "id": "centaurea-cyanus",
@@ -6417,7 +7094,162 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/56015"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Ukraine and Iraq east through China and Tibet to Korea (FEIS); NCSU: Eastern Europe and Asia, southern Russia to China. NOT native to Colorado: no member of the family Tamaricaceae is native to North America (FEIS). It is naturalized along Colorado rivers and is a Colorado List B noxious weed.",
+        "habitat": [
+          "dry, saline habitats in subtropical and temperate zones (genus Tamarix in its native Old World range; FEIS)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "grass": false,
+        "fallColor": true,
+        "fallColorNote": "Foliage turns yellow-orange to orange-brown in late fall before dropping (FEIS); USU Tree Browser rates 'Fall Color: Yes'.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Nesting and cover: FEIS says saltcedar 'provides nesting sites for many bird species', including white-winged doves and the endangered southwestern willow flycatcher, and supports insectivorous birds. FEIS also notes that saltcedar monocultures support fewer native birds than native riparian forest.",
+        "beneficialInsects": true,
+        "insectsNote": "Insect-pollinated: bagging experiments showed 'virtually no seed development occurred without insect visitation' (FEIS). Important nectar and pollen source for honey bees in the arid Southwest (FEIS). Biocontrol: the tamarisk (saltcedar) leaf beetle (Diorhabda) is released against it in Colorado (CSU PlantTalk 2120; Adams County fact sheet).",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy",
+            "sandy"
+          ],
+          "drainage": "Dry to wet: NCSU lists good drainage and occasionally dry; USU rates poor-drainage tolerance 'High'. In the wild it establishes on saturated soil with a high water table (Adams County/CSU fact sheet).",
+          "pH": "Acid, neutral or alkaline (NCSU); USU rates alkalinity and salt tolerance 'High'; NCSU: tolerates heavy clay and alkaline soils.",
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": null,
+        "growthRate": "fast",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s2",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 Parts 3-5 (noxious weed Lists A, B, C; 2023)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension Adams County / Adams County Weed Dept., Fact Sheet 9: Saltcedar Identification and Management (List B)",
+            "url": "https://adams.extension.colostate.edu/wp-content/uploads/sites/67/2021/06/Saltcedar.pdf"
+          },
+          {
+            "id": "s4",
+            "title": "CSU Extension PlantTalk Colorado 2120: Invasive Saltcedar",
+            "url": "https://planttalk.colostate.edu/topics/weeds-cultural-problems/2120-invasive-saltcedar/"
+          },
+          {
+            "id": "s5",
+            "title": "USFS Fire Effects Information System (FEIS): Tamarix spp. (incl. T. ramosissima)",
+            "url": "https://www.fs.usda.gov/database/feis/plants/tree/tamspp/all.html"
+          },
+          {
+            "id": "s6",
+            "title": "NC State Extension Plant Toolbox: Tamarix ramosissima",
+            "url": "https://plants.ces.ncsu.edu/plants/tamarix-ramosissima/"
+          },
+          {
+            "id": "s7",
+            "title": "Utah State Univ. Extension Tree Browser: Tamarisk or Salt-cedar (Tamarix ramosissima)",
+            "url": "https://extension.usu.edu/treebrowser/catalog/tamarisk-salt-cedar"
+          },
+          {
+            "id": "s8",
+            "title": "Fremont County (CO) Weed Control, Saltcedar Identification and Management fact sheet (List B; updated 07/2015)",
+            "url": "https://fremontcountyco.gov/sites/default/files/weed-control/weed-files/saltcedar-fact-sheet.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s5",
+            "s6",
+            "s1",
+            "s2"
+          ],
+          "habitat": [
+            "s5"
+          ],
+          "flowering": [
+            "s6",
+            "s3",
+            "s7"
+          ],
+          "bloomMonths": [
+            "s3",
+            "s8",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "grass": [
+            "s6"
+          ],
+          "fallColor": [
+            "s5",
+            "s7"
+          ],
+          "fallColorNote": [
+            "s5",
+            "s7"
+          ],
+          "hostsBirds": [
+            "s5"
+          ],
+          "birdsNote": [
+            "s5"
+          ],
+          "beneficialInsects": [
+            "s5"
+          ],
+          "insectsNote": [
+            "s5",
+            "s4",
+            "s3"
+          ],
+          "soilPreferences": [
+            "s6",
+            "s7",
+            "s3"
+          ],
+          "growthRate": [
+            "s6",
+            "s5",
+            "s7"
+          ]
+        },
+        "needsReview": [
+          "NOXIOUS WEED, DO NOT PLANT: confirmed as a Colorado List B noxious weed. The CDA list effective June 2020 lists 'Salt cedar (Tamarix. ramosissima)' and '(T. chinensis)' on List B, and the 2023 amended rule (8 CCR 1206-2, 4.1) lists 'Salt cedar (Tamarix chinensis and T. ramosissima) [Rule 4.8.5.]'. Rule 4.8.5 requires elimination of all populations before seed development from 2028 onward in all Colorado counties for populations in public open space, within 100 ft of streams, ditches, ponds and reservoirs, and along those corridors (with Bent and Crowley County exceptions along the Arkansas and Purgatoire). The Adams County/CSU fact sheet says List B species must be 'eradicated, contained, or suppressed depending on the local infestations'. USU: 'This shrubby tree is a pest and should no longer be planted'; NCSU: 'should not be planted'. Recommend against planting.",
+          "plantingMethods, planting and seasonsToEstablish deliberately left null because it is a List B noxious weed (as earlier batches did for List A weeds). The owner may prefer to mark these fields notApplicable.",
+          "data/plants.json agrees on status ('CO List B'), but statusNotes is null. Suggest adding a note such as 'List B: elimination required along waterways from 2028 (8 CCR 1206-2 Rule 4.8.5); do not plant'.",
+          "bloomMonths: used the Colorado sources (Adams County/CSU and Fremont County fact sheets: 'Flowering occurs anytime between April and August'). Others: FEIS Great Plains May-October and Kansas late May to late October; NCSU June-August; USU 'open in May'.",
+          "growthRate: NCSU 'Rapid'; FEIS says shoots can grow 10-13 ft in one season under favorable conditions; USU Tree Browser says 'Medium'. Used fast.",
+          "habitat is genus-level: FEIS describes the native habitat of Tamarix generally ('dry, saline habitats'), not T. ramosissima specifically. POWO/eFloras, which would give the species' native habitat, are blocked.",
+          "soilHealth left null: saltcedar was introduced partly 'for stream bank stabilization' / erosion control (Adams County fact sheet; CSU PlantTalk), but it salinizes surface soil ('rendering the soil inhospitable to native plant species') and uses large amounts of water, so it was not recorded as a soil benefit.",
+          "flowering 'showy': NCSU 'Flower Value To Gardener: Long Bloom Season, Showy'; pink plume-like racemes."
+        ],
+        "notApplicable": [
+          "firstSeasonBloom"
+        ],
+        "notes": "COLORADO LIST B NOXIOUS WEED: do not plant (CDA 2020 list; 8 CCR 1206-2 as amended 2023, Rule 4.8.5). CSU PlantTalk calls tamarisk 'the number one threat to riparian ecosystem health in the southwestern United States'. A plant produces about 600,000 wind-dispersed seeds a year and also spreads by adventitious roots. A dense acre can use over 9 acre-feet of water a year, and its leaves secrete salt that makes soil too salty for native plants (CSU PlantTalk 2120; Adams County fact sheet). Along the Arkansas River in Colorado it is a major part of riparian vegetation (FEIS). Taxonomy: Colorado's list covers both T. ramosissima and T. chinensis, which hybridize in the US (FEIS); NCSU lists T. chinensis, T. gallica and T. pentandra as synonyms on its page. Japanese beetle: not on any reference list, so null. Self-check: re-read the 2023 rule text and confirmed 'Salt cedar (Tamarix chinensis and T. ramosissima) [Rule 4.8.5.]' under List B (4.1), and re-read the Adams County fact sheet for 'Flowering occurs anytime between April and August'."
+      }
     },
     {
       "id": "clematis-ligusticifolia-c-orientalis-c-tangutica",
@@ -6852,7 +7684,173 @@
           "qualityGrade": "research"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southern and central Europe (France to Portugal, east to Ukraine and Greece) and North Africa (Morocco, Algeria, Tunisia) (PFAF database, citing Flora Europaea; RHS 'C&S Europe & N Africa'; NCSU 'Southern Europe'). NOT native to Colorado: an introduced garden escape on the Colorado Noxious Weed Watch List.",
+        "habitat": [
+          "hedges (native range; PFAF citing Flora Europaea)",
+          "vineyards and fields (PFAF citing Flora Europaea)",
+          "uncultivated places (PFAF citing Flora Europaea)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "grass": false,
+        "fallColor": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "beneficialInsects": true,
+        "insectsNote": "Bumblebees are the effective pollinators; butterflies also visit (Missouri Dept. of Conservation). RHS 'Plants for Pollinators'; NCSU lists butterflies under 'Attracts'. Beetles and moth caterpillars eat the foliage (MDC).",
+        "soilHealth": "Nitrogen-fixing legume: forms root nodules with soil bacteria that fix atmospheric nitrogen, some of which can benefit nearby plants (PFAF database, citing the RHS Dictionary of Gardening).",
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Moist but well-drained or well-drained (RHS); NCSU: good drainage, moist. Drought tolerant once established (NCSU, RHS, PFAF).",
+          "pH": "Acid, alkaline or neutral (RHS).",
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": "Seed: soak in water for several days, then plant less than 1/2 in. deep (NCSU).",
+          "amendment": "Prefers fertile, well-drained soil (NCSU, RHS); not Front Range-specific advice.",
+          "watering": null,
+          "season": "Sow in early spring (NCSU)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Weld County Weed Management: Watch List Species (Colorado state Watch List)",
+            "url": "https://www.weld.gov/Government/Departments/Public-Works/Weed-Management/Identifying-Plants/Watch-List-Species"
+          },
+          {
+            "id": "s2",
+            "title": "Colorado Dept. of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+            "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+          },
+          {
+            "id": "s3",
+            "title": "Colorado Dept. of Agriculture, notice of rulemaking and amended rule 8 CCR 1206-2 Parts 3-5 (noxious weed Lists A, B, C; 2023)",
+            "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+          },
+          {
+            "id": "s4",
+            "title": "NC State Extension Plant Toolbox: Lathyrus latifolius",
+            "url": "https://plants.ces.ncsu.edu/plants/lathyrus-latifolius/"
+          },
+          {
+            "id": "s5",
+            "title": "RHS Plants: Lathyrus latifolius (everlasting pea)",
+            "url": "https://www.rhs.org.uk/plants/9853/lathyrus-latifolius/details"
+          },
+          {
+            "id": "s6",
+            "title": "Plants For A Future temperate database (theferns.info): Lathyrus latifolius",
+            "url": "https://temperate.theferns.info/plant/Lathyrus+latifolius"
+          },
+          {
+            "id": "s7",
+            "title": "Missouri Dept. of Conservation Field Guide: Everlasting Pea",
+            "url": "https://mdc.mo.gov/discover-nature/field-guide/everlasting-pea"
+          },
+          {
+            "id": "s8",
+            "title": "Washington State Noxious Weed Control Board: Perennial Peavine (Lathyrus latifolius), monitor list",
+            "url": "https://www.nwcb.wa.gov/weeds/perennial-peavine"
+          },
+          {
+            "id": "s9",
+            "title": "King County (WA) Noxious Weeds: Broad-leaved and narrow-leaved perennial peavines",
+            "url": "https://kingcounty.gov/en/dept/dnrp/nature-recreation/environment-ecology-conservation/noxious-weeds/identification-control/broadleaf-narrowleaf-peavines"
+          },
+          {
+            "id": "s10",
+            "title": "Go Botany (Native Plant Trust): Lathyrus latifolius (everlasting vetchling)",
+            "url": "https://gobotany.nativeplanttrust.org/species/lathyrus/latifolius/"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s6",
+            "s5",
+            "s4",
+            "s1"
+          ],
+          "habitat": [
+            "s6"
+          ],
+          "flowering": [
+            "s4",
+            "s8",
+            "s10"
+          ],
+          "bloomMonths": [
+            "s9",
+            "s4",
+            "s7",
+            "s5"
+          ],
+          "grass": [
+            "s4"
+          ],
+          "beneficialInsects": [
+            "s7",
+            "s5",
+            "s4"
+          ],
+          "insectsNote": [
+            "s7",
+            "s5",
+            "s4"
+          ],
+          "soilHealth": [
+            "s6"
+          ],
+          "soilPreferences": [
+            "s5",
+            "s4",
+            "s6",
+            "s9"
+          ],
+          "plantingMethods": [
+            "s4"
+          ],
+          "planting": [
+            "s4",
+            "s5"
+          ],
+          "growthRate": [
+            "s4",
+            "s6"
+          ]
+        },
+        "needsReview": [
+          "WEED STATUS: on the Colorado Noxious Weed WATCH LIST ('Perennial Sweet Pea' on the current state Watch List as posted by Weld County). Watch List species are monitored for invasive potential and are not regulated like Lists A-C. It does not appear on the CDA list effective June 2020 (19 Watch List species), so it appears to have been added later. The CDA species page (ag.colorado.gov/.../perennial-sweet-pea) returned 403, so the scientific name on the Weld list ('Perennial Sweet Pea', no binomial) was matched by common name. data/plants.json ('CO Watch List') agrees. Elsewhere: Washington State monitor list since 2014 ('not a listed noxious weed'); King County discourages new plantings.",
+          "plantingMethods/planting were filled because Watch List status is advisory, not a planting ban. The owner may prefer to null them, as for List A/B weeds.",
+          "japaneseBeetle: the UNL list names 'sweet pea' (mapped to Lathyrus odoratus) as resistant. Under the species rule it was NOT applied to L. latifolius, even though L. latifolius is sometimes called 'perennial sweet pea'.",
+          "bloomMonths: no Colorado source found. King County 'mid-June until September or October'; NCSU 'midsummer to fall'; MDC 'May-September'; RHS summer and autumn. Used Jun-Sep.",
+          "soilHealth (nitrogen fixing) and habitat rely on the PFAF database (temperate.theferns.info), which cites the RHS Dictionary of Gardening and Flora Europaea. It is a secondary compilation; no extension source stating nitrogen fixation for this species was found.",
+          "soilPreferences.fertility 'rich': RHS 'fertile well-drained soil' and NCSU 'fertile soil'. PFAF says it succeeds in dry soils and 'any moderately good garden soil'. Note that rich soil also favors its weedy spread.",
+          "plantingMethods: only direct-seed-spring is listed. NCSU says it 'dislikes being transplanted', so container transplanting is possible but not supported by a source.",
+          "fallColor and hostsBirds left null: no source addresses them."
+        ],
+        "notApplicable": [],
+        "notes": "Herbaceous perennial vine (dies to the ground each year) climbing by tendrils to 6-10 ft; it also mounds as a ground cover on banks (NCSU, RHS). It spreads by rhizomes and by seed: pods twist and eject seeds up to 20 m (King County). It can form dense mats that smother other plants in disturbed areas, roadsides and riparian corridors (King County, WA NWCB). TOXIC: seeds cause lathyrism if large quantities are eaten (NCSU; WA NWCB: toxic to humans and livestock; RHS: pods and seeds potentially harmful to people and pets). Flowers are magenta-pink, rose or white and unscented (King County, MDC). Self-check: re-read NCSU and confirmed 'planting less than half an inch deep in the early spring' and 'Growth Rate: Rapid'; re-read the Weld County Watch List page listing 'Perennial Sweet Pea'."
+      }
     },
     {
       "id": "galega",
@@ -55094,7 +56092,192 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/50278"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Eastern and central North America: Quebec and Ontario south to Florida, west to SE Minnesota and Texas, and south to Guatemala (NPIN); FEIS's state list runs west only to Nebraska, Kansas, Oklahoma and Texas. NOT native to Colorado per the Flora of the Upper Rio Grande ('native to the East coast and adventive to Colorado', citing Ackerfield's Flora of Colorado and BONAP). Colorado's common native look-alike is thicket creeper, P. vitacea (= P. inserta). Sources disagree: see needsReview.",
+        "habitat": [
+          "open woodlands and shaded woods (NPIN)",
+          "streamsides and riverbanks (NPIN)",
+          "chaparral and brush country (NPIN)",
+          "swamps to upland deciduous forests; roadsides, banks, lakeshores and fence rows (U. Michigan climbers database)"
+        ],
+        "flowering": "inconspicuous",
+        "bloomMonths": [
+          5,
+          6,
+          7
+        ],
+        "grass": false,
+        "fallColor": true,
+        "fallColorNote": "Crimson-red to purple in fall, best in sun (NCSU); Colorado Springs Utilities: 'In fall, the red color of the leaves is very attractive'; NPIN 'Autumn Foliage: yes'.",
+        "japaneseBeetle": {
+          "attracts": true,
+          "resistant": false
+        },
+        "hostsBirds": true,
+        "birdsNote": "Fruit: blue-black berries are eaten by many songbirds through the winter, including chickadees, nuthatches, mockingbirds, catbirds, finches, flycatchers, tanagers, vireos, warblers, woodpeckers and thrushes (NPIN); FEIS: songbirds are the principal consumers of the fruit. Cover: birds use the dense foliage for cover and are the main seed dispersers (U. Michigan).",
+        "beneficialInsects": true,
+        "insectsNote": "Larval host for Virginia creeper sphinx, Pandora sphinx, Abbott's sphinx and white-lined sphinx moths (NPIN). Bees and other pollinators take nectar from the inconspicuous flowers (NCSU).",
+        "soilHealth": "Erosion control: can be left to run over the ground on slopes to manage erosion (NCSU; NCSU 'Resistance To Challenges: Erosion').",
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay",
+            "rocky/gravelly"
+          ],
+          "drainage": "Moist, well-drained soils preferred (NPIN); NCSU lists good drainage, moist, occasionally dry and occasionally wet. Colorado Springs Utilities: tolerates a wide range of conditions and grows more with more moisture.",
+          "pH": "Acid, neutral or alkaline (NCSU); NPIN: CaCO3 tolerance medium; grows on limestone-based and caliche soils.",
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-fall"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Not needed: grows in average, well-drained soils and tolerates a wide range of soils (NCSU).",
+          "watering": "Once established, water about once per week (Colorado Springs Utilities, two-droplet rating); more water means more growth.",
+          "season": "Sow seed in fall, or cold-stratify 60 days at 41 F and sow in spring; rooted hardwood or semi-hardwood cuttings or fall layers are the easiest way to propagate (NPIN)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Parthenocissus quinquefolia",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=PAQU2"
+          },
+          {
+            "id": "s2",
+            "title": "NC State Extension Plant Toolbox: Parthenocissus quinquefolia",
+            "url": "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/"
+          },
+          {
+            "id": "s3",
+            "title": "USFS Fire Effects Information System (FEIS): Parthenocissus quinquefolia",
+            "url": "https://www.fs.usda.gov/database/feis/plants/vine/parqui/all.html"
+          },
+          {
+            "id": "s4",
+            "title": "Colorado Springs Utilities, Water-Wise Plants: Virginia Creeper (Parthenocissus quinquefolia)",
+            "url": "https://www.csu.org/water-wise-plants/virginia-creeper"
+          },
+          {
+            "id": "s5",
+            "title": "Flora of the Upper Rio Grande (R. Haswell): Parthenocissus quinquefolia single record",
+            "url": "https://floraupperriogrande.com/flora-search/single-record/?pdb=1721"
+          },
+          {
+            "id": "s6",
+            "title": "University of Michigan, Woody Climbers of Michigan: Parthenocissus quinquefolia",
+            "url": "https://climbers.lsa.umich.edu/parthenocissus-quinquefolia/"
+          },
+          {
+            "id": "s7",
+            "title": "Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides",
+            "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf"
+          },
+          {
+            "id": "s8",
+            "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (via japanese_beetle_reference.json)",
+            "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+          },
+          {
+            "id": "s9",
+            "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle (via japanese_beetle_reference.json)",
+            "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s3",
+            "s5",
+            "s4",
+            "s6"
+          ],
+          "habitat": [
+            "s1",
+            "s6"
+          ],
+          "flowering": [
+            "s2",
+            "s4"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "grass": [
+            "s2"
+          ],
+          "fallColor": [
+            "s2",
+            "s4",
+            "s1"
+          ],
+          "fallColorNote": [
+            "s2",
+            "s4",
+            "s1"
+          ],
+          "japaneseBeetle": [
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "hostsBirds": [
+            "s1",
+            "s3",
+            "s6",
+            "s2"
+          ],
+          "birdsNote": [
+            "s1",
+            "s3",
+            "s6"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilHealth": [
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s1"
+          ],
+          "planting": [
+            "s2",
+            "s4",
+            "s1"
+          ],
+          "growthRate": [
+            "s2"
+          ]
+        },
+        "needsReview": [
+          "COLORADO NATIVITY: sources conflict. NOT native: the Flora of the Upper Rio Grande calls it 'native to the East coast and adventive to Colorado', citing Ackerfield (2022) and BONAP; NPIN's native-distribution text and FEIS's state list both stop well east of Colorado. Native: Colorado Springs Utilities says 'Colorado Native: Yes' (natural habitat 'eastern U.S., Colorado and Utah'), and U. Michigan says the range reaches 'its western limit in Utah and Colorado' (distribution only). These likely reflect confusion with thicket creeper (P. vitacea/P. inserta), which U. Michigan says has identical leaves (P. vitacea lacks adhesive tendril discs); a SEINet note (not opened) also bears on this. Kept data/plants.json coNative 'No' and its statusNotes ('CO native is the similar P. vitacea'). Ackerfield's Flora of Colorado itself and POWO (bot check) were not opened.",
+          "japaneseBeetle attracts=true: an exact species listing in the reference (APHIS primary susceptible list, CSU 5.601, UNL, UMN). I re-opened CSU's 2018 Colorado slides and confirmed 'Virginia Creeper*' under 'Uber-host Plants Favored by Japanese Beetle Adults in CO'. Note that the Colorado lists use only the common name, which could also cover P. vitacea.",
+          "bloomMonths: NPIN May-Jun; NCSU May-July (North Carolina); Colorado Springs Utilities 'summer, though flowers are not noticeable'. Used May-July.",
+          "plantingMethods: from NPIN propagation notes (cuttings/layering as easiest; seed sown in fall or stratified 60 days). transplant-seedling ranked first as the usual nursery route; no source explicitly ranks the methods.",
+          "Weed status: not on Colorado's Lists A, B, C or the Watch List (CDA 2020; 2023 rule; Weld Watch List page). NCSU flags it as 'Weedy'; Colorado Springs Utilities notes 'It will spread by seed'."
+        ],
+        "notApplicable": [],
+        "notes": "Vigorous woody vine (30-50 ft) that clings with adhesive tendril discs. Its holdfasts can mar painted walls and damage gutters, shutters and wiring (NCSU, NPIN). It also creeps as a ground cover. Colorado Springs Utilities: tough at its Water Wise Demonstration Garden, hardy to 9,000 ft. TOXIC: NPIN warns the berries are 'Highly Toxic, May be Fatal if Eaten' (oxalic acid), and NCSU rates poison severity 'High' (fruit). Raphides can irritate some people's skin. NCSU rates it high flammability. Five leaflets, unlike poison ivy's three. Self-check: re-read the Colorado Springs Utilities page and confirmed 'Colorado Native: Yes' and the red fall color note; re-read NPIN 'Bloom Time: May, Jun'."
+      }
     },
     {
       "id": "abronia",
