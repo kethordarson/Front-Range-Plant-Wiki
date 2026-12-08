@@ -72,11 +72,155 @@ const WIDTH_MATCHERS = Object.fromEntries(
 );
 
 /**
+ * Returns a plant's researched traits record (`plant.traits`), or null when it hasn't been
+ * researched yet. Inside a record, null always means "unknown", never "no".
+ * @param {object|null|undefined} plant
+ * @returns {object|null}
+ */
+export function getPlantTraits(plant) {
+  const traits = plant ? plant.traits : null;
+  return traits && typeof traits === 'object' && !Array.isArray(traits) ? traits : null;
+}
+
+/**
+ * Returns the growth stages (e.g. "seedling") that still lack a verified photo, from
+ * `plant.missingStages`, de-duplicated and with blanks dropped. Empty when absent.
+ * @param {object|null|undefined} plant
+ * @returns {Array<string>}
+ */
+export function getMissingPhotoStages(plant) {
+  const raw = plant ? plant.missingStages : null;
+  if (!Array.isArray(raw)) {
+    return [];
+  }
+  const stages = [];
+  for (const item of raw) {
+    const stage = typeof item === 'string' ? item.trim() : '';
+    if (stage && !stages.includes(stage)) {
+      stages.push(stage);
+    }
+  }
+  return stages;
+}
+
+/**
+ * Builds a matcher that is true when a traits field equals `value` exactly (null never matches).
+ * @param {(traits: object) => unknown} get
+ * @param {unknown} value
+ * @returns {(p: object) => boolean}
+ */
+const traitEquals = (get, value) => (p) => {
+  const traits = getPlantTraits(p);
+  return traits !== null && get(traits) === value;
+};
+
+/**
+ * Builds a matcher that is true when a traits list field contains `value`.
+ * @param {(traits: object) => unknown} get
+ * @param {unknown} value
+ * @returns {(p: object) => boolean}
+ */
+const traitListIncludes = (get, value) => (p) => {
+  const traits = getPlantTraits(p);
+  const list = traits !== null ? get(traits) : null;
+  return Array.isArray(list) && list.includes(value);
+};
+
+/** Option values of the researched-trait facets (in display order). */
+export const FLOWERING_VALUES = ['showy', 'inconspicuous', 'none'];
+export const BLOOM_MONTH_VALUES = Array.from({ length: 12 }, (_, i) => String(i + 1));
+export const GROWTH_RATE_VALUES = ['fast', 'medium', 'slow'];
+export const PLANTING_METHOD_VALUES = [
+  'transplant-mature',
+  'transplant-seedling',
+  'direct-seed-spring',
+  'direct-seed-fall',
+];
+export const SOIL_TEXTURE_VALUES = ['sandy', 'loamy', 'clay', 'rocky/gravelly'];
+
+const FLOWERING_MATCHERS = Object.fromEntries(
+  FLOWERING_VALUES.map((v) => [v, traitEquals((t) => t.flowering, v)])
+);
+
+const BLOOM_MONTH_MATCHERS = Object.fromEntries(
+  BLOOM_MONTH_VALUES.map((v) => [
+    v,
+    (p) => {
+      const months = getPlantTraits(p)?.bloomMonths;
+      return Array.isArray(months) && months.some((m) => Number(m) === Number(v));
+    },
+  ])
+);
+
+const FEATURE_MATCHERS = {
+  grass: traitEquals((t) => t.grass, true),
+  fallColor: traitEquals((t) => t.fallColor, true),
+};
+
+const BEETLE_MATCHERS = {
+  resistant: traitEquals((t) => t.japaneseBeetle?.resistant, true),
+  attracts: traitEquals((t) => t.japaneseBeetle?.attracts, true),
+};
+
+const WILDLIFE_MATCHERS = {
+  birds: traitEquals((t) => t.hostsBirds, true),
+  insects: traitEquals((t) => t.beneficialInsects, true),
+};
+
+const GROWTH_RATE_MATCHERS = Object.fromEntries(
+  GROWTH_RATE_VALUES.map((v) => [v, traitEquals((t) => t.growthRate, v)])
+);
+
+const PLANTING_METHOD_MATCHERS = Object.fromEntries(
+  PLANTING_METHOD_VALUES.map((v) => [v, traitListIncludes((t) => t.plantingMethods, v)])
+);
+
+const SOIL_TEXTURE_MATCHERS = Object.fromEntries(
+  SOIL_TEXTURE_VALUES.map((v) => [v, traitListIncludes((t) => t.soilPreferences?.texture, v)])
+);
+
+const REVIEW_MATCHERS = {
+  researched: (p) => getPlantTraits(p) !== null,
+  needsPhotos: (p) => getMissingPhotoStages(p).length > 0,
+};
+
+/**
+ * Facets over researched traits (`plant.traits`) and photo-review status. `and: true` facets
+ * are tag-like (every checked option must match, counts are intersections); the others OR
+ * their options. A plant whose value is unknown (null) never matches any option.
+ * `param` is the URL query key (values never contain commas, so they are comma-joined).
+ */
+const ECOLOGY_FACETS = [
+  { key: 'flowering', param: 'flower', and: false, matchers: FLOWERING_MATCHERS },
+  { key: 'bloomMonths', param: 'bloom', and: false, matchers: BLOOM_MONTH_MATCHERS },
+  { key: 'features', param: 'feature', and: true, matchers: FEATURE_MATCHERS },
+  { key: 'wildlife', param: 'wildlife', and: true, matchers: WILDLIFE_MATCHERS },
+  { key: 'beetle', param: 'beetle', and: false, matchers: BEETLE_MATCHERS },
+  { key: 'growthRate', param: 'growth', and: false, matchers: GROWTH_RATE_MATCHERS },
+  { key: 'plantingMethods', param: 'method', and: false, matchers: PLANTING_METHOD_MATCHERS },
+  { key: 'soilTexture', param: 'soil', and: false, matchers: SOIL_TEXTURE_MATCHERS },
+  { key: 'review', param: 'review', and: true, matchers: REVIEW_MATCHERS },
+];
+
+/** State keys of the researched-trait ("Growing & ecology") facets, in sidebar order. */
+export const ECOLOGY_FACET_KEYS = ECOLOGY_FACETS.map((f) => f.key);
+
+/**
+ * Returns the option values of a researched-trait facet (e.g. `['grass', 'fallColor']`).
+ * @param {string} facetKey One of `ECOLOGY_FACET_KEYS`.
+ * @returns {Array<string>}
+ */
+export function getEcologyFacetValues(facetKey) {
+  const facet = ECOLOGY_FACETS.find((f) => f.key === facetKey);
+  return facet ? Object.keys(facet.matchers) : [];
+}
+
+/**
  * Creates a fresh default filter/view state object.
  * @returns {object}
  */
 export function createDefaultState() {
-  return {
+  const state = {
     search: '',
     categories: new Set(),
     coNative: new Set(),
@@ -91,6 +235,10 @@ export function createDefaultState() {
     sort: 'botanical-asc',
     view: 'table',
   };
+  for (const key of ECOLOGY_FACET_KEYS) {
+    state[key] = new Set();
+  }
+  return state;
 }
 
 /**
@@ -179,6 +327,13 @@ export function matchesPlant(plant, state, savedIds) {
 
   if (!matchesMultiFacet(plant, state.widths, WIDTH_MATCHERS)) {
     return false;
+  }
+
+  for (const facet of ECOLOGY_FACETS) {
+    const matches = facet.and ? matchesAllFacets : matchesMultiFacet;
+    if (!matches(plant, state[facet.key], facet.matchers)) {
+      return false;
+    }
   }
 
   const query = state.search ? state.search.trim().toLowerCase() : '';
@@ -429,14 +584,23 @@ function countAndFacet(allPlants, state, savedIds, matchers) {
 
 /**
  * Computes option counts for every facet, relaxing OR facets' own selection
- * while using intersection counts for AND facets (`traits`).
+ * while using intersection counts for AND facets (`traits`, `features`, `wildlife`, `review`).
  * @param {Array<object>} allPlants
  * @param {object} state
  * @param {Set<string|number>} savedIds
  * @returns {object}
  */
 export function computeFacetCounts(allPlants, state, savedIds) {
+  const ecologyCounts = Object.fromEntries(
+    ECOLOGY_FACETS.map((facet) => [
+      facet.key,
+      facet.and
+        ? countAndFacet(allPlants, state, savedIds, facet.matchers)
+        : countMultiMatcherFacet(allPlants, state, savedIds, facet.key, facet.matchers),
+    ])
+  );
   return {
+    ...ecologyCounts,
     categories: countSingleValueFacet(allPlants, state, savedIds, 'categories', (p) => p.category),
     coNative: countSingleValueFacet(allPlants, state, savedIds, 'coNative', (p) => p.coNative),
     traits: countAndFacet(allPlants, state, savedIds, TRAIT_MATCHERS),
@@ -484,6 +648,12 @@ export function stateToQueryString(state) {
       params.append(paramKey, value);
     }
   }
+  for (const facet of ECOLOGY_FACETS) {
+    const selected = state[facet.key];
+    if (selected instanceof Set && selected.size > 0) {
+      params.set(facet.param, [...selected].join(','));
+    }
+  }
   if (state.hideNoxious) {
     params.set('hideNoxious', '1');
   }
@@ -529,6 +699,18 @@ export function queryStringToState(searchStr) {
     for (const value of params.getAll(paramKey)) {
       if (value.trim()) {
         state[stateKey].add(value.trim());
+      }
+    }
+  }
+  // Researched-trait facets have fixed option sets: unknown values are dropped.
+  for (const facet of ECOLOGY_FACETS) {
+    const raw = params.get(facet.param);
+    if (raw) {
+      for (const item of raw.split(',')) {
+        const value = item.trim();
+        if (Object.hasOwn(facet.matchers, value)) {
+          state[facet.key].add(value);
+        }
       }
     }
   }

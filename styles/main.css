@@ -2283,6 +2283,316 @@ th.col-source {
 }
 
 /* ==========================================================================
+   Growing & Ecology (researched traits): sidebar section, badges, plant page
+   ========================================================================== */
+
+.filter-section {
+  margin: 0;
+}
+
+.filter-section-summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  cursor: pointer;
+  list-style: none;
+}
+
+.filter-section-summary::-webkit-details-marker {
+  display: none;
+}
+
+.filter-section-summary::before {
+  content: '▸';
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  transition: transform var(--transition-fast);
+}
+
+.filter-section[open] > .filter-section-summary::before {
+  transform: rotate(90deg);
+}
+
+.filter-section-count {
+  margin-left: auto;
+  padding: 0 0.375rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  background-color: var(--accent-tint);
+  border: 1px solid var(--accent-border);
+  color: var(--accent);
+}
+
+.filter-section-note {
+  margin: 0.375rem 0 0.75rem;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.filter-options.filter-options-months {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.125rem 0.375rem;
+}
+
+.filter-options-months .filter-option {
+  gap: 0.25rem;
+}
+
+.filter-options-months .filter-count {
+  padding-left: 0.125rem;
+}
+
+.eco-badge.eco-badge-grass {
+  background-color: #f4f6ea;
+  border-color: #d5dcb8;
+  color: #4d5a1f;
+}
+
+.eco-badge.eco-badge-fall {
+  background-color: #fbf1e9;
+  border-color: #edc9aa;
+  color: #8a3f12;
+}
+
+.eco-badge.eco-badge-beetle {
+  background-color: #eef3f6;
+  border-color: #c8d6df;
+  color: #2d4c5e;
+}
+
+.eco-empty {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.eco-scope-note {
+  margin: 0 0 0.875rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-hairline);
+  border-left: 3px solid var(--accent-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+}
+
+.eco-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 1.75rem;
+}
+
+.eco-group h4,
+.eco-sources-wrap h4 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.eco-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  margin: 0;
+}
+
+.eco-fact dt {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.eco-fact dd {
+  margin: 0.125rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.eco-list {
+  margin: 0;
+  padding-left: 1.125rem;
+}
+
+.eco-list li + li {
+  margin-top: 0.125rem;
+}
+
+.eco-cites {
+  font-size: 0.6875rem;
+  line-height: 0;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.eco-cites a {
+  color: var(--accent);
+  text-decoration: none;
+  padding: 0 0.0625rem;
+}
+
+.eco-cites a:hover {
+  text-decoration: underline;
+}
+
+.eco-block-cites {
+  margin-top: 0.125rem;
+}
+
+.eco-note {
+  margin: 0.25rem 0 0;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.eco-na {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.eco-review-flag {
+  display: inline-block;
+  margin-left: 0.25rem;
+  padding: 0 0.3125rem;
+  font-size: 0.65625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--watch-border);
+  background-color: var(--watch-bg);
+  color: var(--watch-text);
+  vertical-align: 1px;
+}
+
+.eco-review-note {
+  margin: 0.25rem 0 0;
+  padding-left: 0.5rem;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  border-left: 2px solid var(--watch-border);
+  color: var(--text-secondary);
+}
+
+.eco-unknown {
+  margin: 1rem 0 0;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.eco-unknown-label {
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.eco-details {
+  margin-top: 0.75rem;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.eco-details summary {
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.eco-details p,
+.eco-details ul {
+  margin: 0.375rem 0 0;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.eco-details ul {
+  padding-left: 1.125rem;
+}
+
+.eco-sources-wrap {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.eco-sources {
+  margin: 0;
+  padding-left: 1.5rem;
+  font-size: 0.78125rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.eco-sources a {
+  color: var(--accent);
+}
+
+@media (max-width: 700px) {
+  .eco-groups {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Growth-stage photo captions and missing-stage placeholders */
+.gallery-caption {
+  flex: 1 1 auto;
+  min-width: 0;
+  color: var(--text-primary);
+}
+
+.photo-taxon {
+  font-family: var(--font-serif);
+}
+
+.gallery-grid-item.is-placeholder img {
+  object-fit: contain;
+}
+
+.gallery-grid-item.is-placeholder,
+.gallery-thumb.is-placeholder {
+  border-style: dashed;
+  border-color: var(--border-strong);
+}
+
+.gallery-thumb.is-placeholder.is-active {
+  border-style: dashed;
+  border-color: var(--accent);
+}
+
+.gallery-grid-caption,
+.gallery-grid-count {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gallery-grid-badge.gallery-grid-badge-placeholder {
+  white-space: normal;
+  background-color: rgba(255, 255, 255, 0.94);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+}
+
+.lightbox-img.is-placeholder {
+  background-color: #f1eee7;
+}
+
+.lightbox-placeholder-note {
+  color: #ffffff;
+}
+
+/* ==========================================================================
    Print Stylesheet
    ========================================================================== */
 
