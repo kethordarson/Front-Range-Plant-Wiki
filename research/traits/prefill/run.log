@@ -1,0 +1,35 @@
+11:27:36 429 plants; name_review entries: 429
+11:27:36 458 components; USDA live: False HTTP 500: Failed to generate SSPI context.
+11:27:36 stage A 0 458 net 1
+11:27:37 stage A 50 458 net 1
+11:27:37 stage A 100 458 net 1
+11:27:38 stage A 150 458 net 2
+11:27:38 stage A 200 458 net 2
+11:27:38 stage A 250 458 net 2
+11:27:38 stage A 300 458 net 2
+11:27:40 stage A 350 458 net 3
+11:27:47 stage A 400 458 net 6
+11:27:47 stage A 450 458 net 6
+11:27:47 stage B (NCSU + NPIN in parallel)
+11:27:47 ncsu 0 458
+11:27:47 npin 0 458
+11:27:48 npin 50 458
+11:27:48 npin 100 458
+11:27:48 ncsu 50 458
+11:27:48 ncsu 100 458
+11:27:48 ncsu 150 458
+11:27:49 npin 150 458
+11:27:49 npin 200 458
+11:27:49 ncsu 200 458
+11:27:49 npin 250 458
+11:27:49 npin 300 458
+11:27:49 ncsu 250 458
+11:27:50 ncsu 300 458
+11:27:50 ncsu 350 458
+11:27:51 ncsu 400 458
+11:27:51 npin 350 458
+11:27:51 ncsu 450 458
+11:27:57 npin 400 458
+11:27:57 npin 450 458
+11:28:00 network requests this run: 6 npin: 5
+11:28:00 wrote C:\Users\kirstin.thordarson\Front Range Plant Lookup\Front-Range-Plant-Wiki\research\traits\prefill\prefill.json

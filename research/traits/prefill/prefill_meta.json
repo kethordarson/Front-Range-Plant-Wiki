@@ -1,0 +1,8 @@
+{
+ "description": "SCRIPTED CANDIDATE DATA - unverified. Raw values scraped from GBIF, NCSU Plant Toolbox, LBJ Wildflower Center NPIN and USDA PLANTS, plus Japanese beetle reference lookups. Not verified trait data; see README.md.",
+ "generated": "2026-12-08T11:28:00",
+ "plants": 429,
+ "usdaApiLive": false,
+ "usdaApiError": "HTTP 500: Failed to generate SSPI context.",
+ "nameReviewUsed": true
+}
