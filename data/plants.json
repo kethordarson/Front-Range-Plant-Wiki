@@ -10622,7 +10622,133 @@
           "qualityGrade": "needs_id"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Endemic to the mountains of SE Spain (provinces of Albacete, Almería, Granada, Jaén, Málaga, Murcia; Sierra Tejeda, Sierra Nevada, Sierra de Baza, Cazorla, La Sagra, Mágina) and Morocco (Talavera & Talavera 2015; Kadel). Flora Europaea gives Spain only. Not native to Colorado or North America.",
+        "habitat": [
+          "limestone rock crevices",
+          "calcareous screes and stony ground (1220-2000 m in Spain)",
+          "high-mountain dwarf cushion scrub/thyme scrub on limestone-dolomite",
+          "mountain rocks and grassland (to 3400 m per Kadel)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "rocky/gravelly"
+          ],
+          "drainage": "Sharply drained: 'poor, drained soil', sunny rock crevices with protection against winter wet (Kadel); wild on screes and in rock crevices (Talavera & Talavera 2015).",
+          "pH": "Calcareous/alkaline: grows wild only on limestone and dolomite (Talavera & Talavera 2015: 'pedregales calcáreos'; EcuRed: 'substrato calizo-dolomítico').",
+          "fertility": "lean"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": "Seed barely covered (Kadel); transplants at pot depth. Front Range: set out small (1-quart) perennials (Plant Select/DBG, general).",
+          "amendment": "None/lean: 'poor, drained soil' (Kadel). Front Range xeric guidance: work ~3 in. inorganic 'squeegee' into the top 6 in. or use 50% squeegee in the backfill; mulch with squeegee, not wood (Plant Select/DBG, general).",
+          "watering": "Protect from winter wet (Kadel). Front Range dry/xeric establishment ~1 in. per month, then natural precipitation with irrigation only in drought (Plant Select/DBG, general).",
+          "season": "Sow seed in spring (germinates in about 1 month at 10-16 °C); cuttings in late summer (Kadel)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Talavera, S. & Talavera, M. (2015), 'Notas sobre el género Andryala (Asteraceae) en la Península Ibérica', Acta Botanica Malacitana 40: 295-312 (Flora iberica project) - A. agardhii ecology, phenology, distribution",
+            "url": "https://revistas.uma.es/index.php/abm/article/download/2557/2354/8066"
+          },
+          {
+            "id": "s2",
+            "title": "Flora Europaea vol. 4 (Tutin et al. 1976) p. 358: Andryala agardhii, via Plazi TreatmentBank",
+            "url": "https://tb.plazi.org/GgServer/xhtml/90236A289C5EF558F8B8FB2E119F42D0"
+          },
+          {
+            "id": "s3",
+            "title": "Rock Garden Plants database (P. Slabý, flora.kadel.cz): Andryala agardhii card (range, habitat, cultivation, propagation)",
+            "url": "https://flora.kadel.cz/ce/kvCard147.html"
+          },
+          {
+            "id": "s4",
+            "title": "EcuRed (Cuban online encyclopedia): Ajonje de montaña (Andryala agardhii) - habitat, description, flowering, conservation",
+            "url": "https://www.ecured.cu/Ajonje_de_monta%C3%B1a"
+          },
+          {
+            "id": "s5",
+            "title": "GBIF Backbone species match: Andryala agardhii (family Asteraceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Andryala%20agardhii&kingdom=Plantae"
+          },
+          {
+            "id": "s6",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022): Front Range soil prep, watering & plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "habitat": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "flowering": [
+            "s4",
+            "s3",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s4",
+            "s3"
+          ],
+          "grass": [
+            "s5"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s3",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s3",
+            "s6"
+          ],
+          "planting": [
+            "s3",
+            "s6"
+          ]
+        },
+        "needsReview": [
+          "flowering: 'showy' is a judgment from the descriptions (solitary yellow ligulate capitula, involucre 10-12 mm, outer florets often red-backed; grown as a rock-garden ornamental). No source uses the word 'showy'.",
+          "bloomMonths: June-July is the wild flowering season in the Spanish mountains: Talavera & Talavera 'VI-VII(VIII)', EcuRed 'entre junio y julio', Kadel 'summer'. No Colorado or garden source.",
+          "sources: the cultivation data rests on a hobbyist rock-garden database (Kadel/P. Slabý) and EcuRed, an online encyclopedia. No extension, RHS or Plant Select page exists. Treat soil, planting and plantingMethods as weakly sourced.",
+          "plantingMethods: only transplant-seedling is listed. Kadel's spring sowing (10-16 °C, about 1 month) reads as pot or alpine-house sowing, so direct sowing outdoors is not supported.",
+          "hostsBirds/beneficialInsects: null. No source documents wildlife use. The family (Asteraceae, Cichorieae) is insect-pollinated, but nothing species-specific was found."
+        ],
+        "notApplicable": [],
+        "notes": "Synonym Pietrosia agardhii (Haens. ex DC.) Sennikov (Kadel; Talavera & Talavera). A dwarf (7-15 cm) white-tomentose cushion perennial with a woody stock (Flora Europaea). Listed as 'Vulnerable' on the Spanish and Andalusian red lists, threatened by overgrazing; it does not tolerate nitrification (EcuRed). Not on the Japanese beetle reference lists (both null). Self-check: re-opened Talavera & Talavera 2015 (PDF text), which confirms 'Grietas de rocas y pedregales calcáreos; 1220-2000 m. VI-VII(VIII). Península Ibérica y Marruecos.'"
+      }
     },
     {
       "id": "antennaria",
@@ -12082,7 +12208,152 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Eastern and central North America: S Ontario/Quebec to New Brunswick, New England south to NW Florida, west to Louisiana, E Texas, Oklahoma, Kansas and Iowa/Wisconsin (NPIN; FNA via SEINet; NCSU). Not native to Colorado.",
+        "habitat": [
+          "dry clearings and rocky banks",
+          "sandy habitats incl. longleaf pine communities and open jack pine stands on sand",
+          "rocky hills, ridges, bluffs and acid-rock ledges",
+          "oak-pine and open rocky woodlands",
+          "upland sand prairies, sandy savannas, stabilized dunes, sandstone glades"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          8,
+          9,
+          10
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Seeds and leaves eaten by Ruffed Grouse and Wild Turkey (Illinois Wildflowers; stated for asters as a group in the Ionactis account). NCSU tags it 'Wildlife Food Source'. No species-specific bird study found.",
+        "beneficialInsects": true,
+        "insectsNote": "Nectar and pollen for long- and short-tongued bees, flies, butterflies, skippers and beetles, including Aster-specialist (oligolectic) Andrena and Colletes bees (Illinois Wildflowers); NCSU: 'Attracts many pollinators as bees and butterflies'. Asters host Silvery Checkerspot and Pearl Crescent caterpillars (Illinois Wildflowers, stated for the aster group).",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Good drainage, occasionally dry; root rot occurs in wet soils (NCSU). Dry to moist (NPIN).",
+          "pH": "Acidic: NCSU 'Acid (<6.0)'; Illinois Wildflowers 'an acidic soil that is sandy or rocky'. FNA notes acid-rock ledges but also 'sometimes in clay'. No source on alkaline tolerance.",
+          "fertility": "lean"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": "Set transplants at pot depth; Front Range: plant small (1-quart) perennials (Plant Select/DBG, general).",
+          "amendment": "None/lean: sandy to rocky, well-drained soil (NCSU). Front Range xeric guidance: work ~3 in. inorganic 'squeegee' into the top 6 in. or use 50% squeegee in the backfill; no organic matter or wood mulch (Plant Select/DBG, general).",
+          "watering": "Drought tolerant; avoid wet soils (NCSU). Front Range dry/xeric establishment ~1 in. per month, then irrigation only in drought (Plant Select/DBG, general).",
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Ionactis linariifolius (IOLI2)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=IOLI2"
+          },
+          {
+            "id": "s2",
+            "title": "NC State Extension Plant Toolbox: Ionactis linariifolia (stiff aster)",
+            "url": "https://plants.ces.ncsu.edu/plants/ionactis-linariifolia/"
+          },
+          {
+            "id": "s3",
+            "title": "SEINet taxon page: Ionactis linariifolia (Flora of North America vol. 20 description, G. L. Nesom)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Ionactis%20linariifolia"
+          },
+          {
+            "id": "s4",
+            "title": "Illinois Wildflowers (J. Hilty): Flax-Leaved Aster (Ionactis linariifolius)",
+            "url": "https://www.illinoiswildflowers.info/savanna/plants/flax_aster.htm"
+          },
+          {
+            "id": "s5",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022): Front Range soil prep, watering & plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "GBIF Backbone species match: Ionactis linariifolia (family Asteraceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Ionactis%20linariifolia&kingdom=Plantae"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s3",
+            "s2"
+          ],
+          "habitat": [
+            "s1",
+            "s3",
+            "s4"
+          ],
+          "flowering": [
+            "s1"
+          ],
+          "bloomMonths": [
+            "s1",
+            "s3",
+            "s4",
+            "s2"
+          ],
+          "grass": [
+            "s6"
+          ],
+          "hostsBirds": [
+            "s4",
+            "s2"
+          ],
+          "birdsNote": [
+            "s4",
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s4",
+            "s2"
+          ],
+          "insectsNote": [
+            "s4",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s2",
+            "s1",
+            "s4",
+            "s3"
+          ],
+          "plantingMethods": [
+            "s2",
+            "s5"
+          ],
+          "planting": [
+            "s2",
+            "s5"
+          ]
+        },
+        "needsReview": [
+          "taxon: the book name is Aster linariifolius. The accepted name is Ionactis linariifolia (name_review: 4 of 6 authorities). NPIN and USDA spell it 'linariifolius'. All sources were searched under Ionactis.",
+          "bloomMonths: used NPIN Aug-Oct. FNA gives '(Jun-)Sep-Nov', Illinois Wildflowers 'early to mid-fall', NCSU 'Summer; Fall'. No Colorado source.",
+          "hostsBirds: Illinois Wildflowers' grouse and turkey statement sits in the Ionactis account but describes asters generally. NCSU's 'Wildlife Food Source' tag is unspecific. Owner may prefer null.",
+          "soilPreferences.pH: every source says acidic soils. No source shows tolerance of the alkaline clay typical of the Front Range, which is a fit concern for this eastern sandhill and acid-rock species.",
+          "soilPreferences.fertility: 'lean' rests on NCSU's 'Poor Soil' tolerance and its sandy/rocky habitat. No source states a fertility preference outright.",
+          "plantingMethods: NCSU says to propagate by seed but gives no sowing or stratification details, so direct-seed options were left out."
+        ],
+        "notApplicable": [],
+        "notes": "Book name Aster linariifolius (statusNotes: 'eastern US'). Stiff, needle-like leaves; clumps 1-2 ft (NCSU). Disc florets turn orange-red or bronzy with age (Illinois Wildflowers, NPIN); no fall leaf color documented. Not on the Japanese beetle reference lists (both null). Self-check: re-read NPIN IOLI2, which confirms Bloom Time 'Aug, Sep, Oct' and Native Habitat 'Dry clearings, rocky banks'."
+      }
     },
     {
       "id": "aster-porteri",
@@ -12326,7 +12597,152 @@
           "taxon": "Symphyotrichum sericeum"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central North America: Manitoba and Ontario; Michigan and Ohio west to the Dakotas, south to Tennessee, Arkansas, Oklahoma and E Texas (also Georgia); Bahamas (FNA via SEINet; NPIN). Not native to Colorado.",
+        "habitat": [
+          "dry prairies incl. sand, gravel, hill and dolomite prairies",
+          "open dry woods, open-wooded bluffs and sandy savannas",
+          "broken limestone outcrops and limestone glades",
+          "sand barrens, dunes and dry banks"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          8,
+          9,
+          10
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Seeds eaten by Wild Turkey and American Tree Sparrow; turkeys also browse aster foliage (Illinois Wildflowers, citing Martin et al. 1951, stated for asters, Symphyotrichum spp., as a group).",
+        "beneficialInsects": true,
+        "insectsNote": "Xerces 'Special Value to Native Bees'; attracts butterflies; larval host of Pearl Crescent (Phyciodes tharos) (NPIN). Visitors include bumblebees, leaf-cutting bees (Megachile), green metallic bees (Agapostemon), syrphid flies and small butterflies including the endangered Karner Blue (Illinois Wildflowers).",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "rocky/gravelly"
+          ],
+          "drainage": "Well-drained, dry: 'almost any kind of soil is satisfactory if the site is well-drained' (Illinois Wildflowers); dry soils (NPIN); 'open, dry, deep, sandy or loamy soils' (FNA).",
+          "pH": "Tolerates high pH: 'A high pH is tolerated' (Illinois Wildflowers); grows on limestone outcrops and calcareous hammocks (FNA). NPIN lists 'Acidic'.",
+          "fertility": "lean"
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-fall"
+        ],
+        "planting": {
+          "depth": "Do not bury seed deeply: too much soil or mulch over seed inhibits germination; rake in for soil contact (Plant Select/DBG, general seeding guidance). Transplants at pot depth.",
+          "amendment": "None/lean: 'typically grows in poor soil that is rocky or sandy' (Illinois Wildflowers). Front Range xeric guidance: work ~3 in. inorganic 'squeegee' into the top 6 in. or use 50% squeegee in the backfill (Plant Select/DBG, general).",
+          "watering": "Mature plants are drought tolerant (Illinois Wildflowers). Seed: keep consistently moist (not wet) for ~2 weeks, then water 1-2x/week the first season. Transplants: dry/xeric establishment ~1 in. per month (Plant Select/DBG, general).",
+          "season": "Sow seed in fall, or cold-moist stratify 10 weeks at 40 °F and sow in spring (NPIN); fall seeding allows natural cold stratification (Plant Select/DBG)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Symphyotrichum sericeum (SYSE2)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=SYSE2"
+          },
+          {
+            "id": "s2",
+            "title": "SEINet taxon page: Symphyotrichum sericeum (Flora of North America vol. 20 description, Brouillet et al.)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Symphyotrichum%20sericeum"
+          },
+          {
+            "id": "s3",
+            "title": "Illinois Wildflowers (J. Hilty): Silky Aster (Symphyotrichum sericeum)",
+            "url": "https://www.illinoiswildflowers.info/prairie/plantx/silky_asterx.htm"
+          },
+          {
+            "id": "s4",
+            "title": "Minnesota Wildflowers: Symphyotrichum sericeum (Silky Aster)",
+            "url": "https://www.minnesotawildflowers.info/flower/silky-aster"
+          },
+          {
+            "id": "s5",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022): Front Range soil prep, watering & seeding",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "GBIF Backbone species match: Symphyotrichum sericeum (family Asteraceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Symphyotrichum%20sericeum&kingdom=Plantae"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s2",
+            "s1"
+          ],
+          "habitat": [
+            "s2",
+            "s1",
+            "s3",
+            "s4"
+          ],
+          "flowering": [
+            "s1"
+          ],
+          "bloomMonths": [
+            "s2",
+            "s4",
+            "s1",
+            "s3"
+          ],
+          "grass": [
+            "s6"
+          ],
+          "hostsBirds": [
+            "s3"
+          ],
+          "birdsNote": [
+            "s3"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s3"
+          ],
+          "insectsNote": [
+            "s1",
+            "s3"
+          ],
+          "soilPreferences": [
+            "s3",
+            "s2",
+            "s1",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s5"
+          ],
+          "planting": [
+            "s1",
+            "s3",
+            "s5"
+          ]
+        },
+        "needsReview": [
+          "taxon: the book name is Aster sericeus. The accepted name is Symphyotrichum sericeum (6 of 6 authorities).",
+          "bloomMonths: used Aug-Oct (FNA, Minnesota Wildflowers). NPIN says Sep-Oct; Illinois Wildflowers 'late summer into autumn'. No Colorado source.",
+          "hostsBirds: the turkey and tree sparrow seed records are genus-level ('asters'), not specific to silky aster. Owner may prefer null.",
+          "soilPreferences.pH: NPIN lists 'Acidic', but Illinois Wildflowers says 'A high pH is tolerated' and FNA lists limestone and calcareous sites. Recorded as tolerating high pH.",
+          "growthRate: null. Illinois Wildflowers says it 'develops more slowly than most perennial asters' and is 'a bit more difficult to grow'. That comparison is relative, so 'slow' was not set.",
+          "plantingMethods: direct-seed-fall rests on NPIN ('seed planted in fall or cold-moist stratified', 10 weeks at 40 °F). Ranking transplants first follows the Plant Select small-plant advice."
+        ],
+        "notApplicable": [],
+        "notes": "Book name Aster sericeus (statusNotes: 'Midwest prairies'). Silvery, silky-haired foliage; 1-2 ft. Forms clumps and self-seeds once established (NPIN); doesn't tolerate competition from taller vegetation (Illinois Wildflowers). Of conservation concern in Indiana, Michigan and Canada (FNA). Not on the Japanese beetle reference lists (both null). Self-check: re-read SEINet FNA text, which confirms 'Flowering Aug-Oct. Open, dry, deep, sandy or loamy soils, broken limestone outcrops...'."
+      }
     },
     {
       "id": "astragalus",
@@ -12597,7 +13013,150 @@
           "sourceUrl": "https://www.inaturalist.org/taxa/64616"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Europe: NCSU gives Central Europe to the northern Balkan Peninsula; RHS gives SE Europe, Turkey and the Caucasus. Not native to Colorado (or North America).",
+        "habitat": [
+          "mountainous and rocky areas",
+          "rocks and stony ground (epithet 'found among rocks')"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          4,
+          5
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Evergreen (NCSU, RHS); RHS lists silver/grey/green foliage in every season, with no autumn color change.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Bees: NCSU 'Attracts: Bees' and 'Pollinator Garden' landscape theme; RHS 'Plants for Pollinators' designation. No larval-host information found.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly",
+            "loamy"
+          ],
+          "drainage": "Very well-drained (NCSU: 'very well-draining sandy and rocky soils', 'Good Drainage'; RHS: well-drained). Drought and dry-soil tolerant (NCSU).",
+          "pH": "Acid, neutral or alkaline (RHS).",
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "RHS: 'well-drained, moderately fertile soil in an open situation in full sun'. Front Range xeric guidance: avoid organic matter; work ~3 in. of inorganic 'squeegee' into the top 6 in., or use 50% squeegee in the backfill (Plant Select/DBG, general).",
+          "watering": "Xeric once established (CSU 7.405 'X' rating; listed in CSU 7.231 xeriscape perennials). Front Range xeric establishment ~1 in. per month, then irrigation only during drought (Plant Select/DBG, general).",
+          "season": "Seed in early spring or divide in fall (NCSU); RHS: sow seed in pots in a cold frame in autumn. Plant Select/DBG recommends 1-quart perennials at installation (general)."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Aurinia saxatilis",
+            "url": "https://plants.ces.ncsu.edu/plants/aurinia-saxatilis/"
+          },
+          {
+            "id": "s2",
+            "title": "RHS Plants: Aurinia saxatilis (gold dust)",
+            "url": "https://www.rhs.org.uk/plants/26319/aurinia-saxatilis/details"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          },
+          {
+            "id": "s4",
+            "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers",
+            "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+          },
+          {
+            "id": "s5",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Noxious Weeds (including Watch List), effective March 31, 2017 (CoNPS copy)",
+            "url": "https://conps.org/wp-content/uploads/2021/07/Colorado-Noxious-Weeds-including-Watch-List-effective-March-31-2017.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2"
+          ],
+          "habitat": [
+            "s1"
+          ],
+          "flowering": [
+            "s1",
+            "s3"
+          ],
+          "bloomMonths": [
+            "s3",
+            "s4",
+            "s1"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1",
+            "s2"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s5"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "growthRate": [
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: CSU 7.405 (Colorado) April-May and NCSU 'April-May'; CSU 7.231 says April only. Used April-May.",
+          "soilPreferences.fertility: 'average' rests on RHS 'moderately fertile soil'; NCSU gives no fertility preference but favors very well-drained sandy/rocky soils, so 'lean' is arguable.",
+          "soilPreferences.texture: NCSU lists Sand and Shallow Rocky; 'loamy' added from RHS soil types (chalk, loam, sand).",
+          "plantingMethods: transplant-seedling only. NCSU says it 'propagates by seed in the early spring' and RHS says sow in pots in a cold frame in autumn, but no non-commercial source recommends direct sowing in the garden (only seed sellers/blogs do).",
+          "planting.depth: null - only commercial seed/garden blogs give a sowing depth or say to surface-sow.",
+          "japaneseBeetle: Aurinia/Alyssum is not in the reference lists -> null."
+        ],
+        "notApplicable": [],
+        "notes": "Brassicaceae; syn. Alyssum saxatile (CSU 7.405). Evergreen, low (6-12 in.) spreading perennial for rock gardens and walls; RHS Award of Garden Merit. NCSU: 'Plants can be short-lived'; aphids the main pest; struggles in zones warmer than 7; mass of yellow flowers lasts 4-6 weeks. CSU 7.405 advises shearing after bloom (RHS: cut back after flowering to keep it compact). Not on the Colorado noxious weed list (2017; the list's 'hoary alyssum' is Berteroa incana, a different plant). RHS time to maturity 2-5 years (not used for seasonsToEstablish). hostsBirds null: no bird use documented. Missouri Botanical Garden not used. Self-check: re-fetched NCSU (s1) - confirmed Growth Rate 'Medium'."
+      }
     },
     {
       "id": "ballota",
@@ -12735,7 +13294,174 @@
           "taxon": "Baptisia australis"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central and eastern USA: PA and S New York to S Indiana, south to Georgia and Tennessee; var. minor from Iowa and SE Nebraska to Texas; introduced in New England and Canada (NPIN; NCSU; Gleason & Cronquist via SEINet). Not native to Colorado.",
+        "habitat": [
+          "wood edges and rocky open woodlands",
+          "limestone glades",
+          "prairies incl. gravel prairies",
+          "rocky or gravelly river banks"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          5,
+          6
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Hummingbirds (nectar) listed under NCSU 'Attracts'. No seed or cover value documented; the main pollinators are queen bumblebees (Illinois Wildflowers).",
+        "beneficialInsects": true,
+        "insectsNote": "Xerces 'Special Value to Native Bees' and 'to Bumble Bees' (NPIN); queen bumblebees are the primary pollinators (Illinois Wildflowers). Larval host for Wild Indigo Duskywing, Hoary Edge, Frosted Elfin, Orange and Clouded Sulphur, Eastern Tailed-Blue (NCSU) and Marine Blue (Illinois Wildflowers).",
+        "soilHealth": "Nitrogen-fixing legume: 'its root system binds nitrogen to the soil via symbiotic bacteria' (Illinois Wildflowers; NPIN notes root-nodule microorganisms). Deep taproot (NCSU); NCSU lists erosion resistance and tags it 'erosion control'.",
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "rocky/gravelly",
+            "loamy"
+          ],
+          "drainage": "Well-drained: NCSU 'Good Drainage; Occasionally Wet'; NPIN 'Moist, well-drained, clays'; CSU 7.405 codes it X (xeric once established).",
+          "pH": "Slightly acidic preferred (NCSU 'Acid (<6.0)'; Illinois Wildflowers 'slightly acidic'), but NPIN says 'Tolerates lime' (CaCO3 tolerance medium).",
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": "Seed 1/2 in. deep (NPIN). Plant young stock: the deep taproot makes established plants difficult to transplant (NCSU); Front Range: 1-quart perennials (Plant Select/DBG, general).",
+          "amendment": "Average, well-drained soil (NCSU); no heavy amendment needed. Front Range xeric guidance: inorganic 'squeegee' rather than organic matter (Plant Select/DBG, general).",
+          "watering": "CSU 7.405 rates it xeric once established; very drought tolerant once established (Illinois Wildflowers). Front Range xeric establishment ~1 in. per month, then irrigation only in drought (Plant Select/DBG, general).",
+          "season": "Sow seed outdoors in late fall or the following spring with no cold treatment; divide in fall or spring while dormant (NPIN)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": false,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Baptisia australis",
+            "url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/"
+          },
+          {
+            "id": "s2",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Baptisia australis (BAAU)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=BAAU"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          },
+          {
+            "id": "s4",
+            "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers",
+            "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+          },
+          {
+            "id": "s5",
+            "title": "Illinois Wildflowers (J. Hilty): Blue Wild Indigo (Baptisia australis)",
+            "url": "https://www.illinoiswildflowers.info/prairie/plantx/bl_indigox.htm"
+          },
+          {
+            "id": "s6",
+            "title": "SEINet taxon page: Baptisia australis (Gleason & Cronquist 1991 description)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Baptisia%20australis"
+          },
+          {
+            "id": "s7",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022): Front Range soil prep, watering & plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s8",
+            "title": "GBIF Backbone species match: Baptisia australis (family Fabaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Baptisia%20australis&kingdom=Plantae"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s2",
+            "s1",
+            "s6"
+          ],
+          "habitat": [
+            "s2",
+            "s5",
+            "s6"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s3",
+            "s4"
+          ],
+          "grass": [
+            "s8"
+          ],
+          "hostsBirds": [
+            "s1"
+          ],
+          "birdsNote": [
+            "s1",
+            "s5"
+          ],
+          "beneficialInsects": [
+            "s2",
+            "s1",
+            "s5"
+          ],
+          "insectsNote": [
+            "s2",
+            "s1",
+            "s5"
+          ],
+          "soilHealth": [
+            "s5",
+            "s2",
+            "s1"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s5",
+            "s3"
+          ],
+          "plantingMethods": [
+            "s2",
+            "s1",
+            "s7"
+          ],
+          "planting": [
+            "s2",
+            "s1",
+            "s3",
+            "s5",
+            "s7"
+          ],
+          "firstSeasonBloom": [
+            "s2"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: used CSU 7.405 and CSU 7.231 (Colorado), both May-June. NPIN gives Apr-Jul; Illinois Wildflowers 'mid- to late spring for about 3 weeks'; Gleason & Cronquist 'May, June'.",
+          "hostsBirds: true rests only on NCSU's 'Attracts: Hummingbirds' tag (nectar, owner rule). No other source mentions birds.",
+          "fallColor: null. NPIN says 'In late fall the plant turns silvery-gray' and may break off and tumble. That is a color change, but no source calls it notable fall color.",
+          "plantingMethods: NPIN says seed 'may be sown outside in late fall or the following spring without any cold treatment', so direct-seed-spring is used (no stratification needed). Fall sowing also works.",
+          "firstSeasonBloom: false from seed. NPIN: 'Plants germinate quickly but do not flower for up to 3 years.' Bloom in the first year after setting out nursery transplants is not documented.",
+          "growthRate/seasonsToEstablish: null. Illinois Wildflowers says it is 'somewhat slow in becoming established' but gives no rate or time span; NCSU has no growth-rate attribute for this species."
+        ],
+        "notApplicable": [],
+        "notes": "Clump-forming, 3-4 ft; inflated seedpods turn black and persist into winter (NCSU 'Fruit Display/Harvest Time: Winter'; statusNotes 'Dark seedpods persist'). Long-lived and very drought tolerant once established (Illinois Wildflowers). Foliage is somewhat toxic and mammals usually avoid it (Illinois Wildflowers); NCSU notes low-severity poison characteristics. CSU 7.405 also codes it C (good cut flower). Not on the Japanese beetle reference lists (both null). Self-check: re-read CSU 7.405 Table 1, which confirms 'Baptisia australis, False indigo, Blue, May-June, 2-4.5', ... X, C'."
+      }
     },
     {
       "id": "baptisia-leucantha",
@@ -12804,7 +13530,155 @@
           "taxon": "Baptisia alba"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Central and eastern USA: Ohio and S Michigan to Minnesota, Nebraska and Texas, and east along the coastal states to Florida and North Carolina (Gleason & Cronquist via SEINet, as B. leucantha). NPIN records var. macrophylla in AR, IA, IL, IN, KS, KY, LA, MI, MN, MO, MS, NE, NY, OH, OK, TN, TX, WI. Not native to Colorado.",
+        "habitat": [
+          "prairies",
+          "open upland woods and thin oak woods",
+          "savannas",
+          "along railroads",
+          "sandy prairie soils, also hard clay and gravelly slopes"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          5,
+          6,
+          7
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Xerces 'Special Value to Native Bees' and 'to Bumble Bees' (NPIN, var. macrophylla page). For B. alba as a whole, NCSU lists butterflies and bumblebees as visitors and the Wild Indigo Duskywing (Erynnis baptisiae) and Zarucco Duskywing as larval hosts.",
+        "soilHealth": "Nitrogen-fixing legume: 'As with all plants in the pea family, this plant will fix nitrogen in the soil' (NCSU, B. alba species page).",
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "sandy",
+            "loamy"
+          ],
+          "drainage": "Dry to average moisture (Minnesota Wildflowers); dry to moist (NPIN).",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": "Plant young stock and site it carefully: 'It does not transplant well due to deep roots' (NCSU, B. alba). Front Range: 1-quart perennials (Plant Select/DBG, general).",
+          "amendment": "Front Range xeric guidance: inorganic 'squeegee' rather than organic matter (Plant Select/DBG, general). No species-specific amendment advice.",
+          "watering": "Front Range dry/xeric establishment ~1 in. per month (Plant Select/DBG, general); the native habitat is dry to average moisture (Minnesota Wildflowers).",
+          "season": null
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": false,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "SEINet taxon page: Baptisia alba var. macrophylla (syn. B. leucantha, B. lactea), with Gleason & Cronquist 1991 and Deam 1940 descriptions",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Baptisia%20alba%20var.%20macrophylla"
+          },
+          {
+            "id": "s2",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Baptisia alba var. macrophylla (BAALM)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=BAALM"
+          },
+          {
+            "id": "s3",
+            "title": "Minnesota Wildflowers: Baptisia lactea (White Wild Indigo)",
+            "url": "https://www.minnesotawildflowers.info/flower/white-wild-indigo"
+          },
+          {
+            "id": "s4",
+            "title": "NC State Extension Plant Toolbox: Baptisia alba (species page; not variety-specific)",
+            "url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/"
+          },
+          {
+            "id": "s5",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022): Front Range soil prep, watering & plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "GBIF Backbone species match: Baptisia leucantha (resolves to Baptisia alba var. macrophylla, Fabaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Baptisia%20leucantha&kingdom=Plantae"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2"
+          ],
+          "habitat": [
+            "s1",
+            "s3"
+          ],
+          "flowering": [
+            "s4",
+            "s3"
+          ],
+          "bloomMonths": [
+            "s3",
+            "s2",
+            "s1"
+          ],
+          "grass": [
+            "s6"
+          ],
+          "beneficialInsects": [
+            "s2",
+            "s4"
+          ],
+          "insectsNote": [
+            "s2",
+            "s4"
+          ],
+          "soilHealth": [
+            "s4"
+          ],
+          "soilPreferences": [
+            "s3",
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s4",
+            "s3",
+            "s5"
+          ],
+          "planting": [
+            "s4",
+            "s3",
+            "s5"
+          ],
+          "growthRate": [
+            "s4"
+          ],
+          "firstSeasonBloom": [
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "taxon (owner review pending): the book name is B. leucantha. Authorities split between Baptisia alba var. macrophylla (USDA, GBIF, SEINet) and B. lactea (POWO, WFO, ITIS). Minnesota Wildflowers calls the taxonomy 'kind of crazy': B. lactea is variously treated as B. leucantha, as B. alba var. macrophylla, or (in some references) as a synonym of B. leucophaea. Values here come from pages under all three names. NCSU's B. alba page is the whole species, whose 'South Eastern U.S.A' origin reflects var. alba, so NCSU values (flowering, growthRate, soilHealth, firstSeasonBloom, insect hosts, planting) are species-level.",
+          "bloomMonths: used Minnesota Wildflowers May-July. NPIN (var. macrophylla) gives Apr-Jul; Gleason & Cronquist 'June, July'. No Colorado source.",
+          "growthRate: 'medium' is NCSU's attribute for B. alba (species), not var. macrophylla specifically.",
+          "firstSeasonBloom: false from seed. NCSU (B. alba): 'It may take young plants up to 3 years to produce flowers.'",
+          "soilPreferences: texture combines Minnesota Wildflowers ('B. lactea doing better in heavier soils'), Deam's Indiana flora on SEINet (sandy prairie soil, hard clay, gravelly slopes) and NCSU's species attributes (clay, loam, sand, shallow rocky). pH and fertility are null: NCSU's 'Acid (<6.0)' is for the species, and its description ('acidic sandy or rocky soil') fits the SE var. alba.",
+          "plantingMethods: Minnesota Wildflowers says it is 'easy to grow from seed', but no source gives a sowing method or stratification need, so only transplant-seedling is listed.",
+          "hostsBirds: null. No bird use documented."
+        ],
+        "notApplicable": [],
+        "notes": "Common name 'white prairie indigo'; also white wild indigo, large-leaf wild indigo. Plants 1-2 m, glabrous and glaucous, with white flowers in erect racemes 2-6 dm and black, drooping, thick-walled pods (Gleason & Cronquist; statusNotes 'Dark seedpods persist'). Stems break off in winter and tumble (NCSU; Minnesota Wildflowers photo caption 'a tumbleweed'). Foliage turns nearly black in fall (NCSU), not counted as fall color. Poisonous to humans (NCSU attribute). A Minnesota Special Concern species (Minnesota Wildflowers). Not on the Japanese beetle reference lists (both null). Self-check: re-read Minnesota Wildflowers, which confirms 'Bloom season: May - July' and 'Habitat: sun; dry to average moisture; prairies, savannas, along railroads, open woods'."
+      }
     },
     {
       "id": "berlandiera-lyrata",
@@ -13594,7 +14468,156 @@
           "taxon": "Calamagrostis × acutiflora"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Hybrid of Eurasian species: thought to be a natural hybrid of C. epigejos (Europe, Asia, Africa) and C. arundinacea (Eurasia, China, India) that arose in the Hamburg Botanical Garden (Wisconsin Extension); NCSU gives the origin as Europe to the Russian Far East. Not native to Colorado or North America.",
+        "habitat": null,
+        "flowering": "inconspicuous",
+        "bloomMonths": [
+          5,
+          6
+        ],
+        "grass": true,
+        "fallColor": true,
+        "fallColorNote": "CSU 7.441 lists 'Orange to yellow fall color' for C. x acutiflora; Wisconsin Extension says the foliage turns golden tan in late fall/early winter in cold climates.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "NCSU 'Attracts: Songbirds' (species and 'Karl Foerster' pages), 'Wildlife Value: Attracts birds' and play value 'Wildlife Food Source'. No detail given; the plant sets no viable seed (NCSU, Wisconsin), so the value is presumably cover/structure rather than seed.",
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "clay",
+            "loamy"
+          ],
+          "drainage": "Prefers moist, well-drained soil (Wisconsin; NCSU 'does not dry out') but tolerates dry to wet sites (NCSU: Good Drainage, Moist, Occasionally Dry/Wet, Very Dry); CSU 7.441: 'Medium dry to moist conditions'. Relatively drought tolerant once established (Wisconsin).",
+          "pH": "Acid, neutral or alkaline (NCSU 'Karl Foerster' page: <6.0, 6.0-8.0, >8.0).",
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Grows in a wide range of soils including heavy clay (NCSU; CSU 7.441 'Tolerates heavy soils'); prefers fertile soil and may need fertilizer for full height in infertile soil (Wisconsin).",
+          "watering": "Medium dry to moist (CSU 7.441); relatively drought tolerant once established (Wisconsin). Front Range 'moderate' water plants: ~2 in. per month during establishment, then 1-2 in. per month total (Plant Select/DBG, general).",
+          "season": "Plant ornamental grasses in spring; container-grown grasses can be planted all season, stopping a month before first frost; late planting of divisions not recommended (CSU 7.441). Divide in spring or fall (Wisconsin, NCSU)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": "2",
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Calamagrostis x acutiflora",
+            "url": "https://plants.ces.ncsu.edu/plants/calamagrostis-x-acutiflora/"
+          },
+          {
+            "id": "s2",
+            "title": "NC State Extension Plant Toolbox: Calamagrostis x acutiflora 'Karl Foerster'",
+            "url": "https://plants.ces.ncsu.edu/plants/calamagrostis-x-acutiflora-karl-foerster/"
+          },
+          {
+            "id": "s3",
+            "title": "CSU Extension Fact Sheet 7.441, Ornamental Grasses",
+            "url": "https://extension.colostate.edu/resource/ornamental-grasses/"
+          },
+          {
+            "id": "s4",
+            "title": "University of Wisconsin-Madison Extension (Wisconsin Horticulture): Feather Reed Grass, Calamagrostis x acutiflora 'Karl Foerster' (rev. 2025)",
+            "url": "https://hort.extension.wisc.edu/articles/feather-reed-grass-calamagrostis-x-acutiflora-karl-foerster/"
+          },
+          {
+            "id": "s5",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range watering & plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Noxious Weeds (including Watch List), effective March 31, 2017 (CoNPS copy)",
+            "url": "https://conps.org/wp-content/uploads/2021/07/Colorado-Noxious-Weeds-including-Watch-List-effective-March-31-2017.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s4",
+            "s1"
+          ],
+          "flowering": [
+            "s1",
+            "s3"
+          ],
+          "bloomMonths": [
+            "s3",
+            "s2",
+            "s4"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s3",
+            "s4"
+          ],
+          "fallColorNote": [
+            "s3",
+            "s4"
+          ],
+          "hostsBirds": [
+            "s1",
+            "s2"
+          ],
+          "birdsNote": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "growthRate": [
+            "s1",
+            "s2"
+          ],
+          "seasonsToEstablish": [
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "notes (identity): the record is 'Stricta', but all sources found describe the species hybrid or 'Karl Foerster'. NCSU says the two are 'nearly identical' and often mislabeled, but 'Stricta' is 1-2 ft taller and flowers ~2 weeks later, and that 'Karl Foerster' (unlike, by implication, 'Stricta') is sterile; Wisconsin says 'almost identical... often confused by some nurseries' but 'Karl Foerster' does not self-seed. A web-search summary (not verified; pages not opened) said some nursery/magazine sources treat 'Stricta' as an older name for the same clone - worth checking. Values here are species/'Karl Foerster' values.",
+          "bloomMonths: CSU 7.441 (Colorado) says flower spikes form May-June; NCSU and Wisconsin say early (to mid) summer, NCSU 'early June'. Plumes persist into winter. Used CSU May-June; 'Stricta' reportedly flowers ~2 weeks later than 'Karl Foerster' (NCSU), so June-July is possible.",
+          "flowering: 'inconspicuous' per the owner rule for grasses; NCSU rates the plumes 'Showy' (see notes).",
+          "hostsBirds: true rests only on NCSU 'Attracts: Songbirds' / 'Attracts birds' tags with no explanation; the plant is described as sterile, so seed value is doubtful.",
+          "beneficialInsects: null. NCSU's species page tags 'Attracts: Butterflies' (the 'Karl Foerster' page does not); unexplained for a wind-pollinated, sterile grass, so not used.",
+          "soilPreferences.fertility: 'rich' from NCSU 'well-drained, fertile soil' and Wisconsin 'moist, well-drained, fertile soils'; both also say it tolerates poor/infertile soil.",
+          "soilPreferences.texture: NCSU lists only Clay; 'loamy' is an inference from 'wide range of soil conditions' (NCSU) - remove if strict.",
+          "seasonsToEstablish: '2' from Wisconsin: large fall divisions flower well the next spring, but 'smaller clumps will require a second growing season to fully develop a mature flowering effect' - this is flowering maturity, not a formal establishment time.",
+          "growthRate: NCSU attribute 'Rapid' (both pages), but the 'Karl Foerster' page text says it 'spreads slowly by rhizomes' (lateral spread, not growth rate).",
+          "planting.watering: CSU 7.441 'medium dry to moist' was mapped to the Plant Select/DBG 'moderate' designation; this is not a published classification for this plant."
+        ],
+        "notApplicable": [],
+        "notes": "Poaceae; cool-season clump grass (NCSU, CSU 7.441). Plumes (not counted as showy per owner rule): loose, feathery, purplish/rosy-pink plumes on stems to 5-6 ft in early summer, turning maroon, bronze and finally narrow, upright golden-tan spikes that stand through winter; good fresh or dried (NCSU, Wisconsin, CSU). 'Karl Foerster' was the PPA 2001 Perennial Plant of the Year (Wisconsin). Does not produce viable seed in the ground and will not become invasive (NCSU species page). Cut back in late winter/very early spring before new growth (NCSU, Wisconsin). Rust possible in wet/humid summers (NCSU). CSU 7.441: 'Karl Foerster' blooms earlier and is more useful in short-season areas than C. arundinacea. Propagation by division only. habitat null: a hybrid of garden origin with no wild habitat described. soilHealth null: NCSU lists 'Erosion' under resistance to challenges and tags 'slopes', but no source documents an erosion-control benefit. Not on the Colorado noxious weed list (2017). Japanese beetle: not in the reference -> null. Self-check: re-fetched CSU 7.441 (s3) - confirmed 'Orange to yellow fall color' for C. x acutiflora."
+      }
     },
     {
       "id": "calamintha",
@@ -13876,7 +14899,140 @@
           "taxon": "Campanula bellidifolia besenginica"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "All five are Old World mountain bellflowers; none is native to Colorado or North America. C. aucheri: central Caucasus and Transcaucasus, Anatolia and N Iran (MOBOT); NCSU gives Turkey to Iran for C. saxifraga. C. bellidifolia: Caucasus (MOBOT; perennials.com 'Caucasian Bellflower'). C. sarmatica: Great Caucasus Range (MOBOT; RHS 'Caucasus'). C. tridentata: Caucasus and N and E Anatolia (Flora of Turkey via nadidem). C. thessala: central Greece, Thessaly (Flora Europaea).",
+        "habitat": [
+          "C. aucheri: alpine belt, on stabilized talus slopes and in rock crevices",
+          "C. bellidifolia: alpine zone (rock-garden/scree plant)",
+          "C. sarmatica: rocky and stony places and slopes",
+          "C. tridentata: rocky slopes, screes, alpine meadows, stony pastures, (860-)1800-3400 m",
+          "C. thessala: rocks"
+        ],
+        "flowering": "showy",
+        "bloomMonths": null,
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": null,
+        "insectsNote": null,
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "rocky/gravelly"
+          ],
+          "drainage": "Well-drained, rocky or gravelly sites for all five. C. aucheri and C. sarmatica: 'well-drained soil' required (MOBOT; RHS warns of root rot in poorly drained soil for C. sarmatica). C. bellidifolia: rock garden, alpine trough or gravel scree (perennials.com). C. tridentata and C. thessala grow wild on rocks, screes and stony slopes (Flora of Turkey; Flora Europaea).",
+          "pH": null,
+          "fertility": null
+        },
+        "plantingMethods": null,
+        "planting": {
+          "depth": null,
+          "amendment": "Front Range rock-garden/xeric bed prep: work ~3 in. inorganic 'squeegee' into the top 6 in. (or 50% squeegee in the backfill) and mulch with squeegee rather than wood (Plant Select/DBG, general guidance, not species-specific).",
+          "watering": null,
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Missouri Botanical Garden Research, Ornamental Plants from Russia: Campanula (C. aucheri, C. bellidifolia, C. sarmatica, C. tridentata)",
+            "url": "https://www.mobot.org/MOBOT/Research/russia/campanula.shtml"
+          },
+          {
+            "id": "s2",
+            "title": "NC State Extension Plant Toolbox: Campanula saxifraga (the species of which C. aucheri is a subspecies in POWO/WFO)",
+            "url": "https://plants.ces.ncsu.edu/plants/campanula-saxifraga/"
+          },
+          {
+            "id": "s3",
+            "title": "RHS Plants: Campanula sarmatica",
+            "url": "https://www.rhs.org.uk/plants/2970/campanula-sarmatica/details"
+          },
+          {
+            "id": "s4",
+            "title": "Perennials.com (Valleybrook/Heritage Perennials, commercial reference): Campanula bellidifolia, Caucasian Bellflower",
+            "url": "https://www.perennials.com/plants/campanula-bellidifolia.html"
+          },
+          {
+            "id": "s5",
+            "title": "Flora of Turkey (Davis) text for Campanula tridentata, via nadidem.net Turkish flora pages",
+            "url": "https://nadidem.net/flora/azortandir/campanulatr/index.htm"
+          },
+          {
+            "id": "s6",
+            "title": "Flora Europaea vol. 4 (Tutin et al. 1976) p. 83: Campanula thessala Maire, via Plazi TreatmentBank",
+            "url": "https://publication.plazi.org/GgServer/xhtml/90236A289D4BF44DFF01F73E15804E6C"
+          },
+          {
+            "id": "s7",
+            "title": "GBIF Backbone species match: Campanula sarmatica (family Campanulaceae; the other components and the genus Campanula also resolve to Campanulaceae)",
+            "url": "https://api.gbif.org/v1/species/match?name=Campanula%20sarmatica&kingdom=Plantae"
+          },
+          {
+            "id": "s8",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022): Front Range soil prep",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "habitat": [
+            "s1",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "flowering": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "grass": [
+            "s7"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "planting": [
+            "s8"
+          ]
+        },
+        "needsReview": [
+          "taxon (multi-species, owner review pending): C. aucheri is C. saxifraga subsp. aucheri in POWO, WFO and GBIF, and C. bellidifolia subsp. aucheri in ITIS. C. thessala resolves in no authority. Flora Europaea (1976) still accepts C. thessala Maire as a grey-tomentose rock plant of Thessaly with pale violet corollas 15-22 mm. name_review notes POWO/WFO route C. thessala Maire to C. pelia and a homonym C. thessala Gand. to C. persicifolia. If C. pelia is meant, the thessala values here (from Flora Europaea under that name) should still apply to the same plant.",
+          "flowering: 'showy' is a judgment for all five. Sources give bell flowers of 3-4 cm for C. aucheri, C. bellidifolia and C. sarmatica (MOBOT), a 1.5-2.5 x 2 cm blue-violet corolla for C. tridentata (Flora of Turkey), and 15-22 mm pale violet for C. thessala (Flora Europaea). NCSU rates C. saxifraga 'Showy'.",
+          "bloomMonths: null, because the species differ and sources conflict. C. aucheri: mid spring (May in St Petersburg; MOBOT); C. saxifraga May-June (NCSU). C. bellidifolia: late spring-early summer (perennials.com). C. sarmatica: late May for 2-3 weeks in St Petersburg (MOBOT), but RHS says 'mid to late summer'. C. tridentata: 'Fl. 5-8' in the wild (Flora of Turkey). C. thessala: no data.",
+          "soilPreferences: texture and drainage are filled because all five are rock, scree or alpine plants; for C. tridentata and C. thessala this is inferred from wild habitat. pH is null: RHS (C. sarmatica) and perennials.com (C. bellidifolia) say acid, neutral or alkaline, and NCSU (C. saxifraga) says the same, but there is no data for C. tridentata or C. thessala.",
+          "beneficialInsects: null for the group. RHS lists C. sarmatica as an RHS Plant for Pollinators (bees, butterflies), and NCSU lists bees, butterflies and hummingbirds for C. saxifraga. Nothing was found for the other three.",
+          "plantingMethods/firstSeasonBloom: null. MOBOT says C. aucheri and C. sarmatica are propagated by seed and flower 'the year after sowing' (so firstSeasonBloom from seed would be false for those two). RHS says to divide C. sarmatica or sow in spring. perennials.com says C. bellidifolia has a deep taproot and 'dislikes being divided or moved'. Nothing was found for C. tridentata or C. thessala.",
+          "planting.watering: null. RHS advises watering C. sarmatica 'regularly during the growing season', while perennials.com tags C. bellidifolia 'Drought Tolerant'. No group-wide value.",
+          "growthRate: null. perennials.com says 'Slow' for C. bellidifolia; RHS gives C. sarmatica 2-5 years to reach ultimate size. Nothing for the others."
+        ],
+        "notApplicable": [],
+        "notes": "Five dwarf rock-garden bellflowers, mostly from the Caucasus; statusNotes say the Colorado natives (C. rotundifolia, C. parryi) are not on this list. Hardiness: C. aucheri and C. sarmatica Z4 (MOBOT); C. bellidifolia Z(4)5 (MOBOT), 5-9 (perennials.com); C. sarmatica RHS H7. None of the five is on the Japanese beetle reference lists (both null). Self-check: re-read MOBOT Campanula page, which confirms 'C. sarmatica ... In rocky and stony places and on slopes ... Prefers a sunny position, well-drained soil. Z 4.'"
+      }
     },
     {
       "id": "carlina",
@@ -14231,7 +15387,150 @@
           "taxon": "Cephalaria alpina"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "European mountains: western Alps to the Apennines (Info Flora 'westalpin-apenninisch'); Wikipedia gives the Western and Eastern Alps, northern Apennines and Swiss Jura. Not native to Colorado or North America.",
+        "habitat": [
+          "montane to subalpine tall-herb meadows",
+          "scrub",
+          "scree slopes",
+          "nutrient-rich limestone soils, c. 1,000-1,500 m"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8
+        ],
+        "grass": false,
+        "fallColor": false,
+        "fallColorNote": "Deciduous; RHS lists green foliage in autumn (no autumn color).",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": null,
+        "birdsNote": null,
+        "beneficialInsects": true,
+        "insectsNote": "Flowers visited by bumblebees (Bombus lucorum and B. cryptarum), per Wikipedia citing Ozbek (1997). No larval-host or Front Range information found.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Moist but well-drained (RHS); native sites medium-moist (Info Flora indicator H3).",
+          "pH": "RHS: acid, neutral or alkaline; in the wild on limestone (Wikipedia) and neutral-to-basic soils (Info Flora indicator R4).",
+          "fertility": "rich"
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "RHS: 'Grow in a fertile, well-drained soil in sun or partial shade'; native soils nutrient-rich (Info Flora N4, Wikipedia). This conflicts with the general Front Range lean-soil/squeegee advice (Plant Select/DBG, general).",
+          "watering": "Moist but well-drained (RHS); no Front Range watering guidance found for this species.",
+          "season": null
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "RHS Plants: Cephalaria alpina",
+            "url": "https://rhs.org.uk/Plants/28968/wd/Details"
+          },
+          {
+            "id": "s2",
+            "title": "Info Flora (Swiss national flora data centre): Cephalaria alpina",
+            "url": "https://www.infoflora.ch/en/flora/cephalaria-alpina.html"
+          },
+          {
+            "id": "s3",
+            "title": "Wikipedia: Cephalaria alpina (citing Flora.nhm, Schede di botanica, Ozbek 1997, Randall 2007)",
+            "url": "https://en.wikipedia.org/wiki/Cephalaria_alpina"
+          },
+          {
+            "id": "s4",
+            "title": "Ontario Rock Garden & Hardy Plant Society, Germination Guide (Cephalaria alpina: code A)",
+            "url": "https://www.onrockgarden.com/germination-guide/germination-guide"
+          },
+          {
+            "id": "s5",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep & plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Noxious Weeds (including Watch List), effective March 31, 2017 (CoNPS copy)",
+            "url": "https://conps.org/wp-content/uploads/2021/07/Colorado-Noxious-Weeds-including-Watch-List-effective-March-31-2017.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s2",
+            "s3"
+          ],
+          "habitat": [
+            "s2",
+            "s3"
+          ],
+          "flowering": [
+            "s1",
+            "s3"
+          ],
+          "bloomMonths": [
+            "s3",
+            "s2",
+            "s1"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1"
+          ],
+          "fallColorNote": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s3"
+          ],
+          "insectsNote": [
+            "s3"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s4",
+            "s5"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s3",
+            "s5"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: no Colorado/Front Range source found. Wikipedia (Flora.nhm) says June-August; Info Flora (wild Swiss plants, montane-subalpine) says July-August; RHS says summer. Used June-August; a garden at Front Range elevation may bloom earlier than wild alpine populations.",
+          "beneficialInsects: rests only on Wikipedia's citation of Ozbek (1997) for bumblebee visits; no extension source found.",
+          "plantingMethods: RHS says propagate by seed or division; ORGS germination code A ('Sow @ 20 C. Seed germinates within 3 months') implies no cold stratification, so 'direct-seed-spring' is an inference - no source recommends direct sowing outdoors. transplant-seedling follows Plant Select/DBG's general 1-quart perennial advice.",
+          "planting.amendment: RHS (fertile soil) and the native ecology (nutrient-rich, limestone) conflict with the general Front Range xeric advice (lean soil, no organic matter); owner should decide which to show.",
+          "soilPreferences.fertility: 'rich' from RHS 'fertile' and Info Flora nutrient indicator N4 ('rich in nutrients').",
+          "notes: size differs - RHS max height 1.5-2.5 m vs data/plants.json 4-6 ft (overlapping only at 1.5-1.8 m).",
+          "general: sparse species. No USDA, NCSU, NPIN, CSU or Plant Select page found; the old Denver Botanic Gardens plant-record link (navigate.botanicgardens.org) cited on robsplants.com was not tried/available. Gardeners' World (magazine) page exists but was not used."
+        ],
+        "notApplicable": [],
+        "notes": "Caprifoliaceae (formerly Dipsacaceae); synonym Scabiosa alpina L. (RHS). Tall, branching perennial with pale yellow/cream scabious-like heads in summer (RHS). RHS: hardy H7 (below -20 C), sun or part shade, may need staking in exposed gardens, cut back after flowering, generally pest- and disease-free; time to maturity 2-5 years (not used for seasonsToEstablish). Wild status: Near Threatened in Switzerland (Info Flora). Wikipedia (citing Randall 2007) says it has been declared a weed in Australia; not on the Colorado noxious weed list (2017). ORGS: seed sown at 20 C germinates within 3 months (no cold treatment listed). growthRate, firstSeasonBloom, seasonsToEstablish, planting depth/season left null: no source. hostsBirds null: nothing documented. Japanese beetle: not in the reference -> null. Self-check: re-fetched Info Flora (s2) - confirmed flowering period '7-8' (Flora Helvetica 2018), habitat 'Hochstaudenfluren, Gebuesche, Schutthaenge / montan-subalpin', world distribution 'Westalpin-apenninisch'."
+      }
     },
     {
       "id": "ceratostigma-plumbaginoides",
@@ -14301,7 +15600,161 @@
           "taxon": "Ceratostigma plumbaginoides"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "China: NCSU gives North-Central and Southeast China; Colorado Springs Utilities gives western China. Not native to Colorado (CSU.org: 'Colorado Native: No').",
+        "habitat": [
+          "rocky places",
+          "foothills"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          8,
+          9,
+          10
+        ],
+        "grass": false,
+        "fallColor": true,
+        "fallColorNote": "Red to bronze fall foliage: CSU PlantTalk 'Frosts ... inducing a rich, red, leaf in the fall'; NCSU 'beautiful bronze-red fall color' (fall color Brown/Copper, Red/Burgundy); RHS red or purple in autumn; Colorado Springs Utilities 'The fall display is striking'.",
+        "japaneseBeetle": {
+          "attracts": null,
+          "resistant": null
+        },
+        "hostsBirds": true,
+        "birdsNote": "Hummingbird nectar only: NCSU 'Butterflies and hummingbirds are attracted to the flowers' (Attracts: Hummingbirds; tag 'hummingbird friendly'). No seed/cover value documented.",
+        "beneficialInsects": true,
+        "insectsNote": "Butterflies and other pollinators visit the flowers (NCSU: Attracts Butterflies, Pollinators; 'butterfly garden', 'Pollinator Garden'); RHS lists it as recommended for pollinators/biodiversity. No larval-host information found.",
+        "soilHealth": "Erosion control (tag-level): NCSU tags it 'erosion control', lists Erosion among challenges it tolerates and suggests slope/bank use; a rhizomatous ground cover that 'inhibits the growth of weeds' (NCSU).",
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "loamy",
+            "clay"
+          ],
+          "drainage": "Well-drained, dry or slightly moist (NCSU: Good Drainage, Moist, Occasionally Dry; 'wet soils intolerant' tag); RHS: moist but well-drained or well-drained.",
+          "pH": "Acid, neutral or alkaline (NCSU, RHS).",
+          "fertility": "average"
+        },
+        "plantingMethods": [
+          "transplant-seedling"
+        ],
+        "planting": {
+          "depth": null,
+          "amendment": "Average soils (CSU PlantTalk); RHS 'moderately fertile, moist but well-drained soil'; NCSU says it can grow in nutritionally poor soil. No special amendment documented.",
+          "watering": "Only occasional watering once established (CSU PlantTalk). Colorado Springs Utilities Water Wise rating: two droplets ('Water about once per week, once established').",
+          "season": "Spring is best: it spreads slowly from rhizomes that need time to establish before winter (CSU PlantTalk 1048). Space 10-16 in. apart (NCSU); in zone 5 mulch in fall for winter protection (NCSU)."
+        },
+        "growthRate": null,
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Ceratostigma plumbaginoides",
+            "url": "https://plants.ces.ncsu.edu/plants/ceratostigma-plumbaginoides/"
+          },
+          {
+            "id": "s2",
+            "title": "CSU Extension PlantTalk Colorado #1048: Leadwort",
+            "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1048-leadwort/"
+          },
+          {
+            "id": "s3",
+            "title": "Colorado Springs Utilities, Water Wise Plants: Hardy Plumbago (Ceratostigma plumbaginoides)",
+            "url": "https://www.csu.org/water-wise-plants/hardy-plumbago"
+          },
+          {
+            "id": "s4",
+            "title": "RHS Plants: Ceratostigma plumbaginoides (hardy blue-flowered leadwort)",
+            "url": "https://www.rhs.org.uk/plants/3410/wd/details"
+          },
+          {
+            "id": "s5",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range plant sizes",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s6",
+            "title": "Colorado Noxious Weeds (including Watch List), effective March 31, 2017 (CoNPS copy)",
+            "url": "https://conps.org/wp-content/uploads/2021/07/Colorado-Noxious-Weeds-including-Watch-List-effective-March-31-2017.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s1",
+            "s3"
+          ],
+          "habitat": [
+            "s1"
+          ],
+          "flowering": [
+            "s1"
+          ],
+          "bloomMonths": [
+            "s2",
+            "s3",
+            "s1"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "fallColor": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "fallColorNote": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "hostsBirds": [
+            "s1"
+          ],
+          "birdsNote": [
+            "s1"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s4"
+          ],
+          "insectsNote": [
+            "s1",
+            "s4"
+          ],
+          "soilHealth": [
+            "s1"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s4",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s2",
+            "s5"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: CSU PlantTalk (Colorado): blue flowers open in late August and bloom 'through and beyond light frosts'; Colorado Springs Utilities: 'late summer'. NCSU: mid-summer to early fall, 'summer-to-frost'; RHS: summer and autumn. Used Aug-Oct from the Colorado sources; NCSU would start in July.",
+          "growthRate: null - sources conflict. NCSU attribute 'Rapid' and 'aggressively spreading'; CSU PlantTalk (Front Range) says it 'spreads slowly from rhizomes'.",
+          "hostsBirds: true rests on hummingbird nectar only (NCSU).",
+          "soilHealth: rests on NCSU tags ('erosion control', resistance to Erosion) without a documented study.",
+          "soilPreferences.fertility: 'average' from CSU PlantTalk 'average soils' and RHS 'moderately fertile'; NCSU says it tolerates poor soil.",
+          "planting.watering: the Colorado Springs Utilities two-droplet rating was read from the page markup (two filled droplet icons); confirm on the live page.",
+          "plantingMethods: transplant-seedling only. NCSU lists seed, division and cuttings as propagation methods, RHS cuttings; no source recommends direct sowing."
+        ],
+        "notApplicable": [],
+        "notes": "Plumbaginaceae; syn. Ceratostigma larpentiae (NCSU). Low (6-12 in.) deciduous rhizomatous ground cover with gentian-blue flowers on red stems; foliage is fairly nondescript until the flowers open in late August (CSU PlantTalk). Very shade tolerant, blooming with only a couple of hours of sun, but also thrives in full sun (CSU PlantTalk). Hardy to USDA zone 5 on the Front Range (CSU PlantTalk) and to 7,000 ft (Colorado Springs Utilities, where it has been 'an excellent performer' in the Water Wise Demonstration Garden). Cut stems to the ground in fall or late winter (CSU.org). NCSU: can spread aggressively but is not considered invasive; occasional powdery mildew; may cause contact dermatitis - wear gloves when pruning. Not on the Colorado noxious weed list (2017). RHS Award of Garden Merit; RHS time to maturity 2-5 years (not used). Japanese beetle: not in the reference -> null. Self-check: re-fetched CSU PlantTalk 1048 (s2) - confirmed 'best planted in the spring'."
+      }
     },
     {
       "id": "chrysopsis",
@@ -14510,7 +15963,190 @@
           "taxon": "Coreopsis grandiflora harveyana"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Southeastern and south-central US: NPIN 'S.e. U.S., inland to MO, e. KS, OK & TX; introduced elsewhere' (escaped from cultivation in the Northeast, e.g. Illinois). FNA (via SEINet) records it from Ontario and Quebec to Florida, Texas and New Mexico, and USDA lists it as introduced in Canada. Not native to Colorado.",
+        "habitat": [
+          "open sandy woods",
+          "fields, roadsides and ditches",
+          "sandy soils",
+          "granite and sandstone outcrops",
+          "upland prairie, glades and openings in rocky upland forest (Illinois, where introduced)"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": false,
+          "resistant": true
+        },
+        "hostsBirds": true,
+        "birdsNote": "Audubon's native-plant database says it 'is thought to attract' finches, New World sparrows, cardinals/grosbeaks/buntings, chickadees, jays, woodpeckers and other families, and lists 'Fruit, Nuts, Seeds' as attributes; the resource used is not stated (presumably seeds).",
+        "beneficialInsects": true,
+        "insectsNote": "Pollinators: NCSU 'Attracts: Bees, Butterflies, Pollinators' (NC Native Pollinator Plant tag). Illinois Wildflowers: long- and short-tongued bees, butterflies and skippers seek nectar or pollen; Melissodes coreopsis (Coreopsis miner bee) is a Coreopsis specialist. Larval host: caterpillars of the moths Tornos scolopacinarius (Dimorphic Gray) and Enychlora acida (Wavy-lined Emerald) feed on foliage or flowerheads (Illinois Wildflowers).",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly",
+            "clay"
+          ],
+          "drainage": "Well-drained; 'the drier portion of the garden' (NCSU: Good Drainage, Occasionally Dry); prefers sandy or rocky soils but adapts to clay if well-drained (NCSU); Illinois Wildflowers: full sun and dry conditions, easy at a well-drained site.",
+          "pH": "Acid to neutral (NCSU: <6.0 and 6.0-8.0); no alkaline-soil information found.",
+          "fertility": null
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": "Seed: rake in for good soil contact; covering with too much soil or mulch inhibits germination (Plant Select/DBG, general seeding guidance). Transplants: 1-quart size recommended (Plant Select/DBG, general).",
+          "amendment": "None documented; prefers well-drained sandy or rocky soil (NCSU). Front Range xeric guidance: avoid organic matter; work ~3 in. of inorganic 'squeegee' into the top 6 in. or use 50% squeegee in the backfill (Plant Select/DBG, general).",
+          "watering": "Xeric once established (CSU 7.405 'X'; listed in CSU 7.231). Xeric establishment ~1 in. per month, then irrigation only in drought; seeded areas need consistent moisture for ~2 weeks until emergence (Plant Select/DBG, general).",
+          "season": "Seed needs no pretreatment (NPIN: genus 'generally germinate without pretreatment'), so spring sowing works; divide clumps in early spring (NCSU)."
+        },
+        "growthRate": "medium",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Coreopsis grandiflora",
+            "url": "https://plants.ces.ncsu.edu/plants/coreopsis-grandiflora/"
+          },
+          {
+            "id": "s2",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Coreopsis grandiflora (COGR5)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=COGR5"
+          },
+          {
+            "id": "s3",
+            "title": "SEINet: Coreopsis grandiflora (Flora of North America vol. 21, J. L. Strother; Gleason & Cronquist 1991)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Coreopsis%20grandiflora"
+          },
+          {
+            "id": "s4",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          },
+          {
+            "id": "s5",
+            "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers",
+            "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+          },
+          {
+            "id": "s6",
+            "title": "Illinois Wildflowers (J. Hilty): Large-Flowered Coreopsis, Coreopsis grandiflora",
+            "url": "https://illinoiswildflowers.info/prairie/plantx/large_coreopsisx.htm"
+          },
+          {
+            "id": "s7",
+            "title": "National Audubon Society, Native Plants Database: Large-Flower Tickseed",
+            "url": "https://audubon.org/native-plants/species/large-flower-tickseed"
+          },
+          {
+            "id": "s8",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s9",
+            "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook - '20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding' (6. Coreopsis spp.)",
+            "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+          },
+          {
+            "id": "s10",
+            "title": "Nebraska Extension in Lancaster County, Japanese Beetles - Turn off the Welcome Sign ('Plant for Resistance': Coreopsis)",
+            "url": "https://lancaster.unl.edu/japanese-beetles-turn-welcome-sign/"
+          },
+          {
+            "id": "s11",
+            "title": "Colorado Noxious Weeds (including Watch List), effective March 31, 2017 (CoNPS copy)",
+            "url": "https://conps.org/wp-content/uploads/2021/07/Colorado-Noxious-Weeds-including-Watch-List-effective-March-31-2017.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s2",
+            "s3",
+            "s6"
+          ],
+          "habitat": [
+            "s2",
+            "s3",
+            "s6"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s4",
+            "s5",
+            "s2",
+            "s3",
+            "s1"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "japaneseBeetle": [
+            "s9",
+            "s10"
+          ],
+          "hostsBirds": [
+            "s7"
+          ],
+          "birdsNote": [
+            "s7"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s6"
+          ],
+          "insectsNote": [
+            "s1",
+            "s6"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2",
+            "s6"
+          ],
+          "plantingMethods": [
+            "s2",
+            "s8"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s8"
+          ],
+          "growthRate": [
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: CSU 7.405 (Colorado) June-Sept (used); CSU 7.231 June-Aug ('Sunray'); NCSU late spring to late summer; FNA May-Aug; NPIN May-June; Illinois Wildflowers early to mid-summer for about a month. Deadheading extends bloom (CSU 7.405, NCSU).",
+          "japaneseBeetle: genus-level listing (APHIS 'Coreopsis spp.' resistant; UNL Lancaster 'Coreopsis' under Plant for Resistance) applied per owner rule; attracts=false inferred from the resistant listing.",
+          "hostsBirds: true rests on Audubon's 'is thought to attract' bird-family list, which does not say what the birds use; no species-specific bird-food record found.",
+          "plantingMethods: direct-seed-spring rests on NPIN 'Easily grown from seed' and 'Seeds of this genus generally germinate without pretreatment'; no source ranks seed vs transplants. transplant-seedling listed first per Plant Select/DBG small-plant guidance (general).",
+          "soilPreferences.pH: NCSU lists acid and neutral only; Front Range soils are often alkaline (>7.5) - performance there is not documented in these sources (CSU 7.405/7.231 do recommend it).",
+          "soilPreferences.fertility: null - no source states a fertility preference (NCSU sandy/rocky preference suggests lean).",
+          "firstSeasonBloom: null. NPIN cites research on juvenility and vernalization requirements for flowering (e.g. 'Sunray' flowers in response to short days or vernalization), but no source states whether seed-grown plants bloom the first year."
+        ],
+        "notApplicable": [],
+        "notes": "Asteraceae. Short-lived: 'not reliably perennial and self-sows readily, becoming weedy' (NPIN); 'may not always be reliably perennial but will reseed itself' (NCSU). Deadhead to prolong bloom (CSU 7.405, NCSU). Spreads by rhizomes to form colonies (Illinois Wildflowers). No significant pest problems (NCSU). Native-status note: NCSU lists it as native to Canada/US incl. NC, but NPIN restricts the native range to the Southeast and south-central US and Illinois Wildflowers calls it non-native there; Audubon shows 'May not be native' for its default location. Not on the Colorado noxious weed list (2017). CSU 7.405 cultivars: 'Early Sunrise', 'Jethro Tull', 'Tequila Sunrise'. fallColor null: no source describes fall foliage. Japanese beetle: genus-level resistant listing (APHIS, UNL; the APHIS PDF returned 403 to curl but was read via the web fetcher). Self-check: re-fetched CSU 7.405 (s4) - confirmed Coreopsis grandiflora 'Yellow, June-Sept., 1-2 ft'."
+      }
     },
     {
       "id": "coreopsis-verticillata",
@@ -14572,7 +16208,177 @@
           "source": "Wikimedia Commons"
         }
       ],
-      "traits": null
+      "traits": {
+        "researchScope": "species",
+        "nativeRange": "Eastern North America: NPIN 'MD to SC, e. to KY & TN'; NCSU 'Eastern Canada and the United States south to Georgia'; Gleason & Cronquist (via SEINet) 'Md. and DC. to S.C., mainly on the coastal plain, but also inland to the Folded Appalachians; escaped elsewhere'. USDA lists it as introduced in Canada; NCSU notes it is introduced in parts of Europe. Not native to Colorado.",
+        "habitat": [
+          "dry, open woods and oak woods",
+          "wood edges",
+          "pine and post oak savannas",
+          "sandy soils"
+        ],
+        "flowering": "showy",
+        "bloomMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "grass": false,
+        "fallColor": null,
+        "fallColorNote": null,
+        "japaneseBeetle": {
+          "attracts": false,
+          "resistant": true
+        },
+        "hostsBirds": true,
+        "birdsNote": "Seeds: NPIN 'Seeds eaten by birds' (Attracts: Birds); NCSU 'Its seeds are eaten by songbirds' (Attracts: Songbirds; tag 'Audubon').",
+        "beneficialInsects": true,
+        "insectsNote": "Nectar and pollen for butterflies and other pollinators: NCSU 'Its nectar are attractive to butterflies and other pollinators' (tags: nectar and pollen food source, NC Native Pollinator Plant); NPIN 'Nectar Source: yes', Attracts: Butterflies. NPIN also cites research on its use as a floral resource for natural enemies, including the parasitoid Encarsia citrina (Rebek et al. 2005, 2006; titles only, not read). No larval-host information found.",
+        "soilHealth": null,
+        "soilPreferences": {
+          "texture": [
+            "sandy",
+            "rocky/gravelly",
+            "clay"
+          ],
+          "drainage": "Well-drained, dry (NPIN: 'Sandy, well-drained soil', soil moisture Dry, drought tolerance High; NCSU: Good Drainage, Moist, Occasionally Dry). If the soil is too moist or rich, stems weaken and flop (NCSU).",
+          "pH": "Acidic to neutral (NCSU: <6.0 and 6.0-8.0; NPIN: 'Acidic (pH<6.8)'); no alkaline-soil information found.",
+          "fertility": "lean"
+        },
+        "plantingMethods": [
+          "transplant-seedling",
+          "direct-seed-spring"
+        ],
+        "planting": {
+          "depth": "Seed: rake in for good soil contact; covering with too much soil or mulch inhibits germination (Plant Select/DBG, general seeding guidance). Transplants: 1-quart size recommended (Plant Select/DBG, general).",
+          "amendment": "None - thrives in infertile sandy and rocky soils; rich soil makes stems weak and floppy (NCSU). Front Range xeric guidance: avoid organic matter; work ~3 in. of inorganic 'squeegee' into the top 6 in. or use 50% squeegee in the backfill (Plant Select/DBG, general).",
+          "watering": "Xeric once established (CSU 7.405 'X'; listed in CSU 7.231; NPIN water use Low). Xeric establishment ~1 in. per month, then irrigation only in drought; seeded areas need consistent moisture for ~2 weeks until emergence (Plant Select/DBG, general).",
+          "season": "Divide in fall or early spring; seed may be sown outside in late fall or the following spring without any cold treatment (NCSU, NPIN)."
+        },
+        "growthRate": "fast",
+        "firstSeasonBloom": null,
+        "seasonsToEstablish": null,
+        "sources": [
+          {
+            "id": "s1",
+            "title": "NC State Extension Plant Toolbox: Anacis verticillata (previously Coreopsis verticillata)",
+            "url": "https://plants.ces.ncsu.edu/plants/anacis-verticillata/"
+          },
+          {
+            "id": "s2",
+            "title": "Lady Bird Johnson Wildflower Center NPIN: Coreopsis verticillata (COVE5)",
+            "url": "https://www.wildflower.org/plants/result.php?id_plant=COVE5"
+          },
+          {
+            "id": "s3",
+            "title": "SEINet: Coreopsis verticillata (Flora of North America vol. 21, J. L. Strother; Gleason & Cronquist 1991)",
+            "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Coreopsis%20verticillata"
+          },
+          {
+            "id": "s4",
+            "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+            "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+          },
+          {
+            "id": "s5",
+            "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers",
+            "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+          },
+          {
+            "id": "s6",
+            "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+            "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+          },
+          {
+            "id": "s7",
+            "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook - '20 Herbaceous Plants Resistant to Adult Japanese Beetle Feeding' (6. Coreopsis spp.)",
+            "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+          },
+          {
+            "id": "s8",
+            "title": "Nebraska Extension in Lancaster County, Japanese Beetles - Turn off the Welcome Sign ('Plant for Resistance': Coreopsis)",
+            "url": "https://lancaster.unl.edu/japanese-beetles-turn-welcome-sign/"
+          },
+          {
+            "id": "s9",
+            "title": "Colorado Noxious Weeds (including Watch List), effective March 31, 2017 (CoNPS copy)",
+            "url": "https://conps.org/wp-content/uploads/2021/07/Colorado-Noxious-Weeds-including-Watch-List-effective-March-31-2017.pdf"
+          }
+        ],
+        "fieldSources": {
+          "nativeRange": [
+            "s2",
+            "s1",
+            "s3"
+          ],
+          "habitat": [
+            "s2",
+            "s3"
+          ],
+          "flowering": [
+            "s1",
+            "s2"
+          ],
+          "bloomMonths": [
+            "s4",
+            "s5",
+            "s2",
+            "s3"
+          ],
+          "grass": [
+            "s1"
+          ],
+          "japaneseBeetle": [
+            "s7",
+            "s8"
+          ],
+          "hostsBirds": [
+            "s1",
+            "s2"
+          ],
+          "birdsNote": [
+            "s1",
+            "s2"
+          ],
+          "beneficialInsects": [
+            "s1",
+            "s2"
+          ],
+          "insectsNote": [
+            "s1",
+            "s2"
+          ],
+          "soilPreferences": [
+            "s1",
+            "s2"
+          ],
+          "plantingMethods": [
+            "s1",
+            "s2",
+            "s6"
+          ],
+          "planting": [
+            "s1",
+            "s2",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "growthRate": [
+            "s1"
+          ]
+        },
+        "needsReview": [
+          "bloomMonths: CSU 7.405 (Colorado) says July-Sept; CSU 7.231 (Colorado) says June-Sept for 'Moonbeam'/'Zagreb'. Used the wider CSU range June-Sept. NPIN June-July; FNA June-July(-Aug); Gleason & Cronquist June-Aug. NCSU: shearing after bloom sometimes gives fall flowers.",
+          "japaneseBeetle: genus-level listing (APHIS 'Coreopsis spp.' resistant; UNL Lancaster 'Coreopsis' under Plant for Resistance) applied per owner rule; attracts=false inferred. NCSU now places this species in Anacis (Anacis verticillata); if the owner treats Anacis as a separate genus, the Coreopsis genus listing may not apply.",
+          "plantingMethods: NCSU/NPIN say seed may be sown outside in late fall or the following spring without any cold treatment, so 'direct-seed-spring' was used (fall sowing works but needs no stratification, so 'direct-seed-fall' does not strictly fit). Division in fall or early spring is the main propagation method; transplant-seedling listed first per Plant Select/DBG small-plant guidance (general).",
+          "soilPreferences.pH: NCSU and NPIN list acid/neutral only; alkaline Front Range performance is not documented in these sources, though CSU 7.405 and 7.231 recommend it.",
+          "growthRate: 'fast' from NCSU 'Rapid' ('Seedlings grow rapidly'; tag 'fast growing'); NPIN says it spreads by rhizomes and can be controlled by dividing every 3-4 years."
+        ],
+        "notApplicable": [],
+        "notes": "Asteraceae. Taxonomy: NCSU's current name is Anacis verticillata ('Previously known as Coreopsis verticillata'); NPIN, SEINet/FNA and CSU still use Coreopsis verticillata. Rhizomatous, clump-spreading; divide every 2-3 (NCSU) or 3-4 (NPIN) years to control spread and restore vigor. Self-seeds (NCSU). Tolerates drought, low salt, infertile soil, heat and humidity; deer and rabbit resistant (NCSU). No known diseases or pests (NCSU), though NPIN cites research on Fusarium wilt of 'Moonbeam'. A popular garden flower since the 19th century (NPIN). CSU 7.405 cultivars: 'Moonbeam', 'Zagreb'. Not on the Colorado noxious weed list (2017). fallColor null: no source describes fall foliage. Japanese beetle: genus-level resistant listing (APHIS, UNL). Self-check: re-fetched NPIN COVE5 (s2) - confirmed 'Seeds eaten by birds'."
+      }
     },
     {
       "id": "coryphantha-vivipara",
