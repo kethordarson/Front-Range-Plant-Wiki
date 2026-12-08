@@ -1,0 +1,1544 @@
+{
+  "phlox-bifida": {
+    "researchScope": "species",
+    "nativeRange": "Central and Midwestern US: southern Michigan and Wisconsin to Iowa and Kansas, south to Tennessee, Kentucky, Arkansas and Oklahoma (MoBot; Gleason & Cronquist; NPIN state list AR, IA, IL, IN, KS, KY, MI, MO, TN, WI). Not native to Colorado.",
+    "habitat": [
+      "dry sandy soil and rock ledges",
+      "dry upland woods, wooded or open slopes and bluff ledges on chert, granite or limestone",
+      "very sandy soils"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Butterflies, moths and skippers drink nectar from the flowers (MDC); MoBot lists 'Attracts: Butterflies'. No larval-host data found.",
+    "soilHealth": "Erosion control: MDC says plants of thin rocky soils 'play an important role in preventing erosion'; MoBot lists erosion among tolerated conditions.",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Dry to medium, well-drained soil (MoBot); RHS (cultivar page) 'Well-drained'.",
+      "pH": "Wide: in the wild 'mainly on acidic but also on lime soils' (MDC); RHS cultivar page: acid, alkaline or neutral.",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None documented for the species beyond well-drained, dry to medium soil; tolerant of poor soils (MoBot). Front Range xeric beds: lean, well-drained soil, no organic matter or wood mulch; amend with ~3 in. squeegee/crushed granite (or 50% squeegee in backfill) and mulch with 1-2 in. squeegee (Plant Select/DBG, general).",
+      "watering": "Drought tolerant once established (MoBot). Front Range xeric plants: ~1 in. per month during establishment, then irrigation only in drought (Plant Select/DBG, general).",
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Phlox bifida",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PHBI3"
+      },
+      {
+        "id": "s2",
+        "title": "Missouri Botanical Garden Plant Finder: Phlox bifida (sand phlox)",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285426&isprofile=0"
+      },
+      {
+        "id": "s3",
+        "title": "Missouri Department of Conservation Field Guide: Sand Phlox (Cleft Phlox)",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/sand-phlox-cleft-phlox"
+      },
+      {
+        "id": "s4",
+        "title": "SEINet: Phlox bifida (Gleason & Cronquist 1991 description)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Phlox%20bifida"
+      },
+      {
+        "id": "s5",
+        "title": "Kelaidis, P. 1989. Phabulous Phloxes. Bulletin of the American Rock Garden Society 47(1): 13-16 (NARGS free download; author was curator of the DBG Rock Alpine Garden, Denver)",
+        "url": "https://www.nargs.org/files/free-rgq-downloads/VOL_47_NO_1.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "RHS Plants: Phlox bifida 'Ralph Haywood' (cultivar page)",
+        "url": "https://www.rhs.org.uk/plants/64744/phlox-bifida-ralph-haywood/details"
+      },
+      {
+        "id": "s7",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "habitat": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "flowering": [
+        "s2"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s6"
+      ],
+      "beneficialInsects": [
+        "s2",
+        "s3"
+      ],
+      "insectsNote": [
+        "s2",
+        "s3"
+      ],
+      "soilHealth": [
+        "s2",
+        "s3"
+      ],
+      "soilPreferences": [
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "plantingMethods": [
+        "s2",
+        "s5",
+        "s7"
+      ],
+      "planting": [
+        "s2",
+        "s7"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: Apr-May follows Gleason & Cronquist ('Apr., May') and Kelaidis (Denver: creeping phloxes bloom in late April and May). Others: MoBot 'May', MDC 'March-May', NPIN Apr-Jun. No Colorado-specific month data for this species.",
+      "fallColor: false rests only on the RHS cultivar page ('Ralph Haywood': evergreen, green foliage in autumn and winter). Applied to the species with care.",
+      "soilPreferences.pH and drainage partly come from an RHS cultivar page ('Ralph Haywood'), not the species.",
+      "plantingMethods: transplant-seedling is a judgment (no species planting guide found). It produces seedlings abundantly in the DBG fellfield (Kelaidis) and may self-seed (MoBot), but no source gives seed-sowing instructions, so direct seeding was not listed. Plant Select recommends 1-quart perennials on the Front Range.",
+      "notes (self-seeding): Kelaidis says cleft phlox 'can become a pest by self-sowing on the scree in the rock garden' at Denver Botanic Gardens. Not a weed listing, but the owner may want to mention it."
+    ],
+    "notApplicable": [],
+    "notes": "Polemoniaceae. Sand or cleft phlox: low, mat-forming perennial (to ~6 in.) with deeply notched, pale blue-violet to white petals; unlike other creeping phloxes it does not root as it creeps but grows from a central stem (Kelaidis; MoBot). Front Range record: Kelaidis (DBG Rock Alpine Garden) reports it seeding abundantly in the DBG fellfield in colors from pale platinum-blue to dark; cultivars 'Betty Blake', 'Colvin's White' and 'Starbrite' are mentioned. MoBot: excellent resistance to powdery mildew and root rot when properly sited; tolerates deer, drought, erosion, dry and shallow-rocky soil; zones 4-8. Japanese beetle: Phlox is not on any list in the project reference -> null. Self-check: re-read MoBot (s2): 'Easily grown in dry to medium, well-drained soil in full sun to light shade... Tolerant of drought and poor soils', Bloom Time 'May' - confirmed; re-read MDC (s3): 'Blooms March-May' and the erosion sentence - confirmed."
+  },
+  "phlox-douglasii": {
+    "researchScope": "species",
+    "nativeRange": "Pacific Northwest of North America. WCVP (via GBIF) gives P. douglasii in British Columbia, Washington, Oregon and California; Burke Herbarium (treating it within P. caespitosa) gives south-central BC to south-central Washington, east to Idaho and Montana; NPIN gives southern BC to central WA, NE Oregon, northern Idaho and NW Montana. Kelaidis: 'restricted to the mountains of the Pacific Northwest'. Not native to Colorado under the narrow concept (see needsReview).",
+    "habitat": [
+      "dry open pinewoods (ponderosa pine forest)",
+      "sometimes in sagebrush"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      4,
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Pollinated by butterflies and moths (Burke Herbarium, for P. caespitosa incl. P. douglasii). No larval-host data found.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Sunny, free-draining site as in a rock garden or trough; very free-draining mix (equal parts loam, grit and leafmould) with a 1 cm grit top-dressing; watch for winter rot where drainage is poor (RHS specialist phlox guide). RHS cultivar page: well-drained.",
+      "pH": "Acid, alkaline or neutral (RHS cultivar page 'Crackerjack').",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "Very free-draining soil: RHS suggests equal parts loam, horticultural grit and leafmould, top-dressed with ~1 cm (1/2 in.) grit (RHS specialist phlox guide). Front Range xeric beds: lean soil, no organic matter or wood mulch; amend with squeegee/crushed granite and mulch with 1-2 in. squeegee (Plant Select/DBG, general).",
+      "watering": "Front Range xeric plants: ~1 in. per month during establishment, then irrigation only in drought (Plant Select/DBG, general). Kelaidis: most Western phloxes are drought and heat tolerant.",
+      "season": "Spring, before flowering (RHS specialist phlox guide; UK timing)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Phlox caespitosa (lists Phlox douglasii as a synonym)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PHCA7"
+      },
+      {
+        "id": "s2",
+        "title": "Burke Herbarium Image Collection (Univ. of Washington): Phlox caespitosa (P. douglasii redirects here)",
+        "url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Phlox%20caespitosa"
+      },
+      {
+        "id": "s3",
+        "title": "GBIF species API: Phlox douglasii distributions (WCVP and Catalogue of Life)",
+        "url": "https://api.gbif.org/v1/species/2927771/distributions?limit=100"
+      },
+      {
+        "id": "s4",
+        "title": "SEINet: Phlox caespitosa (synonymy incl. Phlox douglasii)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Phlox%20caespitosa"
+      },
+      {
+        "id": "s5",
+        "title": "Kelaidis, P. 1989. Phabulous Phloxes. Bulletin of the American Rock Garden Society 47(1): 13-16 (NARGS free download; author was curator of the DBG Rock Alpine Garden, Denver)",
+        "url": "https://www.nargs.org/files/free-rgq-downloads/VOL_47_NO_1.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "RHS, How to grow specialist phlox (growing guide; alpine/rock-garden phlox incl. P. douglasii)",
+        "url": "https://www.rhs.org.uk/plants/phlox/specialist/growing-guide"
+      },
+      {
+        "id": "s7",
+        "title": "RHS Plants: Phlox douglasii 'Crackerjack' (cultivar page)",
+        "url": "https://www.rhs.org.uk/plants/57213/phlox-douglasii-crackerjack/details"
+      },
+      {
+        "id": "s8",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "habitat": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s1",
+        "s7"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s4"
+      ],
+      "fallColor": [
+        "s7"
+      ],
+      "beneficialInsects": [
+        "s2"
+      ],
+      "insectsNote": [
+        "s2"
+      ],
+      "soilPreferences": [
+        "s6",
+        "s7"
+      ],
+      "plantingMethods": [
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "planting": [
+        "s5",
+        "s6",
+        "s8"
+      ]
+    },
+    "needsReview": [
+      "identity/name (owner name review): POWO, WFO and GBIF accept Phlox douglasii; USDA, ITIS and SEINet sink it into P. caespitosa (name_review.json). Burke Herbarium and NPIN also treat it under P. caespitosa. The habitat, bloom and pollinator data come from P. caespitosa pages that include P. douglasii. Not renamed.",
+      "identity (garden plants): Kelaidis notes that 'Boothman's Variety', 'occasionally offered as a form of P. douglasii', looks like a subulata-type plant, and that the real Douglas phlox 'bears little resemblance' to it. The RHS cultivar data used here may describe garden hybrids rather than the wild species.",
+      "nativeRange / coNative: NPIN's state list for P. caespitosa includes CO, NM, NV, UT and WY, which reflects USDA's broad concept; WCVP (BC, WA, OR, CA) and Burke (BC to ID/MT) do not include Colorado. data/plants.json says coNative 'No', which matches the narrow concept.",
+      "bloomMonths: Apr-Jun from NPIN and Burke Herbarium (wild Pacific NW plants). No Colorado source.",
+      "flowering: 'showy' is a judgment from NPIN's description (pale purple, pink or white flowers covering a low cushion) and the RHS cultivar page; no source for the wild species uses the word 'showy'.",
+      "fallColor / soilPreferences.pH: from an RHS cultivar page ('Crackerjack': evergreen, green foliage in autumn; acid/alkaline/neutral), applied to the species.",
+      "soilPreferences.fertility: left null. The RHS cultivar page says 'Grow in fertile, moist soil' (generic Phlox text), which conflicts with RHS's own alpine-phlox guidance and the wild dry-pinewood habitat."
+    ],
+    "notApplicable": [],
+    "notes": "Polemoniaceae. Low, tufted, slightly woody cushion with needle-like leaves; flowers pale purple, pink or white (NPIN; Burke). RHS: alpine-type specialist phlox (P. douglasii and P. caespitosa named) suit troughs and rockeries in sunny, free-draining sites; trim after flowering to keep compact; propagate from basal or softwood stem cuttings in spring. The RHS cultivar page rates it H6, evergreen, mat-forming. Japanese beetle: Phlox is not on any list in the project reference -> null. Self-check: re-read Burke (s2): 'Habitat: Primarily in and near Ponderosa pine forest', 'Flowers: April-June', 'Pollination: Butterflies, moths' - confirmed."
+  },
+  "phlox-missoulensis": {
+    "researchScope": "species",
+    "nativeRange": "Narrow endemic of Missoula County, Montana (Montana Field Guide; NPIN lists MT only). Globally imperiled (G1/S1). Not native to Colorado.",
+    "habitat": [
+      "grasslands on dry, stony to shallow soils",
+      "exposed mountain slopes and ridges in valleys",
+      "native cushion-plant communities"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      4,
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Flies (several species) are the dominant pollinators; various bumblebees (Bombus) also visit (Montana Field Guide, citing Johnson pers. comm.).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "rocky/gravelly"
+      ],
+      "drainage": "Dry, stony to shallow soils in the wild (Montana Field Guide); in Denver 'permanent and easily grown in sunny scree soils' (Kelaidis).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "Scree-type soil (Kelaidis). Front Range xeric beds: lean, well-drained soil, no organic matter or wood mulch; amend with squeegee/crushed granite and mulch with 1-2 in. squeegee (Plant Select/DBG, general).",
+      "watering": "Front Range xeric plants: ~1 in. per month during establishment, then irrigation only in drought (Plant Select/DBG, general). Kelaidis: most Western phloxes are drought and heat tolerant.",
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Montana Field Guide (Montana Natural Heritage Program): Missoula Phlox, Phlox missoulensis",
+        "url": "https://fieldguide.mt.gov/speciesDetail.aspx?elcode=PDPLM0D190"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Phlox missoulensis",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PHMI13"
+      },
+      {
+        "id": "s3",
+        "title": "Kelaidis, P. 1989. Phabulous Phloxes. Bulletin of the American Rock Garden Society 47(1): 13-16 (NARGS free download; author was curator of the DBG Rock Alpine Garden, Denver)",
+        "url": "https://www.nargs.org/files/free-rgq-downloads/VOL_47_NO_1.pdf"
+      },
+      {
+        "id": "s4",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "habitat": [
+        "s1"
+      ],
+      "flowering": [
+        "s1",
+        "s3"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s2"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s4"
+      ],
+      "planting": [
+        "s3",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "conservation: Phlox missoulensis is a G1/S1 Montana Species of Concern known only from Missoula County (Montana Field Guide). Garden plants should come from nursery-propagated stock, never wild collection. The owner may want to flag this on the plant page.",
+      "taxonomy: treated as a species (Wherry 1944; Locklear 2009), a variety (Cronquist 1959) or a subspecies (Campbell 1992) of P. kelseyi (Montana Field Guide); Kelaidis (1989) says it is 'sometimes listed as a subspecies of Phlox kelseyi'. Lesica (2022) notes specimens east of Missoula intermediate with P. pulvinata, and many were redetermined as P. condensata. Garden material labeled P. missoulensis may not be the Missoula endemic.",
+      "bloomMonths: Apr-Jun from Montana Field Guide ('mid-April to June'; a few plants flower Sep-Oct) and NPIN. Kelaidis (Denver) says icy blue flowers 'for a long season in the spring'. No month data from a Colorado garden.",
+      "plantingMethods: transplant-seedling is a judgment; Montana Field Guide reports container plants grown from seed and that the species reproduces by seed, but gives no garden sowing method."
+    ],
+    "notApplicable": [],
+    "notes": "Polemoniaceae. Tap-rooted perennial forming low, dense mats or cushions 2-10 cm tall with stiff linear leaves (Montana Field Guide). Kelaidis (DBG Rock Alpine Garden, Denver) says it is closely related to P. pulvinata, with longer, hairier leaves and icy blue flowers, and 'has proven permanent and easily grown in sunny scree soils'. Montana Field Guide: it has recolonized old gravel-pit disturbances; threats include Dalmatian toadflax, spotted knapweed, leafy spurge and sulphur cinquefoil, trampling, and dog-waste fertilization. Japanese beetle: Phlox is not on any list in the project reference -> null. Self-check: re-read Montana Field Guide (s1): 'typically flowers from about mid-April to June' and 'Flies, of a few different species, are dominant pollinators' - confirmed."
+  },
+  "phlox-subulata": {
+    "researchScope": "species",
+    "nativeRange": "Eastern and central North America: Michigan, Ontario and New York south to Tennessee and in the Appalachians to North Carolina (MoBot); NPIN: Long Island to Kentucky, south to the mountains of NC and Arkansas, escaping north to Maine. Not native to Colorado.",
+    "habitat": [
+      "dry, rocky or sandy places",
+      "rocky ledges, slopes and clearings",
+      "savannas and open woodlands"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      3,
+      4,
+      5
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Hummingbirds (nectar): NCSU 'Flowers attract hummingbirds, butterflies, skippers, and bees'. No seed, fruit or cover value documented.",
+    "beneficialInsects": true,
+    "insectsNote": "Nectar for butterflies, skippers and bees (NCSU); MoBot: attractive to butterflies and other insect pollinators. No larval-host data found.",
+    "soilHealth": "Erosion control: NPIN says it is 'good for erosion control on bare or freshly disturbed slopes'; NCSU and MoBot list erosion among tolerated conditions.",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "rocky/gravelly",
+        "loamy"
+      ],
+      "drainage": "Good drainage is important (MoBot); NCSU: good drainage, moist to occasionally dry; grows well in sandy or gravelly soils and tolerates hot, dry exposures better than most phlox (MoBot).",
+      "pH": "Conflicting: NCSU 'Acid (<6.0)' (but also tagged 'alkaline soils tolerant'); NPIN acidic with low CaCO3 tolerance; RHS acid, alkaline or neutral.",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "Conflicting regional advice: CSU 7.230 (ground covers) says to improve soil with 3-5 cu yd of compost per 1,000 sq ft before planting; Plant Select/DBG xeric guidance prefers lean soil with ~3 in. squeegee/crushed granite and no organic matter. NCSU/MoBot: humus-rich but well-drained.",
+      "watering": "CSU 7.405 rates it xeric and CSU 7.231/7.230 list it as a water-wise perennial/ground cover. Front Range xeric plants: ~1 in. per month during establishment, then irrigation only in drought (Plant Select/DBG, general).",
+      "season": null
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Phlox subulata",
+        "url": "https://plants.ces.ncsu.edu/plants/phlox-subulata/"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Phlox subulata",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PHSU3"
+      },
+      {
+        "id": "s3",
+        "title": "Missouri Botanical Garden Plant Finder: Phlox subulata (moss phlox)",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285439&isprofile=0"
+      },
+      {
+        "id": "s4",
+        "title": "RHS Plants: Phlox subulata",
+        "url": "https://www.rhs.org.uk/plants/97337/phlox-subulata/details"
+      },
+      {
+        "id": "s5",
+        "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (table)",
+        "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension Fact Sheet 7.230, Xeriscaping: Ground Cover Plants",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-ground-cover-plants/"
+      },
+      {
+        "id": "s8",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s9",
+        "title": "Kelaidis, P. 1989. Phabulous Phloxes. Bulletin of the American Rock Garden Society 47(1): 13-16 (NARGS free download; author was curator of the DBG Rock Alpine Garden, Denver)",
+        "url": "https://www.nargs.org/files/free-rgq-downloads/VOL_47_NO_1.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s2",
+        "s3"
+      ],
+      "habitat": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "flowering": [
+        "s1",
+        "s3"
+      ],
+      "bloomMonths": [
+        "s5",
+        "s6",
+        "s3"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s2",
+        "s4"
+      ],
+      "hostsBirds": [
+        "s1"
+      ],
+      "birdsNote": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s3"
+      ],
+      "insectsNote": [
+        "s1",
+        "s3"
+      ],
+      "soilHealth": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2",
+        "s8"
+      ],
+      "planting": [
+        "s1",
+        "s3",
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "growthRate": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: Mar-May combines the two Colorado sources, CSU 7.231 'Mar-Apr' and CSU 7.405 'April-May' (CSU 7.230 just says 'Spring'). MoBot Mar-May; NCSU April-May; NPIN Mar-Jun.",
+      "soilPreferences.pH: sources conflict (NCSU and NPIN acidic, low CaCO3 tolerance; RHS any pH). CSU 7.405 rates it xeric and it is a standard Colorado ground cover, but no source directly confirms performance on alkaline clay.",
+      "soilPreferences.fertility: left null. RHS 'fertile, moist soil', MoBot 'humusy', NCSU 'humus-rich', but NPIN says it spreads quickly 'even in the poorest of soils'.",
+      "planting.amendment: CSU 7.230 (compost for ground covers) and Plant Select/DBG (no organic matter for xeric plants) disagree; both kept.",
+      "hostsBirds: true rests only on NCSU's hummingbird statement (nectar), which counts under the owner's rule.",
+      "fallColor: false because it is evergreen (NPIN 'Leaf Retention: Evergreen'; RHS foliage green in autumn and winter); NCSU calls it semi-evergreen."
+    ],
+    "notApplicable": [],
+    "notes": "Polemoniaceae. Moss or creeping phlox: dense, evergreen, mat-forming perennial 4-6 in. tall spreading 2-3 ft, with needle-like leaves and a carpet of pink, purple, blue, red or white flowers in early spring (NCSU; CSU). Kelaidis: most rock-garden creeping phloxes are hybrids of P. subulata. MoBot: cut stems back by half after flowering for denser growth and possible light rebloom; less prone to powdery mildew than most phlox; spider mites in hot, dry conditions, foliar nematodes in wet conditions, rabbit damage. Propagate by division or stem/root cuttings (NCSU; NPIN). CSU 7.405 cultivars: 'Candy Stripe', 'Emerald Cushion Blue'. Japanese beetle: Phlox is not on any list in the project reference -> null. Self-check: re-fetched NCSU (s1): Growth Rate 'Medium', Soil pH 'Acid (<6.0)', Wildlife Value hummingbird sentence - confirmed; re-read CSU 7.231 (s6) 'Mar-Apr' - confirmed."
+  },
+  "phlox-tumulosa": {
+    "researchScope": "species",
+    "nativeRange": "Great Basin: Nevada and Utah (NPIN). Not native to Colorado.",
+    "habitat": [
+      "barren sandy or clay soil in dry intermontane valleys",
+      "sagebrush and pinyon-juniper communities"
+    ],
+    "flowering": null,
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "clay"
+      ],
+      "drainage": null,
+      "pH": null,
+      "fertility": "lean"
+    },
+    "plantingMethods": null,
+    "planting": null,
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Phlox griseola ssp. tumulosa (syn. Phlox tumulosa), mound phlox",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PHGRT"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet: Phlox tumulosa (taxon page; family only)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Phlox%20tumulosa"
+      },
+      {
+        "id": "s3",
+        "title": "Intermountain Region Herbarium Network: Phlox griseola subsp. tumulosa",
+        "url": "https://intermountainbiota.org/portal/taxa/index.php?taxon=Phlox%20griseola%20subsp.%20tumulosa"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1"
+      ],
+      "habitat": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s1"
+      ],
+      "grass": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "soilPreferences": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "identity/name: the book name Phlox tumulosa is now treated as Phlox griseola subsp. tumulosa by POWO, WFO, USDA, ITIS and GBIF (SEINet keeps P. tumulosa); data/plants.json already uses the subspecies name. It is an obscure Great Basin taxon, and no horticultural source was found under either name. The owner may want to confirm what plant the book means and whether it is in cultivation.",
+      "soilPreferences: texture and fertility rest only on NPIN's wild habitat note 'Barren sandy or clay soil'; 'barren' was read as lean. No garden data.",
+      "flowering: left null. NPIN gives white flowers on a mat ~2 in. tall, but no source rates the display.",
+      "bloomMonths: Apr-May from NPIN only (wild plants).",
+      "plantingMethods / planting: left null; no propagation or cultivation information found under either name."
+    ],
+    "notApplicable": [],
+    "notes": "Polemoniaceae. Mound phlox: mat-forming perennial up to ~2 in. tall with white flowers (NPIN). SEINet and IRHN taxon pages carry no description. Flora of North America pages (floranorthamerica.org) returned 403. Japanese beetle: Phlox is not on any list in the project reference -> null. Self-check: re-read NPIN (s1): 'Bloom Time: Apr, May', 'Native Habitat: Barren sandy or clay soil in dry intermontane valleys, sagebrush and pinyon-juniper communities', 'USA: NV, UT' - confirmed."
+  },
+  "phlox-woodhousei": {
+    "researchScope": "species",
+    "nativeRange": "Arizona (Apache, Coconino, Gila, Navajo and Yavapai counties) to northwestern New Mexico (SEINet; NPIN AZ, NM). Not native to Colorado.",
+    "habitat": [
+      "open sites and rocky slopes",
+      "shrublands",
+      "coniferous forest and open woodland, ~3,500-8,000 ft"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      4,
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "rocky/gravelly"
+      ],
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": null,
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "SEINet: Phlox woodhousei (Wilken & Porter 2005, Vascular Plants of Arizona; SW field guide description)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Phlox%20woodhousei"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Phlox speciosa ssp. woodhousei (syn. Phlox woodhousei)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PHSPW"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "habitat": [
+        "s1"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "identity/name: POWO, WFO, GBIF and SEINet accept Phlox woodhousei; USDA and ITIS treat it as Phlox speciosa subsp. woodhousei (name_review.json), and NPIN's page uses that name. Not sunk in the majority view; not renamed.",
+      "bloomMonths: Apr-Jun from SEINet ('Apr-Jun(-Sep)'; its field-guide text says April-September) and NPIN (Apr-Jun). Wild Arizona plants; no garden or Colorado data.",
+      "soilPreferences.texture: rocky/gravelly from the wild habitat ('rocky slopes') only.",
+      "plantingMethods / planting / beneficialInsects: left null; no cultivation, propagation or pollinator source found. It spreads from a deep-seated rhizome (SEINet), which may matter for propagation and garden spread."
+    ],
+    "notApplicable": [],
+    "notes": "Polemoniaceae. Woodhouse's phlox: suffrutescent perennial to ~15 cm (6 in.) with 1-4 sticky, glandular-hairy stems from a deep-seated rhizome; thick linear-oblong leaves; showy bright pink flowers with deeply notched lobes, 2-3 per cluster (SEINet). Superficially resembles a pink verbena (SEINet). Japanese beetle: Phlox is not on any list in the project reference -> null. Self-check: re-read SEINet (s1): 'Open sites, shrubland, coniferous forest and woodland... 1200-2450 m (4000-8000 ft); Apr-Jun(-Sep); AZ to nw NM' and 'Flowers : Showy and bright pink' - confirmed."
+  },
+  "potentilla-nevadensis": {
+    "researchScope": "species",
+    "nativeRange": "Endemic to the Sierra Nevada of southern Spain (Granada/Almeria); 'Es exclusiva de Sierra Nevada' (Sierra Nevada National Park, MITECO); Flora Europaea: 'S. Spain (Sierra Nevada)'. Not native to Colorado or North America.",
+    "habitat": [
+      "dry rocks and screes (Flora Europaea)",
+      "high-mountain stony ground and damp high-mountain grassland on schist soils (Sierra Nevada National Park)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": null,
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "No species-specific source found. Front Range xeric perennial beds: lean, well-drained soil without organic matter or wood mulch; work ~3 in. of squeegee/crushed granite into the top 6 in. (or 50% squeegee in the backfill) and mulch with 1-2 in. of squeegee (Plant Select/DBG, general guidance).",
+      "watering": "No species-specific water rating found. Front Range establishment ~1 in. per month for dry/xeric plantings, 2 in. per month for moderate (Plant Select/DBG, general guidance).",
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Flora Europaea vol. 2 (Tutin et al. 1968/1981), Potentilla nevadensis Boiss. treatment, via Plazi TreatmentBank",
+        "url": "https://treatment.plazi.org/GgServer/xhtml/03B0402CFFFCE355FF2BFAA3D8BCF959"
+      },
+      {
+        "id": "s2",
+        "title": "MITECO, Parque Nacional Sierra Nevada virtual visit, flora: Cincoenrama (Potentilla nevadensis)",
+        "url": "https://www.miteco.gob.es/en/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/sierra-nevada/visita-virtual/flora/cincoenrama-potentill.html"
+      },
+      {
+        "id": "s3",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s4",
+        "title": "Colorado Springs Utilities, Water Wise Plants: Creeping Cinquefoil (Potentilla neumanniana 'Nana') - a different species sharing the book's common name",
+        "url": "https://www.csu.org/water-wise-plants/creeping-cinquefoil"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Department of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (county-hosted copy)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "habitat": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "plantingMethods": [
+        "s3"
+      ],
+      "planting": [
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "identity: the book's common name 'creeping cinquefoil' is used by Colorado Springs Utilities for Potentilla neumanniana 'Nana' (an aggressive mat-former, 2-4 in. tall, rooting runners), not P. nevadensis. Also, 'Potentilla nevadensis' in US sources (Calflora, NPS, FEIS) is P. glandulosa subsp. nevadensis, a California-to-Washington native: a different plant. This record is for the accepted species P. nevadensis Boiss. (POWO/WFO/GBIF/SEINet), the Sierra Nevada (Spain) endemic. Confirm the book means the Spanish plant (book height 4-8 in. fits). The gallery's iNaturalist images 3 and 4 link to taxon 53186, which is the genus Potentilla, not this species.",
+      "weed status (notes): plants.json statusNotes and 'invasive: Genus has listed spp.' refer to Potentilla recta (sulfur cinquefoil, Colorado List B, confirmed on the CDA 2020 list). Nothing found suggests P. nevadensis is weedy; do not transfer P. recta's status.",
+      "flowering: 'showy' rests on Flora Europaea (yellow petals 4-7 mm, up to 4 flowers per stem) and the national park calling it a 'Bello endemismo' (beautiful endemic); no horticultural source rates the flowers. bloomMonths not found in any source opened.",
+      "plantingMethods/planting: category-level only (Plant Select/DBG general Front Range guidance: 1-qt perennials, lean amended soil). No horticultural source for this species was found (no RHS, MoBot, NCSU, Colorado Springs Utilities, Plant Select or DBG page). Its wild habitat includes damp high-mountain meadows as well as dry screes, so xeric watering may not suit it.",
+      "soilPreferences: left null. Wild habitat is dry rocks and screes (Flora Europaea) and stony ground and damp grassland on schist (national park); no garden soil source found."
+    ],
+    "notApplicable": [],
+    "notes": "Rosaceae. Small perennial ('hierba perenne de pequeño porte', national park): flowering stems up to 30 cm, lateral and villous; leaves digitate with 5 obovate to oblanceolate, crenate-serrate leaflets 7-20 mm long, silky-villous beneath; up to 4 yellow flowers per stem, petals 4-7 mm (Flora Europaea). The small high-elevation forms are var./subsp. condensata (national park). Weed status: no listing found; Colorado's List B cinquefoil is P. recta, a different species. Japanese beetle: not on any reference list. Sites tried without success: FloraVeg.eu factsheet (connection refused), RHS and MoBot (no page), Flora Iberica PDF (not located). Self-check: re-opened the national park page (s2): 'Bello endemismo nevadense, propio de pedregales y pastizales húmedos de alta montaña sobre suelo esquistoso... Es exclusiva de Sierra Nevada.' Matches nativeRange and habitat. Colorado's List B sulfur cinquefoil (Potentilla recta) was confirmed on the CDA list effective June 2020; P. nevadensis is not listed."
+  },
+  "ptilotrichum-spinosum": {
+    "researchScope": "species",
+    "nativeRange": "Western Mediterranean: southern France, eastern and southern Spain, Morocco and Algeria (WCVP/Catalogue of Life via GBIF; RHS 'W Mediterranean'; Rock Garden Plants database 's. France to se. Spain, nw. Africa'). Not native to Colorado or North America.",
+    "habitat": [
+      "rock crevices and cliff faces (Herbari Virtual del Mediterrani Occidental)",
+      "rocky surfaces, dry stone walls and garrigue (Herbari Virtual del Mediterrani Occidental)",
+      "mountain oak forest (Herbari Virtual del Mediterrani Occidental)",
+      "rocks and scree, 100-3,800 m (Rock Garden Plants database)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      4,
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Well-drained (RHS, 'Roseum'); 'poor, drained soil', sunny rock crevices, protect from winter wet (Rock Garden Plants database).",
+      "pH": "Acid, alkaline or neutral (RHS, cultivar 'Roseum'; soil types include chalk). The Rock Garden Plants database marks it 'Ca +' (lime-tolerant).",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Seed barely covered (Rock Garden Plants database, propagation note).",
+      "amendment": "Poor, well-drained soil in sun; protect from winter wet (Rock Garden Plants database). Front Range xeric beds: lean, well-drained soil; no organic matter or wood mulch; amend with squeegee/crushed granite and mulch with 1-2 in. of squeegee (Plant Select/DBG, general guidance).",
+      "watering": "No species-specific water rating found. Front Range establishment ~1 in. per month for dry/xeric plantings (Plant Select/DBG, general guidance); avoid winter wet (Rock Garden Plants database).",
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plants: Hormathophylla spinosa (syn. Alyssum spinosum, Ptilotrichum spinosum), spring madwort",
+        "url": "https://www.rhs.org.uk/plants/175820/hormathophylla-spinosa/details"
+      },
+      {
+        "id": "s2",
+        "title": "RHS Plants: Hormathophylla spinosa 'Roseum' (syn. Alyssum spinosum 'Roseum'), AGM",
+        "url": "https://www.rhs.org.uk/plants/377835/hormathophylla-spinosa-roseum/details"
+      },
+      {
+        "id": "s3",
+        "title": "Herbari Virtual del Mediterrani Occidental (University of the Balearic Islands): Hormathophylla spinosa",
+        "url": "https://herbarivirtual.uib.cat/en/general/1528/especie/bendejo"
+      },
+      {
+        "id": "s4",
+        "title": "Rock Garden Plants database (P. Slaby): Hormathophylla spinosa",
+        "url": "https://flora.kadel.cz/ce/kvCard2019.html"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF species API, distributions for Hormathophylla spinosa (WCVP, Catalogue of Life)",
+        "url": "https://api.gbif.org/v1/species/3050712/distributions?limit=200"
+      },
+      {
+        "id": "s6",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "Colorado Department of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (county-hosted copy)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "habitat": [
+        "s3",
+        "s4"
+      ],
+      "flowering": [
+        "s2",
+        "s4"
+      ],
+      "bloomMonths": [
+        "s3"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s2"
+      ],
+      "soilPreferences": [
+        "s2",
+        "s4"
+      ],
+      "plantingMethods": [
+        "s2",
+        "s6"
+      ],
+      "planting": [
+        "s4",
+        "s6"
+      ]
+    },
+    "needsReview": [
+      "identity/name: book name Ptilotrichum spinosum; accepted name Hormathophylla spinosa (POWO/WFO/GBIF; RHS lists Alyssum spinosum and Ptilotrichum spinosum as synonyms). Not renamed here; data/plants.json already shows Hormathophylla spinosa.",
+      "bloomMonths: April-June from the Balearic Islands University herbarium (wild plants in eastern Spain). The Rock Garden Plants database says summer, and RHS's genus text says early summer, so Front Range bloom is probably later (May-June?). No Colorado source found.",
+      "cultivar data: soil, pH, evergreen foliage (fallColor false) and hardiness come from RHS's page for the cultivar 'Roseum' (pink-flowered, AGM); RHS's species page has almost no growing data. The wild species has white flowers (Rock Garden Plants database: 'white, pinkish purple').",
+      "flowering: 'showy' from RHS 'Roseum' ('clear rose-pink flowers in small clusters at branch-tips', AGM) and the Rock Garden Plants database ('flowers rather large'); not stated for the species as such.",
+      "cold hardiness (notes): RHS rates 'Roseum' H5 (-15 to -10 C), and the Rock Garden Plants database advises protection from winter wet or an alpine house. No US zone or Colorado source opened.",
+      "plantingMethods: transplant-seedling only (Plant Select/DBG 1-qt perennials). Seed is listed as propagation ('seed in spring, barely covered, germ. 1 month, 10-16 C'; RHS: seed and greenwood cuttings), but that reads as pot sowing, so direct-seed options were not added."
+    ],
+    "notApplicable": [],
+    "notes": "Brassicaceae. Compact, wiry, spiny evergreen sub-shrub, 20-30 cm tall and wide, with silvery grey-hairy leaves crowded at the branch tips, spine-tipped old flowering stems, and small clusters of 4-petalled white (wild) or rose-pink ('Roseum') flowers at the branch tips (RHS 'Roseum'; Rock Garden Plants database). RHS 'Roseum': AGM, H5, time to maturity 5-10 years; suits rock gardens, wall crevices, gravel gardens and the front of a border; trim lightly after flowering to keep it compact; may get aphids, flea beetles, white blister and downy mildew. Wild form is a chamaephyte of limestone and rocky ground in the western Mediterranean. Weed status: none found. Japanese beetle: not on any reference list (Alyssum/Hormathophylla not listed). Sites tried without success: Bean's Trees and Shrubs (expired certificate), Cornell Botanic Gardens (403), Flora Digital de Portugal PDF (generation unavailable). Self-check: re-opened the Balearic Islands herbarium page (s3): months marked active are April, May and June; habitats 'Rock crevices and cliff faces', 'Rocky surfaces and dry stone walls', garrigue. Matches bloomMonths and habitat. Colorado's Watch List 'hoary alyssum' is Berteroa incana, a different plant; Hormathophylla/Alyssum spinosum is not on Colorado's noxious weed lists (CDA list effective June 2020)."
+  },
+  "ruta-graveolens": {
+    "researchScope": "species",
+    "nativeRange": "Southeastern Europe and the Balkans (NCSU; MoBot 'Southeastern Europe'); Colorado Springs Utilities and MoBot's text say southern Europe; Pladias/FloraVeg treats it as native in Europe. Not native to Colorado or North America; MoBot notes it has escaped gardens and naturalized along roads, fields and disturbed areas in parts of the US (particularly the northeast).",
+    "habitat": [
+      "dry steppic submediterranean pasture and grassland (FloraVeg/Pladias)",
+      "scrub (FloraVeg/Pladias)",
+      "sparsely vegetated rock and scree on dry, alkaline, nutrient-poor substrate (FloraVeg/Pladias)",
+      "rocky, well-drained soils (INCHEM)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Larval host plant for Black, Anise and Giant Swallowtail butterflies; attracts pollinators; 'provides a breeding area for tiny parasitic wasps that control whiteflies' (NCSU). MoBot lists 'Attracts: Butterflies'.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay",
+        "rocky/gravelly"
+      ],
+      "drainage": "Well-drained, dry to medium moisture; avoid wet soils, where root rot may occur (MoBot, NCSU); RHS 'Well-drained'. Tolerates poor soils if sharply drained (MoBot).",
+      "pH": "Acid, neutral or alkaline (RHS; NCSU lists acid <6.0, neutral and alkaline >8.0). Wild populations are on alkaline substrate (FloraVeg/Pladias).",
+      "fertility": "average"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "Moderately fertile, well-drained soil (RHS, MoBot); tolerates poor, rocky soil if sharply drained. Front Range xeric beds: lean, well-drained soil without organic matter or wood mulch; work ~3 in. of squeegee/crushed granite into the top 6 in. (or 50% squeegee in the backfill) and mulch with 1-2 in. of squeegee (Plant Select/DBG, general guidance).",
+      "watering": "Colorado Springs Utilities two-droplet rating: water about once a week once established. Drought tolerant once established; avoid wet soils (MoBot). Front Range establishment ~1 in. per month for dry/xeric plantings (Plant Select/DBG, general).",
+      "season": null
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Ruta graveolens (common rue)",
+        "url": "https://plants.ces.ncsu.edu/plants/ruta-graveolens/"
+      },
+      {
+        "id": "s2",
+        "title": "Missouri Botanical Garden Plant Finder: Ruta graveolens",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286745&isprofile=0&basic=Ruta"
+      },
+      {
+        "id": "s3",
+        "title": "RHS Plants: Ruta graveolens (common rue)",
+        "url": "https://www.rhs.org.uk/plants/41891/ruta-graveolens/details"
+      },
+      {
+        "id": "s4",
+        "title": "Colorado Springs Utilities, Water Wise Plants: Common Rue (Ruta graveolens)",
+        "url": "https://www.csu.org/water-wise-plants/common-rue"
+      },
+      {
+        "id": "s5",
+        "title": "FloraVeg.EU factsheet (Pladias data): Ruta graveolens (PDF export)",
+        "url": "https://floraveg.eu/factsheet/default/129868"
+      },
+      {
+        "id": "s6",
+        "title": "IPCS INCHEM Poisons Information Monograph: Ruta graveolens L.",
+        "url": "https://www.inchem.org/documents/pims/plant/rutagrav.htm"
+      },
+      {
+        "id": "s7",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "Jordan Valley Water Conservancy District, Conservation Garden Park (Utah): Rue",
+        "url": "https://conservationgardenpark.jvwcd.gov/plants/475/rue"
+      },
+      {
+        "id": "s9",
+        "title": "Colorado Department of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (county-hosted copy)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "habitat": [
+        "s5",
+        "s6"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s3"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "planting": [
+        "s2",
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "growthRate": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: June-August from Colorado Springs Utilities (Colorado). MoBot says June to July; NCSU 'Summer; Fall' ('mid to late summer'); Utah's Conservation Garden Park May-Jun; FloraVeg (Europe) April-July.",
+      "flowering: 'showy' per NCSU ('Flower Value To Gardener: Showy') and MoBot ('Flower: Showy'), but the flowers are small and dull/greenish yellow, and Colorado Springs Utilities says 'The flowers are not that showy, but the leaves are very attractive.' The plant is grown mainly for its blue-green foliage.",
+      "notes/safety: contact with the foliage followed by sun exposure can cause phytophotodermatitis (blistering skin reaction). RHS: 'TOXIC to skin with sunlight'; also toxic to dogs' skin with sunlight. INCHEM: furocoumarins (psoralens) cause photosensitization; 'occupational photodermatitis' in people who handle the plant in sun. Leaves toxic if ingested (MoBot, NCSU). Consider a site-wide warning.",
+      "soilPreferences.fertility: 'average' from RHS/MoBot 'moderately fertile'; MoBot adds it tolerates poor soils if sharply drained, and wild populations are oligotrophic (FloraVeg).",
+      "plantingMethods: only transplant-seedling is supported (Plant Select/DBG 1-qt perennials); NCSU lists seed, division and stem cuttings as propagation and says it self-seeds, but no source gives a sowing season, so direct-seed options were not added.",
+      "fallColor: false because RHS lists the same green/blue/grey/silver foliage in all four seasons (evergreen). NCSU says it is evergreen only in warmer-winter areas, and Colorado Springs Utilities says to cut old stems and leaves to the ground in late winter."
+    ],
+    "notApplicable": [],
+    "notes": "Rutaceae. Woody-based subshrub/perennial, 2-3 ft (NCSU, MoBot); Colorado Springs Utilities gives 1-2 ft in its Colorado Springs demonstration garden. Aromatic, blue-green, pinnately divided leaves; small 4-5-petaled yellow flowers in clusters, followed by brown capsules. Short-lived (about 5 years) but self-seeds (NCSU). Deer and rabbit resistant, drought tolerant (NCSU). USDA zones 5-9 (Colorado Springs Utilities), 4-8 (MoBot), RHS H5. Winter mulch is advised in the north (MoBot, NCSU); prune back to old wood in early spring (MoBot) or cut old stems to the ground in late winter (Colorado Springs Utilities). SAFETY: sap plus sunlight causes phytophotodermatitis (RHS 'TOXIC to skin with sunlight'; INCHEM monograph: furocoumarins/psoralens cause photosensitization and occupational photodermatitis); wear gloves and long sleeves when pruning or handling (MoBot, NCSU); leaves are toxic if eaten. Japanese beetle: not on any reference list. Self-check: re-read the Colorado Springs Utilities page (s4): 'Bloom time June through August', 'USDA zones 5-9', 'Natural Habitat southern Europe', two filled droplets of three. Re-read MoBot (s2): 'Bloom Time: June to July'. Confirmed. Weed status: Ruta graveolens is not on Colorado's noxious weed lists (CDA list effective June 2020). 'African rue' on Colorado's List A is Peganum harmala, a different plant; do not confuse the two."
+  },
+  "scabiosa-graminifolia": {
+    "researchScope": "species",
+    "nativeRange": "Mountains of southern and central Europe and NW Africa: NE Spain, France, Switzerland (southern Ticino only), Italy, the NW Balkans (Slovenia to Albania) and NW Greece, and Morocco; introduced in Germany (WCVP/Catalogue of Life via GBIF; Info Flora 'central and southern European'; RHS 'S Europe'). Not native to Colorado or North America.",
+    "habitat": [
+      "rocky slopes on dolomite, colline to montane belt (Info Flora / Flora Helvetica, southern Ticino)",
+      "dry calcareous grassland (Festuco-Brometea) on dry, alkaline, nutrient-poor substrate (FloraVeg)",
+      "sparsely vegetated rock and scree; coastal cliffs (FloraVeg)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "RHS 'Plants for Pollinators' listing (pollen and/or nectar particularly beneficial to bees, butterflies and hoverflies). No larval-host or other insect data found.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Well-drained; protect from winter wet (RHS). Wild habitat is dry rock slopes, rock and scree (Info Flora, FloraVeg).",
+      "pH": "Neutral to slightly alkaline (RHS: 'Alkaline or Neutral'; soil types include chalk). Wild on dolomite/alkaline substrate (Info Flora, FloraVeg).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "RHS: 'Grow in well-drained, neutral to slightly alkaline soil in full sun and protect from winter wet.' Front Range xeric beds: lean, well-drained soil; no organic matter or wood mulch; amend with squeegee/crushed granite and mulch with 1-2 in. of squeegee (Plant Select/DBG, general guidance).",
+      "watering": "Front Range establishment ~1 in. per month for dry/xeric plantings (Plant Select/DBG, general guidance; no species-specific water rating found). Avoid winter wet (RHS).",
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plants: Scabiosa graminifolia (grass-leaved scabious)",
+        "url": "https://www.rhs.org.uk/plants/20666/scabiosa-graminifolia/details"
+      },
+      {
+        "id": "s2",
+        "title": "Info Flora (Swiss national data centre): Lomelosia graminifolia, with Flora Helvetica 2018 text",
+        "url": "https://www.infoflora.ch/en/flora/lomelosia-graminifolia.html"
+      },
+      {
+        "id": "s3",
+        "title": "FloraVeg.EU factsheet: Lomelosia graminifolia (PDF export)",
+        "url": "https://floraveg.eu/factsheet/default/121664"
+      },
+      {
+        "id": "s4",
+        "title": "GBIF species API, distributions for Lomelosia graminifolia (WCVP, Catalogue of Life)",
+        "url": "https://api.gbif.org/v1/species/7301028/distributions?limit=200"
+      },
+      {
+        "id": "s5",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "habitat": [
+        "s2",
+        "s3"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s2",
+        "s3"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s5"
+      ],
+      "planting": [
+        "s1",
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "identity/name: book name Scabiosa graminifolia; POWO/WFO/GBIF accept Lomelosia graminifolia (data/plants.json already shows it). RHS still files it under Scabiosa graminifolia (marked 'Synonym'); Info Flora and FloraVeg use Lomelosia graminifolia.",
+      "bloomMonths: no Colorado or US source found. June-August from Info Flora/Flora Helvetica ('6-8', Switzerland); FloraVeg says May-August; RHS says summer.",
+      "soilPreferences.texture: sandy and loamy from RHS (chalk, loam, sand); rocky/gravelly added from its wild habitat (rock slopes on dolomite, Info Flora; rock and scree, FloraVeg), not from a garden source.",
+      "soilPreferences.fertility: left null. No garden source states fertility; FloraVeg rates the wild habitat 'Oligotrophic' (nutrient indicator 2), which suggests lean soil.",
+      "cold hardiness (notes): RHS rates it H4 (-10 to -5 C) and says to protect it from winter wet, which is marginal for Front Range winters on paper; the book lists it as a Front Range dry-garden plant. No Colorado hardiness source found.",
+      "plantingMethods: transplant-seedling only (Plant Select/DBG 1-qt perennials). RHS lists seed, division and basal cuttings as propagation but gives no sowing season.",
+      "fallColor: false because RHS calls it evergreen with green/grey/silver foliage in all four seasons."
+    ],
+    "notApplicable": [],
+    "notes": "Caprifoliaceae (formerly Dipsacaceae). Clump-forming evergreen perennial/chamaephyte, 10-50 cm, with tufts of narrow, silky, silvery-green grass-like leaves and solitary lilac to violet pincushion flower heads 3-4.5 cm across on stiff, slender, unbranched stems (RHS; Flora Helvetica via Info Flora). RHS: H4; time to maturity 2-5 years; deadhead to prolong flowering, cut down stems in autumn; generally pest- and disease-free; suggested for cottage gardens, wildflower meadows and wildlife gardens. Rare in Switzerland (southern Ticino), where it is Red-Listed as Vulnerable (Info Flora). Weed status: none found. Japanese beetle: not on any reference list. Self-check: re-opened Info Flora (s2): flowering period '6-8', habitat 'Felshänge, auf Dolomit / kollin-montan / Südliches TI' (matches bloomMonths and habitat). Also re-read RHS (s1): 'Grow in well-drained, neutral to slightly alkaline soil in full sun and protect from winter wet', H4, evergreen, 'Plant Range S Europe'. Confirmed."
+  },
+  "scabiosa-ochroleuca": {
+    "researchScope": "species",
+    "nativeRange": "Central and eastern Europe through Russia, the Caucasus and Turkey to Siberia, Kazakhstan, Mongolia and Xinjiang (WCVP distribution via GBIF; Cambridge University Botanic Garden: 'A native of Europe, Russia and Turkey'; native in Czechia per Pladias). Not native to Colorado or North America: WCVP records it as introduced in Massachusetts, and GRIIS-US (from USDA PLANTS, symbol SCOC3) lists it as present in the conterminous US.",
+    "habitat": [
+      "dry and semi-dry calcareous grassland and steppe, including rocky steppic grassland on chalk outcrops (FloraVeg/Pladias EUNIS habitats)",
+      "low steppic scrub and thermophilous forest fringes (FloraVeg/Pladias)",
+      "sparsely vegetated rock and scree; open pine forest (FloraVeg/Pladias)",
+      "mesic oat-grass meadows (Pladias, Czech habitat optimum)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "RHS 'Plants for Pollinators' (pollen/nectar particularly beneficial to bees, butterflies and hoverflies); Cambridge University Botanic Garden grows it in its Bee Borders as 'a good plant for attracting pollinators'; Utah's Conservation Garden Park marks 'Lemon Sorbet' a 'Pollinator Favorite'. Insect-pollinated (Pladias). No larval-host data found.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Well-drained (RHS); 'thrives in well-drained, open situations' (Cambridge University Botanic Garden). Wild habitat is dry (FloraVeg).",
+      "pH": "Alkaline or neutral (RHS; RHS soil types include chalk); neutral to alkaline (Cambridge). Wild populations are mostly on calcium-rich, alkaline substrate (FloraVeg/Pladias).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "RHS: 'Grows best in well-drained fertile soil, preferably alkaline, in full sun.' Front Range xeric beds: lean, well-drained soil; no organic matter or wood mulch; amend with squeegee/crushed granite and mulch with 1-2 in. of squeegee (Plant Select/DBG, general guidance).",
+      "watering": "Utah's Conservation Garden Park (cultivar 'Lemon Sorbet'): moderate irrigation, 1/2 in. every 7-10 days; 'Do not overwater.' Front Range establishment ~1-2 in. per month depending on water zone (Plant Select/DBG, general).",
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plants: Scabiosa columbaria subsp. ochroleuca (syn. Scabiosa ochroleuca), pale yellow scabious",
+        "url": "https://www.rhs.org.uk/plants/68299/scabiosa-columbaria-subsp-ochroleuca/details"
+      },
+      {
+        "id": "s2",
+        "title": "Cambridge University Botanic Garden plant list: Scabiosa ochroleuca",
+        "url": "https://www.botanic.cam.ac.uk/the-garden/plant-list/scabiosa-ochroleuca/"
+      },
+      {
+        "id": "s3",
+        "title": "FloraVeg.EU factsheet (Pladias data): Scabiosa ochroleuca (PDF export)",
+        "url": "https://floraveg.eu/factsheet/default/130594"
+      },
+      {
+        "id": "s4",
+        "title": "Pladias - Database of the Czech Flora and Vegetation: Scabiosa ochroleuca factsheet (Czech PDF)",
+        "url": "https://pladias.cz/en/factsheet/default/4335"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF species API, distributions for Scabiosa ochroleuca (WCVP, GRIIS-US and other checklists)",
+        "url": "https://api.gbif.org/v1/species/2888806/distributions?limit=200"
+      },
+      {
+        "id": "s6",
+        "title": "Jordan Valley Water Conservancy District, Conservation Garden Park (Utah): Lemon Sorbet Pincushion Flower, Scabiosa ochroleuca 'Lemon Sorbet'",
+        "url": "https://conservationgardenpark.jvwcd.gov/plants/453/lemon-sorbet-pincushion-flower"
+      },
+      {
+        "id": "s7",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "Colorado Department of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (county-hosted copy)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      },
+      {
+        "id": "s9",
+        "title": "Colorado Dept. of Agriculture, proposed 2023 amendments to 8 CCR 1206-2 (Noxious Weed Act rules), with statement of basis",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "habitat": [
+        "s3",
+        "s4"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s3",
+        "s6"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2",
+        "s6"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2",
+        "s4",
+        "s6"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s7"
+      ],
+      "planting": [
+        "s1",
+        "s6",
+        "s7"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: no Colorado source found. June-September combines FloraVeg (Europe, 'June-September') and Utah's Conservation Garden Park ('Jun - Aug', cultivar 'Lemon Sorbet', which says flowers run 'starting in spring and lasting through fall'); Pladias (Czechia) says July-September; RHS says summer.",
+      "noxious status (notes): not on Colorado's noxious weed lists A, B, C or Watch List (CDA list effective June 2020); the 2023 rule changes added only yellow flag iris (List A) and Siberian elm and tree of heaven (List C). The current CDA species page (ag.colorado.gov) returned 403, and USDA PLANTS (which carries state noxious listings) was down, so other states' lists were not checked directly. No US noxious or invasive listing turned up in searches. In the US it is recorded only as introduced/present (WCVP: Massachusetts; GRIIS-US: conterminous US, sourced from USDA PLANTS).",
+      "soilPreferences.fertility: left null. Garden sources say fertile soil (RHS 'well-drained fertile soil'; Utah Conservation Garden Park 'fertile, well-drained soils'), but wild populations are on nutrient-poor ground (FloraVeg 'Oligotrophic'; Pladias nutrient indicator 3).",
+      "plantingMethods: transplant-seedling only (Plant Select/DBG 1-qt perennials). RHS: 'Propagate by seed in autumn or by basal cuttings in spring'; whether autumn sowing in place works on the Front Range (and whether seed needs cold) was not found, so direct-seed-fall was not added.",
+      "identity: RHS treats it as Scabiosa columbaria subsp. ochroleuca (S. ochroleuca as synonym); POWO, WFO, USDA, ITIS, GBIF and SEINet accept S. ochroleuca (name_review). Pladias leaf data say evergreen, but RHS calls it deciduous; plants.json winterInterest is null.",
+      "fallColor: false because RHS lists the foliage as green/grey/silver in spring, summer and autumn (no autumn color)."
+    ],
+    "notApplicable": [],
+    "notes": "Caprifoliaceae (formerly Dipsacaceae). Clump-forming herbaceous perennial with narrow, toothed grey-green basal leaves and finely divided upper stem leaves; branching wiry stems to ~70 cm bear many pale/cream-yellow pincushion flower heads (RHS, Cambridge). RHS H5; time to maturity 1-2 years; cut back in autumn; generally pest- and disease-free; RHS 'Recommended for People & Planet' and suggested for gravel gardens, wildflower meadows and wildlife gardens. Utah's Conservation Garden Park grows 'Lemon Sorbet' (8-12 in. x 18 in., zones 5-9, full sun, moderate water) and advises removing spent blooms to promote rebloom. Wild plants are taprooted hemicryptophytes reproducing only by seed (Pladias). Weed status: not on Colorado's noxious weed list (CDA 2020 list; 2023 rule changes reviewed); introduced but not reported invasive in the US (see needsReview). Japanese beetle: not on any reference list. Self-check: re-read RHS (s1): 'Alkaline or Neutral', soil types 'Chalk, Loam, Sand', 'Plants for Pollinators', H5. Confirmed."
+  },
+  "schivereckia-podolica": {
+    "researchScope": "species",
+    "nativeRange": "Eastern Europe: a southeast-European / northern-Balkan subendemic with a disjunct range (Kagalo et al. 2018), in Romania, Ukraine (Podolian forest-steppe along the Dniester and its tributaries, plus scattered steppe sites in Odessa and Donetsk regions), Moldova and European Russia (Kagalo et al. 2018; Russian Wikipedia, flagged); Russian records reach east to the Volga (Samara) and the Urals (Plantarium photo records). Not native to Colorado or North America.",
+    "habitat": [
+      "limestone outcrops and crushed-limestone 'shelves' on steep canyon slopes (Kagalo et al. 2018, Podilski Tovtry, Ukraine)",
+      "gypsum and chalk outcrops and slopes (Kagalo et al. 2018; Plantarium records)",
+      "rocky foot of limestone massifs and stony steppe slopes (Samara region, Golovlev & Prokhorova 2014; Plantarium records)"
+    ],
+    "flowering": null,
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "rocky/gravelly"
+      ],
+      "drainage": null,
+      "pH": "Alkaline: calciphile, wild on limestone, chalk and gypsum (Kagalo et al. 2018).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "No species-specific source found. Front Range xeric perennial beds: lean, well-drained soil without organic matter or wood mulch; work ~3 in. of squeegee/crushed granite into the top 6 in. (or 50% squeegee in the backfill) and mulch with 1-2 in. of squeegee (Plant Select/DBG, general guidance).",
+      "watering": "No species-specific water rating found. Front Range establishment ~1 in. per month for dry/xeric plantings (Plant Select/DBG, general guidance).",
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Kagalo, Kolodiy & Lyubinska 2018, Protection status assessment, prospects and methods of conservation of species of Schivereckia (Draba s. l.; Brassicaceae) in Ukraine, Ukrainian Botanical Journal 75(2):169-178",
+        "url": "https://ukrbotj.co.ua/pdf/75/2/ukrbotj-2018-75-2-169.pdf"
+      },
+      {
+        "id": "s2",
+        "title": "Golovlev & Prokhorova 2014, Some additions concerning Schivereckia podolica in the Sorochinskie hills of Samara region (Vestnik SamGU), abstract",
+        "url": "https://geodesic.mathdoc.fr/item/VSGU_2014_7_a17/"
+      },
+      {
+        "id": "s3",
+        "title": "Plantarium (online plant guide): Schivereckia podolica, taxon page with dated, located photo records",
+        "url": "https://www.plantarium.ru/lang/en/page/view/item/34213.html"
+      },
+      {
+        "id": "s4",
+        "title": "Russian Wikipedia: Шиверекия подольская (Schivereckia podolica) - last-resort source, flagged",
+        "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B8%D0%B2%D0%B5%D1%80%D0%B5%D0%BA%D0%B8%D1%8F_%D0%BF%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F"
+      },
+      {
+        "id": "s5",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "GBIF species API: Draba hyperborea (key 3050460) distributions, the taxon GBIF maps Schivereckia podolica and Draba podolica to",
+        "url": "https://api.gbif.org/v1/species/3050460/distributions?limit=200"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "habitat": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "bloomMonths": [
+        "s2",
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1"
+      ],
+      "plantingMethods": [
+        "s5"
+      ],
+      "planting": [
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "identity/name (owner review pending): POWO/WFO accept Draba podolica (name_review); SEINet and the botanical literature used here (Kagalo et al. 2018, which places the genus in 'Draba s. l.'; the Samara paper; Plantarium; Russian Wikipedia) use Schivereckia podolica. GBIF maps both Schivereckia podolica and Draba podolica to Draba hyperborea (key 3050460), but WCVP's distribution for D. hyperborea is the North Pacific coast (Alaska, Aleutians, British Columbia, Kamchatka, Kurils, Magadan), while the Catalogue of Life row on the same GBIF record lists Romania, Ukraine and European Russia: GBIF has merged two unrelated taxa. Treat the GBIF synonymy as wrong. Kagalo et al. note that some authors split S. mutabilis from S. podolica, and they treat it as S. podolica s. l. Not renamed here.",
+      "flowering: left null. Russian Wikipedia (flagged) describes small white, sometimes pinkish flowers (petals 4-5 mm) in racemes over a grey-velvety plant; no horticultural source rates the flowers as showy. Owner may prefer 'showy' (it is grown as a spring-flowering rock-garden plant).",
+      "bloomMonths: April-May from wild populations (Samara: buds and first flowers mid-April, mass flowering end of April to early May, finished mid-May; occasional autumn reflowering in Oct-Nov 2013; Russian Wikipedia: April-May). No garden or Colorado source found.",
+      "soilPreferences: from wild habitat only (calciphile on limestone, chalk and gypsum outcrops, Kagalo et al. 2018); no garden soil source found.",
+      "plantingMethods/planting: category-level only (Plant Select/DBG general Front Range guidance: 1-qt perennials, lean amended soil). No horticultural page for this species was found (no RHS, MoBot, NCSU, Colorado Springs Utilities, Plant Select, DBG or Rock Garden Plants database card).",
+      "conservation (notes): protected or red-listed through much of its wild range (IUCN Red List, European Red List, Bern Convention Annex II, EU Habitats Directive Annex II, Red Data Books of Ukraine and Moldova, ten Russian regions; Kagalo et al. 2018), so garden plants should come from cultivated stock, not wild collection."
+    ],
+    "notApplicable": [],
+    "notes": "Brassicaceae. Small, grey-velvety (star-haired) perennial sub-shrub with a shallow taproot, basal rosettes of oblong-obovate leaves and branched stems 10-30 cm; small white (sometimes pinkish) 4-petalled flowers in racemes that lengthen in fruit, followed by small rounded pods (Russian Wikipedia, flagged). Ecology: chamaephyte, heliophyte, xeromesophyte, calciphile; considered a Tertiary relict; poor seed production and weak natural renewal in Ukraine (Kagalo et al. 2018). In Samara, fruits ripen in late May and seeds disperse from late June to early July (Golovlev & Prokhorova 2014). Protected across much of its range (see needsReview). Weed status: none found. Japanese beetle: not on any reference list. Self-check: re-opened the Samara abstract (s2): 'mass flowering takes place at the end of April-beginning of May, flowering finishes in the middle of May'. Matches bloomMonths [4, 5]."
+  }
+}
