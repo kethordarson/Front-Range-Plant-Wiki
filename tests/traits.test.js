@@ -464,3 +464,11 @@ test('plantsToCsv adds readable trait columns, "Not applicable", and missing pho
     assert.equal(unresearched[col], '', col);
   }
 });
+
+test('plant-bulb planting method has labels and is a filter value', async () => {
+  const { PLANTING_METHOD_VALUES } = await import('../js/filter.js');
+  const { PLANTING_METHOD_LABELS, PLANTING_METHOD_SHORT_LABELS } = await import('../js/format.js');
+  assert.ok(PLANTING_METHOD_VALUES.includes('plant-bulb'));
+  assert.equal(PLANTING_METHOD_LABELS['plant-bulb'], 'Plant bulbs, corms, or tubers');
+  assert.equal(PLANTING_METHOD_SHORT_LABELS['plant-bulb'].label, 'Plant bulbs/corms');
+});

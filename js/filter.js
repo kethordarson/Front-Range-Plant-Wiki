@@ -135,6 +135,7 @@ export const PLANTING_METHOD_VALUES = [
   'transplant-seedling',
   'direct-seed-spring',
   'direct-seed-fall',
+  'plant-bulb',
 ];
 export const SOIL_TEXTURE_VALUES = ['sandy', 'loamy', 'clay', 'rocky/gravelly'];
 

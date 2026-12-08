@@ -60,6 +60,7 @@ export const PLANTING_METHOD_LABELS = {
   'transplant-seedling': 'Transplant seedlings or plugs',
   'direct-seed-spring': 'Sow seed directly in spring/summer (no cold stratification)',
   'direct-seed-fall': 'Sow seed directly in fall/winter (needs cold stratification)',
+  'plant-bulb': 'Plant bulbs, corms, or tubers',
 };
 
 /** Compact planting-method labels (filters and chips), with an optional hint. */
@@ -68,6 +69,7 @@ export const PLANTING_METHOD_SHORT_LABELS = {
   'transplant-seedling': { label: 'Transplant (seedling/plug)' },
   'direct-seed-spring': { label: 'Sow in spring/summer', hint: 'no cold stratification' },
   'direct-seed-fall': { label: 'Sow in fall/winter', hint: 'cold stratification' },
+  'plant-bulb': { label: 'Plant bulbs/corms' },
 };
 
 /** Labels for gallery photo `stage` values. */

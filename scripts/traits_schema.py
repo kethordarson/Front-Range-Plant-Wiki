@@ -22,7 +22,7 @@ from typing import Any
 MONTHS = set(range(1, 13))
 FLOWERING = {"showy", "inconspicuous", "none"}
 GROWTH_RATES = {"fast", "medium", "slow"}
-PLANTING_METHODS = {"transplant-mature", "transplant-seedling", "direct-seed-spring", "direct-seed-fall"}
+PLANTING_METHODS = {"transplant-mature", "transplant-seedling", "direct-seed-spring", "direct-seed-fall", "plant-bulb"}
 SOIL_TEXTURES = {"sandy", "loamy", "clay", "rocky/gravelly"}
 FERTILITY = {"lean", "average", "rich"}
 SCOPES = {"species", "genus"}
