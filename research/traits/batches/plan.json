@@ -296,7 +296,7 @@
     "kochia-scoparia"
    ],
    "batch": "batch-14",
-   "status": "running",
+   "status": "merged",
    "natives": 0
   },
   {
@@ -396,7 +396,7 @@
     "coreopsis-verticillata"
    ],
    "batch": "batch-19",
-   "status": "pending",
+   "status": "running",
    "natives": 0
   },
   {

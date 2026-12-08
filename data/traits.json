@@ -2026,6 +2026,458 @@
     "notApplicable": [],
     "notes": "firstSeasonBloom: from seed (annual). TOXIC: milky latex sap causes contact dermatitis and eye damage; poisonous if eaten, keep from children and pets (NCSU, NPIN, Wild Ones). Self-seeds and 'can be weedy' (NCSU); 'opportunistically spreads by seed' (Wild Ones) - matches the book's 'Aggressive' flag. Deer and rabbit resistant (NCSU). Self-check: re-fetched NCSU (s2) and confirmed 'Growth Rate: Medium' and 'The blooms are seen from July to September'; re-read Wild Ones sheet (s3) - confirmed one month cold stratification and 'sow 3 weeks before the last frost'."
   },
+  "foeniculum-vulgare-purpureum": {
+    "researchScope": "species",
+    "nativeRange": "Southern Europe and the Mediterranean (NCSU; Utah State: 'native to the Mediterranean'; PFAF: S. Europe). Not native to Colorado; escapes gardens and naturalizes (NCSU); rated 'Moderate' invasive by Cal-IPC in California. Not on the Colorado noxious weed list (Lists A/B/C as amended 2023; 2017 Watch List).",
+    "habitat": [
+      "dry, stony, calcareous soils, most often near the sea (PFAF)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": null,
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Attracts bees, butterflies, pollinators and predatory/beneficial insects; larval host for swallowtail butterflies - NCSU shows bronze fennel stripped by swallowtail caterpillars (NCSU). Attracts butterflies (Oklahoma State). Insect-pollinated (PFAF).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Good drainage, moist or occasionally dry (NCSU); stem and root rot in poorly drained soils (NCSU). Drought tolerant once established (NCSU, PFAF).",
+      "pH": "Acid (<6.0) to alkaline (>8.0) (NCSU); PFAF: mildly acid to mildly alkaline; Utah State: pH 6.5-8 (written for Florence fennel).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-spring",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": "1/4 in. deep, 4-6 in. apart (Utah State; written mainly for Florence fennel).",
+      "amendment": "Not required - tolerates poor, clay and sandy soils (NCSU). Illinois and Utah State suggest organic matter/compost, mainly for bulbing Florence fennel; Front Range xeric guidance favours lean, well-drained soil (Plant Select/DBG, general).",
+      "watering": "Drought tolerant once established (NCSU). Utah State gives 1-2 in./week for Florence fennel and notes common fennel is more drought tolerant.",
+      "season": "Direct-sow in spring after frost is past (Illinois), with soil at 50-75 F; germinates in 7-10 days (Utah State). Front Range last frost is generally May 10-15 (CSU PlantTalk 1005). PFAF: autumn sowing in situ also works."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "ncsu",
+        "title": "NC State Extension Plant Toolbox: Foeniculum vulgare (incl. cultivar 'Purpureum')",
+        "url": "https://plants.ces.ncsu.edu/plants/foeniculum-vulgare/"
+      },
+      {
+        "id": "usu",
+        "title": "Utah State University Extension: Fennel in the Garden",
+        "url": "https://extension.usu.edu/yardandgarden/research/fennel-in-the-garden"
+      },
+      {
+        "id": "illinois",
+        "title": "University of Illinois Extension, Herb Gardening: Fennel",
+        "url": "https://extension.illinois.edu/herbs/fennel"
+      },
+      {
+        "id": "okstate",
+        "title": "Oklahoma State University Extension plant ID profile: Bronze fennel",
+        "url": "https://extension.okstate.edu/programs/plant-id/plant-profiles/bronze-fennel"
+      },
+      {
+        "id": "pfaf",
+        "title": "Plants For A Future database: Foeniculum vulgare",
+        "url": "https://pfaf.org/user/Plant.aspx?LatinName=Foeniculum+vulgare"
+      },
+      {
+        "id": "calipc",
+        "title": "California Invasive Plant Council: Foeniculum vulgare profile (Cal-IPC rating Moderate)",
+        "url": "https://www.cal-ipc.org/plants/profile/foeniculum-vulgare-profile/"
+      },
+      {
+        "id": "cda2023",
+        "title": "Colorado Dept. of Agriculture, Notice of rulemaking + amended 8 CCR 1206-2 (Noxious Weed Act rules) Parts 3-5, List C as adopted 16 Mar 2023, effective 15 May 2023 (Colorado Secretary of State)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "conps2017",
+        "title": "Colorado Noxious Weeds (including Watch List), effective March 31, 2017 - CDA list hosted by CoNPS",
+        "url": "https://conps.org/wp-content/uploads/2021/07/Colorado-Noxious-Weeds-including-Watch-List-effective-March-31-2017.pdf"
+      },
+      {
+        "id": "ps_flyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding (general)",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "pt1005",
+        "title": "CSU PlantTalk Colorado #1005 - Annuals",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "ncsu",
+        "usu",
+        "pfaf",
+        "calipc",
+        "cda2023",
+        "conps2017"
+      ],
+      "habitat": [
+        "pfaf"
+      ],
+      "flowering": [
+        "ncsu"
+      ],
+      "bloomMonths": [
+        "ncsu",
+        "illinois",
+        "pfaf"
+      ],
+      "grass": [
+        "ncsu"
+      ],
+      "beneficialInsects": [
+        "ncsu",
+        "okstate",
+        "pfaf"
+      ],
+      "insectsNote": [
+        "ncsu",
+        "okstate",
+        "pfaf"
+      ],
+      "soilPreferences": [
+        "ncsu",
+        "pfaf",
+        "usu"
+      ],
+      "plantingMethods": [
+        "illinois",
+        "pfaf",
+        "ncsu"
+      ],
+      "planting": [
+        "usu",
+        "illinois",
+        "ncsu",
+        "pfaf",
+        "ps_flyer",
+        "pt1005"
+      ]
+    },
+    "needsReview": [
+      "nativeRange (weed status): fennel is NOT on Colorado's state noxious weed list - absent from Lists A, B and C in 8 CCR 1206-2 as amended effective 15 May 2023, and from the 2017 list incl. its Watch List. The CDA website itself (ag.colorado.gov) returned 403, so a Watch List change after 2017 can't be ruled out. Elsewhere it is weedy: Cal-IPC rates it 'Moderate' in California (it adds that it is 'still unclear whether culinary varieties of fennel are invasive'); NCSU says it escapes gardens and advises removing spent flowers before seed forms.",
+      "bloomMonths: used Jun-Aug from NCSU ('bloom from June to August'); Illinois says flowers 'appear in late summer'; PFAF (UK) says Aug-Oct. No Colorado source.",
+      "scope: all data are for the species Foeniculum vulgare; 'Purpureum' (bronze fennel) is a bronze-leaved ornamental cultivar of it (NCSU, Illinois). NCSU treats it as a perennial hardy to zone 4a, so it may overwinter on the Front Range despite its Annual/Biennial listing; growthRate, firstSeasonBloom and seasonsToEstablish left null for lack of a source.",
+      "plantingMethods: Illinois says herb fennel is best direct-sown in spring after frost and 'does not transplant well due to its tap root'; PFAF adds autumn sowing in situ. Fall is listed second by timing only - no source says it needs cold stratification.",
+      "soilPreferences.fertility: NCSU says it does best in 'moist, organically rich, well-drained soils' yet lists 'Poor Soil' under resistance; PFAF says it succeeds in most soils and grows well in sandy soil. Left null.",
+      "planting.depth/watering: the Utah State figures are written mainly for Florence (bulb) fennel, var. azoricum, not ornamental bronze fennel."
+    ],
+    "notApplicable": [],
+    "notes": "Feathery, anise-scented bronze-purple foliage on 4-6 ft plants; flat umbels of tiny yellow flowers followed by aromatic seed (NCSU). Edible leaves, flowers and seed (NCSU, Illinois). Deer and drought resistant (NCSU). Self-seeds freely - deadhead before seed set to limit spread (NCSU; PFAF). Self-check: re-read the NCSU page: confirmed 'Country Or Region Of Origin: Southern Europe and the Mediterranean', 'Tiny yellow flowers ... bloom from June to August', soil textures Clay/High Organic Matter/Loam/Sand and the swallowtail larval-host note. Re-checked the 2023 CDA rule text: no Foeniculum on Lists A-C."
+  },
+  "ipomoea-purpurea": {
+    "researchScope": "species",
+    "nativeRange": "Mexico and Central America (NCSU); PFAF: Mexico to the West Indies. Not native to Colorado; naturalized in warm-temperate and subtropical regions worldwide and invasive in places (NCSU). Not on the Colorado noxious weed list (field bindweed, Convolvulus arvensis, is the List C morning-glory relative).",
+    "habitat": [
+      "scrub and waste places; stream banks and disturbed areas (PFAF)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      7,
+      8,
+      9
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": true,
+      "resistant": false
+    },
+    "hostsBirds": true,
+    "birdsNote": "Hummingbird nectar: NCSU lists hummingbirds among the wildlife it attracts. No seed or cover use documented.",
+    "beneficialInsects": true,
+    "insectsNote": "Attracts butterflies, pollinators and specialized bees; the genus Ipomoea supports the specialist bees Melitoma taurea and Cemolobus ipomoeae (NCSU; genus-level statement).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Moist but well-drained (NCSU: good drainage / moist). PFAF: prefers well-drained, moist soil.",
+      "pH": "NCSU: acid (<6.0) to neutral (6.0-8.0); PFAF: mildly acid, neutral and mildly alkaline.",
+      "fertility": "average"
+    },
+    "plantingMethods": [
+      "direct-seed-spring",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None specified beyond 'most moderately fertile, moist but well-drained soils' (NCSU).",
+      "watering": "Keep moist but well-drained (NCSU); keep the seedbed moist until emergence (CSU general annual seeding guidance).",
+      "season": "Best direct-seeded about 2 weeks before the average frost-free date, or start 4 weeks ahead indoors/cold frame (CSU Table 1); Front Range last frost is generally May 10-15 (CSU PlantTalk 1005). Pre-soak seed 12 h in warm water or scarify; seedlings resent root disturbance (PFAF)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "ncsu",
+        "title": "NC State Extension Plant Toolbox: Ipomoea purpurea",
+        "url": "https://plants.ces.ncsu.edu/plants/ipomoea-purpurea/"
+      },
+      {
+        "id": "csu_seed",
+        "title": "CSU Extension: Growing Annual Plants from Seed (Langelo, Feucht, Newman; reviewed Aug 2025), Table 1",
+        "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+      },
+      {
+        "id": "pfaf",
+        "title": "Plants For A Future database: Ipomoea purpurea",
+        "url": "https://pfaf.org/user/Plant.aspx?LatinName=Ipomoea+purpurea"
+      },
+      {
+        "id": "aphis",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook - 'Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding' (Secondary)",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "cda2023",
+        "title": "Colorado Dept. of Agriculture, Notice of rulemaking + amended 8 CCR 1206-2 (Noxious Weed Act rules) Parts 3-5, List C as adopted 16 Mar 2023, effective 15 May 2023 (Colorado Secretary of State)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "pt1005",
+        "title": "CSU PlantTalk Colorado #1005 - Annuals",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "ncsu",
+        "pfaf",
+        "cda2023"
+      ],
+      "habitat": [
+        "pfaf"
+      ],
+      "flowering": [
+        "ncsu"
+      ],
+      "bloomMonths": [
+        "pfaf",
+        "ncsu"
+      ],
+      "grass": [
+        "ncsu"
+      ],
+      "japaneseBeetle": [
+        "aphis"
+      ],
+      "hostsBirds": [
+        "ncsu"
+      ],
+      "birdsNote": [
+        "ncsu"
+      ],
+      "beneficialInsects": [
+        "ncsu"
+      ],
+      "insectsNote": [
+        "ncsu"
+      ],
+      "soilPreferences": [
+        "ncsu",
+        "pfaf"
+      ],
+      "plantingMethods": [
+        "csu_seed",
+        "ncsu",
+        "pfaf"
+      ],
+      "planting": [
+        "ncsu",
+        "csu_seed",
+        "pt1005",
+        "pfaf"
+      ],
+      "growthRate": [
+        "ncsu"
+      ],
+      "firstSeasonBloom": [
+        "ncsu"
+      ]
+    },
+    "needsReview": [
+      "japaneseBeetle: species-level listing - APHIS 'Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding', Secondary list, names 'Ipomoea purpurea' (common name 'Morning-glory'); attracts=true per the reference. National (eastern US) list, not a Colorado observation. resistant=false follows the reference summary.",
+      "bloomMonths: used Jul-Sep from PFAF; NCSU says it 'blooms continuously from early summer to fall'. No Colorado source gives months.",
+      "habitat: PFAF's habitat line (scrub, waste places, stream banks, disturbed areas) does not separate native from introduced occurrences.",
+      "planting/season: CSU Table 1 marks morning glory (with other '*' annuals) as best direct-seeded two weeks before the average frost-free date. PFAF says it is 'not very frost hardy' and is grown as a tender annual in temperate zones, so the CSU timing may need protection from a late frost.",
+      "nativeRange (weed status): NCSU tags it 'Weedy' and it self-seeds; not on Colorado's state noxious weed list (2023 Lists A-C). Seeds are toxic (NCSU: indole alkaloids; problem for cats, dogs and horses)."
+    ],
+    "notApplicable": [],
+    "notes": "firstSeasonBloom: from seed in the same season - a twining annual vine reaching 6-10 ft in one season that blooms early summer to fall (NCSU). Trumpet flowers open in the morning and close in the afternoon (NCSU). Seeds are poisonous (low severity; large amounts may cause hallucinations) (NCSU). Self-check: re-read the NCSU page: confirmed 'Country Or Region Of Origin: Mexico and Central America', 'Growth Rate: Rapid', 'Attracts: Butterflies, Hummingbirds, Pollinators, Specialized Bees'; re-checked the APHIS handbook text: 'Ipomoea purpurea' appears on the herbaceous susceptible (Secondary) list."
+  },
+  "kochia-scoparia": {
+    "researchScope": "species",
+    "nativeRange": "Eurasia (FEIS: 'of Eurasian origin'; NCSU: Europe, Asia); most likely originated in Central Asia, Kazakhstan to western China and Mongolia (Sukhorukov et al. 2019). Not native to Colorado: naturalized across the Great Plains and western US, including Colorado's shortgrass prairie (FEIS).",
+    "habitat": [
+      "disturbed areas, stony slopes or sands (Himalaya/Tibet, where rare - Sukhorukov et al. 2019)"
+    ],
+    "flowering": "inconspicuous",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "grass": false,
+    "fallColor": true,
+    "fallColorNote": "Feathery green foliage turns scarlet/red in fall (NCSU: 'Scarlet red fall color'); FEIS: 'turns red at the end of the growing season'.",
+    "japaneseBeetle": null,
+    "hostsBirds": true,
+    "birdsNote": "Seeds/forage and cover: FEIS (from a 1983 PIN database) rates its food value 'good' for upland game birds and small nongame birds in Utah and North Dakota, and cover value 'good' for both in UT/ND. Black-tailed prairie dogs eat the seed in Colorado.",
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": "Rated moderately good for erosion control and used as a quick, short-lived protective cover/soil stabilizer on disturbed and saline soils (mine spoils), letting other species establish; roots typically reach 6-8 ft (FEIS). Caveat: allelopathic to other plants (FEIS, NCSU).",
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Prefers moist, well-drained soil (NCSU) but is very drought tolerant (NCSU, FEIS); not tolerant of spring flooding (FEIS).",
+      "pH": "Often found on saline/alkaline soils (FEIS); very salt tolerant (NCSU).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": "Reproduces only by seed; seed has a 2-3 month dormancy and germinates early in spring; seedlings are frost tolerant (FEIS)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "ncsu",
+        "title": "NC State Extension Plant Toolbox: Bassia scoparia (previously Kochia scoparia)",
+        "url": "https://plants.ces.ncsu.edu/plants/bassia-scoparia/"
+      },
+      {
+        "id": "feis",
+        "title": "USDA Forest Service Fire Effects Information System (FEIS): Bassia scoparia",
+        "url": "https://www.fs.usda.gov/database/feis/plants/forb/bassco/all.html"
+      },
+      {
+        "id": "sukhorukov",
+        "title": "Sukhorukov, Liu & Kushunina 2019, Taxonomic revision of Chenopodiaceae in Himalaya and Tibet, PhytoKeys 116 - Bassia scoparia treatment (Plazi TreatmentBank)",
+        "url": "https://tb.plazi.org/GgServer/xhtml/BAFB123E2236E0EADFBAB0A65B340ED3"
+      },
+      {
+        "id": "cda2023",
+        "title": "Colorado Dept. of Agriculture, Notice of rulemaking + amended 8 CCR 1206-2 (Noxious Weed Act rules) Parts 3-5, List C as adopted 16 Mar 2023, effective 15 May 2023 (Colorado Secretary of State)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "conps2017",
+        "title": "Colorado Noxious Weeds (including Watch List), effective March 31, 2017 - CDA list hosted by CoNPS",
+        "url": "https://conps.org/wp-content/uploads/2021/07/Colorado-Noxious-Weeds-including-Watch-List-effective-March-31-2017.pdf"
+      },
+      {
+        "id": "larimer",
+        "title": "Larimer County (CO) Weed District: Troublesome Weeds list",
+        "url": "https://www.larimer.gov/naturalresources/weeds/list/troublesome"
+      },
+      {
+        "id": "weld",
+        "title": "Weld County (CO) Public Works: Weed Management",
+        "url": "https://www.weld.gov/Government/Departments/Public-Works/Weed-Management"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "feis",
+        "ncsu",
+        "sukhorukov"
+      ],
+      "habitat": [
+        "sukhorukov"
+      ],
+      "flowering": [
+        "ncsu"
+      ],
+      "bloomMonths": [
+        "feis"
+      ],
+      "grass": [
+        "ncsu"
+      ],
+      "fallColor": [
+        "ncsu",
+        "feis"
+      ],
+      "fallColorNote": [
+        "ncsu",
+        "feis"
+      ],
+      "hostsBirds": [
+        "feis"
+      ],
+      "birdsNote": [
+        "feis"
+      ],
+      "soilHealth": [
+        "feis",
+        "ncsu"
+      ],
+      "soilPreferences": [
+        "ncsu",
+        "feis"
+      ],
+      "plantingMethods": [
+        "feis",
+        "ncsu"
+      ],
+      "planting": [
+        "feis"
+      ],
+      "growthRate": [
+        "ncsu"
+      ],
+      "firstSeasonBloom": [
+        "feis",
+        "ncsu"
+      ]
+    },
+    "needsReview": [
+      "WEED STATUS / RECOMMEND AGAINST PLANTING: kochia is a serious weed of Colorado pastures, rangeland and roadsides. It spreads as a tumbleweed (one plant typically makes about 14,600 seeds and can exceed 50,000), is allelopathic and herbicide resistant, and can poison livestock (FEIS, NCSU; NCSU says 'this plant is problematic and alternatives should be considered'). Recommend it not be planted, and that the wiki show it as 'do not plant' rather than as a garden annual.",
+      "WEED STATUS (correction to the batch brief): kochia is NOT on Colorado's STATE noxious weed list. It is absent from Lists A, B and C in 8 CCR 1206-2 as amended effective 15 May 2023, and from the 2017 list including the Watch List. Larimer County lists it only under 'Troublesome Weeds' (management encouraged but not required). Weld County says kochia is not a noxious weed and is not covered by its weed code. The CDA website (ag.colorado.gov) returned 403, so a listing after 2023 can't be ruled out - please confirm with CDA.",
+      "habitat: the only native-range habitat found is Sukhorukov et al. (2019) for Himalaya/Tibet (disturbed areas, stony slopes, sands; rare), at the edge of its probable Central Asian origin. FEIS describes only its introduced North American habitat: fields, pastures, rangeland, waste places and roadsides, often on saline/alkaline soils, in Colorado shortgrass prairie and on Arkansas River floodplains.",
+      "flowering: 'inconspicuous' - NCSU: 'Inconspicuous stalkless petaless green flowers'; the ornamental value is the foliage and red fall color.",
+      "bloomMonths: FEIS gives Colorado Jun-Oct (Great Plains Jul-Oct); NCSU 'Summer'.",
+      "hostsBirds: the FEIS food/cover ratings come from a regional database for UT/WY/MT/ND, with no Colorado bird rating. Seeds are also eaten by prairie dogs, and pronghorn, deer and cattle graze it.",
+      "soilHealth: FEIS's erosion-control/revegetation value refers to reclamation of disturbed land. Its allelopathy and weediness make it a poor choice for garden soil improvement.",
+      "plantingMethods/planting: filled minimally and factually (seed only, germinates in early spring - FEIS; NCSU 'Recommended Propagation Strategy: Seed'). No source gives garden planting details, and planting is not recommended.",
+      "firstSeasonBloom: inferred from the annual life cycle (FEIS 'introduced, annual forb'; NCSU 'Annual')."
+    ],
+    "notApplicable": [],
+    "notes": "Known also as burningbush or summer cypress (NCSU, FEIS). Annual, 1-6 ft tall (FEIS). Columnar feathery plants break off at the base and tumble, spreading seed (NCSU, FEIS). Seed is short-lived in the soil (little seedbank viability, germinates or decays within about a year - FEIS). Grazing or mowing does not stop seed production (FEIS); in Larimer County 'mowing is only a temporary solution' (Larimer). NCSU suggests that if grown at all it be kept in a container. firstSeasonBloom: from seed in the same season (annual). Self-check: re-read FEIS and confirmed 'Colorado Jun-Oct' and 'Roots generally penetrate to depths of 6 to 8 feet'; re-read NCSU and confirmed 'Previously known as: Kochia scoparia', 'Growth Rate: Rapid', 'Deciduous Leaf Fall Color: Red/Burgundy'. Re-checked the 2023 CDA List C text (no Bassia/Kochia)."
+  },
   "clematis-ligusticifolia-c-orientalis-c-tangutica": {
     "researchScope": "species",
     "nativeRange": "C. ligusticifolia: western North America, British Columbia to Baja California, east to Alberta, the Dakotas, western Nebraska and New Mexico; native in Colorado (NPIN lists CO). C. orientalis: Eurasia - Afghanistan, Iran, Syria, Turkey, the Caucasus, Central Asia, western China (Gansu, Xinjiang), NW India, Pakistan and the Aegean (WA Noxious Weed Control Board, citing USDA ARS); introduced in Colorado, where it is a List B noxious weed. C. tangutica: central temperate Asia (NCSU); escapes cultivation and is naturalized in Canada (WA NWCB).",
@@ -21098,6 +21550,263 @@
     "notApplicable": [],
     "notes": "Current name Thymophylla tenuiloba; the book name Dyssodia tenuiloba is a synonym (NCSU 'Previously known as: Dyssodia tenuiloba, Hymenatherum tenuilobum'). Asteraceae. NCSU: annual, 6-12 in., many 1/2-in. yellow daisies over aromatic, thread-like foliage. Used as a border or groundcover annual. Bloom may decline in hot, humid climates; 'will self-sow in good conditions'. Tolerates drought and dry soil. Hardy only in zones 9-10. FNA (via SoRo): 'Annuals (rarely persisting)'. firstSeasonBloom: from seed (annual; Baker Creek 90-120 days to flower). Japanese beetle: not in japanese_beetle_reference.json, so null. Self-check: re-opened NCSU (s1) and confirmed Growth Rate 'Medium', Soil Texture 'Loam (Silt)'/'Sand', 'Good Drainage', and 'bloom summer to early fall ... native to Texas and Mexico'."
   },
+  "emilia-javanica": {
+    "researchScope": "species",
+    "nativeRange": "Researched as the garden tassel flower, Emilia coccinea: eastern and southern Africa - Sudan, Uganda, Kenya, eastern DR Congo, Burundi, Tanzania, Angola, Zambia, Zimbabwe, Mozambique (Useful Tropical Plants). Not native to Colorado or North America. (The genus as a whole is native to Africa, Asia and the Americas - NCSU.)",
+    "habitat": [
+      "roadsides, waste places and old cultivated land (a conspicuous weed there)",
+      "often common in dry country at low elevations; sea level to 2,000 m"
+    ],
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": null,
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Genus-level: tassel flowers are 'magnets for pollinators, esp. hoverflies, butterflies and skippers'; bees and butterflies attracted (NCSU Emilia genus page). Useful Tropical Plants: insect-pollinated.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay"
+      ],
+      "drainage": "Well-drained; succeeds in most well-drained soils in sun; ideal for hot dry areas and coastal soils (Useful Tropical Plants). NCSU (genus): good drainage / moist.",
+      "pH": null,
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": "Only just cover the seed (Useful Tropical Plants).",
+      "amendment": "None needed - plants flower better on nutritionally poor soils and make lush leafy growth at the expense of flowers on rich soils (Useful Tropical Plants). Consistent with Front Range lean, well-drained soil guidance (Plant Select/DBG, general).",
+      "watering": null,
+      "season": "Start under glass in early spring and plant out after the last frost, or sow outdoors in situ in mid-spring (Useful Tropical Plants). Front Range last frost is generally May 10-15 (CSU PlantTalk 1005)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "rhs",
+        "title": "RHS Plant Profile: Emilia coccinea (synonyms incl. 'Emilia javanica misapplied', 'Cacalia sagittata misapplied')",
+        "url": "https://www.rhs.org.uk/plants/65655/emilia-coccinea/details"
+      },
+      {
+        "id": "utp",
+        "title": "Useful Tropical Plants database (K. Fern): Emilia coccinea",
+        "url": "https://tropical.theferns.info/viewtropical.php?id=Emilia+coccinea"
+      },
+      {
+        "id": "ncsu_genus",
+        "title": "NC State Extension Plant Toolbox: Emilia (genus page, tassel flower)",
+        "url": "https://plants.ces.ncsu.edu/plants/emilia/"
+      },
+      {
+        "id": "finegardening",
+        "title": "Fine Gardening plant guide: Tassel flower (Emilia coccinea)",
+        "url": "https://www.finegardening.com/plant/tassel-flower-emilia-coccinea"
+      },
+      {
+        "id": "ps_flyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding (general)",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "pt1005",
+        "title": "CSU PlantTalk Colorado #1005 - Annuals",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "utp",
+        "ncsu_genus",
+        "rhs"
+      ],
+      "habitat": [
+        "utp"
+      ],
+      "flowering": [
+        "finegardening",
+        "ncsu_genus"
+      ],
+      "grass": [
+        "rhs"
+      ],
+      "beneficialInsects": [
+        "ncsu_genus",
+        "utp"
+      ],
+      "insectsNote": [
+        "ncsu_genus",
+        "utp"
+      ],
+      "soilPreferences": [
+        "utp",
+        "ncsu_genus"
+      ],
+      "plantingMethods": [
+        "utp"
+      ],
+      "planting": [
+        "utp",
+        "ps_flyer",
+        "pt1005"
+      ],
+      "growthRate": [
+        "ncsu_genus"
+      ],
+      "firstSeasonBloom": [
+        "utp",
+        "finegardening"
+      ]
+    },
+    "needsReview": [
+      "identity: researched the garden tassel flower Emilia coccinea (syn. E. sagittata), not Emilia javanica as written. RHS lists 'Emilia javanica misapplied' and 'Cacalia sagittata misapplied' as synonyms of E. coccinea, which supports the owner's suspicion; USDA PLANTS resolves 'Emilia javanica' to the weedy Asian E. sonchifolia var. javanica (EMSOJ). No record was renamed.",
+      "growthRate / insectsNote / soilPreferences.texture: from NCSU's Emilia GENUS page, which mainly describes the weedy E. sonchifolia and E. fosbergii (origin given as India, China and SE Asia) - not E. coccinea specifically.",
+      "bloomMonths: no source gives months (NCSU genus: 'Summer'; Fine Gardening: long-lasting flowers). Left null.",
+      "habitat: Useful Tropical Plants describes African wild habitat (roadsides, waste places, old cultivated land) - partly ruderal; it notes the plant has escaped and invaded natural habitats on some Pacific islands.",
+      "firstSeasonBloom: inferred from the annual habit (Useful Tropical Plants 'erect annual'; Fine Gardening 'annuals from the tropics'); no source states first-year bloom explicitly.",
+      "finegardening: magazine plant guide (affiliate-supported) used only for showy flowers and self-sowing."
+    ],
+    "notApplicable": [],
+    "notes": "Researched as Emilia coccinea (garden tassel flower). firstSeasonBloom: from seed in the same season (annual). Scarlet-orange 'pompon' flower heads on wiry stems over a basal rosette; good cut and dried flower; heat tolerant; occasionally self-sows in disturbed soil (Fine Gardening). Leaves eaten as a cooked vegetable in Africa (Useful Tropical Plants). Slugs can be a problem in wet conditions (UTP). Self-check: re-read the RHS profile and Useful Tropical Plants page: confirmed 'Emilia javanica misapplied' in the RHS synonym list and UTP's range list (Sudan ... Mozambique) and 'only just cover the seed'."
+  },
+  "erigeron-karvinskianus": {
+    "researchScope": "species",
+    "nativeRange": "Mexico to Venezuela (RHS); Mexico and tropical South America (invasoras.pt). Not native to Colorado or the US; naturalized/invasive in California, Hawaii, La Reunion, Portugal, Spain and New Zealand (invasoras.pt, GISD).",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": null,
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "On the RHS 'Plants for Pollinators' list (pollen/nectar particularly beneficial to bees, butterflies and hoverflies).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay"
+      ],
+      "drainage": "Well-drained (RHS); 'well-draining, even sandy or chalky soil' (UC Fresno). Drought tolerant once established but makes a bigger mound if not left dry for long periods in summer (RHS).",
+      "pH": "Acid, neutral or alkaline; tolerates chalk (RHS).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None required: grows in poor to fertile soils (RHS). Front Range general xeric guidance is lean, well-drained soil with inorganic amendment rather than organic matter (Plant Select/DBG, general).",
+      "watering": "Water well at planting (RHS general erigeron advice); very drought tolerant once established but looks better with some regular water in hot summers (UC Fresno; RHS).",
+      "season": "Plant in spring (RHS). On the Front Range, tender annuals go out after the last frost, generally May 10-15 (CSU PlantTalk 1005, general)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "rhs",
+        "title": "RHS Plant Profile: Erigeron karvinskianus (Mexican fleabane)",
+        "url": "https://www.rhs.org.uk/plants/32487/erigeron-karvinskianus/details"
+      },
+      {
+        "id": "rhs_howto",
+        "title": "RHS: How to grow erigeron",
+        "url": "https://www.rhs.org.uk/plants/erigeron/how-to-grow-erigeron"
+      },
+      {
+        "id": "ucanr",
+        "title": "UC Master Gardeners of Fresno County blog: May plant of the month - Santa Barbara daisy",
+        "url": "https://ucanr.edu/blog/fresno-gardening-green/article/may-plant-month-santa-barbara-daisy"
+      },
+      {
+        "id": "invasoras",
+        "title": "invasoras.pt (Portugal invasive plants): Erigeron karvinskianus",
+        "url": "https://www.invasoras.pt/en/invasive-plant/erigeron-karvinskianus"
+      },
+      {
+        "id": "gisd",
+        "title": "IUCN Global Invasive Species Database: Erigeron karvinskianus",
+        "url": "https://www.iucngisd.org/gisd/species.php?sc=1278"
+      },
+      {
+        "id": "ps_flyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding (general)",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "pt1005",
+        "title": "CSU PlantTalk Colorado #1005 - Annuals",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "rhs",
+        "invasoras",
+        "gisd"
+      ],
+      "flowering": [
+        "rhs"
+      ],
+      "bloomMonths": [
+        "rhs_howto",
+        "ucanr"
+      ],
+      "grass": [
+        "rhs"
+      ],
+      "beneficialInsects": [
+        "rhs"
+      ],
+      "insectsNote": [
+        "rhs"
+      ],
+      "soilPreferences": [
+        "rhs",
+        "ucanr"
+      ],
+      "plantingMethods": [
+        "rhs",
+        "rhs_howto"
+      ],
+      "planting": [
+        "rhs",
+        "rhs_howto",
+        "ucanr",
+        "ps_flyer",
+        "pt1005"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: no Colorado source. Used Jun-Oct from RHS 'blooming from early summer through to the first frosts' (UK) with the Front Range frost window; UC Fresno says 'spring through fall'; invasoras.pt (Portugal) Feb-Sep.",
+      "identity/hardiness: a perennial rated RHS H5 (-15 to -10 C) and 'hardy to about 20 degrees F' (UC Fresno) - colder than Front Range winters (zone 5b-6a), which fits its Annual/Biennial listing here. No Colorado source found on whether it overwinters or reseeds on the Front Range.",
+      "plantingMethods: RHS gives seed sown in pots in a cold frame in spring, then planting out; it also self-seeds prolifically and seedlings transplant in spring. No source covers direct sowing outdoors, so only transplant-seedling is listed.",
+      "soilPreferences.fertility: RHS says it 'grows well in a wide range of conditions, from poor to fertile soils', so left null. RHS's genus-level advice (native habitats dry grasslands/mountains; don't overfeed) suggests lean.",
+      "habitat: no source describing its native (Mexican/Central-South American) habitat was found; invasoras.pt describes only its invaded habitat in Portugal (walls, rock crevices, cobblestones).",
+      "notes: invasive in mild climates (GISD: 'one of the major invasive plants in Hawaii and La Reunion'); RHS warns it self-seeds prolifically."
+    ],
+    "notApplicable": [],
+    "notes": "Mat-forming, semi-evergreen perennial 10-50 cm tall with small daisies that open white and age to pinkish-purple (RHS). RHS Award of Garden Merit. Spreads by wind-dispersed seed and rhizomes (invasoras.pt, GISD). Suited to walls, paving cracks, rock and gravel gardens (RHS). Cut back in early spring; no need to deadhead (RHS); light shearing reduces seed spread (UC Fresno). Self-check: re-read the RHS profile: confirmed 'Plant Range Mexico to Venezuela', soil types 'Chalk, Loam, Sand, Clay', 'Well-drained', pH 'Acid or Alkaline or Neutral' and the Plants for Pollinators listing."
+  },
   "eriogonum-annuum": {
     "researchScope": "species",
     "nativeRange": "Great Plains of the central U.S.: Colorado, Kansas, Montana, Nebraska, New Mexico, the Dakotas, Oklahoma, Texas, Wyoming, and Chihuahua, Mexico (FNA). Native in Colorado, to ~7,500 ft (Wild Ones Front Range).",
@@ -21236,6 +21945,110 @@
     ],
     "notApplicable": [],
     "notes": "firstSeasonBloom: from seed (annual). Wild Ones: good for dried arrangements; reseeds. Grows up to 3 ft (Wild Ones) - FNA allows 5-20 dm. Livestock rarely eat it (Kansas Wildflowers). NCSU Plant Toolbox has no page (404). Self-check: re-fetched Kansas Wildflowers (s4) and confirmed 'Blooms: July, August, September' and habitat 'Dry, open, prairie slopes... on sandy or rocky soils'; re-read NPIN (s1) - confirmed 'Soil pH: Circumneutral (pH 6.8-7.2)', 'Sandy, Gravelly' and Xerces 'Special Value to Native Bees'."
+  },
+  "eryngium-giganteum": {
+    "researchScope": "species",
+    "nativeRange": "Caucasus and Turkey (RHS); Caucasus and Iran (Wikipedia). Not native to Colorado or North America.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": null,
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "On the RHS 'Plants for Pollinators' list (pollen/nectar particularly beneficial to bees, butterflies and hoverflies).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Dry, well-drained soil; protect from winter wet (RHS). Drought resistant (RHS). Susceptible to root rot (RHS).",
+      "pH": "Acid, neutral or alkaline (RHS).",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Sow on the surface of moist, well-drained seed compost and cover lightly with vermiculite (RHS).",
+      "amendment": "Poor to moderately fertile soil; no organic amendment needed (RHS). Matches Front Range lean, well-drained soil guidance with inorganic amendment (Plant Select/DBG, general).",
+      "watering": "Drought resistant once established (RHS). Front Range establishment of dry/xeric plants: about 1 in. of water per month (Plant Select/DBG, general).",
+      "season": "Germinate seed at 18-22 C (RHS), i.e. indoors on the Front Range, and plant out in spring. It 'seeds freely' (Beth Chatto)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": false,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "rhs",
+        "title": "RHS Plant Profile: Eryngium giganteum (Miss Willmott's ghost)",
+        "url": "https://www.rhs.org.uk/plants/6785/eryngium-giganteum/details"
+      },
+      {
+        "id": "wiki",
+        "title": "Wikipedia: Eryngium giganteum",
+        "url": "https://en.wikipedia.org/wiki/Eryngium_giganteum"
+      },
+      {
+        "id": "chatto",
+        "title": "Beth Chatto's Plants & Gardens (nursery): Eryngium giganteum",
+        "url": "https://www.bethchatto.co.uk/a-z-plants/eryngium-giganteum.htm"
+      },
+      {
+        "id": "ps_flyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding (general)",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "rhs",
+        "wiki"
+      ],
+      "flowering": [
+        "rhs",
+        "chatto"
+      ],
+      "grass": [
+        "rhs"
+      ],
+      "beneficialInsects": [
+        "rhs"
+      ],
+      "insectsNote": [
+        "rhs"
+      ],
+      "soilPreferences": [
+        "rhs"
+      ],
+      "plantingMethods": [
+        "rhs",
+        "chatto"
+      ],
+      "planting": [
+        "rhs",
+        "chatto",
+        "ps_flyer"
+      ],
+      "firstSeasonBloom": [
+        "rhs",
+        "wiki",
+        "chatto"
+      ]
+    },
+    "needsReview": [
+      "firstSeasonBloom: false is inferred from the biennial habit - RHS 'robust biennial or short-lived perennial'; Wikipedia 'usually dies after flowering and is therefore normally grown as a biennial'; Beth Chatto 'Biennial'. No source explicitly says it never flowers in its first year from seed.",
+      "bloomMonths: no source gives months - RHS 'summer'; Beth Chatto 'decorative from midsummer to the frosts' (includes the dried bracts). Left null; no Colorado source found.",
+      "plantingMethods: RHS gives warm germination (18-22 C) of seed sown on compost, i.e. start indoors and transplant; nothing found on direct sowing outdoors or on cold stratification. It self-seeds freely (RHS, Chatto), which shows outdoor germination does happen.",
+      "habitat: no source on its wild habitat in the Caucasus/Turkey was found (POWO and eFloras blocked).",
+      "chatto / wiki: Beth Chatto is a UK nursery page and Wikipedia a stub; used only for biennial habit, self-seeding and range, each corroborated by RHS."
+    ],
+    "notApplicable": [],
+    "notes": "firstSeasonBloom: biennial/monocarpic - rosette from seed in year 1, flowers in year 2 and usually dies. Cone-like heads of tiny blue flowers in a ruff of spiny silvery-grey bracts; to 0.5-1 m (RHS). Dries well and seeds freely (Beth Chatto); keep away from path edges because of the spines (RHS). RHS AGM. May get root rot and powdery mildew; slugs and snails (RHS). Self-check: re-read the RHS profile: confirmed 'Plant Range Caucasus, Turkey', 'Grow in dry, well-drained, poor to moderately fertile soil in full sun. Protect from winter wet', soil types 'Loam, Sand' and the 18-22 C sowing instruction."
   },
   "eschscholzia": {
     "researchScope": "genus",
@@ -21486,6 +22299,166 @@
     ],
     "notApplicable": [],
     "notes": "firstSeasonBloom: from seed (annual). Reseeds readily - allow seed to mature before mowing (NPIN). Drought, heat and salt tolerant (NCSU). White-tailed deer eat the leaves (USDA); NPIN deer resistance 'Moderate'. Not on any Japanese beetle list (Gaillardia absent from the reference). Self-check: re-fetched NPIN (s1) and confirmed 'Bloom Time: May, Jun, Jul, Aug', 'good drainage is the only requirement' and 'Rich soils will produce large, floppy plants'; re-read USDA (s3) - confirmed 'Plant seed 1/8 to 1/4 inch deep' and 'Plant in late fall or spring'."
+  },
+  "gazania-rigens": {
+    "researchScope": "species",
+    "nativeRange": "Coastal southern Africa (NCSU: 'Coastal areas of southern Africa'; TTU: South Africa). Naturalized in Mediterranean areas, New Zealand and Australia (NCSU); a garden escape in Victoria, Australia (VicFlora). Not native to Colorado - grown there as a half-hardy annual (CSU).",
+    "habitat": [
+      "coastal areas of southern Africa (NCSU)",
+      "coastal dunes and rocky outcrops along beaches (Fernkloof Nature Reserve, for var. uniflora)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": null,
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Attracts bees and butterflies; listed for pollinator gardens (NCSU).",
+    "soilHealth": "Erosion control in dry areas when planted as a ground cover (UF/IFAS FPS-225, Gazania spp. grown as a perennial in Florida).",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Very well-drained (Illinois); prefers sandy to average well-drained soil, let it dry between waterings - overwatering causes root rot (NCSU); poorly drained soil promotes disease (UF).",
+      "pH": "Acid to neutral (NCSU: <6.0 and 6.0-8.0); UF lists acidic and alkaline tolerance for Gazania spp.",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None needed: best in very well-drained, low-fertility soil (Illinois) and tolerant of poor soils (NCSU). For xeric beds Plant Select/DBG advise inorganic amendment (squeegee) rather than organic matter (general Front Range guidance).",
+      "watering": "Low: CSU puts gazania among Front Range annuals needing only 1/4-1/2 in. of extra water per week; let soil dry between waterings (NCSU).",
+      "season": "Set out after the last spring frost - most annuals are planted then, and on the Front Range it is generally May 10-15 (CSU PlantTalk 1005). CSU rates it half-hardy."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "csu_xeri",
+        "title": "CSU Extension fact sheet: Xeriscaping: Perennials and Annual Flowers (Klett, Wilson, Feucht; reviewed Jan 2026) - annuals table",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+      },
+      {
+        "id": "pt1005",
+        "title": "CSU PlantTalk Colorado #1005 - Annuals",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "ncsu",
+        "title": "NC State Extension Plant Toolbox: Gazania rigens",
+        "url": "https://plants.ces.ncsu.edu/plants/gazania-rigens/"
+      },
+      {
+        "id": "illinois",
+        "title": "University of Illinois Extension, Flowers: Gazania (Gazania rigens)",
+        "url": "https://extension.illinois.edu/flowers/gazania"
+      },
+      {
+        "id": "uf",
+        "title": "UF/IFAS Extension FPS-225: Gazania spp. (Gilman et al., rev. Oct 2023)",
+        "url": "https://edis.ifas.ufl.edu/publication/FP225/pdf"
+      },
+      {
+        "id": "ttu",
+        "title": "Texas Tech University Plant Database: Gazania rigens",
+        "url": "https://www.depts.ttu.edu/plantresources/Pages/directories/landscape-info-sheets/herbaceous-info/Gazania_rigens.php"
+      },
+      {
+        "id": "vicflora",
+        "title": "VicFlora (Royal Botanic Gardens Victoria): Gazania rigens",
+        "url": "https://vicflora.rbg.vic.gov.au/flora/taxon/57fa6101-1daa-4512-a962-4170b505c47b"
+      },
+      {
+        "id": "fernkloof",
+        "title": "Fernkloof Nature Reserve (Hermanus, South Africa) plant list: Gazania rigens var. uniflora",
+        "url": "https://www.fernkloof.org.za/index.php/all-plants/plant-families/item/gazania-rigens-var-uniflora"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "ncsu",
+        "ttu",
+        "vicflora",
+        "csu_xeri"
+      ],
+      "habitat": [
+        "ncsu",
+        "fernkloof"
+      ],
+      "flowering": [
+        "ncsu",
+        "illinois"
+      ],
+      "bloomMonths": [
+        "csu_xeri",
+        "illinois"
+      ],
+      "grass": [
+        "ncsu"
+      ],
+      "beneficialInsects": [
+        "ncsu"
+      ],
+      "insectsNote": [
+        "ncsu"
+      ],
+      "soilHealth": [
+        "uf"
+      ],
+      "soilPreferences": [
+        "ncsu",
+        "illinois",
+        "uf"
+      ],
+      "plantingMethods": [
+        "ncsu",
+        "ttu",
+        "csu_xeri"
+      ],
+      "planting": [
+        "illinois",
+        "ncsu",
+        "psflyer",
+        "csu_xeri",
+        "pt1005"
+      ],
+      "growthRate": [
+        "ncsu"
+      ],
+      "firstSeasonBloom": [
+        "csu_xeri",
+        "illinois"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: CSU (Front Range annuals table) and Illinois both say Jun-Oct; NCSU lists spring through fall (North Carolina) and TTU summer-fall. Used CSU.",
+      "habitat: no species-level native habitat found (SANBI PlantZAfrica returned 403). The dune and rocky-outcrop habitat comes from a South African reserve page for var. uniflora only.",
+      "soilHealth: the erosion-control claim is UF/IFAS's, for Gazania spp. used as a perennial ground cover in Florida. As a Front Range annual the benefit would last one season at most. Owner may prefer null.",
+      "soilPreferences: NCSU lists loam/sand/shallow rocky and acid-neutral pH. UF (genus-level) adds clay and alkaline tolerance. Clay was left out of texture. Fertility is 'lean' from Illinois 'low in fertility' and NCSU 'tolerant of poor soils'; UF notes good soil gives the best growth.",
+      "plantingMethods: transplant-seedling means nursery bedding plants set out after frost. NCSU and TTU list seed (and cuttings or division) for propagation, but no non-nursery source covers direct outdoor sowing in Colorado, so direct-seed-spring was left out.",
+      "planting: no source for transplant depth; depth left null."
+    ],
+    "notApplicable": [],
+    "notes": "firstSeasonBloom: from transplants - grown as an annual and blooms Jun-Oct the year it is planted (CSU, Illinois). Perennial only in USDA zones 9-11 (NCSU, TTU). Flowers close at night and on cloudy days; deadhead for continued bloom (NCSU, UF). Identity: this is not the Plant Select hardy gazania (Gazania linearis 'Colorado Gold'), which CSU lists separately as a perennial. No source documents bird use (hostsBirds null). Self-check: re-fetched the CSU xeriscaping page and confirmed 'Gazania rigens ... Sun ... Jun-Oct ... 8-10\" ... Half-hardy' in the 1/4-1/2 in. water group."
   },
   "gilia-ipomopsis": {
     "researchScope": "genus",
@@ -21781,6 +22754,250 @@
     "notApplicable": [],
     "notes": "Onagraceae (GBIF). NCSU genus page: 40 species; 2-3 ft; named for William Clark; common name 'farewell-to-spring' because they bloom at the end of the wildflower season; space 8-10 in.; allow to dry between waterings; flowers white, pink or red, often spotted. USask: blooms up to two months and 'extremely showy'. Self-check: re-read the NCSU genus page (s2) and confirmed 'Seeds can be sown lightly on the surface as they need light to germinate' and 'requires excellent soil drainage'."
   },
+  "gomphrena-globosa": {
+    "researchScope": "species",
+    "nativeRange": "Mexico to Brazil (NCSU). NCSU's native list: Bolivia, Brazil, Colombia, Ecuador, Guatemala, Guyana, Honduras, Mexico, Nicaragua and Panama. Introduced in several U.S. states (AL, AR, HI, LA, MD, NJ, NY, PA, SC, TX, VA - not Colorado) and widely elsewhere. Not native to Colorado; grown as a tender annual (CSU).",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": null,
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Attracts butterflies, bees and other beneficial insects (NCSU wildlife value).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Well-drained; tolerates occasionally dry soil and is drought tolerant once established (NCSU). Illinois: moist, well-drained, watering only in long dry spells.",
+      "pH": "NCSU lists acid (<6.0) and describes 'fertile, acidic soil'. No source addresses alkaline soils.",
+      "fertility": "average"
+    },
+    "plantingMethods": [
+      "direct-seed-spring",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Cover with fine soil to the seed-packet depth, generally no more than 4x the seed's diameter (CSU general annual seeding guidance). Sow generously - germination can be low (NCSU).",
+      "amendment": "Spade new beds 6-10 in. deep and add organic matter only if a soil test calls for it (CSU general annual guidance). Average garden soil is fine (Illinois).",
+      "watering": "Keep the seedbed moist until emergence (CSU general). Once growing, it needs only 1/4-1/2 in. of extra water per week on the Front Range (CSU xeriscaping table); drought tolerant (NCSU, Illinois).",
+      "season": "Direct-sow about 2 weeks before the average frost-free date, or start 4 weeks ahead indoors or in a cold frame (CSU Table 1; NCSU says 6-8 weeks indoors). Front Range last frost is generally May 10-15 (CSU PlantTalk 1005)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "csu_xeri",
+        "title": "CSU Extension fact sheet: Xeriscaping: Perennials and Annual Flowers (Klett, Wilson, Feucht; reviewed Jan 2026) - annuals table",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+      },
+      {
+        "id": "csu_seed",
+        "title": "CSU Extension: Growing Annual Plants from Seed (Langelo, Feucht, Newman; reviewed Aug 2025)",
+        "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+      },
+      {
+        "id": "pt1005",
+        "title": "CSU PlantTalk Colorado #1005 - Annuals",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+      },
+      {
+        "id": "pt1909",
+        "title": "CSU PlantTalk Colorado #1909 - Xeriscape Annuals & Perennials",
+        "url": "https://planttalk.colostate.edu/topics/water-wise-xeriscape/1909-xeriscape-annuals-perennials/"
+      },
+      {
+        "id": "ncsu",
+        "title": "NC State Extension Plant Toolbox: Gomphrena globosa",
+        "url": "https://plants.ces.ncsu.edu/plants/gomphrena-globosa/"
+      },
+      {
+        "id": "illinois",
+        "title": "University of Illinois Extension, Flowers: Gomphrena (Gomphrena globosa)",
+        "url": "https://extension.illinois.edu/flowers/gomphrena"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "ncsu",
+        "csu_xeri"
+      ],
+      "flowering": [
+        "ncsu"
+      ],
+      "bloomMonths": [
+        "csu_xeri",
+        "illinois",
+        "ncsu"
+      ],
+      "grass": [
+        "ncsu"
+      ],
+      "beneficialInsects": [
+        "ncsu"
+      ],
+      "insectsNote": [
+        "ncsu"
+      ],
+      "soilPreferences": [
+        "ncsu",
+        "illinois"
+      ],
+      "plantingMethods": [
+        "csu_seed",
+        "ncsu"
+      ],
+      "planting": [
+        "csu_seed",
+        "ncsu",
+        "illinois",
+        "csu_xeri",
+        "pt1005"
+      ],
+      "growthRate": [
+        "ncsu"
+      ],
+      "firstSeasonBloom": [
+        "ncsu",
+        "illinois",
+        "csu_xeri"
+      ]
+    },
+    "needsReview": [
+      "soilPreferences: fertility conflict - NCSU says it thrives in 'moist, well-drained, fertile, acidic soil', while Illinois says 'average garden soil'. Used average. pH: NCSU lists only acid (<6.0); no source tested alkaline Front Range soils.",
+      "plantingMethods: CSU Table 1 marks Gomphrena as best direct-seeded about 2 weeks before the average frost-free date, so direct-seed-spring is listed first. NCSU notes germination can be low and gives indoor starting (6-8 weeks), and bedding transplants are common, so transplant-seedling is second.",
+      "firstSeasonBloom: blooms the first summer from seed or transplant (summer annual, Jun-frost per NCSU/CSU), but Illinois notes it 'tends to come into flower late'."
+    ],
+    "notApplicable": [],
+    "notes": "firstSeasonBloom: from seed or spring transplants, the same season (annual). CSU PlantTalk 1909 names globe amaranth among the most reliable annuals for hot, dry exposures. Good cut and dried flower; deer avoid it (NCSU). Perennial only in zones 9-11 (NCSU). No source documents bird use (hostsBirds null); no native-habitat description found (habitat null). Self-check: re-fetched Illinois Extension and confirmed 'Bloom Season: June - October' and 'Full sun in average garden soil'. Also re-confirmed CSU xeriscaping row 'Gomphrena globosa ... Jun-Oct ... Tender'."
+  },
+  "gypsophila-elegans": {
+    "researchScope": "species",
+    "nativeRange": "Southern Ukraine to western and northern Iran (NCSU origin attribute); NCSU text: native to Asia and Europe. Not native to Colorado. Not on the 2017 Colorado noxious weed list, Watch List included (CoNPS copy); only G. paniculata (perennial baby's breath) is a Watch List species. NCSU warns this species can escape gardens.",
+    "habitat": [
+      "roadsides and other disturbed areas, mainly on sandy or rocky soils (NCSU; page does not say whether this is native or introduced range)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": null,
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Nectar-rich flowers attract bees and butterflies (NCSU); RHS 'Plants for Pollinators'.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Very well-drained; dislikes winter wet (RHS). Stem and root rot in too-wet conditions; tolerates occasionally dry soil and has moderate drought tolerance (NCSU).",
+      "pH": "Neutral to alkaline (NCSU: 6.0-8.0 and >8.0; RHS: 'preferably alkaline').",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": "Cover seed only lightly with soil (NCSU).",
+      "amendment": "Deep, light, preferably alkaline, very well-drained soil (RHS). New beds: spade 6-10 in. deep, organic matter only if a soil test calls for it (CSU general annual guidance).",
+      "watering": "Keep the seedbed moist until seedlings appear (CSU general); then water moderately - avoid wet soil, which causes stem and root rot (NCSU).",
+      "season": "Sow outdoors in spring; annual seed can usually be sown when trees begin to leaf out (CSU general annual guidance). Repeat sowings every 3-4 weeks until July extend the bloom season (NCSU)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "csu_seed",
+        "title": "CSU Extension: Growing Annual Plants from Seed (Langelo, Feucht, Newman; reviewed Aug 2025)",
+        "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+      },
+      {
+        "id": "ncsu",
+        "title": "NC State Extension Plant Toolbox: Gypsophila elegans",
+        "url": "https://plants.ces.ncsu.edu/plants/gypsophila-elegans/"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plant Profile: Gypsophila elegans (annual baby's breath)",
+        "url": "https://www.rhs.org.uk/plants/121180/gypsophila-elegans/details"
+      },
+      {
+        "id": "conps",
+        "title": "Colorado Native Plant Society copy of CDA 'Colorado Noxious Weeds (including Watch List), effective March 31, 2017'",
+        "url": "https://conps.org/wp-content/uploads/2021/07/Colorado-Noxious-Weeds-including-Watch-List-effective-March-31-2017.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "ncsu",
+        "conps"
+      ],
+      "habitat": [
+        "ncsu"
+      ],
+      "flowering": [
+        "ncsu",
+        "rhs"
+      ],
+      "grass": [
+        "ncsu"
+      ],
+      "beneficialInsects": [
+        "ncsu",
+        "rhs"
+      ],
+      "insectsNote": [
+        "ncsu",
+        "rhs"
+      ],
+      "soilPreferences": [
+        "ncsu",
+        "rhs"
+      ],
+      "plantingMethods": [
+        "ncsu",
+        "rhs"
+      ],
+      "planting": [
+        "ncsu",
+        "rhs",
+        "csu_seed"
+      ],
+      "growthRate": [
+        "ncsu"
+      ],
+      "firstSeasonBloom": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: left null. No source gives months: NCSU says spring to early summer (North Carolina, bloom-time attribute Spring/Summer), RHS says summer, and NCSU says successive sowings to July extend bloom. No Colorado source found.",
+      "nativeRange: the Colorado weed-list status comes from the 2017 list; the current CDA species pages (ag.colorado.gov) returned 403 and could not be checked. The record's statusNotes about G. paniculata on the Watch List is confirmed for 2017.",
+      "habitat: NCSU's 'roadsides and other disturbed areas ... sandy or rocky soils' may describe introduced populations; no source for native-range habitat (POWO/eFloras not usable).",
+      "soilPreferences: NCSU texture also lists 'High Organic Matter'; RHS lists chalk, loam, sand and 'deep, light' soil. Fertility left null (no clear statement).",
+      "plantingMethods: only seed propagation is documented (NCSU, RHS); direct spring sowing with successive sowings is the method NCSU describes. No source on transplanting or fall sowing."
+    ],
+    "notApplicable": [],
+    "notes": "firstSeasonBloom: from seed in the same season (annual; RHS 'time to maturity 1 year'; NCSU 'grow quickly from seed'). Good cut and dried flower; deer resistant (NCSU). Cut back after flowering for a second flush (RHS). No source documents bird use (hostsBirds null). Self-check: re-fetched NCSU and confirmed 'Growth Rate: Rapid' and the bloom-time attributes Spring/Summer (still no months)."
+  },
   "helipterum": {
     "researchScope": "genus",
     "nativeRange": "Australia: Rhodanthe has 46 species, all endemic to Australia (PlantNET NSW Flora). Not native to Colorado.",
@@ -21866,6 +23083,408 @@
     ],
     "notApplicable": [],
     "notes": "Asteraceae (GBIF Rhodanthe). RHS genus: simple narrow leaves and 'daisy-like everlasting flowers in shades of pink, yellow and white, in summer'. RHS 'Pierrot': erect annual to 60 cm; propagate by seed. PlantNET: annual or perennial herbs with papery (scarious) involucral bracts. Self-check: re-read the PlantNET genus page (s5) and confirmed 'World: 46 species, endemic Australia.'"
+  },
+  "hunnemannia-fumariifolia": {
+    "researchScope": "species",
+    "nativeRange": "Mexico: Chihuahuan Desert of northern Mexico into central Mexico, plus one recently found population in a remote part of Big Bend National Park, Texas (NPIN). Mexican highlands (Cambridge University Botanic Garden). Not native to Colorado. Naturalized on Maui and Hawai'i Island (Plant Pono/HPWRA).",
+    "habitat": [
+      "stony, rocky terrain in the Mexican highlands (Cambridge University Botanic Garden)",
+      "Chihuahuan Desert (NPIN)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": null,
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Attracts butterflies (NPIN); attracts pollinators such as bees (Plant Pono/HPWRA).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "rocky/gravelly"
+      ],
+      "drainage": "Well-drained (Plant Pono/HPWRA; Gardening Know How). Drought tolerant; water sparingly (Gardening Know How).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-spring",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "Till several inches deep for the taproot (Gardening Know How). GKH also suggests working in organic matter, which conflicts with the lean-soil approach Plant Select/DBG recommend for xeric beds (general Front Range guidance).",
+      "watering": "Limited - drought tolerant (Gardening Know How).",
+      "season": "In cold-winter areas sow outdoors in spring once frost danger is past (Gardening Know How); Front Range last frost is generally May 10-15 (CSU PlantTalk 1005). Or start indoors in biodegradable pots 4-6 weeks before last frost - taprooted and hard to transplant (Gardening Know How, NPIN)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "pt1005",
+        "title": "CSU PlantTalk Colorado #1005 - Annuals",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "npin",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Hunnemannia fumariifolia",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=HUFU"
+      },
+      {
+        "id": "cam",
+        "title": "Cambridge University Botanic Garden plant list: Hunnemannia fumariifolia",
+        "url": "https://www.botanic.cam.ac.uk/the-garden/plant-list/hunnemannia-fumariifolia/"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plant Profile: Hunnemannia fumariifolia (Mexican tulip poppy)",
+        "url": "https://www.rhs.org.uk/plants/156626/hunnemannia-fumariifolia/details"
+      },
+      {
+        "id": "hpwra",
+        "title": "Plant Pono (Hawai'i-Pacific Weed Risk Assessment): Hunnemannia fumariifolia",
+        "url": "https://plantpono.org/hpwra/hunnemannia-fumariifolia/"
+      },
+      {
+        "id": "gkh",
+        "title": "Gardening Know How: Mexican Tulip Poppy Care (general gardening site, not extension)",
+        "url": "https://www.gardeningknowhow.com/ornamental/flowers/poppy/mexican-tulip-poppy-care.htm"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "npin",
+        "cam",
+        "hpwra"
+      ],
+      "habitat": [
+        "cam",
+        "npin"
+      ],
+      "flowering": [
+        "npin",
+        "cam",
+        "rhs"
+      ],
+      "grass": [
+        "npin"
+      ],
+      "beneficialInsects": [
+        "npin",
+        "hpwra"
+      ],
+      "insectsNote": [
+        "npin",
+        "hpwra"
+      ],
+      "soilPreferences": [
+        "cam",
+        "hpwra",
+        "gkh"
+      ],
+      "plantingMethods": [
+        "npin",
+        "gkh"
+      ],
+      "planting": [
+        "gkh",
+        "npin",
+        "psflyer",
+        "pt1005"
+      ],
+      "growthRate": [
+        "hpwra"
+      ],
+      "firstSeasonBloom": [
+        "hpwra",
+        "gkh"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: left null. NPIN gives Feb-Sep for wild Texas plants (mostly Feb-Mar in the Trans-Pecos). RHS (genus) says summer and early autumn; Gardening Know How says summer until frost. No Colorado source found.",
+      "nativeRange: NPIN's USDA status is 'L48 (I)', yet its text describes a possibly native Big Bend population; either way it is not native to Colorado.",
+      "planting: the cultivation details (spring sowing, deep tilling, organic matter, limited water) come only from Gardening Know How, a general gardening site and not extension (no extension source found). Its organic-matter advice conflicts with Plant Select/DBG lean-soil guidance for xeric plants. Seed depth: only nursery copy (Renee's Garden, 1/4 in.) was found, so depth was left null.",
+      "plantingMethods: NPIN says it self-seeds and germinates in late fall (Texas). In the Front Range a half-hardy perennial (RHS: perennial, often grown as annual) would likely not survive fall germination, so only spring sowing (GKH) and indoor starts in biodegradable pots are listed. NPIN and GKH both call it hard to transplant.",
+      "soilPreferences: texture is rocky/gravelly from the native habitat (Cambridge) only; no cultivation source gives texture, pH or fertility.",
+      "growthRate: 'fast' is from the Plant Pono/HPWRA description ('fast-growing annual or short-lived perennial'), a weed-risk site rather than a horticultural source."
+    ],
+    "notApplicable": [],
+    "notes": "firstSeasonBloom: from seed in the first year (HPWRA high-risk trait 'can flower and produce seed in first year'; GKH says flowers start in summer and run until frost). Monotypic genus (NPIN, Cambridge). Half-hardy perennial often grown as an annual (Cambridge, RHS). Weed risk: naturalized in Hawai'i, but HPWRA scores it low risk ('Pono Plant', score 3). No source documents bird use (hostsBirds null). Self-check: re-fetched NPIN and confirmed 'Bloom Time: Feb ... Sep', 'Bloom Notes: Flowering in the Trans-Pecos mostly in February and March' and 'Attracts: Butterflies'."
+  },
+  "iberis-umbellata": {
+    "researchScope": "species",
+    "nativeRange": "Mediterranean region, mainly along the coasts from Spain to Greece (NCSU; origin attribute 'Europe, Mediterranean'). Not native to Colorado.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": null,
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Pollinated by bees, moths and butterflies (NCSU wildlife value; attracts bees, butterflies, moths).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Requires well-drained soil; do not overwater (NCSU). RHS: moist but well-drained.",
+      "pH": "Acid to alkaline, including very alkaline soil (NCSU: <6.0 to >8.0); RHS: neutral to alkaline.",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "direct-seed-spring",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": "Cover with fine soil to the seed-packet depth, generally no more than 4x the seed's diameter (CSU general annual seeding guidance).",
+      "amendment": "None needed: tolerates poor and very alkaline soil (NCSU); RHS advises poor to moderately fertile soil.",
+      "watering": "Keep the seedbed moist until emergence (CSU general); after that, do not overwater (NCSU).",
+      "season": "Sow in spring after the last frost for summer flowers, or in fall for next year's crop (NCSU). Front Range last frost is generally May 10-15 (CSU PlantTalk 1005)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "csu_seed",
+        "title": "CSU Extension: Growing Annual Plants from Seed (Langelo, Feucht, Newman; reviewed Aug 2025)",
+        "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+      },
+      {
+        "id": "pt1005",
+        "title": "CSU PlantTalk Colorado #1005 - Annuals",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1005-annuals/"
+      },
+      {
+        "id": "ncsu",
+        "title": "NC State Extension Plant Toolbox: Iberis umbellata",
+        "url": "https://plants.ces.ncsu.edu/plants/iberis-umbellata/"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plant Profile: Iberis umbellata (garden candytuft)",
+        "url": "https://www.rhs.org.uk/plants/41031/iberis-umbellata/details"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "ncsu"
+      ],
+      "flowering": [
+        "ncsu",
+        "rhs"
+      ],
+      "bloomMonths": [
+        "ncsu",
+        "rhs"
+      ],
+      "grass": [
+        "ncsu"
+      ],
+      "beneficialInsects": [
+        "ncsu"
+      ],
+      "insectsNote": [
+        "ncsu"
+      ],
+      "soilPreferences": [
+        "ncsu",
+        "rhs"
+      ],
+      "plantingMethods": [
+        "ncsu",
+        "rhs"
+      ],
+      "planting": [
+        "csu_seed",
+        "ncsu",
+        "rhs",
+        "pt1005"
+      ],
+      "growthRate": [
+        "ncsu"
+      ],
+      "firstSeasonBloom": [
+        "ncsu",
+        "rhs"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: May-Jun is from NCSU ('Flowers May through June', North Carolina); RHS says late spring and summer. No Colorado source. Spring sowing after the mid-May Front Range frost would likely push bloom into summer, so Jun-Aug may be more realistic locally. Unverified.",
+      "plantingMethods: spring sowing (NCSU, RHS) is listed first. NCSU also gives fall sowing 'for next year's crop', so direct-seed-fall is second, but no source says cold stratification is needed, and fall-sown seedlings surviving Front Range winters is unverified (RHS hardiness H4).",
+      "habitat: no native-habitat description found beyond NCSU's 'mainly along the coasts' of the Mediterranean; left null.",
+      "soilPreferences: fertility 'lean' is from RHS 'poor to moderately fertile' and NCSU 'Poor Soil' resistance."
+    ],
+    "notApplicable": [],
+    "notes": "firstSeasonBloom: from seed in the first season - NCSU says spring sowing gives summer flowers. Self-seeds (NCSU). Cut back after flowering (RHS). Identity: CSU's xeriscape table and Colorado water-wise lists name perennial candytuft (Iberis sempervirens), a different species - don't mix their data with this annual. No source documents bird use (hostsBirds null). Self-check: re-fetched NCSU and confirmed the flower description 'Flowers May through June'; growth rate 'Rapid' and soil attributes Clay/Loam/Sand match."
+  },
+  "kallstroemia-grandiflora": {
+    "researchScope": "species",
+    "nativeRange": "Desert Southwest U.S. and Mexico: southeastern California to western Texas and Mexico (NPIN; USA: AZ, CA, NM, TX). SEINet: southern CA, AZ, NM, southwestern TX, south to Mexico. Neither source lists Colorado; NOT native to Colorado (USDA status L48 native).",
+    "habitat": [
+      "sandy deserts, plains and mesas below 5,000 ft (NPIN)",
+      "desert flats on gravelly or sandy soils (SEINet)",
+      "desert scrub and grasslands; roadsides, sandy washes, flats, slopes, mesas and disturbed areas (U of Arizona Extension, Yavapai County)",
+      "disturbed sites, washes and swales in arid grasslands, mostly below 4,000 ft (ASU landscape plants)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      7,
+      8,
+      9
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": null,
+    "hostsBirds": true,
+    "birdsNote": "Seeds: 'Seeds are important dove and quail food' (NPIN); 'a favorite bird food, especially liked by doves' (NPIN). Cover: ASU says the low ground habitat of mass plantings attracts birds.",
+    "beneficialInsects": true,
+    "insectsNote": "Abundant pollen and nectar. Cazier & Linsley (1974) recorded 46 visiting species in 12 families in southern AZ/NM: 33 bees, 9 wasps, 2 butterflies, 2 flies. Pollinators include Perdita bees and large bees such as Protoxaea; honeybees rob nectar from under the flower.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Well-drained light soils, ideally in a swale that collects summer runoff (ASU).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-spring",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": "Scatter seed on the ground and lightly rake it in (ASU).",
+      "amendment": null,
+      "watering": "Very low water use (AMWUA). Germinates with summer (monsoon) rains; give light summer waterings if rains are sporadic (ASU, AMWUA).",
+      "season": "Sow late spring to early summer (ASU; AMWUA 'sow seeds in the spring'), or scatter seed from dead plants in late fall (ASU). Hard seed coat: scarify, or expect germination over several years (ASU, NPIN)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "npin",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Kallstroemia grandiflora",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=KAGR"
+      },
+      {
+        "id": "seinet",
+        "title": "SEINet (AZ/NM chapter): Kallstroemia grandiflora",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Kallstroemia%20grandiflora"
+      },
+      {
+        "id": "yavapai",
+        "title": "University of Arizona Cooperative Extension, Yavapai County Native and Naturalized Plants: Kallstroemia grandiflora",
+        "url": "https://yavapaiplants.extension.arizona.edu/kallstroemia-grandiflora"
+      },
+      {
+        "id": "asu",
+        "title": "Arizona State University (C.A. Martin) landscape plants: Kallstroemia grandiflora",
+        "url": "https://www.asu.edu/lib/camartin/plants/Plant%20html%20files/kallstroemiagrandiflora.html"
+      },
+      {
+        "id": "amwua",
+        "title": "Arizona Municipal Water Users Association plant database: Arizona Poppy",
+        "url": "https://www.amwua.org/plants/arizona-poppy"
+      },
+      {
+        "id": "cazier",
+        "title": "Cazier & Linsley 1974, Foraging behavior of some bees and wasps at Kallstroemia grandiflora flowers in southern Arizona and New Mexico. American Museum Novitates 2546",
+        "url": "https://www.archive.org/download/foragingbehavio2546cazi/foragingbehavio2546cazi_bw.pdf"
+      },
+      {
+        "id": "asdm",
+        "title": "Arizona-Sonora Desert Museum plant fact sheet: Summer Poppy",
+        "url": "https://www.desertmuseum.org/kids/oz/long-fact-sheets/Summer%20Poppy.php?print=y"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "npin",
+        "seinet"
+      ],
+      "habitat": [
+        "npin",
+        "seinet",
+        "yavapai",
+        "asu"
+      ],
+      "flowering": [
+        "npin",
+        "seinet"
+      ],
+      "bloomMonths": [
+        "npin",
+        "asu"
+      ],
+      "grass": [
+        "npin"
+      ],
+      "hostsBirds": [
+        "npin",
+        "asu"
+      ],
+      "birdsNote": [
+        "npin",
+        "asu"
+      ],
+      "beneficialInsects": [
+        "cazier"
+      ],
+      "insectsNote": [
+        "cazier"
+      ],
+      "soilPreferences": [
+        "seinet",
+        "npin",
+        "asu"
+      ],
+      "plantingMethods": [
+        "asu",
+        "amwua"
+      ],
+      "planting": [
+        "asu",
+        "amwua",
+        "npin"
+      ],
+      "growthRate": [
+        "amwua"
+      ],
+      "firstSeasonBloom": [
+        "npin",
+        "asdm"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: used NPIN Jul-Sep (ASU: August-September; Cazier & Linsley observed bloom Aug-Sep after summer rains). SEINet and U of A Yavapai give Feb-Sep for Arizona. No Colorado source; bloom depends on summer rain or irrigation.",
+      "nativeRange: Colorado absence rests on NPIN and SEINet state lists (AZ, CA, NM, TX). USDA PLANTS state data and the Colorado flora (Ackerfield) could not be checked (USDA API down; FNA returned 403). A web search suggests Colorado's only Kallstroemia is K. parviflora, but that page was not opened. ASU says it was introduced into California, while NPIN and SEINet treat CA as native range.",
+      "plantingMethods: spring/early-summer sowing (ASU, AMWUA) is listed first. ASU also describes scattering seed in late fall, so direct-seed-fall is second, but the barrier is a hard seed coat and wash-off inhibitors, not cold stratification (ASU, NPIN). Front Range performance is undocumented.",
+      "planting: all guidance is from Arizona (ASU, AMWUA); no Front Range source. No amendment guidance (ASU: soil 'tolerant').",
+      "growthRate: 'medium' is from AMWUA 'Moderate', the only source giving a rate."
+    ],
+    "notApplicable": [],
+    "notes": "firstSeasonBloom: from seed in the same season - it germinates with summer rains and completes its life cycle in a few months (NPIN; Desert Museum: germinates, flowers and dies within one year). Seeds may stay dormant for years (ASDM, NPIN). Spreads 2-5 ft (NPIN) - ASU says it is not for small spaces. Not a true poppy (Zygophyllaceae, creosote-bush family). Self-check: re-fetched NPIN and confirmed 'Bloom Time: Jul, Aug, Sep' and 'Use Wildlife: Seeds are important dove and quail food'."
   },
   "lavatera-trimestris": {
     "researchScope": "species",
