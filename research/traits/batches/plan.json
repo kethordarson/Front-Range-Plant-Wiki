@@ -138,7 +138,7 @@
     "brachycome-iberidifolia"
    ],
    "batch": "batch-07",
-   "status": "running",
+   "status": "merged",
    "natives": 7
   },
   {
@@ -162,7 +162,7 @@
     "arabis"
    ],
    "batch": "batch-08",
-   "status": "pending",
+   "status": "running",
    "natives": 16
   },
   {
@@ -185,7 +185,7 @@
     "gaillardia"
    ],
    "batch": "batch-09",
-   "status": "pending",
+   "status": "running",
    "natives": 16
   },
   {
