@@ -3,7 +3,7 @@
 
 Inputs (all optional, merged in this order; a plant may appear in only one file):
   research/traits/pilot.json
-  research/traits/batches/batch-*.json
+  research/traits/batches/batch-NN.json   (finished batches only; part files are ignored)
 
 Outputs:
   data/traits.json                  keyed by plant id, in plants.json order
@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -38,7 +39,8 @@ def input_files() -> list[Path]:
     pilot = RESEARCH_DIR / "pilot.json"
     if pilot.exists():
         files.append(pilot)
-    files.extend(sorted((RESEARCH_DIR / "batches").glob("batch-*.json")))
+    # Only finished batch files (batch-NN.json), never in-progress part files like batch-02.partB.json.
+    files.extend(sorted(f for f in (RESEARCH_DIR / "batches").glob("batch-*.json") if re.fullmatch(r"batch-\d+\.json", f.name)))
     return files
 
 
