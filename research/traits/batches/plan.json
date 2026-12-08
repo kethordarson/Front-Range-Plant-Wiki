@@ -162,7 +162,7 @@
     "arabis"
    ],
    "batch": "batch-08",
-   "status": "running",
+   "status": "merged",
    "natives": 16
   },
   {
@@ -296,7 +296,7 @@
     "kochia-scoparia"
    ],
    "batch": "batch-14",
-   "status": "pending",
+   "status": "running",
    "natives": 0
   },
   {

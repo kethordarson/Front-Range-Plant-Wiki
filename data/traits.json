@@ -2153,6 +2153,91 @@
     ],
     "notes": "NCSU genus page: ~300 species; 'small inconspicuous yellow-white flowers'. Grass=false: Asteraceae (GBIF; note: GBIF name-match on bare 'Artemisia' returns a bogus 'Artemisia spec' species record; add kingdom=Plantae+rank=GENUS or the author 'Artemisia L.'). Owner decision pending on genus-only handling; species-variable fields deliberately null. Self-check: re-fetched NCSU genus page (s1) - confirmed verbatim: flowers 'small inconspicuous', soils 'sunny, dry, infertile', 'will not tolerate wet soils'."
   },
+  "achillea": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Pollinators and butterflies: NCSU genus page ('Attracts Pollinators'; butterflies attracted; suited to pollinator gardens).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained: yarrows 'prefer full sun in well-drained soils'; 'Wet soils will cause root rot' (NCSU genus page).",
+      "pH": null,
+      "fertility": "lean"
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Achillea (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/achillea/"
+      },
+      {
+        "id": "s2",
+        "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+        "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Achillea millefolium (ACMI2)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=ACMI2"
+      },
+      {
+        "id": "s4",
+        "title": "GBIF Backbone match: Achillea (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Achillea&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1",
+        "s3"
+      ],
+      "grass": [
+        "s1",
+        "s4"
+      ],
+      "soilPreferences": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: species-variable fields left null. The native A. millefolium and the non-natives A. filipendulina, A. ptarmica and A. tomentosa differ in bloom period (CSU 7.405: hybrids June-Oct, A. millefolium June-Sept), height, spread and origin.",
+      "soilPreferences: drainage and lean fertility come from the NCSU genus description. A. ptarmica (sneezewort) is listed in this entry and was not checked; it may not share the dry-soil preference.",
+      "soilPreferences.fertility: 'lean' is inferred from NCSU's 'tolerate poor soil. Do not overfertilize or water'.",
+      "hostsBirds: left null. The NCSU genus page says 'Butterflies and songbirds are attracted' but names no food or shelter use.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "NCSU genus: spreads by seeds and rhizomes, 'some can be aggressive'; Growth Rate: Medium; deer and rabbit resistant; Flower Value To Gardener: Showy. CSU 7.405 rates Achillea hybrids and A. millefolium X (xeric) and good for cutting. NPIN marks A. millefolium 'Conspicuous Flowers: yes'. Grass=false: Asteraceae (GBIF). Self-check (2026-12-08): re-fetched NCSU Achillea genus page (s1): 'Do not overfertilize or water'; confirmed."
+  },
   "cerastium": {
     "researchScope": "genus",
     "nativeRange": null,
@@ -2579,6 +2664,108 @@
     "notApplicable": [],
     "notes": "Multi-species entry; values given only where they hold for all four species. Family Anacardiaceae; deciduous, colony-forming shrubs (R. typhina to small-tree size, 15-30 ft; R. trilobata often 3-6 ft). CSU 7.422 lists R. glabra (low-moderate water, plains-foothills) and R. trilobata (low water) as Colorado native shrubs. Crushed R. trilobata foliage smells unpleasant (skunkbush); R. aromatica leaves smell lemony (NCSU). firstSeasonBloom and seasonsToEstablish null (not documented). Self-check: re-read NCSU R. typhina (s8) - confirmed 'Growth Rate: Rapid', fall color 'Gold/Yellow, Orange, Red/Burgundy' and 'Resistance To Challenges: Drought, Erosion, Urban Conditions'; re-read CSU 7.422 row for R. trilobata ('3,500 - 9,000', 'orange to red fall color')."
   },
+  "agastache": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Hummingbird nectar: NCSU genus page ('Attracts pollinators and hummingbirds'); CSU 7.405 (A. rupestris 'favored by hummingbirds'); NPIN (A. foeniculum attracts hummingbirds).",
+    "beneficialInsects": true,
+    "insectsNote": "Pollinators: the NCSU genus page calls giant hyssops 'essential for a pollinator-friendly garden' (bee and butterfly friendly). NPIN: A. foeniculum is a nectar source and attracts butterflies.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained is essential: 'wet winter feet in poorly drained soil will do them in' (NCSU genus page). CSU 7.405: A. aurantiaca 'needs a well-drained site'.",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Agastache (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/agastache/"
+      },
+      {
+        "id": "s2",
+        "title": "CSU Extension Fact Sheet 7.405, Herbaceous Perennials (Table 1)",
+        "url": "https://extension.colostate.edu/resource/herbaceous-perennials/"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Agastache foeniculum (AGFO)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=AGFO"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Agastache urticifolia (AGUR)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=AGUR"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF Backbone match: Agastache (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Agastache&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "grass": [
+        "s1",
+        "s5"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2"
+      ],
+      "hostsBirds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "birdsNote": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s3"
+      ],
+      "insectsNote": [
+        "s1",
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: species-variable fields left null. The natives (A. urticifolia, A. foeniculum) and non-natives (A. rupestris, A. cana, A. rugosa) differ in bloom period (CSU 7.405: July-Sept for A. cana, A. rupestris and hybrids; NPIN: A. urticifolia Jun-Aug, A. foeniculum Jul-Aug), habitat and water needs (NPIN: A. urticifolia medium water, on open slopes in woods).",
+      "hostsBirds: hummingbird use is documented at genus level (NCSU) and for A. rupestris (CSU) and A. foeniculum (NPIN). It was not individually checked for A. urticifolia, A. cana or A. rugosa.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "NCSU genus: about 22 species, mostly North American; 'showy, fragrant, long-blooming perennials'; heat and drought tolerant; deer and rabbit resistant; Growth Rate: Medium. CSU 7.405 rates every Agastache it lists X (xeric) and most are Plant Select. NPIN marks A. foeniculum and A. urticifolia 'Conspicuous Flowers: yes'. Grass=false: Lamiaceae (GBIF). Self-check (2026-12-08): re-fetched NCSU Agastache genus page (s1): 'wet winter feet in poorly drained soil will do them in'; confirmed."
+  },
   "amsonia-jonesii": {
     "researchScope": "species",
     "nativeRange": "Colorado Plateau / Four Corners: Arizona, Colorado, New Mexico and Utah. In Colorado only on the western slope (Mesa and Montezuma counties per Wikipedia, citing Ackerfield's Flora of Colorado); not native to the Front Range.",
@@ -2735,6 +2922,90 @@
     "notApplicable": [],
     "notes": "Long-lived, well behaved (Plant Select). Keeps a neat look all season even when not in flower (Colorado Springs Utilities). Cut stems to the base each spring (Plant Select, Wild Ones FR, CSU Springs). Plant Select warns to get the true small form, not A. hubrichtii. NCSU has no page (404). Japanese beetle: genus not on any list in japanese_beetle_reference.json. Self-check: re-fetched Plant Select (s1) - confirmed 'Autumn foliage is a beautiful, clear yellow', 'it's a slow grower', Flowering Season 'April to June', Soil Type 'Clay, Loam, Sandy'."
   },
+  "antennaria": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Dry, well-drained: A. dioica 'Good Drainage' (NCSU); A. parvifolia and A. rosea need low water and dry soil (NPIN).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Antennaria dioica",
+        "url": "https://plants.ces.ncsu.edu/plants/antennaria-dioica/"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Antennaria parvifolia (ANPA4)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=ANPA4"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Antennaria rosea (ANRO2)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=ANRO2"
+      },
+      {
+        "id": "s4",
+        "title": "NC State Extension Plant Toolbox: Antennaria neglecta (related eastern species, not in this entry)",
+        "url": "https://plants.ces.ncsu.edu/plants/antennaria-neglecta/"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF Backbone match: Antennaria (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Antennaria&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1",
+        "s4"
+      ],
+      "grass": [
+        "s5"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: species-variable fields left null. NPIN bloom: A. parvifolia Jul-Sep, A. rosea Jun-Aug, A. dioica Jun-Aug. Origins differ: A. dioica is European and Asian (NCSU), and the other two are Colorado natives.",
+      "flowering: 'showy' rests on NCSU's Flower Value 'Showy' for A. dioica and for the related eastern A. neglecta (not in this entry). NPIN pages for A. parvifolia and A. rosea carry no conspicuous-flower flag. Pussytoes are grown mainly as silver mat-forming ground covers (NCSU A. dioica: Leaf Value 'Showy', mat to 18 in. wide), so the owner may prefer null or 'inconspicuous'.",
+      "beneficialInsects: left null. A larval-host role (painted lady / American lady butterflies) is documented for A. parvifolia (NPIN 'Larval Host: Painted Lady') and the eastern A. neglecta and A. plantaginifolia (NCSU), but not for A. rosea or A. dioica.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "NCSU A. dioica: Growth Rate: Slow; dioecious; fuzzy white to pink flower clusters on 6-12 in. stalks; drought and poor-soil tolerant. NPIN: A. parvifolia and A. rosea need low water and dry soil; native habitat is dry forest openings, plains and (A. rosea) meadows up to alpine. Grass=false: Asteraceae (GBIF). Self-check (2026-12-08): re-fetched NCSU A. dioica (s1): Soil Drainage 'Good Drainage'; confirmed."
+  },
   "aquilegia-bertolonii-a-laramiensis-a-saximontana": {
     "researchScope": "species",
     "nativeRange": "A. saximontana: endemic to a small area of the northern Colorado Rockies (alpine and subalpine), so native to Colorado but not to the plains (USFS, NPIN). A. laramiensis: endemic to the Laramie Mountains, Wyoming; not native to Colorado (USFS, NPIN). A. bertolonii: SE France and NW Italy (RHS).",
@@ -2854,6 +3125,78 @@
     ],
     "notApplicable": [],
     "notes": "Multi-species entry; values given only where they hold for all three species. Family Ranunculaceae. All three are small (to ~25-30 cm) clump-forming perennials with nodding flowers; A. saximontana and A. laramiensis have hooked spurs (USFS). A. bertolonii: RHS H5 hardiness, any pH, chalk/clay/loam/sand. No NCSU page for any of the three. fallColor, hostsBirds, growthRate, firstSeasonBloom and seasonsToEstablish null (no source). Self-check: re-read the USFS A. saximontana page (s1) - confirmed 'endemic to small area of the Rocky Mountains in northern Colorado' and 'found growing on rocky slopes in alpine and subalpine areas'; re-checked APHIS text: 'Columbine Aquilegia spp.' under the herbaceous resistant list."
+  },
+  "arabis": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": null,
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Arabis caucasica",
+        "url": "https://plants.ces.ncsu.edu/plants/arabis-caucasica/"
+      },
+      {
+        "id": "s2",
+        "title": "Colorado Wildbuds (T. Lebsack, amateur site citing Ackerfield's Flora of Colorado): Boechera stricta (Arabis drummondii)",
+        "url": "https://coloradowildbuds.com/boechera-stricta.html"
+      },
+      {
+        "id": "s3",
+        "title": "GBIF Backbone match: Arabis (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Arabis&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s4",
+        "title": "GBIF Backbone match: Boechera (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Boechera&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "grass": [
+        "s3",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "researchScope / identity: the listed natives (Boechera stricta, B. lemmonii, B. crandallii) left Arabis for Boechera (name_review). Only the garden A. caucasica is Arabis in the strict sense. Boechera stricta is a montane-to-alpine plant ('Montane to alpine (7000 to 13000 ft)', Colorado Wildbuds), so the natives in this entry may not suit Front Range plains gardens. The owner should check the book's intent.",
+      "flowering: left null because the taxa differ. A. caucasica is 'Showy' (NCSU), while B. stricta has 'Several small, erect blossoms' (Colorado Wildbuds).",
+      "soilPreferences: left null. A. caucasica has 'Good Drainage | Occasionally Dry' (NCSU), and B. stricta grows on 'Gravelly or rocky slopes, meadows, openings' (Colorado Wildbuds). B. lemmonii and B. crandallii were not checked.",
+      "beneficialInsects: left null. NCSU says 'Members of the Arabis genus support the following specialized bees: Andrena (Scaphandrena) arabis', and A. caucasica attracts butterflies, but the native Boechera are no longer Arabis and were not checked.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "NCSU A. caucasica: native from the Mediterranean to the Caucasus and Iran; fragrant white spring flowers; resists drought, heat, poor soil, deer and rabbits; Growth Rate: Medium. Colorado Wildbuds: B. stricta (USDA symbol ARDR, ex-Arabis drummondii) blooms May-Aug and is often infected by the rust Puccinia monoica, which forms yellow pseudoflowers. Grass=false: Brassicaceae (GBIF, both genera). Self-check (2026-12-08): re-fetched Colorado Wildbuds B. stricta (s2): 'Montane to alpine (7000 to 13000 ft)'; confirmed."
   },
   "argemone": {
     "researchScope": "genus",
@@ -10460,6 +10803,213 @@
     "notApplicable": [],
     "notes": "Low, rhizomatous, mat-forming subshrub with a woody base (NPIN). Deer- and rabbit-resistant (NPIN, NCSU, Wild Ones). Colorado Springs Utilities: 'one of the most heat and drought tolerant perennial flowers' in its demonstration garden; remove old growth in spring. Wild Ones suggests shearing in late fall or spring. Seed breaks easily when machine-cleaned, so it is seldom sold (NPIN)."
   },
+  "allium": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Pollinators: NCSU genus page ('Attracts Pollinators'; suited to pollinator gardens). NPIN: A. cernuum is a nectar source and attracts butterflies (hairstreak), and A. textile attracts butterflies.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained: 'fertile, loose, well-drained soil'; 'Overly damp conditions leave ornamental onions prone to fungal issues, including bulb rot' (NCSU genus page).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "plant-bulb"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Allium (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/allium/"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Allium cernuum (ALCE2)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=ALCE2"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Allium textile (ALTE)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=ALTE"
+      },
+      {
+        "id": "s4",
+        "title": "GBIF Backbone match: Allium (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Allium&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "grass": [
+        "s1",
+        "s4"
+      ],
+      "soilPreferences": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: species-variable fields left null. The natives (A. cernuum, A. textile, A. geyeri) and Eurasian ornamentals (A. giganteum, A. aflatunense, A. moly) differ in bloom time (NPIN: A. textile Apr-Jun, A. cernuum Jun-Aug, A. geyeri May-Sep), size, habitat and soil.",
+      "soilPreferences.fertility: left null. NCSU's genus page says 'fertile' soil, but A. textile is a dry-prairie native and NPIN gives 'humus-rich' soil for A. cernuum. Not uniform.",
+      "hostsBirds: left null. NPIN lists hummingbirds for A. cernuum and A. textile, but no genus-level source says so, and the Eurasian ornamentals were not checked.",
+      "plantingMethods: 'plant-bulb' only. Natives are also grown from seed (NPIN A. cernuum: sow seed outdoors in fall; scarification advised), so the ranking for natives may differ.",
+      "identity: A. cepa (onion) in the non-native list is a vegetable; the owner may want to drop it from this entry.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "NCSU genus: about 700 species. Flower Value To Gardener: Showy. Growth Rate: Medium. Bulb offsets are the easiest propagation, divided and planted in spring; some seed 'may take years to germinate'. Non-hardy species must be dug and stored, and voles can eat the bulbs. NPIN marks both native species checked 'Conspicuous Flowers: yes'. Grass=false: Amaryllidaceae (GBIF). Self-check (2026-12-08): re-fetched NCSU Allium genus page (s1): damp conditions cause 'bulb rot'; confirmed."
+  },
+  "calochortus": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained and dry in summer: they 'grow well in well-drained soil' and are 'susceptible to root rot from overwatering' (NCSU genus page); bulbs 'must be kept completely dry from mid-summer to late fall' (NPIN, all Calochortus spp.).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-fall",
+      "plant-bulb"
+    ],
+    "planting": {
+      "depth": "Bulbs about 5 in. deep (NCSU genus page).",
+      "amendment": null,
+      "watering": "Keep bulbs completely dry from midsummer to late fall (NPIN, all Calochortus spp.); overwatering causes root rot (NCSU).",
+      "season": "Seed: sow in late autumn in pots, flats or outdoor seed beds (NPIN)."
+    },
+    "growthRate": "slow",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Calochortus (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/calochortus/"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Calochortus nuttallii (CANU3)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=CANU3"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Calochortus venustus (CAVE3)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=CAVE3"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Calochortus gunnisonii (CAGU)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=CAGU"
+      },
+      {
+        "id": "s5",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Calochortus flexuosus (CAFL)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=CAFL"
+      },
+      {
+        "id": "s6",
+        "title": "GBIF Backbone match: Calochortus (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Calochortus&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1",
+        "s3",
+        "s5"
+      ],
+      "grass": [
+        "s1",
+        "s6"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "planting": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "growthRate": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: species-variable fields left null. The natives (C. gunnisonii, C. nuttallii, C. flexuosus) and the California species (C. venustus, C. luteus, C. superbus) differ in bloom time (NPIN: C. flexuosus Mar-May, C. gunnisonii May-Jul, C. nuttallii May-Aug), habitat and hardiness.",
+      "plantingMethods: the sources disagree. NPIN says flowering bulbs 'must be raised from seed for any success' (sow in late autumn); NCSU says 'grown from seeds or bulbs, depending on the variety'. Seed is ranked first per NPIN. 'direct-seed-fall' was chosen for the late-autumn sowing, but NPIN gives 'Seed Treatment: No treatment' for C. venustus, so a cold-stratification need is not stated.",
+      "growthRate: 'slow' comes from the NCSU genus attribute and NPIN's 'Corms reach maturity in 3-5 years' (from seed).",
+      "hardiness: the NCSU genus text says plants 'will be injured at temperatures below 28 F', yet the page lists USDA zones 5a-10b. This probably refers to the California species; check before recommending them for the Front Range.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "NPIN (C. nuttallii and C. venustus pages): 'All Calochortus spp. are extremely difficult in cultivation', and bulbs need protection from gophers and moles. NCSU: plants are 'often difficult to cultivate'; they prefer morning sun with protection from hot afternoon sun; store corms dry at 60-70 F. NPIN gives a conspicuous-flower flag for C. flexuosus, C. venustus, C. luteus and C. superbus (C. gunnisonii and C. nuttallii pages carry no flag). Grass=false: Liliaceae (GBIF). Self-check (2026-12-08): re-fetched NPIN C. nuttallii (s2): bulbs 'must be kept completely dry from mid-summer to late fall'; confirmed."
+  },
   "leucocrinum-montanum": {
     "researchScope": "species",
     "nativeRange": "Western North America: central Oregon to northern California, east to northern New Mexico, Colorado and the western Dakotas (also Nebraska); native in Colorado.",
@@ -15952,6 +16502,92 @@
     "notApplicable": [],
     "notes": "Elaeagnaceae; two-species entry. S. argentea: thorny, suckering, thicket-forming shrub or small tree (6-20 ft) with silvery leaves and red (rarely yellow) tart edible fruit; 'Sakakawea' cultivar (ND PMC); white heart rot on older plants; the berries contain saponin (USDA). Colorado Springs Utilities: zones 2-7, hardy to 8,500 ft, grown in an unwatered area of its demonstration garden. Wild Ones FR germination: soak 24 h, cold 3 months (S. argentea). S. canadensis: thornless, 3-13 ft, leaves with rusty scales beneath, bitter red/orange fruit used by bears and grouse; shade tolerant (CSU 7.422); low competitive ability (FEIS). NCSU has no S. canadensis page (404). FEIS code 'sheara' 404s; the S. argentea review is at 'shearg'. Self-check: re-read NPIN s1/s2 - confirmed 'Bloom Time: Apr, May' and 'CaCO3 Tolerance: High' on both pages and 'Tolerates the poorest of soils' (S. canadensis) / 'tolerates the poorest of soils' (S. argentea); re-read USDA s3 - confirmed 'Bare root seedlings should be planted in the spring' and 'Seed should be sown about 1/2 inch deep in mid-September'."
   },
+  "abronia": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Dry, sandy or well-drained: A. fragrans 'Loose, deep, sandy soils'; A. villosa 'Dry, well-drained soils'; A. umbellata on coastal dunes; Tripterocalyx micranthus on dry soil (NPIN).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Abronia fragrans (ABFR2)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=ABFR2"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Abronia villosa (ABVI)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=ABVI"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Abronia umbellata (ABUM)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=ABUM"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Tripterocalyx micranthus (TRMI6)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=TRMI6"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF Backbone match: Abronia (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Abronia&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s5"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: species-variable fields left null. The listed taxa differ in life cycle, habitat and hardiness: A. fragrans is a perennial of prairies and sandy plains, A. villosa an annual of the 'driest desert areas', A. umbellata a perennial of coastal dunes and scrub, and Tripterocalyx micranthus an annual (all NPIN).",
+      "identity: the entry is filed under Annual/Biennial, but the main Colorado native A. fragrans is a perennial (NPIN Duration: Perennial), as are A. umbellata and A. maritima. Only A. villosa and Tripterocalyx micranthus are annuals. Tripterocalyx is now a separate genus (the entry note says 'formerly A. micrantha').",
+      "flowering: NPIN flags 'Conspicuous Flowers: yes' only for A. fragrans and A. villosa. The pages for A. umbellata, A. maritima and Tripterocalyx micranthus carry no flag, and their flowers were not checked.",
+      "soilPreferences.drainage: every listed taxon with NPIN soil data is a dry-soil plant. A. maritima's page has no soil data.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "NPIN A. fragrans: funnel-shaped, usually white flowers in ball-shaped clusters that open in late afternoon and close in the morning; 'Sand verbena attracts butterflies'; 'Easily raised from fall-sown seed in mild-winter areas'; germination may improve if seeds are removed from the papery fruit (also stated for A. villosa). A. umbellata is 'Fragrant at night; attracts moths'. NPIN notes that Tripterocalyx micranthus is listed as endangered in Canada. Grass=false: Nyctaginaceae (GBIF). Self-check (2026-12-08): re-fetched NPIN A. villosa (s2): 'Dry, well-drained soils'; confirmed."
+  },
   "aeoniopsis-cabulica": {
     "researchScope": "species",
     "nativeRange": "Afghanistan and Pakistan (RHS 'Plant Range: Pakistan Afghanistan'; Wikipedia); 'Afghanistan to w. & n. Pakistan' (Slaby rock garden database). Not native to North America or Colorado.",
@@ -16558,6 +17194,109 @@
     "notApplicable": [],
     "notes": "Accepted spelling Brachyscome iberidifolia (book: Brachycome); Asteraceae. Annual (ANBG, FloraBase; KPU 'Annual (grown as)'); RHS hardiness H3, 'Drought Resistance: Yes'; KPU zone 9. firstSeasonBloom true from seed: ANBG 'If sown in spring, flowering may extend into summer and autumn'; RHS 'Time to Maturity: 1 year'. Self-seeds (ANBG); prone to powdery mildew (ANBG). Japanese beetle: not on any reference list -> null. No NCSU, NPIN, USDA or Colorado page exists. Self-check: re-fetched KPU (s4) and confirmed 'Growth Rate: Fast'."
   },
+  "cleome": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Hummingbird nectar (NCSU genus page: flowers attract hummingbirds); seeds of P. serrulata are eaten by mourning doves and other birds, and by ring-necked pheasants in Utah (NPIN).",
+    "beneficialInsects": true,
+    "insectsNote": "Bees and butterflies (NCSU genus page). P. serrulata: nectar source, long cultivated as a honeybee plant, larval host of the checkered white (Pontia protodice) (NPIN).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Cleome (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/cleome/"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Peritoma serrulata (syn. Cleome serrulata) (PESE7)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PESE7"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Peritoma lutea (PELU5)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PELU5"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Peritoma multicaulis (PEMU13)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PEMU13"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF Backbone match: Cleome (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Cleome&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s6",
+        "title": "GBIF Backbone match: Peritoma (genus; GBIF status SYNONYM)",
+        "url": "https://api.gbif.org/v1/species/match?name=Peritoma&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "grass": [
+        "s1",
+        "s5"
+      ],
+      "hostsBirds": [
+        "s1",
+        "s2"
+      ],
+      "birdsNote": [
+        "s1",
+        "s2"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2"
+      ]
+    },
+    "needsReview": [
+      "researchScope: genus split. The book's natives are now Peritoma (P. serrulata, P. lutea, P. multicaulis; NPIN, ITIS); GBIF treats Peritoma as a synonym and POWO puts them in Cleomella (name_review). Garden spider flower is Tarenaya hassleriana. Neither group is Cleome in the strict sense; record kept under the book's name as instructed.",
+      "Genus-only entry: species-variable fields left null. The listed species differ in habitat and soil: P. serrulata and P. lutea are dry-site annuals (NPIN: low water use, dry soils), P. multicaulis grows in 'wet, saline or alkaline soils' (NPIN), and garden Tarenaya is grown in 'moist, well-drained amended garden soil' (NCSU genus page). So soilPreferences, bloomMonths, nativeRange and habitat stay null.",
+      "hostsBirds / beneficialInsects: true rests on the NCSU genus-level wildlife statement ('Flowers attract bees, humming birds and butterflies') plus NPIN for P. serrulata. Not checked for P. lutea, P. multicaulis, C. spinosa or C. viscosa individually.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "NCSU genus page (s1) covers Cleome in the broad sense ('the New Latin meaning a plant with showy flowers'; Flower Value To Gardener: Showy; Growth Rate: Rapid) and illustrates Tarenaya hassleriana. NPIN marks all three listed Peritoma species 'Conspicuous Flowers: yes'. NPIN bloom times: P. serrulata May-Sep, P. lutea May-Aug, P. multicaulis Jun-Sep. P. serrulata 'has been cultivated as a source of nectar for honeybees since ca. 1880' (NPIN, quoting FNA). NPIN calls P. multicaulis 'of conservation concern'. Grass=false: Cleomaceae (GBIF). Self-check (2026-12-08): re-fetched NCSU Cleome genus page (s1): 'Flowers attract bees, humming birds and butterflies'; confirmed."
+  },
   "coreopsis-tinctoria": {
     "researchScope": "species",
     "nativeRange": "Central North America: plains of the central U.S. (NPIN), Canada to eastern Mexico (NCSU); naturalized through most of the U.S. Native in Colorado (Great Plains), to ~6,000 ft; cultivated to 7,800 ft (Wild Ones Front Range).",
@@ -17039,6 +17778,364 @@
     "notApplicable": [],
     "notes": "firstSeasonBloom: from seed (annual). Reseeds readily - allow seed to mature before mowing (NPIN). Drought, heat and salt tolerant (NCSU). White-tailed deer eat the leaves (USDA); NPIN deer resistance 'Moderate'. Not on any Japanese beetle list (Gaillardia absent from the reference). Self-check: re-fetched NPIN (s1) and confirmed 'Bloom Time: May, Jun, Jul, Aug', 'good drainage is the only requirement' and 'Rich soils will produce large, floppy plants'; re-read USDA (s3) - confirmed 'Plant seed 1/8 to 1/4 inch deep' and 'Plant in late fall or spring'."
   },
+  "gilia-ipomopsis": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Dry, well-drained: I. aggregata dry soils and 'well-drained soils' (CSU 7.242); I. longiflora 'Dry sandy, rocky or calcareous soils'; I. rubra 'Dry, sandy or rocky soils'; G. sinuata 'Dry, open, usually sandy places'; G. capitata 'Well-drained soils'; G. tricolor 'Various soils' (NPIN).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Ipomopsis aggregata (IPAG)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=IPAG"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Ipomopsis longiflora (IPLO2)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=IPLO2"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Gilia sinuata (GISI)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=GISI"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Ipomopsis rubra (IPRU2)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=IPRU2"
+      },
+      {
+        "id": "s5",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Gilia tricolor (GITR2)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=GITR2"
+      },
+      {
+        "id": "s6",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Gilia capitata (GICA5)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=GICA5"
+      },
+      {
+        "id": "s7",
+        "title": "CSU Extension Fact Sheet 7.242, Native Herbaceous Perennials for Colorado Landscapes",
+        "url": "https://extension.colostate.edu/resource/native-herbaceous-perennials-for-colorado-landscapes/"
+      },
+      {
+        "id": "s8",
+        "title": "GBIF Backbone match: Gilia (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Gilia&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s9",
+        "title": "GBIF Backbone match: Ipomopsis (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Ipomopsis&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "grass": [
+        "s8",
+        "s9"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "plantingMethods": [
+        "s2",
+        "s4",
+        "s5",
+        "s6"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry covering two genera (Gilia and Ipomopsis, both Polemoniaceae). Species-variable fields are left null. Life cycle and bloom differ (NPIN): I. aggregata and I. rubra are biennials, while I. longiflora and the Gilia species are annuals; bloom runs from Mar-Apr (G. tricolor) to Aug-Oct (I. aggregata).",
+      "flowering: 'showy' rests on NPIN's conspicuous-flower flag for I. aggregata and I. rubra, and on 'showy flowers' in the G. tricolor description. It was not checked for I. longiflora, G. sinuata or G. capitata, whose pages carry no flag.",
+      "plantingMethods: every species with propagation notes is seed-grown, with fall sowing recommended (NPIN: I. longiflora 'Easily grown from fall-sown seed'; I. rubra 'A fall seeding recommended'; G. tricolor and G. capitata sown 'from autumn to early spring', better 'with autumn rains'). Cold stratification is not required: G. tricolor needs no treatment, and two weeks' stratification only 'improves' G. capitata germination. 'direct-seed-fall' is used for the timing.",
+      "hostsBirds: left null. Hummingbird nectar is documented for I. aggregata (NPIN; CSU 7.242 'attracts hummingbirds') and I. rubra (NPIN), but not for the Gilia species.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "CSU 7.242 (I. aggregata): 'biennial; reseeds readily; well-drained soils'; to 9,000 ft. NPIN (I. longiflora): 'Sow two years in a row'. Ipomopsis rubra (standing cypress) is listed as non-native because it is not native to Colorado (NPIN native habitat: 'Central and east Texas'). Grass=false: Polemoniaceae (GBIF, both genera). Self-check (2026-12-08): re-fetched NPIN I. longiflora (s2): 'Dry sandy, rocky or calcareous soils'; confirmed."
+  },
+  "machaeranthera": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Nectar source for insects (NPIN 'Nectar Source: yes').",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained, dry: 'Well-drained, sandy or rocky soils'; Soil Moisture: Dry (NPIN).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Machaeranthera tanacetifolia (MATA2)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=MATA2"
+      },
+      {
+        "id": "s2",
+        "title": "GBIF Backbone match: Machaeranthera (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Machaeranthera&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1"
+      ],
+      "grass": [
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "researchScope: this is a genus entry, but only one species is listed: M. tanacetifolia (Tahoka daisy), which name_review says stays in Machaeranthera after the genus split. The owner may prefer to research it at species level. NPIN MATA2 has native range, habitat, bloom months (May-Oct) and propagation notes, so most fields could be filled.",
+      "beneficialInsects: based only on NPIN 'Nectar Source: yes' for M. tanacetifolia.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "NPIN MATA2: annual; 'Conspicuous Flowers: yes'; blooms May-Oct; native from South Dakota and Alberta south to north-central Mexico, 'Abundant in sandy soils in the Plains Country'. 'Sow seed in situ or in pots and transplant 6 to 12 inches apart in well drained soil'. Listed soils run from sandy to clay. Grass=false: Asteraceae (GBIF). Self-check (2026-12-08): re-fetched NPIN MATA2 (s1): 'Well-drained, sandy or rocky soils'; confirmed."
+  },
+  "mentzelia": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Colorado Wildbuds (T. Lebsack, amateur site citing Ackerfield's Flora of Colorado): Mentzelia nuda",
+        "url": "https://coloradowildbuds.com/mentzelia-nuda.html"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Mentzelia multiflora (MEMU3)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=MEMU3"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Mentzelia lindleyi (MELI4)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=MELI4"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Mentzelia nuda (MENU)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=MENU"
+      },
+      {
+        "id": "s5",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Mentzelia decapetala (MEDE2)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=MEDE2"
+      },
+      {
+        "id": "s6",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Mentzelia albicaulis (MEAL6)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=MEAL6"
+      },
+      {
+        "id": "s7",
+        "title": "GBIF Backbone match: Mentzelia (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Mentzelia&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s7"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: species-variable fields left null. Life cycle and bloom differ (NPIN): M. nuda is perennial (Colorado Wildbuds: 'biennial or perennial'), M. decapetala and M. multiflora are biennials, M. albicaulis and M. lindleyi are annuals; bloom runs Mar-Jun (M. albicaulis) to Jul-Sep (M. nuda, M. decapetala).",
+      "flowering: 'showy' rests on large flowers documented for M. nuda ('1-1/2 to 3-1/2 inches wide', Colorado Wildbuds) and M. multiflora ('about 2 inches in diameter', NPIN). Not checked for M. decapetala, M. albicaulis or M. lindleyi, whose NPIN pages carry no conspicuous-flower flag.",
+      "soilPreferences: left null. Good drainage is documented only for M. nuda ('usually sandy and/or rocky soils in open areas', Colorado Wildbuds) and M. lindleyi (tolerates poor soils 'as long the drainage is good, otherwise the plants are prone to root rot', NPIN). Probably genus-wide for the dry-garden species, but not checked for the others.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "Flowers of M. nuda (Colorado Wildbuds) and M. multiflora (NPIN) open in late afternoon. Colorado Wildbuds (citing Ackerfield) puts M. nuda on the plains and foothills (3,500-6,500 ft), Colorado native. NPIN (M. lindleyi): 'Propagate by seed sown in late fall or early winter', no seed treatment. Grass=false: Loasaceae (GBIF). Self-check (2026-12-08): re-fetched Colorado Wildbuds M. nuda (s1): flowers '1-1/2 to 3-1/2 inches wide'; confirmed."
+  },
+  "oenothera-annual-biennial": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Oenothera albicaulis (OEAL)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=OEAL"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Oenothera laciniata (OELA)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=OELA"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Oenothera villosa (OEVI)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=OEVI"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Oenothera harringtonii (OEHA6)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=OEHA6"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF Backbone match: Oenothera (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Oenothera&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: species-variable fields left null. Life cycle, bloom and habitat differ (NPIN): O. albicaulis is an annual of sandy roadsides and fields (Apr-Jul); O. villosa is biennial or perennial, in open disturbed places (Jul-Aug); O. harringtonii is an annual of grasslands (May-Jun); O. laciniata is an annual on well-drained sandy and limestone soils. O. glazioviana and O. stricta were not checked.",
+      "flowering: 'showy' rests on NPIN 'Showy flowers' for O. albicaulis and 'Conspicuous Flowers: yes' for O. laciniata. Not checked for O. villosa, O. harringtonii, O. glazioviana or O. stricta.",
+      "soilPreferences: left null. Sandy or well-drained soils are documented only for O. albicaulis and O. laciniata.",
+      "japaneseBeetle: null. Oenothera biennis (APHIS) and O. lindheimeri (CSU 2018, listed as 'gaura') are listed as attracting Japanese beetle, but species listings don't transfer and none of this entry's species is listed."
+    ],
+    "notApplicable": [],
+    "notes": "NPIN O. albicaulis: winter annual; white heart-shaped petals; flowers open near sunset 'but remain open for several days'. NPIN O. laciniata: pale yellow flowers open in the evening and wither the next morning; 'Seed in spring'. Grass=false: Onagraceae (GBIF). Self-check (2026-12-08): re-fetched NPIN O. albicaulis (s1): 'Showy flowers'; confirmed."
+  },
   "rudbeckia-hirta": {
     "researchScope": "species",
     "nativeRange": "Widespread in North America: western Massachusetts to Manitoba and Wyoming, south to Florida and New Mexico (NPIN); widely naturalized elsewhere. Native in Colorado - montane, foothills and prairie to ~10,000 ft (Wild Ones Front Range); frequent in dry mountain meadows around Boulder (City of Boulder).",
@@ -17225,6 +18322,345 @@
     ],
     "notApplicable": [],
     "notes": "firstSeasonBloom: from seed - NCSU 'it blooms in the first year when planted from seed in early spring'. Life cycle variable: annual, biennial or short-lived perennial (NPIN, USDA, Wild Ones); CSU 7.242 treats it as biennial to short-lived perennial, plantable to 9,000 ft, moderate water. Self-seeds freely; can become aggressive with too little competition (NPIN). Susceptible to powdery mildew (NCSU). Deer and rabbit resistant (Wild Ones). Self-check: re-fetched CSU 7.242 (s5) and confirmed Rudbeckia hirta bloom code 'M' and footnote 'M=Mid (June through Mid-August)'; re-read USDA (s3) - confirmed 'Place the seed 1/4 inch (6mm) deep' and quail/turkey/songbird seed use."
+  },
+  "salvia-annual-biennial": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Hummingbird nectar (NCSU genus page: many Mexican species attract hummingbirds; NPIN: S. coccinea and S. farinacea 'Nectar-Hummingbirds'). Nutlets are 'eagerly sought by seed-eating birds, including purple finches and American goldfinches' (NCSU genus page).",
+    "beneficialInsects": true,
+    "insectsNote": "Bees and butterflies: the NCSU genus page says Old World species attract bees, and tags the genus butterfly- and bumblebee-friendly. NPIN: S. coccinea 'Nectar-Bees, Nectar-insects' and S. farinacea 'Nectar-Bees'; both attract butterflies.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained: sages 'need to be planted in full sun to partial shade and in well-drained soil' (NCSU genus page; Soil Drainage: Good Drainage).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Salvia (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/salvia/"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Salvia coccinea (SACO5)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=SACO5"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Salvia farinacea (SAFA2)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=SAFA2"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Salvia reflexa (SARE3)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=SARE3"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF Backbone match: Salvia (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Salvia&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "grass": [
+        "s1",
+        "s5"
+      ],
+      "soilPreferences": [
+        "s1"
+      ],
+      "hostsBirds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "birdsNote": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: species-variable fields left null. The listed species (native annual S. reflexa; tender S. coccinea, S. farinacea, S. splendens grown as annuals) differ in nativity, bloom period, hardiness and water needs.",
+      "flowering: 'showy' comes from the NCSU genus attributes and from NPIN for S. coccinea and S. farinacea. NPIN gives no conspicuous-flower flag for the native S. reflexa (lanceleaf sage), and its flowers were not checked.",
+      "hostsBirds / beneficialInsects: evidence is genus-level (NCSU) plus the garden species (NPIN). Not documented for S. reflexa.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "NCSU genus: well-drained soil; 'drought- and salt-tolerant'; Growth Rate: Medium. NPIN lists S. farinacea as a perennial (grown as an annual in Colorado) and notes that Salvia seed generally needs cold-moist stratification, and that S. farinacea needs light to germinate. NPIN bloom times (Texas-centred): S. reflexa May-Oct, S. coccinea Feb-Oct, S. farinacea Apr-Oct. statusNotes: Mediterranean sage (S. aethiopis) is on Colorado's noxious weed List A; it is not one of this entry's species. Grass=false: Lamiaceae (GBIF). Self-check (2026-12-08): re-fetched NCSU Salvia genus page (s1): nutlets 'eagerly sought by seed-eating birds'; confirmed."
+  },
+  "talinum": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Phemeranthus parviflorus (syn. Talinum parviflorum) (PHPA29)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PHPA29"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Phemeranthus calycinus (syn. Talinum calycinum) (PHCA48)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PHCA48"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Talinum paniculatum (TAPA2)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=TAPA2"
+      },
+      {
+        "id": "s4",
+        "title": "GBIF Backbone match: Talinum (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Talinum&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s5",
+        "title": "GBIF Backbone match: Phemeranthus (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Phemeranthus&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s1"
+      ],
+      "grass": [
+        "s4",
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "researchScope: genus split. The native fameflowers (P. parviflorus, P. calycinus) are now Phemeranthus, placed in Montiaceae by GBIF. Talinum in the strict sense (T. paniculatum, T. fruticosum; Talinaceae per GBIF) holds the non-native, mostly tropical species. The two groups now sit in different families, so few traits can be uniform. Record kept under the book's name.",
+      "flowering: 'showy' rests only on NPIN's 'Conspicuous Flowers: yes' for P. parviflorus. The pages for P. calycinus and T. paniculatum carry no flag, and their flowers were not checked.",
+      "Genus-only entry: species-variable fields left null. P. parviflorus grows on 'bare sandy or sandy clay soils' (NPIN). T. paniculatum is native in the lower 48 states, Puerto Rico and the Virgin Islands and introduced in Hawaii (NPIN native status). T. fruticosum was not checked.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "NPIN lists all three checked species as perennials. Bloom: P. parviflorus May-Sep, P. calycinus May-Oct, T. paniculatum Jun-Nov. Grass=false: Talinaceae and Montiaceae (GBIF). Self-check (2026-12-08): re-fetched NPIN P. parviflorus (s1): 'Conspicuous Flowers: yes'; confirmed."
+  },
+  "thelesperma": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": null,
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Thelesperma filifolium (THFI)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=THFI"
+      },
+      {
+        "id": "s2",
+        "title": "Colorado Wildbuds (T. Lebsack, amateur site citing Ackerfield's Flora of Colorado): Thelesperma megapotamicum",
+        "url": "https://coloradowildbuds.com/thelesperma-megapotamicum.html"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Thelesperma megapotamicum (THME)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=THME"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Thelesperma subnudum (THSU)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=THSU"
+      },
+      {
+        "id": "s5",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Thelesperma burridgeanum (THBU)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=THBU"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension Fact Sheet 7.242, Native Herbaceous Perennials for Colorado Landscapes",
+        "url": "https://extension.colostate.edu/resource/native-herbaceous-perennials-for-colorado-landscapes/"
+      },
+      {
+        "id": "s7",
+        "title": "GBIF Backbone match: Thelesperma (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Thelesperma&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "grass": [
+        "s7"
+      ]
+    },
+    "needsReview": [
+      "flowering: left null because the listed species differ. T. filifolium is 'Conspicuous Flowers: yes' (NPIN), with 'profuse daisy-like flowers' (CSU 7.242), but T. megapotamicum has 'Solitary rayless flower heads' (Colorado Wildbuds).",
+      "Genus-only entry: species-variable fields left null. Life cycle (NPIN): T. filifolium and T. burridgeanum are annuals, T. megapotamicum and T. subnudum perennials. Note that CSU 7.242 lists T. filifolium in its native perennials table, which conflicts with NPIN's annual.",
+      "soilPreferences: left null. Dry soils are documented for T. filifolium ('dry, sandy or gravelly soil', NPIN; 'well-drained soils', CSU 7.242) and T. megapotamicum ('sandy or clay soils, disturbed or open areas', Colorado Wildbuds), but not for T. subnudum or T. burridgeanum.",
+      "beneficialInsects: left null. NPIN says 'Many butterflies feed on this nectar plant' for T. filifolium only.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "NPIN bloom: T. filifolium May-Jul, T. megapotamicum Apr-Oct (Colorado Wildbuds: June-September), T. subnudum May-Sep, T. burridgeanum Apr-Jun. CSU 7.242: T. filifolium to 8,000 ft, vase-shaped clump, well-drained soils. Grass=false: Asteraceae (GBIF). Self-check (2026-12-08): re-fetched Colorado Wildbuds T. megapotamicum (s2): 'Solitary rayless flower heads'; confirmed."
+  },
+  "verbena-annual-biennial": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": null,
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Colorado Wildbuds (T. Lebsack, amateur site citing Ackerfield's Flora of Colorado): Verbena bracteata",
+        "url": "https://coloradowildbuds.com/verbena-bracteata.html"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Verbena bracteata (VEBR)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=VEBR"
+      },
+      {
+        "id": "s3",
+        "title": "NC State Extension Plant Toolbox: Verbena bonariensis",
+        "url": "https://plants.ces.ncsu.edu/plants/verbena-bonariensis/"
+      },
+      {
+        "id": "s4",
+        "title": "GBIF Backbone match: Verbena (genus, accepted)",
+        "url": "https://api.gbif.org/v1/species/match?name=Verbena&rank=GENUS&kingdom=Plantae"
+      }
+    ],
+    "fieldSources": {
+      "grass": [
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "flowering: left null because the listed taxa differ. The native V. bracteata has flowers '1/8-inch across' in dense, stiff-haired spikes (Colorado Wildbuds), while V. bonariensis is tagged 'Showy' (NCSU), as is the garden verbena (Glandularia x hybrida).",
+      "identity: the entry's main garden plant, Glandularia x hybrida, belongs to Glandularia, not Verbena. V. bonariensis is a South American perennial (NCSU Life Cycle: Perennial; tagged 'Weedy') that is grown as an annual. So the entry mixes a weedy native, a tender perennial and a different genus.",
+      "Genus-only entry: species-variable fields left null. V. bracteata grows in 'sandy soils in disturbed areas, roadsides, fields' (Colorado Wildbuds) and NPIN says 'Various drier soils', while NCSU gives V. bonariensis 'Good Drainage | Moist | Occasionally Dry'. Soil, bloom and wildlife are left null.",
+      "japaneseBeetle: null - genus not on any list in japanese_beetle_reference.json (APHIS, CSU 5.601, CSU 2018, UNL, UMN)."
+    ],
+    "notApplicable": [],
+    "notes": "V. bracteata: Colorado native, prostrate annual, biennial or occasionally perennial, blooming May-Sep (Colorado Wildbuds, citing Ackerfield). V. bonariensis (NCSU): attracts butterflies, bees and hummingbirds; American goldfinches eat the seeds; stem-nesting bees use the dead stems; Growth Rate: Rapid. Grass=false: Verbenaceae (GBIF). Self-check (2026-12-08): re-fetched Colorado Wildbuds V. bracteata (s1): flowers '1/8-inch across'; confirmed."
   },
   "verbesina-encelioides": {
     "researchScope": "species",
