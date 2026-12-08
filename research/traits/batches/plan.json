@@ -276,7 +276,7 @@
     "dyssodia-tenuiloba"
    ],
    "batch": "batch-13",
-   "status": "running",
+   "status": "merged",
    "natives": 0
   },
   {
@@ -356,7 +356,7 @@
     "iris-bucharica"
    ],
    "batch": "batch-17",
-   "status": "pending",
+   "status": "running",
    "natives": 0
   },
   {

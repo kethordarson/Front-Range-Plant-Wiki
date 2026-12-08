@@ -1631,6 +1631,154 @@
     ],
     "notes": "Hardy annual (Illinois; Penn State; CSU 7.233 type 'A'): blooms the same season from spring sowing; fall-sown seed blooms the following summer. NCSU: 'reseeds and naturalizes easily so dead-heading is necessary', tagged weedy; CSU 7.233 Table 3 (non-native wildflowers common in seed mixes) footnotes cornflower 'Very aggressive, may eventually dominate planting' - matches statusNotes. Not in CSU 7.233's Table 4 noxious-weed list. Texture and pH: no source states a preference -> null. Japanese beetle: not on CSU 5.601 or APHIS lists; note APHIS '20 Herbaceous Plants Resistant' includes 'Dusty-miller Centaurea cineraria' - a different species, so not applied (species-level match only). fallColor false: annual with no autumn foliage display noted. Self-check: re-read s2 (Illinois) for bloomMonths - confirmed 'Bloom Season: June - October' and 'Hardy Annual'."
   },
+  "daucus-carota": {
+    "researchScope": "species",
+    "nativeRange": "Europe, eastern Asia and northern Africa (NCSU): from Norway and central Sweden to North Africa and the Canary Islands, east through Siberia to northern and eastern India (WA Noxious Weed Board written findings). Naturalized throughout North America, including the lower 48 states. Not native to Colorado.",
+    "habitat": [
+      "open meadows, pastures & grassland (general, incl. introduced range)",
+      "coastal areas (throughout the UK, especially coasts)",
+      "calcareous soils (associated with them in Britain/E. Canada, not limited to them)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Larval host of the eastern black swallowtail; flower nectar used by many butterflies, adult bees and beneficial insects (UW-Madison Extension). Cross-pollinated by a wide range of insects; adults of a parasitoid of the European pine shoot moth feed at the flowers (WA NWCB findings). NCSU: attracts bees, butterflies, pollinators.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Very adaptable: well-drained to moist or occasionally dry (NCSU). Typically on sandy or gravelly soils and in wet areas; particularly persistent in high-clay soils (WA NWCB).",
+      "pH": "Acid, neutral or alkaline (NCSU: 'very adaptable to soils and pHs'). Associated with calcareous soils in Britain and E. Canada (WA NWCB).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": "Seed germinates after rain, mostly in spring, also in summer and fall (WA NWCB). NCSU does not recommend it for the perennial garden (spreads aggressively)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": false,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Daucus carota (Queen Anne's lace)",
+        "url": "https://plants.ces.ncsu.edu/plants/daucus-carota/"
+      },
+      {
+        "id": "s2",
+        "title": "University of Wisconsin-Madison Extension, Yard & Garden: Queen Anne's Lace, Daucus carota (S. Mahr)",
+        "url": "https://hort.extension.wisc.edu/articles/queen-annes-lace-daucus-carota/"
+      },
+      {
+        "id": "s3",
+        "title": "Washington State Noxious Weed Control Board: Written Findings, Daucus carota (wild carrot), Nov. 1999",
+        "url": "https://www.nwcb.wa.gov/images/weeds/Daucus-carota-1999.pdf"
+      },
+      {
+        "id": "s4",
+        "title": "Washington State Noxious Weed Control Board: Wild Carrot (Daucus carota) weed page",
+        "url": "https://www.nwcb.wa.gov/weeds/wild-carrot"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Department of Agriculture, Colorado Noxious Weeds (including Watch List), effective June 2020 (copy hosted by Ouray County)",
+        "url": "https://ouraycountyco.gov/DocumentCenter/View/14466/CDA-Noxious-Weed-List-2020"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Dept. of Agriculture, Notice of rulemaking: amendments to Rules ... Colorado Noxious Weed Act, 8 CCR 1206-2 (proposed rule text incl. Lists A-C, 2023)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "habitat": [
+        "s3",
+        "s4"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s3"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s3"
+      ],
+      "planting": [
+        "s1",
+        "s3"
+      ],
+      "growthRate": [
+        "s1"
+      ],
+      "firstSeasonBloom": [
+        "s1",
+        "s2"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: no Colorado source. NCSU says 'mid-summer to mid-fall' and WA NWCB says 'Flowering peaks in July and continues until a hard frost', so Jul-Oct was used. On the Front Range, frost may end bloom in early October.",
+      "firstSeasonBloom=false follows NCSU (flowers 'appear in its second year of growth') and UW ('This biennial flowers in its second season, then dies'). WA NWCB adds that it can behave as an annual and 'Flowering may occur within 6 weeks of germination'.",
+      "habitat: native-range habitat is thin. The UK-coastal and calcareous-soil items come from WA NWCB (citing Dale 1974). 'Meadows, pastures, roadsides, and waste places' describes where it grows generally, including introduced areas.",
+      "plantingMethods/planting: a weedy, invasive biennial that NCSU says not to grow in the perennial garden. Values describe how it establishes (by seed, germinating mostly in spring); the owner may prefer to leave planting fields blank.",
+      "flowering 'showy': NCSU's 'Flower Value To Gardener' lists only 'Edible'. 'Showy' rests on the description of 2-4 in. lacy white umbels and on UW calling the flowers 'attractive'.",
+      "fallColor=false follows the convention 'herbaceous plant; NCSU structured attributes list no fall color'.",
+      "hostsBirds null: no bird use found. UW only says 'The plant is used by some native animals for food' and that the bristly seeds cling to fur or feathers."
+    ],
+    "notApplicable": [],
+    "notes": "Apiaceae; wild ancestor of the cultivated carrot (UW). COLORADO NOXIOUS-WEED STATUS: not on the Colorado Department of Agriculture noxious weed lists. It is absent from Lists A, B and C and the Watch List in the CDA list effective June 2020 (s5), and absent from the List A-C rule text in the 2023 8 CCR 1206-2 rulemaking (s6). ag.colorado.gov itself returned HTTP 403, so the current CDA page was not checked. Related Apiaceae that ARE listed in Colorado: wild caraway (Carum carvi, List B) and poison hemlock (Conium maculatum, List C). Elsewhere: Washington Class C noxious weed and on the WA quarantine list (s4). UW says it is 'listed as a noxious weed in at least 35 states'. INVASIVENESS: 'considered invasive in some states', spreads aggressively, long taproot hard to pull (NCSU). Crowds out native species (UW). 1,000-40,000 seeds per plant (WA NWCB). Remove seedheads before they mature to limit spread (UW). TOXICITY: NCSU low-severity poison; 'Contact Dermatitis' yes, causing skin irritation from the sap in light (toxic principle falcarinol). UW: leaves can irritate skin, especially in people sensitive to celery or chrysanthemums. Easily confused with deadly poison hemlock and water hemlock (NCSU, UW, WA NWCB). WA NWCB (Dale 1974): needs more than 120 frost-free days and is 'limited by altitude' (sea level to 1,500 ft in that account), so its vigor at Front Range elevations is uncertain. firstSeasonBloom: from seed, normally flowers in the 2nd year (see needsReview). Japanese beetle: Daucus not in japanese_beetle_reference.json, so null. Self-check: re-opened NCSU (s1) and confirmed Growth Rate 'Rapid', Soil Texture including 'Shallow Rocky', and 'appear in its second year of growth from mid-summer to mid-fall'. Re-read the CDA 2020 list (s5): no Daucus or wild carrot on Lists A/B/C or the Watch List."
+  },
   "echium": {
     "researchScope": "genus",
     "nativeRange": "Europe, North Africa and Macaronesia to Central Asia (NCSU genus page). Not native to North America; naturalized in parts of the US.",
@@ -19178,6 +19326,522 @@
     "notApplicable": [],
     "notes": "Accepted spelling Brachyscome iberidifolia (book: Brachycome); Asteraceae. Annual (ANBG, FloraBase; KPU 'Annual (grown as)'); RHS hardiness H3, 'Drought Resistance: Yes'; KPU zone 9. firstSeasonBloom true from seed: ANBG 'If sown in spring, flowering may extend into summer and autumn'; RHS 'Time to Maturity: 1 year'. Self-seeds (ANBG); prone to powdery mildew (ANBG). Japanese beetle: not on any reference list -> null. No NCSU, NPIN, USDA or Colorado page exists. Self-check: re-fetched KPU (s4) and confirmed 'Growth Rate: Fast'."
   },
+  "calandrinia-umbellata": {
+    "nativeRange": "South America: Peru and Chile (RHS plant range). Not native to Colorado or North America.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": null,
+    "plantingMethods": null,
+    "planting": null,
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "researchScope": "species",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plants: Calandrinia umbellata (rock purslane)",
+        "url": "https://www.rhs.org.uk/plants/2611/calandrinia-umbellata/details"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "identity: data/plants.json already uses Montiopsis umbellata (book name Calandrinia umbellata). name_review.json records that POWO has two homonyms here: 'Calandrinia umbellata' maps to either Montiopsis gilliesii or M. umbellata. A web-search summary of Wikispecies put 'Calandrinia umbellata Gillies ex Hook. & Arn.' under M. gilliesii (I did not open that page). RHS still files the garden plant as Calandrinia umbellata in Montiaceae, range Peru and Chile. Confirm which taxon the book means.",
+      "flowering: 'showy' rests on RHS's genus text ('showy flowers, solitary or in racemes or panicles, in summer'), not a species description.",
+      "Most fields are null. No NCSU, NPIN, USDA (no symbol) or CSU page exists. Jelitto (403) and Ferri Seeds (404) could not be read. Web-search snippets from seed sellers and blogs said 'well-drained soil, full sun, drought tolerant, zones 7/8-10' and gave sowing advice, but I couldn't open and confirm those pages, so nothing was recorded.",
+      "bloomMonths: RHS gives only 'in summer' at genus level. No month source.",
+      "category: the book lists it as Annual/Biennial. RHS's genus text says 'annuals or perennials grown as annuals', and seed sellers (unconfirmed) call it a tender perennial (zones 8-10), so it would be grown as an annual on the Front Range."
+    ],
+    "notApplicable": [],
+    "notes": "Family Montiaceae (RHS; formerly Portulacaceae). Data are very thin for this Andean rock-garden plant; leave horticultural fields for owner/local experience."
+  },
+  "calendula-officinalis": {
+    "nativeRange": "Mediterranean (NCSU); southern Europe and the eastern Mediterranean (UW Extension). Long cultivated; a widespread garden escape in cool temperate climates. Not native to Colorado.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Attracts butterflies and pollinators (NCSU); UW: attracts pollinators and beneficial insects, and flowers are bee-pollinated.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Well-drained: 'easy to grow in any well-drained soil' (UW); NCSU lists good drainage / moist.",
+      "pH": "Wide range: acid, neutral and alkaline (NCSU).",
+      "fertility": "average"
+    },
+    "plantingMethods": [
+      "direct-seed-spring",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Sow seed 1/4-1/2 in. deep; light inhibits germination (UW).",
+      "amendment": "Little needed: average, moderately fertile, well-drained soil (NCSU); flowers best when not heavily fertilized (UW). CSU 7.237 notes it prefers rich loam.",
+      "watering": "Moderate watering (UW); keep the seedbed moist until seedlings emerge (CSU general seed guidance).",
+      "season": "Direct sow about 2 weeks before the average last frost, or start indoors 4 weeks ahead (CSU; one of the annuals 'best suited for direct seeding'). Successive sowings extend bloom (UW). Prefers cool weather (CSU 7.237)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "researchScope": "species",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Calendula officinalis",
+        "url": "https://plants.ces.ncsu.edu/plants/calendula-officinalis/"
+      },
+      {
+        "id": "s2",
+        "title": "University of Wisconsin-Madison Extension: Calendula, Calendula officinalis (S. Mahr, rev. 2025)",
+        "url": "https://hort.extension.wisc.edu/articles/calendula-calendula-officinalis/"
+      },
+      {
+        "id": "s3",
+        "title": "CSU Extension Fact Sheet 7.237, Edible Flowers (edible list and toxic-plant list)",
+        "url": "https://extension.colostate.edu/resource/edible-flowers/"
+      },
+      {
+        "id": "s4",
+        "title": "CSU Extension: How to grow, harvest and eat 12 tasty edible annual flowers in Colorado",
+        "url": "https://extension.colostate.edu/resource/how-to-grow-harvest-and-eat-12-tasty-edible-annual-flowers-in-colorado/"
+      },
+      {
+        "id": "s5",
+        "title": "CSU Extension, Growing Annual Plants from Seed (Table 1 seed-starting times)",
+        "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s3",
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s4",
+        "s5",
+        "s2"
+      ],
+      "planting": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "firstSeasonBloom": [
+        "s2",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: CSU 7.237 and the CSU edible-annuals article (Colorado) both say June-August. NCSU says spring-summer. UW says it blooms 'almost continuously until the first heavy frost' but may languish in hot summer weather. Used CSU.",
+      "soilPreferences.fertility: NCSU 'average, moderately fertile' and UW 'flower best when not heavily fertilized' -> average; CSU 7.237 says 'rich loam'.",
+      "fallColor=false follows the pilot convention (NCSU lists no fall leaf color). NCSU's 'fall interest' tag refers to flowering, not foliage.",
+      "japaneseBeetle: not on any list. The UNL/UMN 'marigold' listings are Tagetes, not pot marigold, and were not applied.",
+      "growthRate: no source found (NCSU gives none)."
+    ],
+    "notApplicable": [],
+    "notes": "Pot marigold, not a true marigold (Tagetes) (UW). Petals edible (CSU 7.237, UW). Reseeds, but not aggressively (UW). Watch for powdery mildew, aphids, whiteflies, slugs (NCSU, UW). Deer- and rabbit-resistant (NCSU). firstSeasonBloom: blooms the same season from seed (CSU's June-August flowering after direct sowing at last frost; UW successive sowings)."
+  },
+  "catharanthus-roseus": {
+    "nativeRange": "Madagascar; naturalized in warm areas worldwide (NCSU). Perennial only in zone 10+, grown as a tender annual in Colorado (CSU 7.231). Not native to Colorado.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Attracts butterflies and pollinators; butterfly-garden plant (NCSU). NCSU notes modern hybrids have less nectar than wild types.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Good drainage essential; moist, well-drained soil preferred, but moderate-to-high drought tolerance and dry-soil tolerance (NCSU).",
+      "pH": "Prefers acid soil (<6.0) but tolerates a range of soil types if well drained (NCSU).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "No specific amendment; good drainage is the main need (NCSU).",
+      "watering": "About 1/2-1 in. of supplemental water per week (CSU 7.231 water-use group for this annual).",
+      "season": "Start seed indoors about 6 weeks (4 weeks in a cold frame) before the average frost-free date (CSU table, 'Vinca (annual)'); set out after frost when the weather is warm (NCSU: sow in March, plant out early June). Tender (CSU 7.231)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "researchScope": "species",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Catharanthus roseus (Madagascar periwinkle)",
+        "url": "https://plants.ces.ncsu.edu/plants/catharanthus-roseus/"
+      },
+      {
+        "id": "s2",
+        "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers (annual tables)",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+      },
+      {
+        "id": "s3",
+        "title": "CSU Extension, Growing Annual Plants from Seed (Table 1 seed-starting times)",
+        "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s2"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s3"
+      ],
+      "planting": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "growthRate": [
+        "s1"
+      ],
+      "firstSeasonBloom": [
+        "s1",
+        "s2"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: CSU 7.231 (Colorado) says Jun-Oct. NCSU says 'from June until frost' in one place and 'July through September' in another. Used CSU.",
+      "soilPreferences.pH: NCSU says it prefers acid soil, which conflicts with Front Range alkaline soils. NCSU says it tolerates a range of soils if drainage is good.",
+      "fallColor=false follows the pilot convention (NCSU lists no fall leaf color). It is grown as an annual killed by frost.",
+      "hostsBirds left null: NCSU's 'Play Value: Wildlife Food Source' does not say which wildlife."
+    ],
+    "notApplicable": [],
+    "notes": "TOXIC: NCSU lists it as poisonous to humans, cats, dogs and horses (toxic principle vinca alkaloids; NCSU rates poison severity 'Low', but large amounts can cause serious symptoms). Source of anti-leukemia compounds (NCSU). Deer- and rabbit-resistant; some cultivars resist Phytophthora (NCSU). firstSeasonBloom: blooms all summer the year it is set out as a transplant (NCSU, CSU 7.231)."
+  },
+  "cheiranthus-allionii": {
+    "nativeRange": "None in the wild: a hybrid of garden origin, 'not known in a truly wild situation' (Temperate Plants Database; possibly E. capitatum x E. hieraciifolium). Not native to Colorado.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Evergreen; RHS shows green foliage in autumn and winter, with no color change.",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "RHS 'Plants for Pollinators' listing; the Temperate Plants Database calls it 'a good butterfly plant' and cites the IBRA's 'Garden Plants Valuable to Bees' (both UK references).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Well-drained (RHS).",
+      "pH": "Alkaline or neutral, ideally alkaline; RHS soil types chalk, loam, sand.",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None: grow in poor to moderately fertile soil (RHS); plants are liable to die out if the soil is too rich (Temperate Plants Database).",
+      "watering": null,
+      "season": "Sow seed late spring to early summer (RHS), e.g. in an outdoor seedbed (Temperate Plants Database; germinates in 1-3 weeks). Grown as a biennial for bloom the following spring (RHS)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": false,
+    "seasonsToEstablish": null,
+    "researchScope": "species",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plants: Erysimum x marshallii (Siberian wallflower; syn. Cheiranthus x allionii hort.)",
+        "url": "https://www.rhs.org.uk/plants/161417/erysimum-marshallii/details"
+      },
+      {
+        "id": "s2",
+        "title": "Temperate Plants Database (K. Fern): Erysimum x allionii (record flagged as not yet checked)",
+        "url": "https://temperate.theferns.info/plant/Erysimum+x+allionii"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s2"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "fallColorNote": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2"
+      ],
+      "planting": [
+        "s1",
+        "s2"
+      ],
+      "firstSeasonBloom": [
+        "s1",
+        "s2"
+      ]
+    },
+    "needsReview": [
+      "identity: data/plants.json already uses Erysimum x marshallii (book name Cheiranthus allionii). RHS lists 'Cheiranthus x allionii hort.' and 'Erysimum allionii misapplied' as synonyms. The true species E. allionii is a different plant. The parentage is uncertain ('possibly E. capitatum x E. hieraciifolium', Temperate Plants Database, an unchecked record).",
+      "habitat: marked notApplicable because it is a garden hybrid with no wild habitat. Revisit if the owner prefers null.",
+      "bloomMonths: null. RHS says only 'in spring' (UK), and the Temperate Plants Database says 'spring and early summer bedding'. No Colorado or month-level source was found. A Colorado CSU 7.233 'Erysimum spp.' row covers the native wallflowers, not this hybrid.",
+      "firstSeasonBloom=false: RHS 'grown as a biennial for spring bedding' (time to maturity '1-2 years'), sown late spring to early summer for bloom the next spring. Unconfirmed seed-seller snippets say it can act as an annual.",
+      "plantingMethods: only seeding is documented (RHS, Temperate DB). The usual biennial practice of moving seedbed plants to their final spot in autumn is not stated by an opened source, so transplant-seedling was not added.",
+      "soilPreferences.texture: RHS lists chalk, loam and sand. Chalk is reflected in the pH, not the texture."
+    ],
+    "notApplicable": [
+      "habitat"
+    ],
+    "notes": "Short-lived evergreen perennial usually grown as a biennial; liable to die after flowering (RHS, Temperate Plants Database). Spicy-scented orange flowers. RHS hardiness H5. Pests: slugs, snails, flea beetles; diseases: downy mildew, club root, bacterial leaf blight (RHS). Needs full sun (RHS)."
+  },
+  "clarkia-amoena": {
+    "nativeRange": "Pacific coast of North America: coastal areas from British Columbia to central California (NPIN; US states CA, OR, WA). Native to North America, not to Colorado.",
+    "habitat": [
+      "coastal slopes & bluffs",
+      "coastal prairie & northern coastal scrub",
+      "openings in mixed evergreen forest & oak woodland",
+      "grassland & spring-moist areas"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Xerces Society: 'Special Value to Native Bees' (NPIN). Calscape records 95 native bee species visiting and lists it as a larval host for 9 butterfly/moth species, including white-lined sphinx (Hyles lineata). Some Calscape interactions are modeled.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay"
+      ],
+      "drainage": "Tolerates fast, medium or slow drainage (Calscape). Keep soil moist until flowering starts, then it can be quite dry (NPIN).",
+      "pH": null,
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None: native soil is nutrient-poor sandy loam (NPIN).",
+      "watering": "Keep soil moist until flowering starts, then it can be quite dry (NPIN). Low water; at most monthly summer irrigation once established in California (Calscape).",
+      "season": "In cold-winter zones, sow seed after the last frost (NPIN); late-summer to fall sowing is only for mild-winter areas. Sow in masses or drifts; don't thin, because crowding encourages bloom (NPIN, Calscape)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "researchScope": "species",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Clarkia amoena (farewell-to-spring)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=CLAM"
+      },
+      {
+        "id": "s2",
+        "title": "Calscape (California Native Plant Society): Clarkia amoena, Farewell to Spring",
+        "url": "https://calscape.org/plant/1023/Clarkia-amoena-(Farewell-To-Spring)"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1"
+      ],
+      "habitat": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2"
+      ],
+      "planting": [
+        "s1",
+        "s2"
+      ],
+      "growthRate": [
+        "s2"
+      ],
+      "firstSeasonBloom": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: NPIN says Jun-Aug; Calscape says 'Spring, Summer' (California). No Colorado source: CSU 7.233 lists only Clarkia unguiculata, not C. amoena. A coastal annual may fade early in Front Range heat; no source checked that.",
+      "light (not a field): NPIN says part shade, Calscape full sun.",
+      "soilPreferences.texture: NPIN 'sandy loams'; Calscape 'tolerates both sandy and clay soils'. Clay comes from Calscape alone.",
+      "hostsBirds left null: no bird use documented. NPIN notes only that Indigenous Californians gathered Clarkia seed for food."
+    ],
+    "notApplicable": [],
+    "notes": "Onagraceae; flowers close at night and reopen in the morning (NPIN). Deer-resistant (Calscape). firstSeasonBloom: from seed, NPIN says it 'usually takes less than 90 days from seed to flowering plant'."
+  },
   "cleome": {
     "researchScope": "genus",
     "nativeRange": null,
@@ -19280,6 +19944,154 @@
     ],
     "notApplicable": [],
     "notes": "NCSU genus page (s1) covers Cleome in the broad sense ('the New Latin meaning a plant with showy flowers'; Flower Value To Gardener: Showy; Growth Rate: Rapid) and illustrates Tarenaya hassleriana. NPIN marks all three listed Peritoma species 'Conspicuous Flowers: yes'. NPIN bloom times: P. serrulata May-Sep, P. lutea May-Aug, P. multicaulis Jun-Sep. P. serrulata 'has been cultivated as a source of nectar for honeybees since ca. 1880' (NPIN, quoting FNA). NPIN calls P. multicaulis 'of conservation concern'. Grass=false: Cleomaceae (GBIF). Self-check (2026-12-08): re-fetched NCSU Cleome genus page (s1): 'Flowers attract bees, humming birds and butterflies'; confirmed."
+  },
+  "consolida-ambigua": {
+    "nativeRange": "Mediterranean region (RHS plant range). Introduced and naturalized in North America, e.g. throughout Kansas (Kansas Wildflowers & Grasses: 'Introduced'). Not native to Colorado.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": false,
+      "resistant": true
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "RHS 'Plants for Pollinators' listing. UAEX notes the long nectar spur 'serves as an enticement for visiting pollinators'.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Well-drained (RHS). CSU 7.233 rates its moisture need 'M' (moist; needs supplemental irrigation), and UAEX recommends a 'uniformly moist bed'.",
+      "pH": "Alkaline or neutral (RHS; soil types chalk, loam, sand).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-fall",
+      "direct-seed-spring",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "A fertile, uniformly moist seedbed (UAEX, Arkansas); RHS says only well-drained soil in full sun.",
+      "watering": "Water in spring to germinate fall-sown seed if winter moisture is short (CSU 7.233 general wildflower guidance). CSU lists larkspur as a moist-soil (supplemental irrigation) wildflower.",
+      "season": "Sow mid to late fall so winter cold and moisture promote spring germination (CSU 7.233 general guidance; CSU Pueblo lists larkspur among seeds needing cold stratification, sown fall-winter). Alternatively sow outdoors in late spring (RHS), or start 6 weeks indoors or 4 weeks in a cold frame before the frost-free date (CSU)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "researchScope": "species",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plants: Delphinium ajacis (giant/rocket larkspur; syn. Consolida ajacis, Consolida ambigua)",
+        "url": "https://www.rhs.org.uk/plants/25789/delphinium-ajacis/details"
+      },
+      {
+        "id": "s2",
+        "title": "CSU Extension Fact Sheet 7.233, Wildflowers in Colorado (Table 3, non-native wildflowers in seed mixes; seeding section) - Boulder County copy",
+        "url": "https://boulder.extension.colostate.edu/wp-content/uploads/sites/7/2020/05/07233.pdf"
+      },
+      {
+        "id": "s3",
+        "title": "CSU Extension Fact Sheet 7.237, Edible Flowers (edible list and toxic-plant list)",
+        "url": "https://extension.colostate.edu/resource/edible-flowers/"
+      },
+      {
+        "id": "s4",
+        "title": "CSU Extension Pueblo County: Fall and Winter Garden Checklist",
+        "url": "https://pueblo.extension.colostate.edu/fall-and-winter-garden-checklist/"
+      },
+      {
+        "id": "s5",
+        "title": "CSU Extension, Growing Annual Plants from Seed (Table 1 seed-starting times)",
+        "url": "https://extension.colostate.edu/resource/growing-annual-plants-from-seed/"
+      },
+      {
+        "id": "s6",
+        "title": "Univ. of Arkansas Cooperative Extension, Plant of the Week: Larkspur (Consolida ajacis), G. Klingaman 2009",
+        "url": "https://uaex.uada.edu/yard-garden/resource-library/plant-week/larkspur-6-12-09.aspx"
+      },
+      {
+        "id": "s7",
+        "title": "Kansas Wildflowers & Grasses: Rocket larkspur (Consolida ajacis)",
+        "url": "https://kswildflower.org/plants/consolida-ajacis"
+      },
+      {
+        "id": "s8",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (plant lists pp. 12-15)",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s7"
+      ],
+      "flowering": [
+        "s1",
+        "s6"
+      ],
+      "bloomMonths": [
+        "s7",
+        "s2"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "japaneseBeetle": [
+        "s8"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s6"
+      ],
+      "insectsNote": [
+        "s1",
+        "s6"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s6"
+      ],
+      "plantingMethods": [
+        "s2",
+        "s4",
+        "s1",
+        "s5"
+      ],
+      "planting": [
+        "s1",
+        "s2",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "firstSeasonBloom": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "identity: Consolida ambigua is a misapplied name for rocket larkspur. It was researched as Delphinium ajacis / Consolida ajacis (RHS lists C. ambigua as a synonym of D. ajacis). CSU 7.233 prints 'Consolida ambigua (Delphinium consolida)'. D. consolida is a different species (forking larkspur), so CSU's equation may be loose. Name still under owner review; not renamed.",
+      "bloomMonths: Kansas Wildflowers says June-August (Great Plains, not Colorado). CSU 7.233 gives only 'SU' (summer). RHS says summer. UAEX says summer in northern areas, May-June in the South. Used Kansas months; no Colorado month source.",
+      "japaneseBeetle: APHIS lists 'larkspur' as resistant. The reference stores this as the genus Delphinium, and the plant's accepted name (POWO/GBIF/RHS) is Delphinium ajacis, so the genus listing was applied (attracts false by the owner rule). If the owner keeps the genus Consolida, the match rests on the common name only.",
+      "habitat: null. Native (Mediterranean) habitat not found. Kansas lists introduced-range habitat only (roadsides, pastures, disturbed sites); see notes.",
+      "soilPreferences.fertility: null. UAEX says 'fertile'; RHS gives no fertility. Texture comes from RHS soil types (chalk, loam, sand).",
+      "plantingMethods: direct-seed-fall ranked first per CSU's fall-sowing advice and CSU Pueblo's 'cold stratification' note. RHS also allows autumn sowing (pricked out in spring), late-spring outdoor sowing and early-spring sowing under cover.",
+      "firstSeasonBloom=true: annual; RHS time to maturity '1 year'. Fall-sown seed blooms the following summer."
+    ],
+    "notApplicable": [],
+    "notes": "TOXIC: CSU 7.237 lists larkspur (Delphinium spp.) among garden plants with toxic parts (do not use as an edible flower), and CSU 7.233 flags it as toxic to grazing livestock. Reseeds freely; 'some would even say weedy' (UAEX). Thin seedlings to about 1/4 of mature height for a fuller show (CSU seed guidance). Good cut flower (RHS, UAEX). In its introduced range in Kansas it grows on roadsides, pastures and disturbed sites (Kansas Wildflowers). firstSeasonBloom: from seed (fall- or spring-sown)."
   },
   "coreopsis-tinctoria": {
     "researchScope": "species",
@@ -19533,6 +20345,399 @@
     "notApplicable": [],
     "notes": "Asteraceae (GBIF). NCSU genus page: 'Many varieties can be started from seed in the spring'; deadheading extends bloom; 'Many will bloom throughout the summer into fall'; aphids, gray mold, stem canker and powdery mildew. Self-check: re-read the NCSU genus page (s2) and confirmed 'Do not overwater or over-fertilize, as this will decrease flower production.'"
   },
+  "crepis-rubra": {
+    "researchScope": "species",
+    "nativeRange": "Mediterranean region and Asia Minor (Flora of North America, via SoRo). Altervista Flora Italiana classes its chorotype as 'NE-Steno-Medit.' (NE Mediterranean). Occasionally escapes from cultivation; introduced in California. Not native to Colorado.",
+    "habitat": [
+      "rocky fields",
+      "waste places"
+    ],
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Well-drained; 'Grow in any well-drained soil in full sun' (RHS). 'Likes sun & drainage' (Special Plants).",
+      "pH": "Acid, alkaline or neutral; chalk tolerated (RHS soil types: Chalk, Loam, Sand).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-spring",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Sow shallowly (Special Plants).",
+      "amendment": null,
+      "watering": null,
+      "season": "Sow outdoors in April, or under cover in March and plant out. For the biggest plants, sow in September and protect over winter (Special Plants, UK nursery timing). RHS: 'Propagate by seed sown as soon as ripe'."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plants: Crepis rubra (red-flowered hawk's beard)",
+        "url": "https://www.rhs.org.uk/plants/121202/crepis-rubra/details"
+      },
+      {
+        "id": "s2",
+        "title": "Consortium of Southern Rocky Mountain Herbaria (SEINet portal): Crepis rubra - Flora of North America treatment (D. J. Bogler)",
+        "url": "https://soroherbaria.org/portal/taxa/index.php?taxon=Crepis%20rubra"
+      },
+      {
+        "id": "s3",
+        "title": "Flora Italiana (Altervista, L. Rignanese): Crepis rubra",
+        "url": "http://luirig.altervista.org/flora/taxa/index1.php?scientific-name=crepis+rubra"
+      },
+      {
+        "id": "s4",
+        "title": "Special Plants nursery (UK, seed sales): Crepis rubra",
+        "url": "https://www.specialplants.net/shop/species/crepis-rubra/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s2",
+        "s3"
+      ],
+      "habitat": [
+        "s2"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s4"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s4"
+      ],
+      "planting": [
+        "s1",
+        "s4"
+      ],
+      "firstSeasonBloom": [
+        "s1",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "habitat: FNA's 'Rocky fields, waste places' is written for the introduced California populations. Wikipedia attributes 'rocky fields and meadows' to FNA. Native-range (Mediterranean) habitat could not be confirmed: POWO has a bot check and eFloras returns 403.",
+      "bloomMonths null: sources conflict and none is regional. FNA gives 'Flowering Apr-Jun' (California), RHS gives summer, and Special Plants gives 'Early summer, Summer' (UK).",
+      "flowering 'showy' is inferred from RHS ('deep pink, usually solitary flower-heads 2.5cm across') and FNA (relatively large heads, pink or white corollas; 'widely cultivated'). No source gives a showy/inconspicuous attribute.",
+      "plantingMethods/planting rest on a UK nursery (Special Plants) and RHS, with UK timing. No US or Front Range source was found. A Special Plants seed-company lead (via web search) says roots dislike disturbance, so sow in place. That page was not opened, so it was not used.",
+      "firstSeasonBloom=true is inferred from its annual life cycle: RHS 'An annual to 30cm', Special Plants 'Hardy annual' with April outdoor sowing among its bloom options, and FNA 'Annuals'. RHS's generic 'Time to Maturity 1-2 years' is not a bloom statement.",
+      "No NCSU or NPIN page exists. PFAF returned an empty record. Beth Chatto's page returned 404."
+    ],
+    "notApplicable": [],
+    "notes": "Asteraceae (RHS). Annual 4-40 cm with a basal rosette of toothed leaves and dandelion-like heads, usually single on leafless stalks; corollas pink, or white in some forms (FNA; RHS). Wild plants are shorter than cultivated ones (FNA). RHS: full sun, south or west aspect, exposed or sheltered, hardiness H6 (UK rating); cut back after flowering; generally pest- and disease-free. Italian flora: 'T scap', an annual herb (therophyte). grass=false (Asteraceae). fallColor not assessed (annual; no source). Japanese beetle: Crepis not in japanese_beetle_reference.json, so null. firstSeasonBloom: from seed (annual). Self-check: re-opened RHS (s1) and confirmed 'An annual to 30cm ... deep pink, usually solitary flower-heads 2.5cm across', Soil Types 'Chalk, Loam, Sand', pH 'Acid or Alkaline or Neutral'."
+  },
+  "datura-meteloides": {
+    "researchScope": "species",
+    "nativeRange": "Researched as Datura innoxia (inoxia). NCSU gives its origin as Central America, Arizona to Texas and Mexico, while the SEINet SW field guide (via the SoRo portal) tags D. innoxia 'Nativity: Non-Native'. No source found that D. innoxia is native in Colorado. The look-alike D. wrightii, often the plant sold as 'D. meteloides', is native from central California to northern Mexico, east across the Southwest to Texas (NPIN). In Colorado it is native only in Montezuma County, per Ackerfield, Flora of Colorado, as cited by Wild Ones Front Range.",
+    "habitat": [
+      "sandy or gravelly dry open places"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "D. innoxia: NCSU tags it 'moth friendly' (and 'bat friendly'); the evening-opening, fragrant trumpets fit moth pollination, but no species-specific pollinator text was found. For the look-alike D. wrightii, NPIN names the Carolina sphinx moth (Manduca sexta) as larval host and 'primary pollinator', and Wild Ones Front Range describes hawkmoth (sphinx moth) pollination in Colorado gardens.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Good drainage; moist to occasionally dry (NCSU). Drought resistant (NCSU).",
+      "pH": "Acid, neutral or alkaline (NCSU: 'Acid (<6.0)', 'Neutral (6.0-8.0)', 'Alkaline (>8.0)'); 'tolerates ... even alkaline or sandy soil'.",
+      "fertility": "rich"
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None required: NCSU says it 'tolerates average soil, even alkaline or sandy soil, but prefers rich, moist, well-drained soil'.",
+      "watering": null,
+      "season": "Start seed indoors 6-8 weeks before the last spring frost and set plants out after that date. Seed can be saved and sown the following spring (NCSU). Space about 3 ft apart, or stake (NCSU)."
+    },
+    "growthRate": "slow",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Datura innoxia (downy thorn-apple, angel's trumpet)",
+        "url": "https://plants.ces.ncsu.edu/plants/datura-innoxia/"
+      },
+      {
+        "id": "s2",
+        "title": "Consortium of Southern Rocky Mountain Herbaria (SEINet portal): Datura innoxia taxon page",
+        "url": "https://soroherbaria.org/portal/taxa/index.php?taxon=Datura%20inoxia"
+      },
+      {
+        "id": "s3",
+        "title": "Consortium of Southern Rocky Mountain Herbaria (SEINet portal): Datura wrightii taxon page (SW field guide, FNA/Gleason & Cronquist text)",
+        "url": "https://soroherbaria.org/portal/taxa/index.php?taxon=Datura%20wrightii"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Datura wrightii",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=DAWR2"
+      },
+      {
+        "id": "s5",
+        "title": "Wild Ones Front Range (R. Phillips, 2026): Datura: An Unnatural Native Plant",
+        "url": "https://frontrange.wildones.org/datura-an-unnatural-native-plant/"
+      },
+      {
+        "id": "s6",
+        "title": "Wild Ones Front Range plant sheet: Datura wrightii (2024)",
+        "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Datura-Wrightii-full-page-Reduced-File-Size.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "Consortium of Southern Rocky Mountain Herbaria (SEINet portal): Datura meteloides (name listed as 'auct. p.p. non Dunal')",
+        "url": "https://soroherbaria.org/portal/taxa/index.php?taxon=Datura%20meteloides"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "habitat": [
+        "s1"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "soilPreferences": [
+        "s1"
+      ],
+      "plantingMethods": [
+        "s1"
+      ],
+      "planting": [
+        "s1"
+      ],
+      "growthRate": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "IDENTITY: 'Datura meteloides' is a misapplied name; SoRo lists it as 'Datura meteloides auct. p.p. non Dunal'. Most authorities send it to D. innoxia/inoxia, and this record follows them. name_review notes the garden plant sold under this name is often D. wrightii (native to the SW US, and to Montezuma Co., CO). The SoRo D. wrightii page lists 'D. meteloides' as a synonym, and Gleason & Cronquist there say D. wrightii was 'Confused in the past with D. inoxia Mill. (D. meteloides)'. Owner should decide which species is meant. Several values (bloom, nativity, pollinators, planting) would differ if D. wrightii is meant.",
+      "nativeRange: sources disagree on D. innoxia's status in the SW US. NCSU gives its origin as 'Central America, Arizona to Texas and Mexico', but the SEINet SW field guide tags it 'Nativity: Non-Native'. No source checked lists D. innoxia as native in Colorado. USDA PLANTS (JS-rendered, API down) was not checked.",
+      "bloomMonths: from NCSU 'Blossoms from mid-Summer to first frost' (Jul-Oct). No Colorado source for D. innoxia. Wild Ones FR gives 'Mid to late summer' interest for D. wrightii, and NPIN gives May-Nov for D. wrightii in its whole range.",
+      "beneficialInsects=true rests only on NCSU's free-text tag 'moth friendly' for D. innoxia. The hawkmoth-pollination details are documented for D. wrightii (NPIN, Wild Ones FR).",
+      "growthRate 'slow' is NCSU's attribute, the only source. It seems at odds with a plant that reaches 2-3 ft x 3-6 ft in a season.",
+      "soilPreferences.fertility 'rich' reflects NCSU 'prefers rich, moist, well-drained soil', but NCSU also says it 'tolerates average soil'. NCSU also lists 'High Organic Matter' texture, which is not in the vocabulary.",
+      "firstSeasonBloom null: NCSU says it is 'often grown as an annual' and is started indoors 6-8 weeks before last frost, but does not state first-year bloom. Wild Ones FR calls D. wrightii 'Annual, short-lived perennial (reseeds)'.",
+      "planting.depth/watering null for D. innoxia. For D. wrightii, Wild Ones FR says: soak seed 24 hours, no cold stratification needed, sow in spring after frost and cover with 1/8 in. soil; water needs 'Moderate, low, dry, xeric'.",
+      "fallColor=false follows the convention 'herbaceous plant; NCSU structured attributes list no fall color' (frost-tender in zone 5)."
+    ],
+    "notApplicable": [],
+    "notes": "HIGHLY TOXIC - ALL PARTS. NCSU rates poison severity 'High': 'All members of this genus contain narcotics and are very poisonous, even in small dose'; the toxic principle is several alkaloids, chiefly scopolamine. It flags danger to children, cats, dogs, horses and cattle. NPIN (D. wrightii) adds that extracts are narcotic and can be lethal, and all parts are poisonous to humans and animals. Keep away from children and pets. Solanaceae: 'Extremely susceptible to the viruses that afflict the nightshade family'; do not grow near potatoes or tomatoes (NCSU). NCSU: tender herbaceous perennial hardy only to USDA zone 9-10, often grown as an annual. Flowers 7-8 in., cream/pink/lavender, open in the evening and last until the next afternoon. Self-seeds if not deadheaded; 'Several places now consider the plant to be invasive'. Seeds remain dormant in soil for many years (NCSU). Datura (upward-facing flowers) is distinct from Brugmansia (pendulous), also called angel's trumpet (NCSU). Japanese beetle: Datura not in japanese_beetle_reference.json, so null. hostsBirds null (no bird use documented; NCSU tags 'bat friendly'). Self-check: re-opened NCSU (s1) and confirmed Growth Rate 'Slow', Soil pH Acid/Alkaline/Neutral, 'Blossoms from mid-Summer to first frost', Poison Severity 'High'. Re-read the Wild Ones FR article (s5) and confirmed 'only native to Montezuma County in the southwestern corner of the state'."
+  },
+  "dianthus-chinensis": {
+    "researchScope": "species",
+    "nativeRange": "Northern China, Korea, Mongolia and southeastern Russia (NCSU). Not native to Colorado.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": false,
+      "resistant": true
+    },
+    "hostsBirds": true,
+    "birdsNote": "Hummingbird nectar: NCSU 'Wildlife Value: Attracts bees, butterflies, and hummingbirds'. NCSU's 'Attracts' list also tags Songbirds, without saying what they use.",
+    "beneficialInsects": true,
+    "insectsNote": "Bees and butterflies visit the flowers (NCSU 'Attracts bees, butterflies'; tags 'bee friendly', 'butterfly friendly'). No larval-host or predator use documented.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Well-drained, dry to medium moisture, tolerates occasionally dry soil (NCSU). Prone to crown rot and rust in poorly drained soil (NCSU).",
+      "pH": "Neutral to alkaline (NCSU: 'Neutral (6.0-8.0)' and 'Alkaline (>8.0)').",
+      "fertility": "average"
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": "Seed barely covered, 1/16 in. (Select Seeds).",
+      "amendment": "NCSU: grows best in average, well-drained soil, and poor drainage causes crown rot. Front Range: improve drainage with inorganic amendment ('squeegee') rather than organic matter (Plant Select/DBG, general).",
+      "watering": "Colorado water-wise annual that needs 1/2-1 in. of additional water per week (CSU 7.231).",
+      "season": "Start seed indoors 6-10 weeks before the last frost (Monticello 6-8 weeks, Select Seeds 8-10 weeks). Set plants out around the last frost date: Select Seeds says 2 weeks before, Monticello says after. Or direct-sow in early spring (Select Seeds). CSU 7.231 rates it 'Hardy'."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Dianthus chinensis",
+        "url": "https://plants.ces.ncsu.edu/plants/dianthus-chinensis/"
+      },
+      {
+        "id": "s2",
+        "title": "CSU Extension Fact Sheet 7.231, Xeriscaping: Perennials and Annual Flowers (annuals table: 'Dianthus chinensis, China Pinks')",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-perennials-and-annual-flowers/"
+      },
+      {
+        "id": "s3",
+        "title": "Nebraska Extension in Lancaster County (S. Browning): Japanese Beetles - Turn off the Welcome Sign ('Plant for Resistance' list)",
+        "url": "https://lancaster.unl.edu/japanese-beetles-turn-welcome-sign/"
+      },
+      {
+        "id": "s4",
+        "title": "Select Seeds (seed company): China Pink 'Gaiety Single Mix' seeds - growing guide",
+        "url": "https://www.selectseeds.com/products/china-pink-gaiety-single-mix-seeds"
+      },
+      {
+        "id": "s5",
+        "title": "Monticello Shop (Thomas Jefferson Foundation, seed sales): China Pink Seeds (Dianthus chinensis)",
+        "url": "https://monticelloshop.org/products/china-pink-seeds-dianthus-chinensis/"
+      },
+      {
+        "id": "s6",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s2"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "japaneseBeetle": [
+        "s3"
+      ],
+      "hostsBirds": [
+        "s1"
+      ],
+      "birdsNote": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s1"
+      ],
+      "insectsNote": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "planting": [
+        "s1",
+        "s2",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "growthRate": [
+        "s1"
+      ],
+      "firstSeasonBloom": [
+        "s1",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "japaneseBeetle: genus-level match only. UNL Lancaster lists 'Dianthus' under ornamentals 'which suffer from little to no feeding damage'. The reference compiler mapped this name to the whole genus (mappedFromCommonName=true), and it is applied genus-wide per the owner rule. attracts=false is inferred from the resistant listing (owner-approved rule). Only one list, and it is not a Colorado source.",
+      "firstSeasonBloom=true rests on NCSU ('primarily grown as annuals') and a seed company (Select Seeds 'Seed To Bloom: 14-16 weeks', sown indoors 8-10 weeks before last frost). No extension source states the time to first bloom.",
+      "planting.depth/season rest on seed companies (Select Seeds, Monticello Shop). They disagree on setting out: 2 weeks before vs after the last frost.",
+      "soilPreferences.fertility 'average' follows NCSU ('grow best in average well-drained soils'). Select Seeds says 'Rich, well-drained' and 'thrive in fertile soils'.",
+      "fallColor=false follows the convention 'herbaceous plant; NCSU structured attributes list no fall color'. NCSU's free-text tags include 'fall interest', which seems to refer to the fall seed capsules (Fruit 'Display/Harvest Time: Fall').",
+      "habitat: native (wild) habitat not found; Flora of China (eFloras) is blocked (403)."
+    ],
+    "notApplicable": [],
+    "notes": "Caryophyllaceae (NCSU). NCSU: a biennial or short-lived perennial grown mostly as an annual because it does poorly in hot, humid summers; deadhead and trim after heavy bloom for rebloom. Tolerates deer, rabbits, drought and dry soil (NCSU). Low-severity poison: NCSU lists 'Poisonous to Humans' and a problem for cats, dogs and horses. CSU 7.231: sun to part shade, 8-12 in., white/pink/rose/red, May-Sep. firstSeasonBloom: from seed started indoors (Select Seeds 14-16 weeks seed to bloom). seasonsToEstablish null (annual). Self-check: re-opened NCSU (s1) and confirmed Growth Rate 'Medium', Soil pH 'Alkaline (>8.0)'/'Neutral (6.0-8.0)', Wildlife Value 'Attracts bees, butterflies, and hummingbirds'. Re-read CSU 7.231 (s2) and confirmed 'Dianthus chinensis, China Pinks ... May-Sep ... Hardy' in the 1/2-1 in. per week table. Re-read UNL (s3) and confirmed 'Dianthus' in 'Plant for Resistance'."
+  },
   "diascia": {
     "researchScope": "genus",
     "nativeRange": "Southern Africa (NCSU: D. barberae 'from southern Africa', origin South Africa; D. integerrima native to 'slopes and streams of African mountains'). Not native to Colorado.",
@@ -19700,6 +20905,198 @@
     ],
     "notApplicable": [],
     "notes": "Asteraceae (GBIF). NCSU D. sinuata: annual; drought-tolerant once established; reseeds and colonizes; flowers close at night and on cloudy days; attracts butterflies and bees; naturalized in California and Arizona and considered a weed in California and Australia. Self-check: re-read the NCSU D. sinuata page (s3) and confirmed 'Prefers full sun and needs well-drained, sandy soils.'"
+  },
+  "dracocephalum-nutans": {
+    "researchScope": "species",
+    "nativeRange": "Russia and northern/central Asia: RHS gives 'SE to E Russia'. Flowers of India places it from the West Himalaya (2,700-4,500 m) north to Siberia, and Plantarium has photo records from Krasnoyarsk and eastern/south-eastern Kazakhstan (incl. Dzungarian Alatau). Not native to Colorado or North America.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": null,
+    "plantingMethods": null,
+    "planting": null,
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "RHS Plants: Dracocephalum nutans",
+        "url": "https://www.rhs.org.uk/plants/51466/dracocephalum-nutans/details"
+      },
+      {
+        "id": "s2",
+        "title": "Flowers of India: Nodding Dragonhead (Dracocephalum nutans)",
+        "url": "https://flowersofindia.net/catalog/slides/Nodding%20Dragonhead.html"
+      },
+      {
+        "id": "s3",
+        "title": "Plantarium (online flora of Russia & neighbouring countries): Dracocephalum nutans - taxon details & photo records",
+        "url": "https://www.plantarium.ru/lang/en/page/view/item/13641.html"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s2"
+      ],
+      "grass": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "LIFE CYCLE: data/plants.json marks it biennial ('Yes'), but Flowers of India calls it 'a perennial herb 16-55 cm tall'. RHS gives no life cycle. Owner should check.",
+      "bloomMonths: Flowers of India gives 'Flowering: June-September', a wild (West Himalaya/Siberia) record and not a garden or Front Range source. Plantarium photo records show flowering plants in May-June (e.g. 'Цветущие растения' 20 June, Krasnoyarsk).",
+      "flowering 'showy' is inferred from Flowers of India: blue to blue-lilac, 1.5 cm flowers in many-flowered whorls forming a 10-15 cm spike. Grown as an ornamental (RHS lists a nursery supplier).",
+      "habitat null: Plantarium photo captions mention steppe, south-facing mountain slopes and a river bank, but no flora summary was found. POWO has a bot check, eFloras (Flora of China) returns 403, and there is no USDA, NCSU or NPIN page.",
+      "Thin sources: only RHS (no cultivation details), Flowers of India and Plantarium photo records. All horticultural fields are left null."
+    ],
+    "notApplicable": [],
+    "notes": "Lamiaceae (RHS); synonym D. nutans var. alpinum (RHS). Other synonyms: Dracocephalum alpinum, Zornia nutans, Ruyschiana nutans (Flowers of India). Flowers of India: stems 4-angled and shortly hairy, leaves coarsely toothed, flowers horizontal or drooping (hence 'nodding'), calyx often purple. A NARGS forum comment (web-search lead, not opened) calls it easy from seed. Not used. Japanese beetle: Dracocephalum not in japanese_beetle_reference.json, so null. Self-check: re-opened Flowers of India (s2) and confirmed 'perennial herb 16-55 cm tall', 'West Himalaya, northwards all the way to Siberia, at altitudes of 2700-4500 m' and 'Flowering: June-September'. Re-read RHS (s1) and confirmed 'Plant Range SE to E Russia'."
+  },
+  "dyssodia-tenuiloba": {
+    "researchScope": "species",
+    "nativeRange": "Texas and Mexico (NCSU). The USDA-symbol variety THTET (var. tenuiloba) is listed by NPIN as native to the lower 48 (L48 N), with distribution AL, FL, LA, MA, MS, TX. Not listed for Colorado and not native there.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Good drainage; 'do best in well-drained sandy soils in full sun' (NCSU). Tolerates drought and dry soil (NCSU).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": "Surface-sow; leave seed on top of the soil, do not cover. Space 10-14 in. (Baker Creek).",
+      "amendment": "None needed; best in well-drained sandy soil (NCSU). For Front Range seeding, inorganic amendment is not required; on heavy clay or poor soil, top-dress 1/2-1 in. topsoil or compost (Plant Select/DBG, general).",
+      "watering": "Front Range seeding: keep seed consistently moist (daily) ~2 weeks until emergence, then water 1-2x/week through the first season (Plant Select/DBG, general). Needs very little water once established; do not overwater (Baker Creek).",
+      "season": "Sow outdoors after all danger of frost has passed, since it is not frost hardy. Germination takes 10-25 days, with 90-120 days to flowering (Baker Creek)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": true,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "NC State Extension Plant Toolbox: Thymophylla tenuiloba (syn. Dyssodia tenuiloba), Dahlberg daisy / golden fleece",
+        "url": "https://plants.ces.ncsu.edu/plants/thymophylla-tenuiloba/"
+      },
+      {
+        "id": "s2",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Thymophylla tenuiloba var. tenuiloba (THTET)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=THTET"
+      },
+      {
+        "id": "s3",
+        "title": "Baker Creek Heirloom Seeds (seed company): Dahlberg Daisy seeds - plant details & growing guide",
+        "url": "https://www.rareseeds.com/products/daisy-dahlberg"
+      },
+      {
+        "id": "s4",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "Consortium of Southern Rocky Mountain Herbaria (SEINet portal): Thymophylla tenuiloba (FNA description)",
+        "url": "https://soroherbaria.org/portal/taxa/index.php?taxon=Thymophylla%20tenuiloba"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s1"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "fallColor": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s3"
+      ],
+      "planting": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "growthRate": [
+        "s1"
+      ],
+      "firstSeasonBloom": [
+        "s1",
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "nativeRange: the NPIN page (THTET) and the USDA symbol are for the infraspecific taxon var. tenuiloba, not the species as a whole. The species-level origin 'Texas and Mexico' comes from NCSU.",
+      "bloomMonths: from NCSU 'bloom summer to early fall' (Jun-Sep); no Colorado source. NPIN gives Mar-Nov for var. tenuiloba in its native range. Baker Creek's 90-120 days to flowering after a post-frost sowing suggests that on the Front Range, direct-seeded plants may not bloom until mid/late summer, while transplants bloom earlier.",
+      "planting.depth/season/watering rely partly on a seed company (Baker Creek). Only the general seeding guidance comes from a regional source (Plant Select/DBG).",
+      "habitat: native habitat not found. FNA is reachable only as a description without habitat on SoRo (floranorthamerica.org returned 403), and an NPIN herbarium record mentions one roadside caliche slope (not used).",
+      "beneficialInsects/hostsBirds null: no source found documenting pollinator or bird use.",
+      "fallColor=false follows the convention 'herbaceous plant; NCSU structured attributes list no fall color' (NCSU's 'fall interest' tag refers to late bloom)."
+    ],
+    "notApplicable": [],
+    "notes": "Current name Thymophylla tenuiloba; the book name Dyssodia tenuiloba is a synonym (NCSU 'Previously known as: Dyssodia tenuiloba, Hymenatherum tenuilobum'). Asteraceae. NCSU: annual, 6-12 in., many 1/2-in. yellow daisies over aromatic, thread-like foliage. Used as a border or groundcover annual. Bloom may decline in hot, humid climates; 'will self-sow in good conditions'. Tolerates drought and dry soil. Hardy only in zones 9-10. FNA (via SoRo): 'Annuals (rarely persisting)'. firstSeasonBloom: from seed (annual; Baker Creek 90-120 days to flower). Japanese beetle: not in japanese_beetle_reference.json, so null. Self-check: re-opened NCSU (s1) and confirmed Growth Rate 'Medium', Soil Texture 'Loam (Silt)'/'Sand', 'Good Drainage', and 'bloom summer to early fall ... native to Texas and Mexico'."
   },
   "eriogonum-annuum": {
     "researchScope": "species",
