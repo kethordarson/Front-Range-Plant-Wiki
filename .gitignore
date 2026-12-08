@@ -21,3 +21,5 @@ venv/
 
 # Name-research HTTP cache (research/names/scripts)
 research/names/cache/
+# Prefill HTTP cache (research/traits/prefill)
+research/traits/prefill/cache/

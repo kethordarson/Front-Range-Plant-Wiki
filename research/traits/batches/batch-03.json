@@ -1,0 +1,1791 @@
+{
+  "pediocactus-simpsonii": {
+    "researchScope": "species",
+    "nativeRange": "Interior western US: the Rocky Mountains from southern Montana to northern New Mexico, with scattered sites in Oregon, Washington, Idaho, Nevada, Utah, Arizona, Wyoming and South Dakota (NPIN). Native in Colorado in the foothills and montane zones (5,200-10,500 ft) and at lower elevations on the West Slope (Colorado Wildbuds; NPS Colorado NM). Grows from 4,600 to 11,500 ft, higher than any other North American cactus (USFS; CU Boulder).",
+    "habitat": [
+      "rocky soil on exposed ridges and dry rocky hillsides",
+      "grasslands and prairie",
+      "sagebrush flats",
+      "pinyon-juniper woodland",
+      "coniferous forests"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      4,
+      5
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "rocky/gravelly",
+        "sandy"
+      ],
+      "drainage": "Dry, rocky soils in the wild (NPIN 'Dry'; USFS 'rocky soil on exposed ridges'). Drainage is essential for cold-hardy cacti: sand or sandy loam is best (CSU, general cactus guidance). Rots if overwatered (UW protocol).",
+      "pH": null,
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "On heavier soils, plant 'high' with the crown above grade (CSU, general cactus guidance). Seed sown in containers: 'cover to depth with coarse sand or gravel' (Wild Ones FR).",
+      "amendment": "Sand or sandy loam is best. On heavier soils use raised beds, plant high and mulch with fine stone; gravel is the best mulch (CSU, general cactus guidance). Very little fertilizer is needed (CSU).",
+      "watering": "CSU (general cactus guidance): water only in extended drought if plants show stress; stop all watering in fall, none in winter. Wild Ones FR (quoting the NM Cactus Society): very little water during summer dormancy, a few waterings in late summer and early fall to improve next spring's flowering, a couple in winter.",
+      "season": null
+    },
+    "growthRate": "slow",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Pediocactus simpsonii",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PESI"
+      },
+      {
+        "id": "s2",
+        "title": "USDA Forest Service, Celebrating Wildflowers - Plant of the Week: Simpson's hedgehog cactus (Pediocactus simpsonii)",
+        "url": "https://www.fs.usda.gov/wildflowers/plant-of-the-week/pediocactus_simpsonii.shtml"
+      },
+      {
+        "id": "s3",
+        "title": "Mitton, J. 2024. Mountain ball cactus has variation in floral color and scent. Colorado Arts and Sciences Magazine, Univ. of Colorado Boulder",
+        "url": "https://www.colorado.edu/asmagazine/2024/07/03/mountain-ball-cactus-has-variation-floral-color-and-scent"
+      },
+      {
+        "id": "s4",
+        "title": "National Park Service, Colorado National Monument: Mountain Ball Cactus",
+        "url": "https://www.nps.gov/colm/learn/nature/mountain-ball-cactus.htm"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Wildbuds (wildflower website, refs. Ackerfield Flora of Colorado): Pediocactus simpsonii",
+        "url": "https://www.coloradowildbuds.com/pediocactus-simpsonii.html"
+      },
+      {
+        "id": "s6",
+        "title": "CSU Extension (T. Koski), Cold Hardy Cacti and Succulents, CMG webinar slides (12/2/2019)",
+        "url": "https://fremont.extension.colostate.edu/wp-content/uploads/sites/59/2019/12/CMG-2019-cacti-webinar.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "Wild Ones Front Range, Germination Guide for Native Seeds (J. Midgley, 8/14/25)",
+        "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2025/08/Germination-Guide-81425.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "Univ. of Washington ESRM 412 student propagation protocol: Pediocactus simpsonii (Hale 2012)",
+        "url": "https://courses.washington.edu/esrm412/protocols/2012/PESI.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "habitat": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s3",
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s6",
+        "s8"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s7",
+        "s8"
+      ],
+      "planting": [
+        "s6",
+        "s7"
+      ],
+      "growthRate": [
+        "s1",
+        "s8"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: used Apr-May from Colorado sources. CU Boulder (Front Range, Meyers Gulch, 7,350 ft) says 'most photos taken in late April' and lists it among the earliest spring flowers; NPS Colorado NM says flowers come 'in April'. Other sources: USFS 'early May to June', UW protocol May-July, NPIN May-Aug.",
+      "soilPreferences.fertility: 'lean' rests on CSU's general cactus advice ('very little' fertilizer) and the UW student protocol ('little organic matter', citing a nursery site). Neither is species-specific.",
+      "plantingMethods: transplant-seedling (nursery-propagated plants) only. NPIN: 'Careful culture is required and the plant is best grafted. Can be propagated from seed, although plants grow very slowly.' Wild Ones FR rates seed germination 'D' (difficult), and some seed takes 5 years to germinate. Buy nursery-propagated plants: NPIN and NPS say collecting has depleted wild populations.",
+      "planting.watering: CSU says no water in winter; Wild Ones FR (quoting the NM Cactus Society) suggests 'a couple of waterings' in winter. Both are cited.",
+      "growthRate: 'slow' comes from NPIN ('plants grow very slowly', from seed) and the UW student protocol ('roughly 0.5 in/year', citing a non-academic web page).",
+      "hardiness: NPIN lists 'Minimum temperature 45F'. This conflicts with CSU ('Hardy to Zone 2') and CU Boulder (winter temperatures 'far below zero'), so the NPIN value looks wrong and was not used.",
+      "beneficialInsects/hostsBirds: the sources read document no pollinator or bird use for this species (a 2025 pollinator news item was about a different Pediocactus species). Left null.",
+      "fallColor: no source addresses it (evergreen cactus). Left null rather than inferring false."
+    ],
+    "notApplicable": [],
+    "notes": "Cactaceae. Small, usually solitary globular cactus up to ~6 in. across, densely spiny. Flowers are white, pink, magenta, yellow or yellow-green (USFS, CU Boulder); Front Range plants have rich magenta flowers (CU Boulder). Very cold-hardy: a favorite of cactus enthusiasts in northern climates (USFS); 'Hardy to Zone 2' (CSU). Dormant in summer heat and active in spring and early fall; it forms buds in late fall that tolerate freezing (Wild Ones FR, quoting the NM Cactus Society). firstSeasonBloom null: the UW protocol says only that seedlings 'may not bloom the first year'. Japanese beetle: Pediocactus is not on any Japanese beetle reference list. Self-check: re-fetched the NPIN page (s1) live and confirmed 'Native Habitat: Grassland, sagebrush flats, pinyon-juniper woodland; up to 11,000 feet elevation' and 'plants grow very slowly'; re-read CU Boulder (s3) and confirmed 'most photos taken in late April'."
+  },
+  "phlox-andicola": {
+    "researchScope": "species",
+    "nativeRange": "Northern and central Great Plains: SE Montana and SW North Dakota south to eastern Colorado and NW Kansas (NPIN), also SD, NE and WY (NPIN). Native in Colorado on the eastern plains at 3,500-5,500 ft (Colorado Wildbuds). It reaches south to the Pawnee Buttes north of Denver and is much commoner from the Nebraska Panhandle northward (Kelaidis, DBG).",
+    "habitat": [
+      "dry western plains and prairies",
+      "sandy soils: sandplains, sand prairie, blowouts and loose sand below sandstone outcrops",
+      "heavy alkaline clays on the plains",
+      "sparsely vegetated outcrops",
+      "ponderosa pine woodland (Montana)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      4,
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Insect-pollinated: prairie phlox species are 'generally adapted to insect-pollination'. Bumble bees (8 Bombus species) are reported as pollinators of this species or its genus (Montana Field Guide).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "rocky/gravelly",
+        "clay"
+      ],
+      "drainage": "Dry soils (NPIN): 'Dry, sandy or gravelly soils' (NPIN). In Montana it is 'generally limited to sandy soils' (Montana Field Guide).",
+      "pH": "Grows on heavy alkaline clays as well as sand on the Colorado plains (Colorado Wildbuds; Barr 1983 via Montana Field Guide). No pH range published.",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None documented for the species. Front Range xeric guidance: no organic matter or wood mulch; inorganic 'squeegee' amendment and mulch (Plant Select/DBG, general). Natives usually grow in unamended soil and can become overgrown or short-lived in rich soil (CoNPS, general).",
+      "watering": "Dry-soil plant (NPIN). Front Range xeric plants: ~1 in. per month during establishment, then irrigation only in drought (Plant Select/DBG, general). Water natives through the first season; the first three weeks after planting are most critical (CoNPS, general).",
+      "season": null
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Phlox andicola",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PHAN4"
+      },
+      {
+        "id": "s2",
+        "title": "Montana Natural Heritage Program, Montana Field Guide: Plains Phlox (Phlox andicola)",
+        "url": "https://fieldguide.mt.gov/speciesDetail.aspx?elcode=PDPLM0D080"
+      },
+      {
+        "id": "s3",
+        "title": "Colorado Wildbuds (wildflower website, refs. Ackerfield Flora of Colorado): Phlox andicola",
+        "url": "https://www.coloradowildbuds.com/phlox-andicola.html"
+      },
+      {
+        "id": "s4",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Prairie and Plains (Culture and Maintenance text)",
+        "url": "https://conps.org/native-plant-guide-prairie"
+      },
+      {
+        "id": "s6",
+        "title": "Kelaidis, P. 1989. Phabulous Phloxes. Bulletin of the American Rock Garden Society 47(1): 13-16 (NARGS free download)",
+        "url": "https://www.nargs.org/files/free-rgq-downloads/VOL_47_NO_1.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "growthRate": [
+        "s6"
+      ],
+      "habitat": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "flowering": [
+        "s1"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s2"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s2"
+      ],
+      "insectsNote": [
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s4"
+      ],
+      "planting": [
+        "s1",
+        "s4",
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: no Colorado bloom dates found. Used NPIN 'Apr, May, Jun'; the Montana Field Guide says 'May and early June' (at the north edge of the range).",
+      "insectsNote: the Montana Field Guide's bumble bee list is for 'this plant species or its genus', so it may not be specific to P. andicola.",
+      "plantingMethods: NPIN says only 'Propagate by seed or rhizome division'. transplant-seedling (divisions or small nursery plants) is listed. No source gives seed timing or stratification, so neither direct-seed option was chosen.",
+      "growthRate: 'fast' describes spread, not height. Kelaidis (DBG) calls it 'the one Western phlox I would nominate as a potential hazard': 'a dense tangle of underground rhizomes that can spread up to a foot a year on sandy soil or scree and quickly inundate a bed'. Its vigor on Front Range clay is not documented.",
+      "soilPreferences.texture: clay is included because Colorado Wildbuds and Barr (via the Montana Field Guide) report 'heavy alkaline clays'. NPIN and the Montana Field Guide stress sandy or gravelly soils."
+    ],
+    "notApplicable": [],
+    "notes": "Polemoniaceae. Low, loosely tufted or mat-forming rhizomatous perennial, 1.5-4 in. tall, with sharp linear leaves and 1-5 white (or faintly bluish) flowers per stem that 'cover the plant' (NPIN, Colorado Wildbuds, Montana Field Guide). Long-lived, with very deep woody roots (Barr 1983 via Montana Field Guide). It resembles P. hoodii and hybridizes with it; flowers are needed to identify it (Montana Field Guide). It tolerates grazing and small-scale disturbance and was vigorous after fire (Montana Field Guide). Kelaidis (DBG) describes the flowers as 'invariably pure white stars with clearly visible yellow stamens'; Claude Barr first distributed it widely to gardens. Identity note: the photo captions on the Colorado Wildbuds P. andicola page read 'Phlox albicola', which is probably a typo. Japanese beetle: Phlox is not on any Japanese beetle reference list. Self-check: re-fetched the NPIN page (s1) live and confirmed 'Bloom Time: Apr , May , Jun', 'Soil Description: Dry, sandy or gravelly soils' and 'Propagate by seed or rhizome division'."
+  },
+  "phlox-hoodii": {
+    "researchScope": "species",
+    "nativeRange": "Western North America: Alaska and Yukon east to Saskatchewan, the western Dakotas and western Nebraska, south to Arizona, and into the Pacific Coast states away from the coast (FEIS). Native in Colorado: CO is in both the NPIN and FEIS state lists, and FEIS cites Colorado studies in the Piceance Basin and Jackson County.",
+    "habitat": [
+      "dry, open, rocky, gravelly or sandy sites",
+      "sagebrush steppe and shrublands",
+      "plains and mountain grasslands",
+      "pinyon-juniper and ponderosa pine woodland openings",
+      "windswept slopes and ridges with early snowmelt"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      3,
+      4,
+      5
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Early-spring forage for pollinators such as bees and butterflies (SDSU). Most phlox are pollinated by Lepidoptera; ssp. muscoides is pollinated by long-tongued bees (FEIS). FEIS adds that the low mats likely give cover to insects.",
+    "soilHealth": "Mat-forming growth 'is ideal for soil stabilization' and may help protect soils on degraded sites (FEIS).",
+    "soilPreferences": {
+      "texture": [
+        "rocky/gravelly",
+        "sandy"
+      ],
+      "drainage": "Well-drained. 'Avoid excessive moisture or poor drainage'; tolerates poor, rocky substrates (SDSU). Occurs on dry, open sites, most commonly dry coarse-textured soils (FEIS).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None documented for the species; prefers well-drained sandy or gravelly soil and tolerates poor, rocky substrates (SDSU). Front Range xeric guidance: no organic matter or wood mulch; inorganic 'squeegee' amendment and mulch (Plant Select/DBG, general).",
+      "watering": "Very drought tolerant once established; avoid excess moisture (SDSU). Front Range xeric plants: ~1 in. per month during establishment, then irrigation only in drought (Plant Select/DBG, general). Water natives through the first season; the first three weeks after planting are most critical (CoNPS, general).",
+      "season": "Sow seed outdoors in fall for natural stratification, or give 30-60 days of cold-moist stratification. Divide mature mats in early spring or late fall (SDSU)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Phlox hoodii",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PHHO"
+      },
+      {
+        "id": "s2",
+        "title": "USFS Fire Effects Information System (FEIS): Phlox hoodii (Gucker 2006)",
+        "url": "https://www.fs.usda.gov/database/feis/plants/forb/phlhoo/all.html"
+      },
+      {
+        "id": "s3",
+        "title": "SDSU Open PRAIRIE, South Dakota Native Plant Research: Polemoniaceae: Phlox hoodii (R. N. Reese)",
+        "url": "https://openprairie.sdstate.edu/nativeplant/427/"
+      },
+      {
+        "id": "s4",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Prairie and Plains (Culture and Maintenance text)",
+        "url": "https://conps.org/native-plant-guide-prairie"
+      },
+      {
+        "id": "s6",
+        "title": "Kelaidis, P. 1989. Phabulous Phloxes. Bulletin of the American Rock Garden Society 47(1): 13-16 (NARGS free download)",
+        "url": "https://www.nargs.org/files/free-rgq-downloads/VOL_47_NO_1.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "habitat": [
+        "s2"
+      ],
+      "flowering": [
+        "s2",
+        "s3"
+      ],
+      "bloomMonths": [
+        "s6",
+        "s3",
+        "s2"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s2",
+        "s3"
+      ],
+      "insectsNote": [
+        "s2",
+        "s3"
+      ],
+      "soilHealth": [
+        "s2"
+      ],
+      "soilPreferences": [
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s3",
+        "s4"
+      ],
+      "planting": [
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: used Mar-May. The regional source, Kelaidis (curator of the DBG Rock Alpine Garden, Denver), says it 'is the first to bloom in nature or the garden, usually coming into peak bloom in March'. Other sources are later: SDSU 'usually from April to June'; FEIS Great Plains Apr-Jul, Intermountain West (ssp. hoodii) Apr-Jun, North Dakota Apr-May; NPIN May-Jul. A second flush can follow summer rains (FEIS).",
+      "soilPreferences.texture: sandy and rocky/gravelly come from SDSU and FEIS ('commonly occurs on dry, coarse textured soils'). FEIS also reports the plant mainly on clay and loam soils in SW Saskatchewan grasslands, and higher cover on fine-textured soils in central Montana, so it may tolerate heavier soil if dry.",
+      "hostsBirds: FEIS says 'information on the specific use of spiny phlox by birds is lacking'. It cites a palatability rating of 'poor to fair for game birds, and fair for nongame birds' and greater spiny phlox cover in sage-grouse nesting areas (Utah), but neither documents use. Left null.",
+      "plantingMethods: transplant-seedling (divisions or nursery plants; Plant Select recommends 1-quart perennials on the Front Range) placed first as a garden judgment. SDSU says seed is 'best sown outdoors in fall', which supports direct-seed-fall. FEIS: 'no information is available' on germination.",
+      "growthRate: left null. FEIS calls it a 'stress-tolerant species with slow leaf turnover' whose 'early spring growth is rapid', which does not give a clear rate."
+    ],
+    "notApplicable": [],
+    "notes": "Polemoniaceae. Low cushion- or mat-forming evergreen-looking perennial with needle-like, sharp leaves (old leaves persist) and solitary white, pale blue, lavender or pink flowers (FEIS, SDSU). It has a coarse woody taproot reaching 12-37 in. deep (FEIS). It is very variable, with several subspecies (canescens, glabrata, hoodii, lantana, muscoides, viscidula); FEIS changed its common name from Hood's phlox to spiny phlox in 2018. It often increases with grazing and is unpalatable to most livestock (FEIS). SDSU says it is valued for drought-tolerant groundcover in rock gardens and xeriscapes. Kelaidis (DBG): it sometimes forms very tight cushions that are 'magnificent in troughs', but 'it can spread several inches a year from tricky, subterranean rhizomes'; most Western phloxes are drought and heat tolerant and tolerate any native soil, but they are rare in gardens. Japanese beetle: Phlox is not on any Japanese beetle reference list. Self-check: re-read FEIS (s2) for soilHealth and confirmed 'The matted growth form is ideal for soil stabilization'; re-fetched SDSU (s3) live and confirmed 'usually from April to June' and 'Best sown outdoors in fall for natural stratification'."
+  },
+  "phlox-multiflora": {
+    "researchScope": "species",
+    "nativeRange": "Rocky Mountains and parts of the Great Basin: CO, ID, MT, NM, NV, OR, UT and WY (NPIN). Native in Colorado from the foothills to the subalpine, 6,000-10,500 ft (Colorado Wildbuds). 'Especially common in the foothills around Denver' and a dominant ground cover in sagebrush meadows of North and Middle Parks (Kelaidis, DBG).",
+    "habitat": [
+      "open areas in sagebrush meadows",
+      "shrublands",
+      "open woodlands and forest openings",
+      "foothills to subalpine slopes"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": null,
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None documented for the species. Front Range xeric guidance: no organic matter or wood mulch; inorganic 'squeegee' amendment and mulch (Plant Select/DBG, general). Natives usually grow in unamended soil (CoNPS, general).",
+      "watering": "Water natives through the first season; the first three weeks after planting are most critical, then cut back gradually (CoNPS Front Range guide, general). Species water needs are disputed (see needsReview).",
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Phlox multiflora",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=PHMU3"
+      },
+      {
+        "id": "s2",
+        "title": "Colorado Wildbuds (wildflower website, refs. Ackerfield Flora of Colorado, Montana Field Guide): Phlox multiflora",
+        "url": "https://www.coloradowildbuds.com/phlox-multiflora.html"
+      },
+      {
+        "id": "s3",
+        "title": "Kelaidis, P. 1989. Phabulous Phloxes. Bulletin of the American Rock Garden Society 47(1): 13-16 (NARGS free download)",
+        "url": "https://www.nargs.org/files/free-rgq-downloads/VOL_47_NO_1.pdf"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Phlox multiflora (secondary source, citing Craighead et al., Lauren Springer, Bodkin and others)",
+        "url": "https://en.wikipedia.org/wiki/Phlox_multiflora"
+      },
+      {
+        "id": "s5",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Front Range & Foothills (Culture and Maintenance text)",
+        "url": "https://conps.org/native-plant-guide-front-range"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "habitat": [
+        "s2",
+        "s4"
+      ],
+      "flowering": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "plantingMethods": [
+        "s4",
+        "s5"
+      ],
+      "planting": [
+        "s5",
+        "s6"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: used NPIN 'May, Jun, Jul, Aug'. Wikipedia (citing Craighead et al.) says bloom can start in May and run as late as August, depending on elevation and aspect. No Colorado bloom dates were found; a low Front Range garden would probably flower early in that window.",
+      "soilPreferences: left null because the sources conflict. Wikipedia reports Lauren Springer (Colorado) saying it 'requires dry conditions' and does well in sun, but Frances Bodkin (Australia) saying it is intolerant of drought and prefers moist, loamy soil. Wikipedia also says it usually grows in 'fairly rocky areas'. No primary soil source found.",
+      "plantingMethods: transplant-seedling rests on Wikipedia (citing Bodkin): propagated 'by seed and by the division of mature individuals in autumn'; Plant Select recommends 1-quart perennials on the Front Range. Seed timing and stratification are unknown.",
+      "garden performance: Kelaidis (DBG) says the Front Range foothills form 'seems to be disappointing in the garden. The plants form rather lax cushions and the pink flowers are just too sparse'; the North and Middle Parks form is showier and fragrant. Worth noting on the plant page.",
+      "beneficialInsects: no pollinator data found for this species (NPIN has no benefit section). Left null.",
+      "identity: this is a foothills-to-subalpine plant (6,000-10,500 ft per Colorado Wildbuds), so it sits at the upper edge of the Front Range garden elevation band. The book lists it as veryDry, but the water-needs evidence above is conflicting."
+    ],
+    "notApplicable": [],
+    "notes": "Polemoniaceae. Loosely mat-forming perennial from a taproot, stems 1-5 in. tall, with linear leaves and 1-3 flowers per stem. Flowers are white (Colorado Wildbuds), also lilac, pale blue or pink (Wikipedia); the Front Range form is pink per Kelaidis. The whole plant can be covered in flowers, which are fragrant (Wikipedia; Kelaidis). It hybridizes with P. hoodii in the Uinta Mountains (Wikipedia). Japanese beetle: Phlox is not on any Japanese beetle reference list. Self-check: re-read the NPIN page (s1) and confirmed 'Bloom Time: May , Jun , Jul , Aug' and distribution 'CO, ID, MT, NM, NV, OR, UT, WY'; re-fetched Colorado Wildbuds (s2) live and confirmed 'Foothills to subalpine (6000 to 10500); open areas in sagebrush meadows, shrublands and woodlands'."
+  },
+  "rumex-venosus": {
+    "researchScope": "species",
+    "nativeRange": "Central and western North America: Alberta, Saskatchewan and Manitoba south through the Great Plains and Intermountain West to Arizona, New Mexico and Texas, east to Iowa, Minnesota and Wisconsin (FNA via SEINet; NPIN). Native in Colorado (Colorado is in both the FNA and NPIN state lists).",
+    "habitat": [
+      "sand dunes and prairie dunes",
+      "sandy and gravelly riverbanks, open banks and ravines",
+      "grasslands",
+      "sagebrush deserts, often where sandy",
+      "roadsides in sandy soil"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      4,
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Larval host: 'a common food plant of the ruddy copper butterfly' (Wikipedia, citing Butterflies of Oregon). BAMONA lists dock (Rumex) species as the ruddy copper's caterpillar hosts, in dry sandy or gravelly habitats including sagebrush; its range reaches northern New Mexico.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "rocky/gravelly"
+      ],
+      "drainage": "Dry: NPIN soil moisture 'Dry'; SDSU 'Medium dry to dry'. Grows in sand dunes and sandy or gravelly banks (FNA).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "None documented for the species; sandy soil (SDSU, NPIN). Front Range xeric guidance: no organic matter or wood mulch; inorganic 'squeegee' amendment and mulch (Plant Select/DBG, general).",
+      "watering": "Medium-dry to dry (SDSU). Front Range xeric plants: ~1 in. per month during establishment, then irrigation only in drought (Plant Select/DBG, general).",
+      "season": "Seed is dormant: sow in fall, or give 60 days of cold-moist treatment for spring planting. Collect achenes in Jul-Aug once light brown. Rhizome shoots can be removed and transplanted (SDSU)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Rumex venosus",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=RUVE2"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet: Rumex venosus (Flora of North America vol. 5 treatment by S. L. Mosyakin; Gleason & Cronquist 1991)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Rumex+venosus"
+      },
+      {
+        "id": "s3",
+        "title": "SDSU Open PRAIRIE, South Dakota Native Plant Research: Polygonaceae: Rumex venosus (R. N. Reese)",
+        "url": "https://openprairie.sdstate.edu/nativeplant/77"
+      },
+      {
+        "id": "s4",
+        "title": "Kansas Wildflowers & Grasses: Wild begonia (Rumex venosus)",
+        "url": "https://kswildflower.org/plants/rumex-venosus"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Rumex venosus (secondary source)",
+        "url": "https://en.wikipedia.org/wiki/Rumex_venosus"
+      },
+      {
+        "id": "s6",
+        "title": "Butterflies and Moths of North America (BAMONA): Ruddy Copper (Lycaena rubidus)",
+        "url": "https://www.butterfliesandmoths.org/species/Lycaena-rubidus"
+      },
+      {
+        "id": "s7",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2"
+      ],
+      "habitat": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "flowering": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s5",
+        "s6"
+      ],
+      "insectsNote": [
+        "s5",
+        "s6"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s3"
+      ],
+      "planting": [
+        "s1",
+        "s3",
+        "s7"
+      ]
+    },
+    "needsReview": [
+      "flowering: 'showy' refers to the fruiting display. The true flowers are tiny and green (Wikipedia: 'not showy, being green and inconspicuous'; Kansas Wildflowers: 'small in flower, showy in fruit'). The inner tepals (valves) enlarge to 0.8-1.8 in. wide and turn pink to red. NPIN lists 'Conspicuous Flowers: yes'.",
+      "bloomMonths: no Colorado bloom dates found. Used NPIN 'Apr, May, Jun' (FNA 'spring-early summer'); SDSU says 'April into July' in South Dakota. The showy red fruit follows the flowers, into early summer.",
+      "beneficialInsects: the species-level ruddy copper host record comes only from Wikipedia (citing Warren, Butterflies of Oregon); BAMONA gives only the genus (dock, Rumex species). No pollinator data found (likely wind-pollinated like other docks, but no source says so).",
+      "plantingMethods: SDSU supports both rhizome-shoot transplants and fall sowing ('Seeds are dormant'; 60-day cold-moist treatment for spring). transplant-seedling is listed first as a garden judgment. SDSU warns that the wind-blown fruits 'can lead to new plants popping up everywhere'."
+    ],
+    "notApplicable": [],
+    "notes": "Polygonaceae. Glabrous rhizomatous perennial, 6-16 in. tall, with reddish stems, leathery veiny leaves and conspicuous white sheaths (ocreae) at the nodes (NPIN, FNA, SDSU). Dense clusters of rose-red, papery, net-veined fruiting valves give the 'wild begonia' look; it is not related to begonias (NPIN). After flowering the wing-like valves catch the wind and tumble the seed (NPIN). SDSU: 'provides a unique texture and color to a native plant garden' but self-sows widely. Toxicity: NPIN warns that Rumex leaves can be toxic, in some cases fatal to animals eating large amounts; SDSU and Wikipedia cite high oxalate levels. Livestock tend to avoid it, so it spreads in heavily grazed pastures (Wikipedia). Japanese beetle: Rumex is not on any Japanese beetle reference list. Self-check: re-read the NPIN page (s1) and confirmed 'Bloom Time: Apr , May , Jun', 'Native Habitat: Open banks, ravines, grasslands, and sagebrush deserts, often where sandy' and 'Soil Description: Sandy'; re-fetched SDSU (s3) live and confirmed 'Seeds are dormant and required a 60-day cold moist treatment for spring planting, or they can be sown in the fall'."
+  },
+  "thermopsis-rhombifolia": {
+    "researchScope": "species",
+    "nativeRange": "Great Plains and Rocky Mountain region: CO, MT, ND, NE, NM, OK, SD, UT, WI and WY, plus Alberta and Saskatchewan (NPIN). Native in Colorado on the plains and foothills, 4,300-10,600 ft (Wild Ones Front Range sheet). In Ackerfield's Flora of Colorado the name also covers the forms formerly called T. divaricarpa and T. montana (Keeler).",
+    "habitat": [
+      "open prairies and savanna",
+      "hillsides and open woodlands",
+      "dry, barren places on the plains and foothills"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      4,
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "'The flowers provide nectar for butterflies and pollen for native bees' (SDSU).",
+    "soilHealth": "Legume described as a 'nitrogen fixer in soil' (Wild Ones Front Range sheet). Rhizomes form large colonies (Wild Ones FR; SDSU).",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Well-drained: 'Tolerates most well drained soil types, but does best in loamy soils' (SDSU). NPIN: soil moisture 'Dry', soil 'Sand'.",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "direct-seed-spring",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": "Scarified seed: 'Cover to depth' (Wild Ones FR sheet).",
+      "amendment": "None documented for the species; does best in loamy soil but tolerates most well-drained soils (SDSU). Front Range xeric guidance: no organic matter or wood mulch; inorganic 'squeegee' amendment (Plant Select/DBG, general).",
+      "watering": "Low water (Wild Ones FR sheet); SDSU says 'Moderate to moist but has some drought tolerance'. Front Range xeric plants: ~1 in. per month during establishment, then irrigation only in drought (Plant Select/DBG, general).",
+      "season": "Seed coat enforces dormancy: scarify (sandpaper or chip), then a boiling-water + 3% peroxide (9:1) soak until seeds swell; optional inoculant. Sow warm (~70F) with no cold stratification, or scarify and sow in fall (Wild Ones FR; SDSU: 'Can be sown in fall or spring'). Rhizome offshoots can be separated and transplanted (SDSU)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Thermopsis rhombifolia",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=THRH"
+      },
+      {
+        "id": "s2",
+        "title": "SDSU Open PRAIRIE, South Dakota Native Plant Research: Fabaceae: Thermopsis rhombifolia (R. N. Reese)",
+        "url": "https://openprairie.sdstate.edu/nativeplant/119"
+      },
+      {
+        "id": "s3",
+        "title": "Wild Ones Front Range plant sheet: Thermopsis rhombifolia, Golden Banner (2024)",
+        "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Thermopsis-rhombifolia-full-page-Reduced-File-Size.pdf"
+      },
+      {
+        "id": "s4",
+        "title": "Wild Ones Front Range, Germination Guide for Native Seeds (J. Midgley, 8/14/25)",
+        "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2025/08/Germination-Guide-81425.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "Keeler, K. H. 2020. Plant Story: Golden Banner, Thermopsis (blog by a botanist, Kathy Keeler's Blog)",
+        "url": "https://khkeeler.blogspot.com/2020/07/plant-story-golden-banner-thermopsis.html"
+      },
+      {
+        "id": "s6",
+        "title": "WSU Extension Stevens County Plant Clinic: Thermopsis rhombifolia (2016)",
+        "url": "https://extension.wsu.edu/stevens/thermopsis-rhombifolia-nutt-ex-richards/"
+      },
+      {
+        "id": "s7",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "CSU Extension Fact Sheet 7.242, Native Herbaceous Perennials for Colorado Landscapes (Table 1; lists golden banner as Thermopsis divaricarpa)",
+        "url": "https://clearcreek.extension.colostate.edu/wp-content/uploads/sites/5/2020/03/FS-7.242-Native-Herbaceous-Perennials.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3",
+        "s5"
+      ],
+      "habitat": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "flowering": [
+        "s1",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "beneficialInsects": [
+        "s2"
+      ],
+      "insectsNote": [
+        "s2"
+      ],
+      "soilHealth": [
+        "s3",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2"
+      ],
+      "plantingMethods": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "planting": [
+        "s2",
+        "s3",
+        "s4",
+        "s7"
+      ]
+    },
+    "needsReview": [
+      "identity: Colorado treatments differ. Ackerfield's Flora of Colorado merges T. divaricarpa and T. montana into T. rhombifolia as subspecies (Keeler). CSU 7.242 lists the Front Range golden banner as T. divaricarpa, and Boulder OSMP uses T. montana. NPIN's T. rhombifolia (sandy plains, 'Prairie Thermopsis') is the narrow concept. Values here come from sources that name T. rhombifolia; CSU's T. divaricarpa row was not used. Check which plant the book means (plains vs foothills golden banner).",
+      "bloomMonths: used Apr-Jun. SDSU says 'April into June'; NPIN 'May, Jun'; WSU 'Usually flowers in April and May'. The Wild Ones FR sheet gives 'Season of Interest: April-July' (it may include pods). Keeler says Apr-Aug across the range (broad concept).",
+      "soilHealth: nitrogen fixation rests on one line in the Wild Ones FR garden sheet ('nitrogen fixer in soil'). No nodulation study was read. The sheet's optional inoculation step is consistent with this.",
+      "planting.watering: Wild Ones FR rates water needs 'Low', but SDSU says 'Moderate to moist but has some drought tolerance'. Keeler (broad Colorado concept) says golden banner prefers shade, while NPIN says sun and SDSU 'Full sun to light shade'.",
+      "plantingMethods: transplant-seedling (rhizome divisions or nursery plants) is listed first because the Wild Ones FR sheet rates propagation 'Difficult' (its germination guide says 'M', moderate). Seed needs scarification but no cold stratification (Wild Ones guide), so spring sowing fits direct-seed-spring; fall sowing of scarified seed is also listed by both Wild Ones and SDSU. The Wild Ones sheet soaks seed 4 hours and the guide 24 hours.",
+      "growthRate: left null. All sources stress vigorous spread (SDSU 'will spread to fill in open areas'; Keeler 'can cover large areas'; WSU 'highly competitive'), but none gives a growth rate."
+    ],
+    "notApplicable": [],
+    "notes": "Fabaceae. Rhizomatous, colony-forming perennial, 6-24 in. tall, with trifoliate leaves and racemes of bright yellow pea flowers (SDSU, WSU). Aggressive spreader: Wild Ones FR says 'Plant in area where a colony is wanted', and Keeler expects to be pulling it out of beds within a few years. Toxic: 'poisonous to eat' (Keeler); not palatable to livestock and considered a range weed (WSU). Flowers also give a yellow dye (SDSU). Japanese beetle: Thermopsis is not on any Japanese beetle reference list. Self-check: re-read the Wild Ones FR sheet (s3) and confirmed 'Season of Interest: April-July', 'Water needs: Low' and 'nitrogen fixer in soil'; re-fetched SDSU (s2) live and confirmed 'Goldenpea blooms from April into June' and 'The flowers provide nectar for butterflies and pollen for native bees'."
+  },
+  "schizachyrium-scoparium": {
+    "researchScope": "species",
+    "nativeRange": "Widespread in North America: Quebec and Maine to Alberta and Idaho, south through most of the US east of the Rockies to southeastern Mexico (NPIN); all US states except Nevada and Washington (USDA). Native in Colorado, about 3,500-9,500 ft (FEIS); listed in the CoNPS Prairie & Plains and Front Range & Foothills native plant guides.",
+    "habitat": [
+      "dry upland prairie and plains, especially ridges, hilltops and steep slopes",
+      "hillsides, meadows, savannas and woodland edges/openings",
+      "stabilized dunes on coarse, nutrient-poor soils",
+      "limey sub-irrigated sites and prairie fens (less often)"
+    ],
+    "flowering": "inconspicuous",
+    "bloomMonths": [
+      8,
+      9
+    ],
+    "grass": true,
+    "fallColor": true,
+    "fallColorNote": "Warm copper to orange-yellow/reddish fall color that persists through winter; purple-bronze seed heads and fluffy silver-white seed plumes (NCSU, USDA NRCS, NPIN 'Autumn foliage: yes', CoNPS 'reddish in winter').",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Seeds eaten by upland game birds, rosy finches, juncos and chipping, field and tree sparrows; high-value winter food for grassland birds. One of the best grasses for nesting and roosting cover; meadowlarks nest where it grows (USDA NRCS). NPIN: cover, nesting material, seeds for granivorous birds; CoNPS: seeds for birds.",
+    "beneficialInsects": true,
+    "insectsNote": "Larval host for many skippers - Ottoe, Indian, Crossline and Dusted Skipper, Cobweb, Dixie (NPIN), skippers (CoNPS), dusky skipper caterpillars overwinter in the clumps (USDA) - and Common Wood-Nymph (NCSU). Xerces Society: provides nesting materials/structure for native bees (via NPIN). Wind-pollinated; not a nectar plant.",
+    "soilHealth": "Deep, fibrous root system - most roots grow nearly straight down 4.5-5.5 ft (FEIS); deep-rooted and used for erosion control (USDA NRCS) and mine-spoil reclamation (FEIS).",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay",
+        "rocky/gravelly"
+      ],
+      "drainage": "Well-drained, dry soils; tolerant of a wide range of soils but not wetlands or sub-irrigated sites (NPIN). NCSU: good drainage, dry to medium-moist.",
+      "pH": "Acid to alkaline (NCSU); high CaCO3 tolerance, limestone-based soils OK (NPIN).",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "direct-seed-spring",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Seed 1/8-1/4 in. deep; better too shallow than too deep (USDA NRCS). Light cover (Wild Ones Front Range).",
+      "amendment": "None needed: tolerates infertile and clay soils (NCSU); grows well with low nitrogen/fertility, and added nitrogen favors competing grasses (FEIS). Front Range seeding: inorganic amendment not required; on heavy clay top-dress 1/2-1 in. topsoil or compost (Plant Select/DBG, general).",
+      "watering": "Seeded areas: water daily ~2 weeks until emergence, then 1-2x/week through the first growing season, then once a week or less (Plant Select/DBG Front Range seeding guide, general). Low water once established (CoNPS).",
+      "season": "Warm-season grass: Front Range sowing mid-April to mid-summer, in cells or in place (Wild Ones FR); USDA: seed into a firm seedbed in early spring. Plant Select/DBG (general) says warm-season grasses germinate when soil is above 70 F."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Schizachyrium scoparium",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=SCSC"
+      },
+      {
+        "id": "s2",
+        "title": "NC State Extension Plant Toolbox: Schizachyrium scoparium",
+        "url": "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/"
+      },
+      {
+        "id": "s3",
+        "title": "USDA NRCS Plant Guide: Little Bluestem (Schizachyrium scoparium), Tober & Jensen 2013 (ed. 2021), Bismarck PMC",
+        "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_scsc.pdf"
+      },
+      {
+        "id": "s4",
+        "title": "USFS Fire Effects Information System (FEIS): Schizachyrium scoparium",
+        "url": "https://www.fs.usda.gov/database/feis/plants/graminoid/schsco/all.html"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Prairie and Plains (plant chart)",
+        "url": "https://conps.org/wp-content/uploads/2017/02/Native-Plant-Guide-Prairie.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Front Range & Foothills (plant chart + watering text)",
+        "url": "https://conps.org/wp-content/uploads/2017/02/Native-Plant-Guide-Front-Range.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "Wild Ones Front Range, Germination Guide for CO Native Seeds (J. Midgley, 10/4/26)",
+        "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2026/10/Germination-Guide-10326.pdf"
+      },
+      {
+        "id": "s8",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "habitat": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "flowering": [
+        "s3"
+      ],
+      "bloomMonths": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "grass": [
+        "s2",
+        "s3"
+      ],
+      "fallColor": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "fallColorNote": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "hostsBirds": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "birdsNote": [
+        "s1",
+        "s3",
+        "s5"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "soilHealth": [
+        "s3",
+        "s4"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s3",
+        "s7"
+      ],
+      "planting": [
+        "s2",
+        "s3",
+        "s4",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "growthRate": [
+        "s2"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: no Colorado source gives months (CoNPS: 'S' Front Range, 'S-F' prairie). Used FEIS state table for the nearest states (Wyoming, Nebraska: August-September). NCSU says June-October (racemes appear in August); NPIN Jun-Dec.",
+      "growthRate: NCSU 'Medium'; USDA calls it 'somewhat slow to establish from seed'.",
+      "planting.season: Plant Select/DBG general flyer says to seed warm-season grasses 'Mid-Summer to Early Fall', while Wild Ones FR (species-specific) says mid-April to mid-summer and USDA says early spring - used the species-specific advice.",
+      "plantingMethods: NPIN lists root division as propagation material; NCSU and Wild Ones recommend seed. Spring seeding ranked first (USDA, Wild Ones FR)."
+    ],
+    "notApplicable": [],
+    "notes": "Grass, so flowering is 'inconspicuous' by owner rule, though the fluffy silver-white seed plumes and copper winter color are ornamental (USDA, NCSU). Warm-season (C4) bunchgrass that greens up late in spring; spreads mainly by tillering, occasionally by short rhizomes (FEIS). Readily reseeds, so NPIN does not recommend it for small gardens. High deer resistance (NPIN, NCSU). Large ecotypic variation in height, color and flowering time - local (northern/western) seed sources flower earlier (FEIS, USDA). Not on any Japanese beetle reference list. Self-check: re-read NCSU attributes ('Growth Rate: Medium'; leaf fall color Gold/Yellow, Orange) and USDA text ('Seed should be planted 1/8 to 1/4 inch deep', recovered with UTF-8 extraction)."
+  },
+  "sorghastrum-avenaceum": {
+    "researchScope": "species",
+    "nativeRange": "Eastern and central North America: Quebec and Maine to Manitoba, south to Florida and Arizona and into Mexico (NPIN); east coast to the Rocky Mountains, Arizona, Wyoming and Utah (USDA). Native in Colorado (NPIN/FEIS state lists); listed in the CoNPS Prairie & Plains native plant guide (eastern plains).",
+    "habitat": [
+      "tallgrass and mixed prairie, often where moisture collects (ravines, subirrigated and overflow sites)",
+      "bottomlands, meadows and fields",
+      "open woods, savannas and dry slopes"
+    ],
+    "flowering": "inconspicuous",
+    "bloomMonths": [
+      8,
+      9,
+      10
+    ],
+    "grass": true,
+    "fallColor": true,
+    "fallColorNote": "Foliage turns orange-yellow in fall and usually keeps hints of color into winter (NCSU); golden-bronze plume-like seed heads (USDA).",
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Seeds eaten by numerous songbirds and small mammals (FEIS, NCSU; CoNPS 'seeds for birds'); bunch growth and basal leaves give excellent nesting and security cover for pheasants, northern bobwhite, mourning doves, prairie chickens and songbirds (FEIS, USDA NRCS).",
+    "beneficialInsects": true,
+    "insectsNote": "Larval host and adult food source for the Pepper and Salt Skipper (USDA NRCS, NPIN); skipper larval host (CoNPS). Native bees gather nesting material from it (USDA; Xerces via NPIN). Wind-pollinated grass, not a nectar plant.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay",
+        "rocky/gravelly"
+      ],
+      "drainage": "Best in average, dry to medium, well-drained soil (NCSU), but tolerates imperfect drainage, brief flooding and a water table in the second foot of soil (FEIS, NPIN).",
+      "pH": "4.8-8.0 (USDA NRCS); high CaCO3 tolerance, limestone-based soils OK (NPIN).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-spring",
+      "transplant-seedling",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": "Seed 1/4 in. (NPIN), no deeper than 1/2 in. - seeds germinate readily unless buried deeper (USDA NRCS, FEIS). Light cover (Wild Ones Front Range).",
+      "amendment": "None: does well in poor, dry, infertile soils and flops in moist, rich soils (NCSU); avoid fertilizing in the first growing season (USDA NRCS). Front Range seeding: inorganic amendment not required; on heavy clay top-dress 1/2-1 in. topsoil or compost (Plant Select/DBG, general).",
+      "watering": "Seeded areas: water daily ~2 weeks until emergence, then 1-2x/week through the first growing season, then once a week or less (Plant Select/DBG Front Range seeding guide, general). Water for at least the first season, most critically the first 3 weeks after planting (CoNPS, general).",
+      "season": "Front Range: sow April 1-May 1 in cells kept outdoors or in place (Wild Ones FR). USDA: mid-winter to late spring; transplant seedlings in spring. NPIN: unstratified seed in fall or stratified seed in spring."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Sorghastrum nutans",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=SONU2"
+      },
+      {
+        "id": "s2",
+        "title": "NC State Extension Plant Toolbox: Sorghastrum nutans",
+        "url": "https://plants.ces.ncsu.edu/plants/sorghastrum-nutans/"
+      },
+      {
+        "id": "s3",
+        "title": "USDA NRCS Plant Guide: Indiangrass (Sorghastrum nutans; syn. S. avenaceum)",
+        "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_sonu2.pdf"
+      },
+      {
+        "id": "s4",
+        "title": "USFS Fire Effects Information System (FEIS): Sorghastrum nutans",
+        "url": "https://www.fs.usda.gov/database/feis/plants/graminoid/sornut/all.html"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Prairie and Plains (plant chart + watering text)",
+        "url": "https://conps.org/wp-content/uploads/2017/02/Native-Plant-Guide-Prairie.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Wild Ones Front Range, Germination Guide for CO Native Seeds (J. Midgley, 10/4/26)",
+        "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2026/10/Germination-Guide-10326.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "habitat": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "flowering": [
+        "s3"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "grass": [
+        "s2",
+        "s3"
+      ],
+      "fallColor": [
+        "s2"
+      ],
+      "fallColorNote": [
+        "s2",
+        "s3"
+      ],
+      "hostsBirds": [
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "birdsNote": [
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s3",
+        "s5"
+      ],
+      "insectsNote": [
+        "s1",
+        "s3",
+        "s5"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "planting": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: NPIN and NCSU both say August-October and CoNPS (Colorado) says summer-fall; FEIS notes flowering is earliest in the northwest (eastern Nebraska August, North Dakota mid-July to mid-August), so Front Range plants may finish by September.",
+      "soilPreferences.fertility: left null - NCSU says it does well in poor, infertile soil and flops in moist, rich soil, but NPIN describes its soil as 'moist, rich'. For a dry garden, lean soil looks right.",
+      "soilHealth: left null. FEIS says rhizomes may reach 6 ft deep, but also that on mine spoils its cover was 'insufficient for soil stabilization'; NCSU only says it withstands erosion.",
+      "plantingMethods: FEIS says cold stratification is required for germination, NPIN says dry stratification, and Wild Ones FR sows Apr 1-May 1 outdoors with no pretreatment beyond dry cold storage. Spring sowing ranked first per the Front Range source; division is difficult (dense, tangled roots - NPIN).",
+      "water need: CoNPS Prairie guide rates it 'low' water; NPIN says medium water use and that it grows best on deep, moist soils (FEIS, USDA). On the dry Front Range it may need more water than other prairie grasses."
+    ],
+    "notApplicable": [],
+    "notes": "Book name Sorghastrum avenaceum is a synonym of S. nutans (USDA plant guide lists it). Grass, so flowering is 'inconspicuous' by owner rule, though the golden plume-like panicles with yellow anthers are ornamental (USDA, NCSU, NPIN). Warm-season tallgrass-prairie bunchgrass with short rhizomes; may self-seed and naturalize (NCSU) and readily invades bare disturbed soil (FEIS). High flammability rating - NCSU advises keeping it out of a home's defensible space. Deer resistance high (NPIN). Growth rate not found in any source read. Not on any Japanese beetle reference list. Self-check: re-read NPIN propagation text ('Sow 1/4\" deep. Division of older plants is difficult') and NCSU leaf description ('Foliage turns orange-yellow in fall') - both match."
+  },
+  "stipa-comata": {
+    "researchScope": "species",
+    "nativeRange": "Western North America: British Columbia and the Yukon to Ontario, south to California, New Mexico and Texas (USDA NRCS). Native in Colorado (NPIN state list); FEIS cites a Stipa comata-Bouteloua gracilis association in northern Colorado, and Wild Ones Front Range collects its seed locally (5,690 ft).",
+    "habitat": [
+      "prairies, plains and foothills; mixed- and shortgrass prairie with blue grama and western wheatgrass",
+      "dry hills, stony and sandy soils, including sand dunes",
+      "sagebrush, saltbush and juniper communities; open woods"
+    ],
+    "flowering": "inconspicuous",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": true,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Shelter/nesting: an important component of sharp-tailed grouse nesting sites in North Dakota and Wyoming (FEIS). No bird seed use found in the sources read.",
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": "Very effective at preventing wind erosion on sandy soils and one of the first grasses to colonize disturbed sandy sites; used to revegetate sandy and mined sites (USDA NRCS). Useful for stabilizing eroded or degraded sites; fibrous roots reach 3-5+ ft, though most root mass is in the top ~7 in. (FEIS).",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "rocky/gravelly",
+        "loamy"
+      ],
+      "drainage": "Excessively to well-drained: prefers excessively drained sands to fine sandy loams and coarse gravelly loams; sometimes on loam to clay loam (USDA NRCS); usually absent from heavy clays (FEIS).",
+      "pH": "Usually slightly high pH soils (FEIS).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-fall",
+      "transplant-seedling",
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": "Direct seeding: about 3/4 in. on loamy soils, 1/2 in. on clay, up to 1 in. on sand (USDA NRCS). In cells: cover 1/8 in. (Wild Ones Front Range).",
+      "amendment": "None documented; adapted to dry, sandy, gravelly, low-water-holding soils (USDA, FEIS). Front Range seeding: inorganic amendment not required; on heavy clay top-dress 1/2-1 in. topsoil or compost (Plant Select/DBG, general).",
+      "watering": "Seeded areas: water daily ~2 weeks until emergence, then 1-2x/week through the first growing season, then once a week or less (Plant Select/DBG Front Range seeding guide, general). Very drought tolerant; goes summer-dormant (USDA).",
+      "season": "Seed less than 2 years old: dormant planting in late fall to help break dormancy; older seed in early spring; avoid short (30-60 day) prechill, which induces secondary dormancy (USDA NRCS). Front Range: sow in cells in mid-March and set outside; plant out within a few weeks of emergence (Wild Ones FR)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "USDA NRCS Plant Guide: Needle-and-Thread (Hesperostipa comata), Idaho State Office",
+        "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_heco26.pdf"
+      },
+      {
+        "id": "s2",
+        "title": "USFS Fire Effects Information System (FEIS): Hesperostipa comata",
+        "url": "https://www.fs.usda.gov/database/feis/plants/graminoid/hescom/all.html"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Hesperostipa comata",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=HECO26"
+      },
+      {
+        "id": "s4",
+        "title": "Wild Ones Front Range, Germination Guide for CO Native Seeds (J. Midgley, 10/4/26), incl. Front Range seed collection calendar",
+        "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2026/10/Germination-Guide-10326.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "habitat": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s1",
+        "s3"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "hostsBirds": [
+        "s2"
+      ],
+      "birdsNote": [
+        "s2"
+      ],
+      "soilHealth": [
+        "s1",
+        "s2"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s4"
+      ],
+      "planting": [
+        "s1",
+        "s2",
+        "s4",
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: no Colorado bloom dates found. USDA says it flowers in June and sets seed in July; FEIS Great Plains: early June; NPIN May-July. Wild Ones FR collects ripe seed in June on the Front Range, which suggests May-early June bloom there - used May-June.",
+      "plantingMethods: USDA says a dormant late-fall planting gives the best stands (for seed under 2 years old) but this is to break seed dormancy, not a stated cold-stratification need - a short 30-60 day prechill actually reduces germination. Wild Ones FR raises it easily in cells sown outdoors in mid-March.",
+      "hostsBirds: rests on FEIS grouse-nesting use only; no seed use by birds found.",
+      "beneficialInsects: nothing documented in the sources read - left null."
+    ],
+    "notApplicable": [],
+    "notes": "Book name Stipa comata; accepted name Hesperostipa comata (all six authorities). Grass, so flowering is 'inconspicuous' by owner rule; the 4-5 in. twisted awns ('needle and thread') are the ornamental feature (USDA). Caution for gardens: the sharp seeds 'are miniature arrows that can penetrate clothing and pets' (Wild Ones FR) and can injure grazing animals (USDA, FEIS). Cool-season bunchgrass: greens up early, goes dormant in early-mid summer, may green up again in fall (USDA). Spreads only by seed, slowly; can hybridize with Indian ricegrass (sterile hybrids) (USDA). Not on any Japanese beetle reference list. Self-check: re-read USDA establishment text (3/4 in. loam, 1/2 in. clay, up to 1 in. sand; 'flowers in June and matures seed in July') and FEIS site text ('usually slightly high pH') - match."
+  },
+  "oryzopsis-hymenoides": {
+    "researchScope": "species",
+    "nativeRange": "Western North America east of the Cascades: British Columbia and Yukon to California, east to Manitoba, Minnesota, western Kansas, western Texas and northern Mexico (NPIN). Native in Colorado from about 4,000 to 9,500 ft (FEIS); listed in the CoNPS Prairie & Plains and Front Range & Foothills native plant guides.",
+    "habitat": [
+      "dry grasslands and plains, foothills, ridges and rocky slopes",
+      "loose sandy soils and sand dunes, where it can form nearly pure stands",
+      "sagebrush-grass, salt-desert shrub and pinyon-juniper communities; deserts",
+      "disturbed open ground (early colonizer)"
+    ],
+    "flowering": "inconspicuous",
+    "bloomMonths": [
+      5,
+      6,
+      7
+    ],
+    "grass": true,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": true,
+    "birdsNote": "Plump, nutritious seed is an excellent food for mourning doves, pheasants and songbirds; good cover for small animals and birds (USDA NRCS). Doves eat large amounts of shattered seed; cover rated fair for small nongame birds in Colorado (FEIS). Seeds sought by birds (NPIN); 'seeds for birds' (CoNPS).",
+    "beneficialInsects": true,
+    "insectsNote": "Larval host for skippers (NPIN; CoNPS Prairie and Front Range guides). Self-pollinated/wind-pollinated grass (USDA), not a nectar plant.",
+    "soilHealth": "Fibrous, deep, extensive roots (FEIS, USDA); one of its greatest values is stabilizing sites prone to wind erosion and disturbed sandy soils, and it is among the first to establish on cut-and-fill slopes (USDA NRCS). FEIS: well suited to surface erosion control, though 'not highly effective in controlling sand movement'.",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "rocky/gravelly",
+        "loamy"
+      ],
+      "drainage": "Well-drained, dry: does not tolerate poorly drained soils, extended inundation, winter flooding or shade (USDA NRCS). Best on sands; also fine sandy loam, silt loam, clay loam, gravel, rock and shale in the mid-northern range (USDA).",
+      "pH": "Prefers neutral soils; tolerates weakly saline and sodic conditions (USDA); moderately alkali- and salt-tolerant (FEIS); high CaCO3 tolerance (NPIN).",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "direct-seed-fall",
+      "direct-seed-spring",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Unusually deep for a grass: 1/2-1 in. on medium to fine soils, 1-3 in. on coarse soils (USDA NRCS); NPIN says 1-2 in.; 'cover well' (Wild Ones Front Range).",
+      "amendment": "None: adapted to soils of low fertility (FEIS), though USDA says established stands respond well to light irrigation and light fertilization. Front Range seeding: inorganic amendment not required (Plant Select/DBG, general).",
+      "watering": "Seeded areas: water daily ~2 weeks until emergence, then 1-2x/week through the first growing season, then once a week or less (Plant Select/DBG Front Range seeding guide, general). Very drought tolerant once established (NPIN, USDA).",
+      "season": "Very early spring on heavy to medium soils; late fall (dormant seeding, improves germination of dormant seed) on medium to light soils; summer seedings (June-September) not recommended (USDA NRCS). Seed is hard-coated and dormant: scarify, then ~45 days cold-moist stratification (Wild Ones FR)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2–5",
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Achnatherum hymenoides",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=ACHY"
+      },
+      {
+        "id": "s2",
+        "title": "USDA NRCS Plant Guide: Indian Ricegrass (Achnatherum hymenoides), Idaho State Office",
+        "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_achy.pdf"
+      },
+      {
+        "id": "s3",
+        "title": "USFS Fire Effects Information System (FEIS): Achnatherum hymenoides",
+        "url": "https://www.fs.usda.gov/database/feis/plants/graminoid/achhym/all.html"
+      },
+      {
+        "id": "s4",
+        "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Prairie and Plains (plant chart)",
+        "url": "https://conps.org/wp-content/uploads/2017/02/Native-Plant-Guide-Prairie.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Front Range & Foothills (plant chart)",
+        "url": "https://conps.org/wp-content/uploads/2017/02/Native-Plant-Guide-Front-Range.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Wild Ones Front Range, Germination Guide for CO Native Seeds (J. Midgley, 10/4/26) - Eriocoma hymenoides",
+        "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2026/10/Germination-Guide-10326.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & seeding",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "habitat": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "flowering": [
+        "s2"
+      ],
+      "bloomMonths": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "grass": [
+        "s2"
+      ],
+      "hostsBirds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "birdsNote": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "soilHealth": [
+        "s2",
+        "s3"
+      ],
+      "soilPreferences": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2",
+        "s6"
+      ],
+      "planting": [
+        "s1",
+        "s2",
+        "s3",
+        "s6",
+        "s7"
+      ],
+      "seasonsToEstablish": [
+        "s1",
+        "s2"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: FEIS gives Colorado flowering as May-July; CoNPS says summer. NPIN says June-September.",
+      "seasonsToEstablish: USDA says stands 'may take 2 to 5 years to fully establish' and seedings should not be grazed until the second season; NPIN says up to two years for a seeded area. Used USDA's range.",
+      "plantingMethods: USDA ties timing to soil - early spring on heavy/medium soils (most Front Range clay), late fall on light soils. Fall ranked first because dormant seeding helps break seed dormancy (USDA) and Wild Ones FR cold-stratifies it; on clay, spring may be better. Wild Ones rates germination 'difficult' (low rates). NPIN also mentions division in early spring or fall.",
+      "soilPreferences.texture: clay not listed - USDA mentions clay loams only in the mid-northern range and the plant does not tolerate poor drainage.",
+      "soilPreferences.fertility: 'lean' per FEIS ('adapted to soils of low fertility'); USDA notes stands respond to light fertilization."
+    ],
+    "notApplicable": [],
+    "notes": "Taxonomy: book name Oryzopsis hymenoides. USDA PLANTS, ITIS and NPIN use Achnatherum hymenoides; POWO, GBIF, SEINet and Wild Ones FR (following Ackerfield's Flora of Colorado) use Eriocoma hymenoides. All are the same species. Grass, so flowering is 'inconspicuous' by owner rule; the open, lacy panicles with plump seeds are ornamental (USDA 'attractive seed heads'; CoNPS 'lacy tan' inflorescence). Cool-season bunchgrass; relatively short-lived and reproduces by seed - leave room for self-sown seedlings (NPIN, USDA). Can hybridize with needlegrasses (sterile hybrids, USDA). Growth rate not stated in sources read (USDA: 'establishes slowly'; seedling vigor fair to good). Not on any Japanese beetle reference list. Self-check: re-read USDA establishment text ('1/2 to 1 inch on medium to fine textured soils and 1 to 3 inches on coarse'; 'stands may take 2 to 5 years') and FEIS phenology table (CO earliest May, latest July) - match."
+  },
+  "petalostemon-purpureum": {
+    "researchScope": "species",
+    "nativeRange": "Central North America: Indiana and western Tennessee to Saskatchewan and Montana, south to Arkansas, Texas and New Mexico; introduced in New York (USDA NRCS, NPIN). Native in Colorado: listed in CSU 7.242 (landscape use to 7,500 ft) and the CoNPS Prairie & Plains and Front Range & Foothills guides; found up to about 2,200 m (7,200 ft) in the Rockies (USDA).",
+    "habitat": [
+      "prairies, plains and dry hills",
+      "rocky open glades and rocky or open woods",
+      "railroad rights-of-way"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7,
+      8
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Xerces Society: special value to native bees, bumble bees and honey bees; nectar source for butterflies (via NPIN). Pollinated by insects from bumblebees to beetles (USDA). Nectar and pollen for bees and butterflies (CoNPS). Larval host of Dogface Sulphur and Reakirt's Blue (NCSU); NCSU also tags it for specialized bees.",
+    "soilHealth": "Nitrogen-fixing legume - 'an important legume in native grasslands because of nitrogen fixation' (USDA); 'fixes nitrogen' (CSU 7.242). Deep-rooted, with a ~2 m (6.5 ft) taproot (USDA).",
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Well-drained (CSU 7.242; NCSU); grows more vigorously on well-drained sites, in clay loams to loamy sands (USDA).",
+      "pH": "Favors moderately alkaline, calcareous soils (USDA); NCSU lists acid to alkaline.",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "direct-seed-spring",
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Seed 6-12 mm (1/4-1/2 in.) in a firm seedbed (USDA); 1/8 in. in cells, or press into a prepared surface outdoors (Wild Ones FR). Scarify the seed (sandpaper, then hot-water soaks) and inoculate with Rhizobium (USDA, Wild Ones FR).",
+      "amendment": "Usually none: native perennials grow in unamended soil and can get overgrown or short-lived in rich soil; for clay add 10% compost + 15% pea gravel by volume or plant on a small berm (CSU 7.242, general native perennials).",
+      "watering": "Water for at least the first season, most critically the first 3 weeks after planting, then taper (CoNPS, general); low water once established (CSU 7.242, CoNPS).",
+      "season": "Seed in early spring after the last frost - no cold stratification needed (Wild Ones FR). Transplants in spring or early fall (CSU 7.242, general)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Dalea purpurea",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=DAPU5"
+      },
+      {
+        "id": "s2",
+        "title": "USDA NRCS Plant Guide: Purple Prairie Clover (Dalea purpurea), Manhattan PMC / East Texas PMC",
+        "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_dapu5.pdf"
+      },
+      {
+        "id": "s3",
+        "title": "NC State Extension Plant Toolbox: Dalea purpurea",
+        "url": "https://plants.ces.ncsu.edu/plants/dalea-purpurea/"
+      },
+      {
+        "id": "s4",
+        "title": "CSU Extension Fact Sheet 7.242, Native Herbaceous Perennials for Colorado Landscapes (text + Table 1)",
+        "url": "https://clearcreek.extension.colostate.edu/wp-content/uploads/sites/5/2020/03/FS-7.242-Native-Herbaceous-Perennials.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "Wild Ones Front Range, Germination Guide for CO Native Seeds (J. Midgley, 10/4/26)",
+        "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2026/10/Germination-Guide-10326.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Prairie and Plains (plant chart)",
+        "url": "https://conps.org/wp-content/uploads/2017/02/Native-Plant-Guide-Prairie.pdf"
+      },
+      {
+        "id": "s7",
+        "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Front Range & Foothills (plant list + watering text)",
+        "url": "https://conps.org/wp-content/uploads/2017/02/Native-Plant-Guide-Front-Range.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s4",
+        "s6",
+        "s7"
+      ],
+      "habitat": [
+        "s1",
+        "s2"
+      ],
+      "flowering": [
+        "s3",
+        "s2"
+      ],
+      "bloomMonths": [
+        "s4",
+        "s6"
+      ],
+      "grass": [
+        "s2"
+      ],
+      "beneficialInsects": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "insectsNote": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "soilHealth": [
+        "s2",
+        "s4"
+      ],
+      "soilPreferences": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "plantingMethods": [
+        "s1",
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "planting": [
+        "s2",
+        "s4",
+        "s5",
+        "s7"
+      ],
+      "growthRate": [
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Duplicate entry: same species as dalea-purpurea (batch-02). Values here were re-confirmed from the same sources and match that record; the owner may want to merge or cross-link the two entries.",
+      "bloomMonths: used CSU 7.242 'M' (June through mid-August) and CoNPS Prairie 'S'; NPIN says Jun-Sep; USDA says late May-September in the central Great Plains and July-August in the northern Great Plains.",
+      "plantingMethods: NPIN says division is tricky (deep taproot) and recommends seed; Wild Ones FR prefers early-spring sowing to fall and says no cold stratification is needed (scarification instead).",
+      "hostsBirds: no bird food or cover documented in the sources read - left null.",
+      "growthRate: single source (NCSU 'Medium').",
+      "soilPreferences.pH: NCSU's acid-to-alkaline range is broader than USDA's moderately alkaline, calcareous preference."
+    ],
+    "notApplicable": [],
+    "notes": "Book name Petalostemon purpureum (correctly Petalostemon purpureus) is a synonym of Dalea purpurea - POWO, WFO, USDA, ITIS and GBIF accept Dalea purpurea. Legume; high-protein forage that may cause bloat in livestock (USDA). Does not spread aggressively by seed or vegetatively (USDA). Deer resistant (NPIN). Not on any Japanese beetle reference list. batch-02's dalea-purpurea record was used only as leads; every value here was re-read from the sources cited. Self-check: re-read CSU 7.242 Table 1 row ('To 7,500' M Sun l Purple ... fixes nitrogen; well-drained soils'), USDA text ('6 to 12 mm depth', '2.0 meter tap root', 'important legume in native grasslands because of nitrogen fixation') and NPIN (Xerces special value to native bees/bumble bees/honey bees; 'Scarify seedcoat with sandpaper') - all match."
+  },
+  "neobesseya-missouriensis": {
+    "researchScope": "species",
+    "nativeRange": "Great Plains and southern Rockies: Montana and North Dakota south to Arizona, New Mexico, Oklahoma and Texas (Flora of North America, via SEINet); 'native to the Great Plains' (CSU). Native in Colorado: listed in the CoNPS Front Range & Foothills guide, and Wild Ones Front Range collects its fruit locally (5,690 ft).",
+    "habitat": [
+      "plains and stony shortgrass prairie",
+      "ponderosa pine, pinyon-juniper and Gambel oak woodlands",
+      "loamy places, often on sedimentary rock",
+      "dry slopes of clay buttes and gravelly knolls"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Nectar and pollen for bees (CoNPS Front Range guide). No other insect use found in the sources read.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "rocky/gravelly",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Needs excellent drainage (CSU, species-specific). In the wild it grows in loamy places, on sedimentary rock (FNA) and on dry clay buttes and gravelly knolls; NARGS says it 'can take considerable moisture'.",
+      "pH": null,
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "On heavier soils plant 'high', with the crown above grade, in a raised bed (CSU, general cactus guidance). Seed: very light cover on very well-draining mix (Wild Ones FR).",
+      "amendment": "Sand or sandy loam is best; on heavier soils use raised beds and plant high; gravel is the best mulch; very little fertilizer, none after mid-summer (CSU, general cactus guidance).",
+      "watering": "Little or no water: irrigate only in extended drought if plants show stress; stop all watering in fall, none in winter, and begin in early spring only if the winter/spring is dry (CSU, general cactus guidance). Low water (CoNPS).",
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Escobaria missouriensis (syn. Neobesseya missouriensis)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=ESMI3"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet: Escobaria missouriensis - Flora of North America vol. 4 treatment (Zimmerman & Parfitt) of Coryphantha missouriensis",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Escobaria%20missouriensis"
+      },
+      {
+        "id": "s3",
+        "title": "Colorado Native Plant Society et al., Low-Water Native Plants for Colorado Gardens: Front Range & Foothills (plant chart)",
+        "url": "https://conps.org/wp-content/uploads/2017/02/Native-Plant-Guide-Front-Range.pdf"
+      },
+      {
+        "id": "s4",
+        "title": "CSU Extension (T. Koski), Cold Hardy Cacti and Succulents, CMG webinar slides (12/2/2019) - general culture + Escobaria missouriensis slide",
+        "url": "https://fremont.extension.colostate.edu/wp-content/uploads/sites/59/2019/12/CMG-2019-cacti-webinar.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "Wild Ones Front Range, Germination Guide for CO Native Seeds (J. Midgley, 10/4/26)",
+        "url": "https://frontrange.wildones.org/wp-content/images/sites/105/2026/10/Germination-Guide-10326.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "North American Rock Garden Society plant profile: Escobaria missouriensis",
+        "url": "https://nargs.org/node/3400"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "habitat": [
+        "s2",
+        "s6"
+      ],
+      "flowering": [
+        "s1",
+        "s3"
+      ],
+      "bloomMonths": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "grass": [
+        "s2"
+      ],
+      "beneficialInsects": [
+        "s3"
+      ],
+      "insectsNote": [
+        "s3"
+      ],
+      "soilPreferences": [
+        "s2",
+        "s4",
+        "s6"
+      ],
+      "plantingMethods": [
+        "s5"
+      ],
+      "planting": [
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "Taxonomy: the book's Neobesseya missouriensis is an old synonym. USDA, ITIS, NPIN and SEINet use Escobaria missouriensis; POWO, WFO and GBIF now use Pelecyphora missouriensis; CoNPS lists it as Coryphantha (Escobaria) missouriensis. The name review found no majority, so the owner needs to pick a display name.",
+      "bloomMonths: FNA says April-June, NPIN May-July, CoNPS (Front Range) 'S' (summer). Used May-June where they overlap. Wild Ones FR collects last year's red fruits in late April-May, so spring is when the plant is most noticeable.",
+      "flowering 'showy': NPIN marks the flowers conspicuous and CoNPS lists yellow flowers, but they are pale greenish-yellow and FNA calls the plants 'inconspicuous (except for their red fruits in spring)'.",
+      "soilPreferences: texture and fertility rest mostly on CSU's general cactus guidance (sand/sandy loam, very little fertilizer). Only 'needs excellent drainage' is species-specific. NARGS's 'can take considerable moisture' sits oddly with that.",
+      "plantingMethods: transplant-seedling only. Wild Ones FR raises it from seed in a very well-draining mix (rated 'M', moderate). No direct-seeding advice found.",
+      "hostsBirds: CoNPS lists 'fruit' as a wildlife value but does not say for birds - left null.",
+      "growthRate, planting.season: not found in the sources read."
+    ],
+    "notApplicable": [],
+    "notes": "Cactaceae. Low clumping ball cactus; stems shrink to flat-topped and nearly underground in winter (FNA). Pale straw-yellow flowers (NARGS) are followed by orange-red to scarlet fruits (FNA) that can stay on the plant for up to two years (NARGS). Very cold hardy: 'hardy to -25' F (CSU); 'bone-hardy' (NARGS). Seed tips (Wild Ones FR): use dechlorinated water; clean one-year-old seed germinates about 3x better than fresh seed. FNA warns it is easily confused with commoner species. Not on any Japanese beetle reference list. Self-check: re-read the CSU slide ('Hardy to -25 / Native to the Great Plains / Needs full sun, excellent drainage') and the FNA text on SEINet ('Flowering Apr-Jun ... Plains, stony short-grass prairies ...') - both match."
+  }
+}
