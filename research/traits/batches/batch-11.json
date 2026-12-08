@@ -1,0 +1,1256 @@
+{
+  "salvia-perennial": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Bees, butterflies and other pollinators (NCSU genus page; Old World species especially attract bees).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained (NCSU genus page: 'need to be planted ... in well-drained soil'); NPIN gives S. azurea 'Dry'.",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Salvia (Salvia L., genus, family Lamiaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Salvia&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "NC State Extension Plant Toolbox: Salvia (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/salvia/"
+      },
+      {
+        "id": "s3",
+        "title": "SEINet taxon page: Salvia (genus description from Gleason & Cronquist 1991)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Salvia"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Salvia azurea",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=SAAZ"
+      }
+    ],
+    "fieldSources": {
+      "grass": [
+        "s1"
+      ],
+      "flowering": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "beneficialInsects": [
+        "s2"
+      ],
+      "soilPreferences": [
+        "s2",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: natives S. reflexa (lanceleaf sage) and S. azurea var. grandiflora (pitcher sage; NPIN bloom Sep-Nov); non-natives S. aethiopis (Mediterranean sage, Colorado List A per plants.json), S. nemorosa, S. officinalis and S. greggii. Native range, habitat, hardiness, bloom timing, growth rate and planting differ.",
+      "flowering 'showy' from NCSU's genus page ('Flower Value To Gardener: ... Showy') plus SEINet ('medium-sized to large fls') and NPIN S. azurea ('Conspicuous Flowers: yes'). S. reflexa (small-flowered weedy annual) was not checked and may be an exception.",
+      "beneficialInsects true from NCSU genus page ('Attracts: Bees; Butterflies; Hummingbirds; Pollinators'; 'the Old World species are attractive to bees'). hostsBirds left null: NCSU says only 'Many of the Mexican species are attractive to hummingbirds', so bird value is species-dependent.",
+      "soilPreferences.drainage from NCSU genus page ('need to be planted ... in well-drained soil'; 'Good Drainage') and NPIN S. azurea ('Soil Moisture: Dry'); not checked species by species.",
+      "japaneseBeetle null: Salvia not in japanese_beetle_reference.json (not on any list).",
+      "Identity: this is the perennial Salvia entry, but nativeSpp includes S. reflexa (lanceleaf sage, generally treated as an annual - not verified here) and nonNativeSpp includes the List A noxious weed S. aethiopis; the owner may want to trim the species list."
+    ],
+    "notApplicable": [],
+    "notes": "Lamiaceae (GBIF). NCSU genus page: 'over 1000 species', worldwide; Gleason & Cronquist (via SEINet): '500, cosmop.'. Self-check: re-opened NCSU genus page (s2) - confirmed 'Flower Value To Gardener: Edible, Fragrant, Long Bloom Season, Showy' and 'They need to be planted in full sun to partial shade and in well-drained soil.'"
+  },
+  "schrankia": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": "Nitrogen fixing ('soil builder'), documented for M. nuttallii (UAEX; MDC). Not checked for the other listed species.",
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Mimosa (Mimosa L., genus, family Fabaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Mimosa&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet taxon page: Mimosa (genus description from Gleason & Cronquist 1991, written for the former genus Schrankia)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Mimosa"
+      },
+      {
+        "id": "s3",
+        "title": "University of Arkansas Cooperative Extension, Plant of the Week: Sensitive briar (Mimosa nuttallii)",
+        "url": "https://uaex.uada.edu/yard-garden/resource-library/plant-week/Sensitive-briar-09-02-2016.aspx"
+      },
+      {
+        "id": "s4",
+        "title": "Missouri Department of Conservation Field Guide: Sensitive Briar (Mimosa quadrivalvis, also Schrankia nuttallii)",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/sensitive-briar"
+      },
+      {
+        "id": "s5",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Mimosa nuttallii",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=MINU6"
+      }
+    ],
+    "fieldSources": {
+      "grass": [
+        "s1"
+      ],
+      "flowering": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "soilHealth": [
+        "s3",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: native M. nuttallii (catclaw sensitive briar; MDC: 'trailing or creeping perennial of dry areas, entirely covered by hooked barbs') vs non-native M. pudica, M. strigillosa and M. borealis; native range, habitat, hardiness, bloom timing and planting are not uniform (not researched species by species).",
+      "Name: book name Schrankia; now Mimosa (name_review.json: POWO, WFO, ITIS and GBIF accept Mimosa). MDC still uses Mimosa quadrivalvis for the same plant.",
+      "flowering 'showy': pink to rose-purple ball-shaped heads (SEINet 'fls rose-purple, numerous in axillary peduncled heads'; UAEX 'pinkish powderpuff shaped bloom clusters'; MDC 'pink to rose-colored, with yellow-tipped stamens protruding'). Sources cover the Schrankia group / M. nuttallii only; other listed species not checked.",
+      "soilHealth: nitrogen fixing documented only for M. nuttallii (UAEX: 'Because it can fix its own nitrogen, it is considered a soil builder'; MDC: 'improving the soil with its nitrogen-fixing ability'). Mimosa is a legume genus so N fixation is likely widespread, but that is inference.",
+      "Identity/nativity: NPIN's distribution for M. nuttallii (AR, IA, KS, LA, MO, NE, OK, SD, TX) does not include Colorado, while plants.json says it is native to SE Colorado. Worth checking against a Colorado flora, along with whether M. borealis (listed as non-native) occurs in SE Colorado.",
+      "japaneseBeetle null: Mimosa/Schrankia not in japanese_beetle_reference.json (not on any list)."
+    ],
+    "notApplicable": [],
+    "notes": "Fabaceae, subfamily Mimosoideae (GBIF). SEINet/Gleason & Cronquist: 'Nearly 600, New World'; leaves bipinnate and 'sensitive'. Prefill found no USDA symbol or NCSU page for the genus. Self-check: re-opened UAEX page (s3) - confirmed 'producing pinkish powderpuff shaped bloom' and 'Because it can fix its own nitrogen, it is considered a soil builder.'"
+  },
+  "scutellaria": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Scutellaria (Scutellaria L., genus, family Lamiaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Scutellaria&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "NC State Extension Plant Toolbox: Scutellaria (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/scutellaria/"
+      },
+      {
+        "id": "s3",
+        "title": "SEINet taxon page: Scutellaria (genus description from Gleason & Cronquist 1991)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Scutellaria"
+      }
+    ],
+    "fieldSources": {
+      "grass": [
+        "s1"
+      ],
+      "flowering": [
+        "s2",
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: natives S. brittonii, S. galericulata and S. lateriflora and non-natives S. baicalensis, S. incana, S. altissima, S. suffrutescens; habitat, size, bloom timing and planting differ.",
+      "soilPreferences null: not uniform. NCSU's genus page says popular garden species prefer 'fertile, moist soil and do well along ponds and marshy areas', but 'varieties such as S. incana ... do well in drier sites'; NCSU drainage attribute 'Good Drainage; Moist'.",
+      "flowering 'showy' from NCSU genus page ('Flower Value To Gardener: Showy') and SEINet ('fls blue or violet, seldom pink or white'). S. lateriflora has small flowers; not checked.",
+      "japaneseBeetle null: Scutellaria not in japanese_beetle_reference.json (not on any list).",
+      "Identity: nativeSpp lists S. galericulata and S. lateriflora, which NCSU's genus description suggests belong to the moist-soil group ('do well along ponds and marshy areas'); not verified species by species."
+    ],
+    "notApplicable": [],
+    "notes": "Lamiaceae (GBIF). Gleason & Cronquist (via SEINet): '300, cosmop.'. Self-check: re-opened NCSU genus page (s2) - confirmed 'Flower Value To Gardener: Showy' and 'Soil Drainage: Good Drainage, Moist'."
+  },
+  "sedum": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Bees (nectar), butterflies and other pollinators (NCSU genus page).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained, coarse soil; avoid wet or poorly drained sites (NCSU genus page).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Sedum (Sedum L., genus, family Crassulaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Sedum&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "NC State Extension Plant Toolbox: Sedum (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/sedum/"
+      },
+      {
+        "id": "s3",
+        "title": "SEINet taxon page: Sedum (genus description from Flora of North America and Gleason & Cronquist 1991)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Sedum"
+      }
+    ],
+    "fieldSources": {
+      "grass": [
+        "s1"
+      ],
+      "flowering": [
+        "s2",
+        "s3"
+      ],
+      "beneficialInsects": [
+        "s2"
+      ],
+      "soilPreferences": [
+        "s2"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: native S. lanceolatum (lanceleaf stonecrop) and S. integrifolium (king's crown, now Rhodiola integrifolia per plants.json) vs non-native mat-formers S. acre, S. rupestre and S. spurium; native range, habitat, growth rate and spread differ (plants.json: S. acre 'spreads hard').",
+      "soilPreferences.drainage from NCSU genus page ('Use a coarse, well-drained soil'; 'Avoid wet or poorly drained conditions'). Rhodiola integrifolia (listed under its old Sedum name) was not checked. fertility left null: NCSU only says Sedum 'tolerates rocky and poor soils', which is tolerance, not a requirement.",
+      "beneficialInsects true from NCSU genus page ('Bees enjoy the nectar'; 'Attracts: Bees; Butterflies; Pollinators'). NCSU also says 'Birds enjoy the seeds', but hostsBirds left null: seeds are tiny (SEINet/FNA: 'usually ca. 1 mm') and no species-level source was checked.",
+      "japaneseBeetle null: the reference lists only 'showy sedum' (APHIS, as Sedum spectabile = Hylotelephium spectabile) as resistant. That is a species listing in a now-separate genus, so it is not applied to Sedum (owner rule: species listings are not applied to other species).",
+      "Identity: S. integrifolium is now Rhodiola integrifolia (as plants.json notes); NCSU notes many former Sedum species have moved to Hylotelephium. S. rupestre and S. spurium are placed in segregate genera (Petrosedum, Phedimus) by some authorities; not checked here."
+    ],
+    "notApplicable": [],
+    "notes": "Crassulaceae (GBIF). SEINet/FNA: 'Ca. 500 spp. mostly in rocky places, widespread mostly in temperate N Hemisphere'. Self-check: re-opened NCSU genus page (s2) - confirmed 'Bees enjoy the nectar. Birds enjoy the seeds.', 'Flower Value To Gardener: Showy' and 'Avoid wet or poorly drained conditions.'"
+  },
+  "sidalcea": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Sidalcea (Sidalcea A.Gray ex Benth., genus, family Malvaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Sidalcea&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet taxon page: Sidalcea (genus description from Fryxell 1994, Vascular Plants of Arizona: Malvaceae)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Sidalcea"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Sidalcea neomexicana",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=SINE3"
+      }
+    ],
+    "fieldSources": {
+      "grass": [
+        "s1"
+      ],
+      "flowering": [
+        "s2",
+        "s3"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: natives S. neomexicana and S. candida vs non-natives S. malviflora, S. oregana and S. hendersonii; native range, habitat, hardiness, bloom timing and planting differ.",
+      "soilPreferences null: NPIN gives S. neomexicana 'Soil Moisture: Wet', 'Moist to wet, alkaline soils', habitat 'Wet meadows; stream banks; alkaline seeps'. These are not dry-garden conditions, and other species were not checked.",
+      "flowering 'showy': SEINet genus description (terminal spike or raceme; 'petals usually purple or lavender (sometimes yellowish or white)') and NPIN S. neomexicana 'Conspicuous Flowers: yes'.",
+      "japaneseBeetle null: Sidalcea not in japanese_beetle_reference.json (not on any list).",
+      "Identity: the listed native S. neomexicana is a wet-meadow plant; its place in a drought-tolerant plant book may need a look."
+    ],
+    "notApplicable": [],
+    "notes": "Malvaceae (GBIF). Fryxell (via SEINet): 'Ca 20 spp. from w U.S. and nw Mex.' NPIN S. neomexicana bloom Apr-Jun (not used: genus record). No NCSU page. Self-check: re-opened NPIN S. neomexicana (s3) - confirmed 'Soil Moisture: Wet' and 'Conspicuous Flowers: yes'."
+  },
+  "sphaeralcea": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Bee-pollinated, including native bees (Diadasia on S. coccinea); S. ambigua also visited by checkered skipper butterflies (USDA; USFS; NPIN Xerces).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained (documented for S. coccinea, S. ambigua and S. parvifolia: USDA plant guides; USFS).",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Sphaeralcea (Sphaeralcea A.St.-Hil., genus, family Malvaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Sphaeralcea&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet taxon page: Sphaeralcea (genus description from Gleason & Cronquist 1991)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Sphaeralcea"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Sphaeralcea coccinea",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=SPCO"
+      },
+      {
+        "id": "s4",
+        "title": "USDA NRCS Plant Guide: Scarlet globemallow, Sphaeralcea coccinea (pg_spco)",
+        "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_spco.pdf"
+      },
+      {
+        "id": "s5",
+        "title": "USDA NRCS Plant Guide: Desert globemallow, Sphaeralcea ambigua (pg_spam2)",
+        "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_spam2.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "Gucker & Shaw 2018, USFS Western Forbs: Small-leaf globemallow (Sphaeralcea parvifolia)",
+        "url": "https://www.fs.usda.gov/rm/pubs_journals/forbs/smallleaf_globemallow.pdf"
+      }
+    ],
+    "fieldSources": {
+      "grass": [
+        "s1"
+      ],
+      "flowering": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "beneficialInsects": [
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "soilPreferences": [
+        "s4",
+        "s5",
+        "s6"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: natives S. coccinea (scarlet globemallow; NPIN: to about 16 in.), S. parvifolia and S. angustifolia vs non-natives S. ambigua (desert globemallow) and S. caespitosa; native range, habitat, size, bloom timing and planting are not uniform (not researched species by species).",
+      "soilPreferences.drainage: well-drained documented for S. coccinea (USDA: 'adapted to well-drained soils with a pH range of 5.0 to 8.0'), S. ambigua (USDA: grows in many soils 'as long as there is adequate drainage') and S. parvifolia (USFS: 'shallow, dry, and well-drained'); S. angustifolia and S. caespitosa not checked.",
+      "beneficialInsects true: bee pollination documented for S. coccinea (NPIN Xerces 'Special Value to Native Bees'; USDA 'Bees of the genus Diadaysia [sic] have been observed pollinating'), S. ambigua (USDA 'habitat for pollinator species, including native bees and common checkered skipper butterflies') and S. parvifolia (USFS 'pollinated by insects, largely bees'). Other listed species not checked.",
+      "flowering 'showy': SEINet genus ('terminal raceme or thyrse of yellowish or brick-red fls'), NPIN S. coccinea 'Conspicuous Flowers: yes', USDA S. ambigua used 'as a landscape ornamental'.",
+      "hostsBirds left null: NPIN says for S. coccinea that 'birds and small mammals eat the fruits', but that is one species.",
+      "japaneseBeetle null: Sphaeralcea not in japanese_beetle_reference.json (not on any list)."
+    ],
+    "notApplicable": [],
+    "notes": "Malvaceae (GBIF). Gleason & Cronquist (via SEINet): '60, New World and S. Afr.'. No NCSU page. Self-check: re-opened USDA S. coccinea plant guide (s4) - confirmed 'This species is adapted to well-drained soils with a pH range of 5.0 to 8.0' and 'Bees of the genus Diadaysia have been observed pollinating scarlet globemallow'."
+  },
+  "stachys": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": null,
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Stachys (Stachys L., genus, family Lamiaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Stachys&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet taxon page: Stachys (genus description from Christy 2003, Vascular Plants of Arizona: Lamiaceae; Gleason & Cronquist 1991)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Stachys"
+      },
+      {
+        "id": "s3",
+        "title": "NC State Extension Plant Toolbox: Stachys byzantina",
+        "url": "https://plants.ces.ncsu.edu/plants/stachys-byzantina/"
+      }
+    ],
+    "fieldSources": {
+      "grass": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: native S. pilosa (hairy hedgenettle) vs non-natives S. byzantina (lamb's ear; NCSU: grown as a silver-leaved groundcover that 'spreads by stems rooting at the nodes') and S. officinalis (wood betony); habitat, soil moisture, bloom and planting differ.",
+      "flowering null: not uniform. NCSU says lamb's ear has 'tiny, purplish-pink flowers ... that are best removed to enhance the foliage' (its 'Flower Value To Gardener' lists only 'Fragrant'); wood betony was not checked. The genus description (SEINet: flowers 'in small, dense axillary cymes ... forming a terminal ... spike') does not settle it.",
+      "soilPreferences null: lamb's ear wants 'very well-drained soils' (NCSU), and S. pilosa and S. officinalis were not checked, so drainage is left null rather than generalized from one species.",
+      "japaneseBeetle null: Stachys/lamb's ear not in japanese_beetle_reference.json (not on any list)."
+    ],
+    "notApplicable": [],
+    "notes": "Lamiaceae (GBIF). Christy (via SEINet): 'Ca. 300 spp., mostly in temperate areas world wide'. NCSU has no genus page (404). Self-check: re-opened NCSU S. byzantina (s3) - confirmed 'tiny, purplish-pink flowers appear that are best removed' and 'very well-drained soils'."
+  },
+  "stanleya": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Stanleya (Stanleya Nutt., genus, family Brassicaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Stanleya&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet taxon page: Stanleya (genus description from Flora of North America)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Stanleya"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Stanleya pinnata",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=STPI"
+      },
+      {
+        "id": "s4",
+        "title": "Utah State University Extension, Center for Water-Efficient Landscaping: Prince's Plume in the Landscape (Stanleya pinnata)",
+        "url": "https://extension.usu.edu/cwel/research/princes-plume-in-the-landscape"
+      }
+    ],
+    "fieldSources": {
+      "grass": [
+        "s1"
+      ],
+      "flowering": [
+        "s2",
+        "s4"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: natives S. pinnata (desert prince's plume; NPIN: to about 6 ft) and S. albescens vs non-natives S. elata and S. confertiflora; native range, habitat, size and bloom timing are not uniform (not researched species by species).",
+      "flowering 'showy': FNA genus text via SEINet (racemes; 'petals usually yellow or whitish'; stamens exserted) and USU for S. pinnata ('Showy, lemon yellow'; 'Though small, the flowers are numerous ... the effect in the landscape is quite spectacular'). Other species not checked for display.",
+      "soilPreferences null: good drainage and low fertility are documented only for S. pinnata (USU: 'Requires good drainage, and low fertility soils'; NPIN: 'Stony or sandy soils', habitat 'Dry, stony slopes & washes'). Likely true of the genus's desert species, but not checked.",
+      "japaneseBeetle null: Stanleya not in japanese_beetle_reference.json (not on any list)."
+    ],
+    "notApplicable": [],
+    "notes": "Brassicaceae (GBIF). S. pinnata is a selenium accumulator (widely reported; not used as a field). No NCSU page. Self-check: re-opened USU page (s4) - confirmed 'Showy, lemon yellow arranged in a raceme' and 'Requires good drainage, and low fertility soils'."
+  },
+  "teucrium": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Teucrium (Teucrium L., genus, family Lamiaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Teucrium&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet taxon page: Teucrium (genus description from Christy 2003, Vascular Plants of Arizona: Lamiaceae; Gleason & Cronquist 1991)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Teucrium"
+      },
+      {
+        "id": "s3",
+        "title": "NC State Extension Plant Toolbox: Teucrium chamaedrys",
+        "url": "https://plants.ces.ncsu.edu/plants/teucrium-chamaedrys/"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Teucrium canadense",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=TECA3"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: T. canadense (native herbaceous perennial of moist ground; plants.json: 'grows along plains waterways'), T. laciniatum (native, low rhizomatous plains forb), and non-native T. chamaedrys (wall germander, evergreen subshrub), T. fruticans (shrubby, tender) and T. scorodonia (wood sage); native range, habitat, hardiness, bloom timing and planting differ.",
+      "soilPreferences null: drainage not uniform - NPIN gives T. canadense 'Soil Moisture: Moist', 'Water Use: High', while NCSU gives T. chamaedrys 'Good Drainage' (sandy).",
+      "flowering 'showy' is based on species sources (NCSU T. chamaedrys 'Flower Value To Gardener: Showy'; NPIN T. canadense 'Conspicuous Flowers: yes') and the genus description (insect-type zygomorphic 5-lobed corolla with exserted stamens, racemose inflorescence). T. scorodonia, T. fruticans and T. laciniatum not checked; wood sage (T. scorodonia) has comparatively muted pale flowers - owner may want to confirm.",
+      "japaneseBeetle null: Teucrium not in japanese_beetle_reference.json (not on any list)."
+    ],
+    "notApplicable": [],
+    "notes": "Lamiaceae (GBIF). Christy 2003 (via SEINet): 'Ca. 300 spp., temperate areas world wide'; corolla appears one-lipped (upper lip deeply lobed). Self-check: re-opened NCSU T. chamaedrys (s3) - confirmed 'Flower Value To Gardener: Showy' and flower description 'Two lipped, magenta pink tubular flowers appear in whorls in the leaf axils'."
+  },
+  "townsendia": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Townsendia (Townsendia Hook., genus, family Asteraceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Townsendia&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet taxon page: Townsendia (genus description by J. L. Strother, Flora of North America vol. 20)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Townsendia"
+      },
+      {
+        "id": "s3",
+        "title": "NC State Extension Plant Toolbox: Townsendia exscapa",
+        "url": "https://plants.ces.ncsu.edu/plants/townsendia-exscapa/"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s2",
+        "s3"
+      ],
+      "grass": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: natives T. exscapa (stemless Easter daisy), T. hookeri, T. incana, T. grandiflora and non-natives T. florifera, T. condensata, T. scapigera; FNA describes the genus as annuals, biennials or perennials from 1-2 cm to 75+ cm, so life span, size, range, habitat, bloom timing and planting differ.",
+      "soilPreferences null: the listed species are plants of dry open sites and NCSU gives T. exscapa 'Good Drainage' (sand), but no genus-level soil source was opened, so left null.",
+      "japaneseBeetle null: Townsendia not in japanese_beetle_reference.json (not on any list)."
+    ],
+    "notApplicable": [],
+    "notes": "Asteraceae (GBIF). FNA (via SEINet): heads radiate, ray corollas 'usually white, pink, bluish, or lavender (yellow in T. aprica)', disc yellow - showy daisy heads across the genus; apomixis is characteristic of some townsendias. NCSU T. exscapa: 'Flower Value To Gardener: Showy'. Self-check: re-opened SEINet Townsendia page (s2) - confirmed 'Heads radiate, borne singly'."
+  },
+  "verbena-perennial": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": null,
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Verbena (Verbena L., genus, family Verbenaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Verbena&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet taxon page: Verbena (genus description from Gleason & Cronquist 1991)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Verbena"
+      },
+      {
+        "id": "s3",
+        "title": "NC State Extension Plant Toolbox: Verbena hastata",
+        "url": "https://plants.ces.ncsu.edu/plants/verbena-hastata/"
+      },
+      {
+        "id": "s4",
+        "title": "Illinois Wildflowers (weeds): Prostrate Vervain, Verbena bracteata",
+        "url": "https://illinoiswildflowers.info/weeds/plants/pros_vervain.htm"
+      },
+      {
+        "id": "s5",
+        "title": "SEINet taxon page: Glandularia (genus list incl. G. bipinnatifida, G. canadensis)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Glandularia"
+      }
+    ],
+    "fieldSources": {
+      "grass": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ widely: natives Glandularia bipinnatifida (low, dry plains), V. hastata (tall wet-meadow plant), V. stricta (prairie), V. macdougalii (montane), and non-natives V. bonariensis, V. rigida, V. officinalis and Glandularia canadensis; habit, habitat, hardiness/lifespan, bloom timing and planting differ.",
+      "flowering null: not uniform across the listed/mentioned species. Garden and prairie species are showy (NCSU V. hastata: 'Showy, 6-inch panicles of purplish-blue flowers'), but V. bracteata (named in statusNotes) is 'a weedy little plant that is often overlooked' with flowers 'quite small in size' (Illinois Wildflowers), and V. officinalis (common vervain) was not checked. If the owner treats the entry as the showy garden verbenas only, 'showy' would be defensible from NCSU.",
+      "soilPreferences null: drainage not uniform - NCSU gives V. hastata 'Soil Drainage: Moist' (wet-meadow plant) while the Glandularia and V. bonariensis/rigida garden types are dry-garden plants (not individually checked here).",
+      "Identity: Glandularia bipinnatifida (nativeSpp) and G. canadensis (nonNativeSpp) belong to Glandularia, a separate genus in POWO/ITIS/SEINet (SEINet lists both under Glandularia, s5; GBIF/WFO keep them in Verbena) - see research/names/name_review.json. statusNotes also mentions V. bracteata, which is not in nativeSpp/nonNativeSpp. G&C (s2) treats Glandularia within Verbena ('(Glandularia)').",
+      "japaneseBeetle null: neither Verbena nor Glandularia is in japanese_beetle_reference.json (not on any list)."
+    ],
+    "notApplicable": [],
+    "notes": "Verbenaceae (GBIF). Gleason & Cronquist (via SEINet): '250, mostly New World', flowers in terminal spikes or heads with salverform/funnelform 5-lobed corollas. Self-check: re-opened NCSU V. hastata (s3) - confirmed 'Soil Drainage: Moist' and 'Flower Value To Gardener: Long-lasting, Showy'."
+  },
+  "veronica": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": false,
+      "resistant": true
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Veronica (Veronica L., genus, family Plantaginaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Veronica&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "NC State Extension Plant Toolbox: Veronica (genus)",
+        "url": "https://plants.ces.ncsu.edu/plants/veronica/"
+      },
+      {
+        "id": "s3",
+        "title": "SEINet taxon page: Veronica (genus description from Gleason & Cronquist 1991)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Veronica"
+      },
+      {
+        "id": "s4",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Veronica americana",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=VEAM2"
+      },
+      {
+        "id": "s5",
+        "title": "Nebraska Extension in Lancaster County (S. Browning): Japanese Beetles - Turn off the Welcome Sign ('Plant for Resistance' list)",
+        "url": "https://lancaster.unl.edu/japanese-beetles-turn-welcome-sign/"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s2",
+        "s4"
+      ],
+      "grass": [
+        "s1",
+        "s2"
+      ],
+      "japaneseBeetle": [
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. The listed natives are V. americana (American speedwell, NPIN habitat 'Wet places'), V. wormskjoldii (alpine) and V. peregrina (annual weed of moist ground), quite unlike the Eurasian mat-forming dry-garden species (V. liwanensis, V. pectinata, V. prostrata) that a xeric garden would actually use; habit, lifespan, habitat, bloom timing and planting differ.",
+      "japaneseBeetle: UNL Lancaster lists 'Veronica' among ornamentals 'which suffer from little to no feeding damage' (common-name/genus listing, mapped to the whole genus by the reference compiler, mappedFromCommonName=true); applied genus-wide per owner rule, attracts=false inferred from a resistant listing (owner-approved rule). Only one list (UNL, not a Colorado source).",
+      "flowering 'showy' from the NCSU genus page ('Flower Value To Gardener: Showy'; 'small flowers are borne on upright, slender racemes'); NPIN also gives V. americana 'Conspicuous Flowers: yes'. Individual flowers are small (G&C: 'fls small, white to blue or purple'); the annual V. peregrina has tiny flowers and was not checked - owner may want to confirm.",
+      "soilPreferences null: drainage not uniform - NCSU genus page says 'Good Drainage' and 'regular even moisture in well-drained soils', but V. americana is a wet-place plant (NPIN 'Wet places', 'Water Use: High') and V. peregrina grows on moist ground.",
+      "Identity: listed natives are wetland/alpine/annual-weed species rather than the dry-garden mat-formers; the book entry may intend the garden species."
+    ],
+    "notApplicable": [],
+    "notes": "Plantaginaceae (GBIF; formerly Scrophulariaceae). NCSU genus page: 'Veronica has about 250 species'; G&C: '300, N. Temp., especially Old World'. Self-check: re-opened UNL Lancaster page (s5) - confirmed 'Veronica' in the 'Plant for Resistance' ornamentals list ('plants which suffer from little to no feeding damage')."
+  },
+  "amorpha": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": "Nitrogen fixing (legume; root-nodule bacteria) and erosion control documented for A. canescens and A. fruticosa (USDA NRCS plant guides; NCSU for A. canescens). Not checked for A. nana or the non-native listed species.",
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Amorpha (Amorpha L., genus, family Fabaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Amorpha&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet taxon page: Amorpha (genus description from Gleason & Cronquist 1991)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Amorpha"
+      },
+      {
+        "id": "s3",
+        "title": "NC State Extension Plant Toolbox: Amorpha canescens",
+        "url": "https://plants.ces.ncsu.edu/plants/amorpha-canescens/"
+      },
+      {
+        "id": "s4",
+        "title": "NC State Extension Plant Toolbox: Amorpha fruticosa",
+        "url": "https://plants.ces.ncsu.edu/plants/amorpha-fruticosa/"
+      },
+      {
+        "id": "s5",
+        "title": "USDA NRCS Plant Guide: Leadplant, Amorpha canescens (pg_amca6)",
+        "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_amca6.pdf"
+      },
+      {
+        "id": "s6",
+        "title": "USDA NRCS Plant Guide: Desert false indigo, Amorpha fruticosa (pg_amfr)",
+        "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_amfr.pdf"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilHealth": [
+        "s3",
+        "s5",
+        "s6"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: A. canescens (leadplant, dry prairie subshrub, 1-3 ft), A. fruticosa (large shrub of wet ground along rivers and ponds, per USDA guide), A. nana (dwarf), plus non-native A. californica, A. herbacea, A. paniculata; native range, habitat, size, bloom timing, growth rate and planting differ.",
+      "soilPreferences null: drainage is not uniform - USDA says A. fruticosa 'is commonly found on wet ground along rivers, streams, ponds, and ditches' (though it also says it 'requires well-drained soil' and tolerates dry sandy soils), while NCSU says A. canescens does best 'in sandy or rocky, well-drained soil' (NCSU drainage attribute: A. canescens 'Good Drainage', A. fruticosa 'Moist').",
+      "soilHealth: N fixation documented only for A. canescens ('a native nitrogen fixing plant', USDA; 'as a legume, it fixes nitrogen', NCSU) and A. fruticosa (bacteria 'form nodules on the roots and fix atmospheric nitrogen', USDA); the A. nana plant guide (pg_amna.pdf) did not download, so other species are unchecked. Amorpha is a legume genus, so N fixation is likely genus-wide, but that is inference.",
+      "flowering 'showy': NCSU lists 'Showy' for both A. canescens and A. fruticosa; USDA calls A. canescens flowers 'very showy'; genus description (s2): 'small anthocyanic (white) fls in dense spike-like racemes' - individual flowers small, display comes from dense spikes with exserted orange/gold stamens.",
+      "japaneseBeetle null: Amorpha not in japanese_beetle_reference.json (not on any list)."
+    ],
+    "notApplicable": [],
+    "notes": "Fabaceae (GBIF). Gleason & Cronquist (via SEINet): about 15 species, North America; flowers have only the standard petal ('wings and keel none'). Self-check: re-opened USDA A. canescens plant guide (s5) - confirmed 'Used in restoration projects because it is a native nitrogen fixing plant that is also good for soil erosion control'."
+  },
+  "arctostaphylos": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Arctostaphylos (Arctostaphylos Adans., genus, family Ericaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Arctostaphylos&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet taxon page: Arctostaphylos (genus descriptions from Flora of North America vol. 8 and Vascular Plants of Arizona, Canotia 4(2))",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Arctostaphylos"
+      },
+      {
+        "id": "s3",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Arctostaphylos uva-ursi",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=ARUV"
+      },
+      {
+        "id": "s4",
+        "title": "NC State Extension Plant Toolbox: Arctostaphylos uva-ursi",
+        "url": "https://plants.ces.ncsu.edu/plants/arctostaphylos-uva-ursi/"
+      },
+      {
+        "id": "s5",
+        "title": "Plant Select: Arctostaphylos x coloradoensis (Panchito manzanita)",
+        "url": "https://plantselect.org/plant/arctostaphylos-x-coloradoensis/"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "grass": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: A. uva-ursi (kinnikinnick, prostrate circumboreal groundcover), A. patula (upright greenleaf manzanita), A. x coloradoensis (low hybrid), and the California manzanitas A. densiflora, A. manzanita, A. edmundsii; native range, habitat, size, growth rate and cold hardiness differ. Data note: plants.json nativeSpp shows 'A. \\uFFFD coloradoensis' - a broken hybrid sign; should read 'A. ×coloradoensis'.",
+      "flowering 'showy' is a judgment from the genus description (FNA via SEINet: 5-20(-50)-flowered racemes/panicles, corolla 'white to pink', conic to urceolate - consistent across the genus) plus NPIN 'Conspicuous Flowers: yes' for A. uva-ursi and Plant Select's 'Waxy, urn-shaped, pink-white flowers' for A. x coloradoensis. Individual flowers are small (NCSU A. uva-ursi: 'small, urn-shaped'; NCSU does not tag them 'Showy').",
+      "soilPreferences null: no genus-level soil source opened; NPIN gives 'Rocky or sandy, acid soils' for A. uva-ursi and Plant Select advises slopes 'with good drainage' for A. x coloradoensis, but California species were not checked.",
+      "fallColor null: genus is evergreen (Canotia via SEINet: 'LEAVES: simple, evergreen, leathery'), but A. uva-ursi gets purplish winter color (NCSU 'Purple/Lavender'); not uniform.",
+      "soilHealth null: N fixation not claimed; erosion-control use not checked genus-wide.",
+      "japaneseBeetle null: Arctostaphylos not in japanese_beetle_reference.json (not on any list)."
+    ],
+    "notApplicable": [],
+    "notes": "Ericaceae (GBIF). Vascular Plants of Arizona (via SEINet): '50-60 spp., mostly N. Amer., one circumboreal' (A. uva-ursi); FNA notes the genus is richly diverse and taxonomically challenging. Fruit a red to brown berry-like drupe. Self-check: re-opened NPIN A. uva-ursi (s3) - confirmed 'Conspicuous Flowers: yes'."
+  },
+  "atriplex": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "inconspicuous",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Atriplex (Atriplex L., genus, family Amaranthaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Atriplex&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "SEINet taxon page: Atriplex (genus description by S. L. Welsh, Flora of North America vol. 4; Gleason & Cronquist 1991)",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Atriplex"
+      },
+      {
+        "id": "s3",
+        "title": "USFS Fire Effects Information System: Atriplex canescens (fourwing saltbush)",
+        "url": "https://www.fs.usda.gov/database/feis/plants/shrub/atrcan/all.html"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s2",
+        "s3"
+      ],
+      "grass": [
+        "s1"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ strongly: A. canescens, A. confertifolia, A. gardneri (natives) and A. halimus are woody shrubs/subshrubs of dry, often saline soils, while A. hortensis (garden orach), A. rosea and A. semibaccata are annual or herbaceous plants (FNA genus text in s2: 'Herbs or shrubs, annual or perennial'); native range, habitat, bloom timing, growth rate, soil needs and planting differ. The entry's category 'Shrub' does not fit the annual species.",
+      "soilPreferences null: FNA (s2) says many Atriplex species are halophytic while others occupy soils low in dissolved salts; no genus-level source on drainage/fertility found, and garden orach is a vegetable of ordinary garden soil, so not uniform.",
+      "japaneseBeetle null: Atriplex not in japanese_beetle_reference.json (not on any list)."
+    ],
+    "notApplicable": [],
+    "notes": "Amaranthaceae (GBIF; formerly Chenopodiaceae). Gleason & Cronquist (via SEINet): '100+, widespread'; flowers 'minute', in glomerules/spikes; FNA: pistillate flowers usually lacking a perianth and enclosed in a pair of bracteoles that enlarge in fruit (the winged/appendaged fruiting bracts are the most visible feature). FEIS: A. canescens flowers are 'pollinated by wind'. Self-check: re-opened SEINet Atriplex page (s2) - confirmed 'Pistillate flowers lacking perianth, pistil naked, or in few species with (1-)3-5-lobed perianth'."
+  },
+  "cercocarpus": {
+    "researchScope": "genus",
+    "nativeRange": null,
+    "habitat": null,
+    "flowering": "inconspicuous",
+    "bloomMonths": null,
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": null,
+      "resistant": null
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": "Nitrogen fixing: actinorhizal (Frankia) root nodules documented for C. montanus and C. ledifolius (FEIS); Cercocarpus is treated as an actinorhizal genus in Frankia literature (UConn Frankia site). Not checked for C. intricatus, C. betuloides or C. traskiae individually.",
+    "soilPreferences": {
+      "texture": null,
+      "drainage": null,
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": null,
+    "planting": {
+      "depth": null,
+      "amendment": null,
+      "watering": null,
+      "season": null
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": null,
+    "sources": [
+      {
+        "id": "s1",
+        "title": "GBIF Backbone species match: Cercocarpus (Cercocarpus Kunth, genus, family Rosaceae)",
+        "url": "https://api.gbif.org/v1/species/match?name=Cercocarpus&rank=GENUS&kingdom=Plantae"
+      },
+      {
+        "id": "s2",
+        "title": "USFS Fire Effects Information System: Cercocarpus montanus (alderleaf mountain-mahogany)",
+        "url": "https://www.fs.usda.gov/database/feis/plants/shrub/cermon/all.html"
+      },
+      {
+        "id": "s3",
+        "title": "USFS Fire Effects Information System: Cercocarpus ledifolius (curlleaf mountain-mahogany)",
+        "url": "https://www.fs.usda.gov/database/feis/plants/tree/cerled/all.html"
+      },
+      {
+        "id": "s4",
+        "title": "NC State Extension Plant Toolbox: Cercocarpus montanus",
+        "url": "https://plants.ces.ncsu.edu/plants/cercocarpus-montanus/"
+      },
+      {
+        "id": "s5",
+        "title": "UConn Frankia website: Ecology - Rosaceae (actinorhizal Rosaceae incl. Cercocarpus)",
+        "url": "https://frankia.mcb.uconn.edu/home/ecology/ecology-rosaceae/"
+      }
+    ],
+    "fieldSources": {
+      "flowering": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "grass": [
+        "s1"
+      ],
+      "soilHealth": [
+        "s2",
+        "s3",
+        "s5"
+      ]
+    },
+    "needsReview": [
+      "Genus-only entry: only genus-uniform fields filled. Listed species differ: C. montanus (native, deciduous, red fall color per NCSU) vs. C. ledifolius (native, evergreen, can be tree-sized) vs. C. intricatus (native, small-leaved evergreen) and the California species C. betuloides and C. traskiae; native range, habitat, size, growth rate, fall color and planting differ.",
+      "soilHealth: N fixation is documented in the FEIS reviews for C. montanus ('can support nitrogen-fixing bacteria in root nodules') and C. ledifolius; for the other listed species it is inferred from the genus being actinorhizal (UConn Frankia page shows Cercocarpus nodules and nodulation studies on C. betuloides/C. ledifolius), not species-checked.",
+      "flowering: 'inconspicuous' rests on species reviews (FEIS: C. montanus flowers 'without petals', wind-pollinated; C. ledifolius flowers 'apetalous', 'chiefly wind pollinated'; NCSU: 'Small flowers are petalless'); no genus treatment could be opened (FNA/Jepson blocked; SEINet genus page has no description).",
+      "soilPreferences null: no genus-level soil source opened; NCSU lists 'Good Drainage' for C. montanus only.",
+      "japaneseBeetle null: Cercocarpus not in japanese_beetle_reference.json (not on any list)."
+    ],
+    "notApplicable": [],
+    "notes": "Rosaceae (GBIF). Flowers small and petal-less, wind-pollinated; the ornamental feature is the fruit with a long feathery (plumose) tail ('The feathery seed tail aids in wind dispersal', FEIS C. ledifolius) - mention for display, but flowering itself is inconspicuous. Self-check: re-opened FEIS C. montanus (s2) - confirmed 'Alderleaf mountain-mahogany flowers are perfect and without petals' and 'Flowers are wind-pollinated'."
+  }
+}

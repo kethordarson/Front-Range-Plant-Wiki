@@ -232,7 +232,7 @@
     "cercocarpus"
    ],
    "batch": "batch-11",
-   "status": "running",
+   "status": "merged",
    "natives": 16
   },
   {
@@ -316,7 +316,7 @@
     "pelargonium-graveolens"
    ],
    "batch": "batch-15",
-   "status": "pending",
+   "status": "running",
    "natives": 0
   },
   {
