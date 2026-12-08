@@ -1347,6 +1347,379 @@
     "notApplicable": [],
     "notes": "Record covers the species plus two common forms. 'Atropurpurea' (B. thunbergii f. atropurpurea; NCSU lists var. atropurpurea as a synonym) has red to purple-red leaves. 'Aurea' is a compact, upright, yellow-leaved cultivar, 3-4 ft, zones 4-7 (MoBot; species zones 4-8); NCSU says it 'Produces fewer viable seeds'. Sterile alternatives named by NCSU: the WorryFree and Sunjoy groups. Spread: bird-dispersed seed, creeping roots, and branches that root where they touch the ground (MoBot); it forms dense thickets in eastern forests and is linked to higher tick (Ixodes) abundance (FEIS). It alters soil (higher pH and nitrification under invaded stands; FEIS, NCSU), which is not a soil-health benefit. FEIS also notes it is recommended for strip-mine reclamation. Most cultivars resist black stem rust of wheat and are approved for cultivation by USDA (FEIS). Deer resistant (NCSU, MoBot). Thorny, traps wind-blown litter (MoBot). Colorado Springs Utilities: hardy to 7,500 ft; fruit showy through winter. Self-check: re-read CSU 7.229 (s6) and confirmed 'Berberis thunbergii ... Yellow-Apr-May ... Dwarf and purple-leafed forms available'. Re-read Colorado Springs Utilities (s7) and confirmed 'has not become a problem in Colorado'. Re-read MoBot (s3) and confirmed 'listed as a noxious weed in one or more Midwestern states' and fall color 'orange, yellow and red'."
   },
+  "hippophae-rhamnoides": {
+    "researchScope": "species",
+    "nativeRange": "Eurasia: northwestern Europe (including Britain) through central Asia to the Altai Mountains, western and northern China and the northwestern Himalaya (USFS WPSM; OSU; TSO). Not native to Colorado or North America.",
+    "habitat": [
+      "coastal sand dunes and sea shores (NW Europe)",
+      "riversides and river gravels farther south, to about 6,000 ft in the Alps",
+      "steppe regions of central Asia (centre of its distribution)"
+    ],
+    "flowering": "inconspicuous",
+    "bloomMonths": [
+      3,
+      4
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": null,
+    "hostsBirds": true,
+    "birdsNote": "USFS WPSM: the thorny stems provide protection, cover and food for various birds and small rodents. Conflict: TSO says birds will not eat the intensely acid berries even when hungry, so the orange fruit (persisting into March) may be little used; cover/nesting value is the safer claim.",
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": "Nitrogen-fixing: root-nodule symbiosis with Frankia lets it establish in nutrient-poor soils such as sand dunes (OSU); used in Europe and Asia to enrich and protect soils because of its nitrogen-fixing symbionts (USFS WPSM). Suckering thickets are used to stabilize dunes (MBG uses; 'Tolerate: Erosion').",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Well-drained; requires good drainage (OSU, MBG). WPSM says it grows best on moist sandy soils.",
+      "pH": "Neutral to alkaline (MBG 'neutral to alkaline'; WPSM 'neutral to basic'); Alberta: tolerates alkaline soils.",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": "Seed: cover with about 1/4 in. (6 mm) of soil (USFS WPSM). Shrubs: Plant Select/DBG recommends 1-gal shrubs for Front Range installs (general).",
+      "amendment": "Little needed - tolerates poor soils (MBG, OSU) and fixes its own nitrogen. Front Range xeric guidance: inorganic amendment (squeegee) rather than organic matter (Plant Select/DBG, general); CSU 7.229 notes organic amendment can help dense clay during establishment (general).",
+      "watering": "Water during establishment, then gradually reduce irrigation (CSU 7.229, general). MBG rates water 'medium'; Alberta says it can survive drought once established.",
+      "season": "Seed: untreated seed sown in fall, or 90-day cold-stratified seed in spring (USFS WPSM). Container shrubs can be planted any time during the growing season (CSU 7.422, general)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2+",
+    "sources": [
+      {
+        "id": "csu7229",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "csu7422",
+        "title": "CSU Extension Fact Sheet 7.422, Native Shrubs for Colorado Landscapes (Culture and Maintenance; general guidance for container-grown shrubs)",
+        "url": "https://extension.colostate.edu/resource/native-shrubs-for-colorado-landscapes/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "coweeds",
+        "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed lists A, B, C",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "mbg",
+        "title": "Missouri Botanical Garden Plant Finder: Hippophae rhamnoides",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279923&isprofile=1"
+      },
+      {
+        "id": "wpsm",
+        "title": "USDA Forest Service Woody Plant Seed Manual (Ag. Handbook 727): Hippophae rhamnoides, common seabuckthorn (Busing & Slabaugh)",
+        "url": "https://www.fs.usda.gov/nsl/Wpsm/Hippophae.pdf"
+      },
+      {
+        "id": "osu",
+        "title": "Oregon State University Landscape Plants: Hippophae rhamnoides",
+        "url": "https://landscapeplants.oregonstate.edu/plants/hippophae-rhamnoides"
+      },
+      {
+        "id": "tso",
+        "title": "Trees and Shrubs Online (International Dendrology Society): Hippophae rhamnoides",
+        "url": "https://www.treesandshrubsonline.org/articles/hippophae/hippophae-rhamnoides/"
+      },
+      {
+        "id": "alberta",
+        "title": "Alberta Agriculture and Forestry, Shelterbelt Varieties for Alberta - Sea Buckthorn",
+        "url": "https://www1.agric.gov.ab.ca/$department/deptdocs.nsf/ba3468a2a8681f69872569d60073fde1/4407ec08454349bf87256a42007ab630!OpenDocument"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "wpsm",
+        "osu",
+        "tso"
+      ],
+      "habitat": [
+        "tso",
+        "mbg"
+      ],
+      "flowering": [
+        "osu",
+        "alberta",
+        "tso",
+        "mbg"
+      ],
+      "bloomMonths": [
+        "csu7229",
+        "mbg",
+        "wpsm"
+      ],
+      "grass": [
+        "mbg"
+      ],
+      "hostsBirds": [
+        "wpsm"
+      ],
+      "birdsNote": [
+        "wpsm",
+        "tso"
+      ],
+      "soilHealth": [
+        "osu",
+        "wpsm",
+        "mbg",
+        "alberta"
+      ],
+      "soilPreferences": [
+        "mbg",
+        "osu",
+        "wpsm",
+        "alberta"
+      ],
+      "plantingMethods": [
+        "wpsm",
+        "psflyer"
+      ],
+      "planting": [
+        "wpsm",
+        "psflyer",
+        "csu7229",
+        "csu7422",
+        "mbg",
+        "osu",
+        "alberta"
+      ],
+      "seasonsToEstablish": [
+        "csu7229"
+      ]
+    },
+    "needsReview": [
+      "flowering: 'inconspicuous' - OSU 'not showy', Alberta 'inconspicuous', MBG text 'non-showy' female flowers, TSO: pollen carried by wind. MBG's attribute table says 'Flower: Showy' (contradicts its own text).",
+      "bloomMonths: CSU 7.229 (Colorado) 'Yellow/Mar-Apr', matching MBG and USFS WPSM (March or April, before the leaves).",
+      "hostsBirds: WPSM says the plant provides cover and food for birds; TSO says birds will not eat the berries. Kept true on cover/food per WPSM; owner may want to soften.",
+      "soilHealth: nitrogen fixation per OSU (Frankia) and WPSM; Alberta is more cautious ('may have some roots nodulated with nitrogen fixing bacteria').",
+      "soilPreferences.fertility 'lean': MBG and OSU say it tolerates poor soils; MBG's culture line says 'average' soils.",
+      "growthRate: null - Alberta gives annual growth of 10-20 cm (4-8 in.) but no source labels the rate.",
+      "plantingMethods: transplant first because plants are dioecious (TSO: seedlings cannot be sexed until they flower; layers give plants of known sex) and Plant Select recommends 1-gal shrubs; fall seeding is from WPSM (untreated seed fall-sown; spring sowing needs 90 days cold stratification).",
+      "Weed status: suckers aggressively ('must cultivate to control', Alberta; thicket-forming, WPSM); OSU notes invasiveness concerns in the British Isles and on the Canadian prairies, where it can dominate at the expense of native species. Not on Colorado's noxious weed Lists A, B or C (2023 rule text searched). The book flags it 'Aggressive'.",
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+    ],
+    "notApplicable": [],
+    "notes": "Dioecious: only female plants fruit, and only with a male nearby; plant about 6 females to 1 male (OSU, TSO). Bright orange fruits ripen Sep-Oct and often persist until March (WPSM); rich in vitamin C, used for juice and jam (MBG, WPSM). Silvery willow-like leaves; spiny branches make a near 'vandal-proof' hedge (OSU). CSU 7.229 lists sea buckthorn among durable xeric shrubs for Colorado (18 x 12 ft). Japanese beetle: Hippophae is not in the reference lists. fallColor null: no source describes a fall leaf colour; winter interest comes from the persistent fruit. Self-check: re-read the saved CSU 7.229 table row ('Hippophae rhamnoides Sea buckthorn 18 x 12 Yellow/Mar-Apr') and the WPSM nursery-practice paragraph (seed covered with about 6 mm of soil) - both match."
+  },
+  "rosa-eglanteria": {
+    "researchScope": "species",
+    "nativeRange": "Europe (including Britain and Ireland) and North Africa (TSO); Go Botany adds western Asia. Not native to Colorado or North America; introduced from Europe and now grows in most US states and Canadian provinces (USDA).",
+    "habitat": [
+      "hedgerows on calcareous soils (native range, Britain)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "No fall leaf color recorded (RHS seasonal table lists autumn foliage as green), but abundant bright red to orange-red hips ripen Sep-Oct and persist into winter (USDA, MBG, RHS).",
+    "japaneseBeetle": {
+      "attracts": true,
+      "resistant": false
+    },
+    "hostsBirds": true,
+    "birdsNote": "Food: birds and other wildlife eat the persistent hips and spread the seed (USDA, Oregon ODA); MBG lists it as attracting birds. Dense thorny thickets likely give cover, but no source read documents cover or nesting.",
+    "beneficialInsects": true,
+    "insectsNote": "RHS 'Plants for Pollinators'; MBG lists butterflies. Stems often carry galls of the European gall wasp Diplolepis rosae, which host parasitoid wasps (USDA).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Moist but well-drained (RHS); MBG: well-drained loams.",
+      "pH": "Acid, neutral or alkaline (RHS); tolerated a wide pH range in Europe and Argentina (Oregon ODA).",
+      "fertility": "average"
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": "Own-root roses: crown 1-2 in. below soil line; grafted roses: bud union 2-4 in. below (CSU 7.404, roses generally).",
+      "amendment": "CSU 7.404 (roses generally) calls for good or improved soil and setting the roots on a small cone of amended soil; for xeric Front Range beds Plant Select/DBG instead recommends lean, well-drained soil with inorganic amendment (squeegee) rather than organic matter.",
+      "watering": "Settle soil by watering rather than packing; water deeply at planting (CSU 7.404). Water during establishment, then gradually reduce irrigation (CSU 7.229, general). USDA: needs 18-45 in. annual precipitation and is not shade tolerant; tolerates moderately saline soil.",
+      "season": "Bare-root: spring, finished by mid-April at lower elevations; potted: any time after the last killing frost, leaving time to establish before the first killing frost (CSU 7.404)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2+",
+    "needsReview": [
+      "WEED STATUS: do not recommend planting. USDA NRCS Plant Guide says it 'should not be planted in a home landscape, for wildlife habitat, or for any other use', is weedy/invasive in some regions and can dominate an area within a few years. Oregon ODA (2022) rated it a Category 'B' noxious weed (Oregon watch list since 2014; county-listed noxious in Wallowa and Union counties). It is NOT on Colorado's noxious weed Lists A, B or C (2023 rule text read; the ag.colorado.gov list pages returned 403) nor on the Colorado Watch List (Weld County page). The owner should decide how to flag this entry.",
+      "bloomMonths: USDA (Pullman, WA) 'June to July'; MBG 'May to June' (late May-June in St. Louis); RHS 'summer'. No Colorado source; used the western USDA window [6,7].",
+      "fallColor: set false from RHS's seasonal colour table (autumn foliage green), a structured attribute rather than an explicit 'no fall color' statement; hips are the autumn feature.",
+      "soilPreferences.fertility 'average': USDA 'adapted to all soil types with moderate fertility'. RHS's generic rose cultivation text says fertile, humus-rich soil; RHS also lists chalk (not in the texture vocabulary).",
+      "plantingMethods: RHS says species roses can be grown from seed but need stratification and germination may take two seasons; USDA says fresh seed needs no stratification but dried seed does. Ranking is judgment; nursery stock assumed (Plant Select recommends 1-gal shrubs).",
+      "growthRate: no rate given; RHS calls it 'vigorous' (time to maturity 5-10 years) and USDA says it can dominate an area within a few years. Left null.",
+      "japaneseBeetle: genus-level match only. CSU 5.601 Table 1 'Some plants that are most commonly damaged by Japanese beetle adults' lists 'Rose' (text: rose flowers are particularly susceptible); APHIS lists 'Rose' (primary); Cranshaw/CSU 2018 lists 'Roses' as an uber-host in CO. No list names this taxon specifically.",
+      "planting.*: CSU 7.404 guidance is for roses generally (written mostly for grafted modern roses), not specific to this taxon.",
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+    ],
+    "notApplicable": [],
+    "notes": "Taxon: book name Rosa eglanteria = Rosa rubiginosa (USDA, RHS and MBG all give eglanteria as a synonym; TSO still files it under R. eglanteria). Invasion: introduced-range habitat is roadsides, pastures, CRP fields and natural areas (USDA), meadows, fields and disturbed ground (Go Botany); Oregon ODA says it invades open dry rangeland, pastures and riparian areas in eastern Oregon, forms dense thorny stands that exclude livestock, spreads by bird-dispersed seed, suckers and layering, and resprouts after cutting or fire. Hips: bright red, ripen Sep-Oct and persist (USDA). Foliage smells of apples, especially after rain (MBG, TSO). firstSeasonBloom null: no source. Self-check: re-opened the USDA plant guide text and confirmed 'bloom in June to July' and 'adapted to all soil types with moderate fertility'.",
+    "sources": [
+      {
+        "id": "csu7404",
+        "title": "CSU Extension Fact Sheet 7.404, Selecting and Planting Roses",
+        "url": "https://extension.colostate.edu/resource/selecting-and-planting-roses/"
+      },
+      {
+        "id": "csu7229",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (2022)",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "csu5601",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle",
+        "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+      },
+      {
+        "id": "aphis",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "cranshaw",
+        "title": "Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides",
+        "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf"
+      },
+      {
+        "id": "usda",
+        "title": "USDA NRCS Plant Guide: Sweetbriar Rose (Rosa rubiginosa), Pavek 2012",
+        "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_roru82.pdf"
+      },
+      {
+        "id": "tso",
+        "title": "Trees and Shrubs Online: Rosa eglanteria (Bean)",
+        "url": "https://www.treesandshrubsonline.org/articles/rosa/rosa-eglanteria/"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plant Profile: Rosa rubiginosa (S), sweet briar",
+        "url": "https://www.rhs.org.uk/plants/16072/rosa-rubiginosa-s/details"
+      },
+      {
+        "id": "mbg",
+        "title": "Missouri Botanical Garden Plant Finder: Rosa rubiginosa",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286363&isprofile=1"
+      },
+      {
+        "id": "gobot",
+        "title": "Native Plant Trust Go Botany: Rosa rubiginosa",
+        "url": "https://gobotany.nativeplanttrust.org/species/rosa/rubiginosa/"
+      },
+      {
+        "id": "oda",
+        "title": "Oregon Department of Agriculture, Noxious Weed Pest Risk Assessment for Sweetbriar and Dog Roses (2022)",
+        "url": "https://oregon.gov/oda/Documents/Publications/Weeds/SweetBriarDogRosePlantPestRiskAssessment.pdf"
+      },
+      {
+        "id": "coweeds",
+        "title": "Colorado Dept. of Agriculture, Rules Pertaining to the Colorado Noxious Weed Act, 8 CCR 1206-2 (2023 proposed-rule text listing Lists A, B and C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "weldwatch",
+        "title": "Weld County (CO) Weed Management: Colorado Watch List Species",
+        "url": "https://www.weld.gov/Government/Departments/Public-Works/Weed-Management/Identifying-Plants/Watch-List-Species"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "tso",
+        "gobot",
+        "usda"
+      ],
+      "habitat": [
+        "tso"
+      ],
+      "flowering": [
+        "usda",
+        "mbg",
+        "rhs"
+      ],
+      "bloomMonths": [
+        "usda",
+        "mbg",
+        "rhs"
+      ],
+      "grass": [
+        "usda"
+      ],
+      "fallColor": [
+        "rhs"
+      ],
+      "fallColorNote": [
+        "rhs",
+        "usda",
+        "mbg"
+      ],
+      "japaneseBeetle": [
+        "csu5601",
+        "aphis",
+        "cranshaw"
+      ],
+      "hostsBirds": [
+        "usda",
+        "oda",
+        "mbg"
+      ],
+      "birdsNote": [
+        "usda",
+        "oda",
+        "mbg"
+      ],
+      "beneficialInsects": [
+        "rhs",
+        "mbg",
+        "usda"
+      ],
+      "insectsNote": [
+        "rhs",
+        "mbg",
+        "usda"
+      ],
+      "soilPreferences": [
+        "rhs",
+        "mbg",
+        "usda",
+        "oda"
+      ],
+      "plantingMethods": [
+        "rhs",
+        "usda",
+        "psflyer"
+      ],
+      "planting": [
+        "csu7404",
+        "csu7229",
+        "psflyer",
+        "usda"
+      ],
+      "seasonsToEstablish": [
+        "csu7229"
+      ]
+    }
+  },
   "rosa-rugosa": {
     "researchScope": "species",
     "nativeRange": "Eastern Asia: northeastern China, Korea, Japan and southeastern Russia (Siberia). Introduced to North America in the 1770s; naturalized/invasive along northeastern coasts.",
@@ -1515,6 +1888,203 @@
       "planting.* is CSU guidance for roses generally (mostly grafted hybrids), not rugosa-specific."
     ],
     "notes": "Japanese beetle: CSU 5.601 Table 1 'Some plants that are most commonly damaged by Japanese beetle adults' includes 'Rose' and notes rose flowers are particularly susceptible; APHIS handbook 'Herbaceous Plants Susceptible to Adult Japanese Beetle Feeding - Primary' includes 'Rose Rosa spp.'; Cranshaw/CSU 2018 lists 'Roses' as an 'Uber-host Plant Favored by Japanese Beetle Adults in CO'. All genus-level. Hips: USDA says heavy fruiting usually begins the second year after establishment (not bloom, so firstSeasonBloom left null). seasonsToEstablish null: no source gives a figure (USDA only says colonies form from underground stems 'after a few years'). Invasiveness: NCSU says the species has become invasive in New England, VA and parts of Canada and recommends better-behaved cultivars; USDA says use with discretion where native roses occur (relevant: CO has native Rosa woodsii). CSU 7.404 recommends hybrid rugosas 'Hansa', 'Linda Campbell', 'Therese Bugnet'; PlantTalk suggests 'Purple Pavement', 'Blanc Double de Coubert'. Self-check: re-read s1 (NCSU) for bloom time, fall color and growth rate - confirmed 'late May to July with intermittent blooming until frost', 'fall color of yellow to orange-red', 'Growth Rate: Rapid'."
+  },
+  "rosa-spinosissima": {
+    "researchScope": "species",
+    "nativeRange": "Europe (very rare in Scandinavia) to Asia Minor, the Caucasus, W Siberia and Central Asia (TSO); NCSU: Europe to SW Siberia, NW Iran and Algeria. Native in Britain and Ireland (RHS). Not native to Colorado; introduced and naturalized in North America (Go Botany).",
+    "habitat": [
+      "coastal fixed dunes",
+      "shingle",
+      "sea cliffs",
+      "inland limestone heaths and other dry open places"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "No fall leaf color recorded (RHS seasonal table: autumn foliage green); round blackish to blue-black hips in late summer-fall (RHS, NCSU, TSO).",
+    "japaneseBeetle": {
+      "attracts": true,
+      "resistant": false
+    },
+    "hostsBirds": true,
+    "birdsNote": "NCSU lists wildlife value 'pollinating insects, butterflies, and birds' and 'Attracts: Songbirds' ('songbirds enjoy Burnet rose'); forms dense prickly suckering thickets (RHS, TSO). Whether birds use the hips, the cover or both is not stated.",
+    "beneficialInsects": true,
+    "insectsNote": "NCSU: attracts pollinators and butterflies (pollinator-garden plant); RHS 'Plants for Pollinators'.",
+    "soilHealth": "Suckering habit helps prevent slope erosion (NCSU; tagged 'erosion control').",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Well-drained (RHS); NCSU says it tolerates a variety of poor soils if well-drained.",
+      "pH": "Acid, neutral or alkaline (RHS; NCSU lists acid <6.0 to alkaline >8.0).",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "direct-seed-fall"
+    ],
+    "planting": {
+      "depth": "Own-root roses: crown 1-2 in. below soil line; grafted roses: bud union 2-4 in. below (CSU 7.404, roses generally).",
+      "amendment": "CSU 7.404 (roses generally) calls for good or improved soil and setting the roots on a small cone of amended soil; for xeric Front Range beds Plant Select/DBG instead recommends lean, well-drained soil with inorganic amendment (squeegee) rather than organic matter. NCSU and RHS say it tolerates poor soils; RHS calls it ideal for poor sandy soil.",
+      "watering": "Settle soil by watering rather than packing; water deeply at planting (CSU 7.404). Water during establishment, then gradually reduce irrigation (CSU 7.229, general). NCSU: drought- and salt-tolerant.",
+      "season": "Bare-root: spring, finished by mid-April at lower elevations; potted: any time after the last killing frost, leaving time to establish before the first killing frost (CSU 7.404)."
+    },
+    "growthRate": "fast",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2+",
+    "needsReview": [
+      "Weed status: Go Botany says it is introduced and naturalized in New England (disturbed ground, meadows, fields); it suckers freely and forms thickets (RHS, TSO). It is not on Colorado's noxious weed Lists A, B or C (2023 rule text read). No western state weed listing was found, but other states' lists were not searched exhaustively.",
+      "bloomMonths: NCSU 'late spring to early summer'; RHS 'early summer'; TSO 'May' (UK). No Colorado source; used [5,6].",
+      "fallColor: set false from RHS's seasonal colour table (autumn foliage green), not an explicit statement; NCSU gives no fall-color attribute.",
+      "soilPreferences.texture: RHS lists chalk, loam, sand; NCSU's attributes list loam and sand, but its text says it tolerates chalk, clay, loam and sand if well-drained. Clay left out.",
+      "soilPreferences.fertility 'lean': NCSU 'Poor Soil' tolerance and RHS 'ideal for poor sandy soil', though RHS's generic cultivation text says fertile, humus-rich soil and NCSU suggests a balanced fertilizer in late winter or early spring.",
+      "plantingMethods: RHS says species roses can be grown from seed but need stratification and germination may take two seasons; NCSU says seed can take two years and recommends hardwood cuttings in autumn or division of suckers in the dormant season.",
+      "Size: book 3-6 ft; NCSU 3-4 ft; RHS about 90 cm (0.5-1 m tall x 1-1.5 m spread).",
+      "japaneseBeetle: genus-level match only. CSU 5.601 Table 1 'Some plants that are most commonly damaged by Japanese beetle adults' lists 'Rose' (text: rose flowers are particularly susceptible); APHIS lists 'Rose' (primary); Cranshaw/CSU 2018 lists 'Roses' as an uber-host in CO. No list names this taxon specifically.",
+      "planting.*: CSU 7.404 guidance is for roses generally (written mostly for grafted modern roses), not specific to this taxon.",
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+    ],
+    "notApplicable": [],
+    "notes": "Taxon: R. spinosissima = R. pimpinellifolia (synonyms on NCSU and RHS; TSO files it as R. pimpinellifolia and explains the Linnaean name confusion). Burnet / Scotch rose: fragrant single creamy-white (sometimes pinkish) flowers followed by blackish hips (RHS, NCSU). An early introduction to North America, grown at Mount Vernon (NCSU). Prune in late winter to keep suckers from spreading (NCSU). firstSeasonBloom null: no source. Self-check: re-opened the saved NCSU page and confirmed 'Growth Rate: Rapid', 'Soil pH: Acid (<6.0), Alkaline (>8.0), Neutral (6.0-8.0)' and 'Attracts: Pollinators, Songbirds'.",
+    "sources": [
+      {
+        "id": "csu7404",
+        "title": "CSU Extension Fact Sheet 7.404, Selecting and Planting Roses",
+        "url": "https://extension.colostate.edu/resource/selecting-and-planting-roses/"
+      },
+      {
+        "id": "csu7229",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (2022)",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "csu5601",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle",
+        "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+      },
+      {
+        "id": "aphis",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "cranshaw",
+        "title": "Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides",
+        "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf"
+      },
+      {
+        "id": "ncsu",
+        "title": "NC State Extension Plant Toolbox: Rosa spinosissima",
+        "url": "https://plants.ces.ncsu.edu/plants/rosa-spinosissima/"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plant Profile: Rosa spinosissima, Scotch rose",
+        "url": "https://www.rhs.org.uk/plants/39326/rosa-spinosissima/details"
+      },
+      {
+        "id": "tso",
+        "title": "Trees and Shrubs Online: Rosa pimpinellifolia (Bean)",
+        "url": "https://www.treesandshrubsonline.org/articles/rosa/rosa-pimpinellifolia/"
+      },
+      {
+        "id": "gobot",
+        "title": "Native Plant Trust Go Botany: Rosa spinosissima",
+        "url": "https://gobotany.nativeplanttrust.org/species/rosa/spinosissima/"
+      },
+      {
+        "id": "coweeds",
+        "title": "Colorado Dept. of Agriculture, Rules Pertaining to the Colorado Noxious Weed Act, 8 CCR 1206-2 (2023 proposed-rule text listing Lists A, B and C)",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "tso",
+        "ncsu",
+        "rhs",
+        "gobot"
+      ],
+      "habitat": [
+        "tso"
+      ],
+      "flowering": [
+        "ncsu",
+        "rhs"
+      ],
+      "bloomMonths": [
+        "ncsu",
+        "rhs",
+        "tso"
+      ],
+      "grass": [
+        "ncsu"
+      ],
+      "fallColor": [
+        "rhs"
+      ],
+      "fallColorNote": [
+        "rhs",
+        "ncsu",
+        "tso"
+      ],
+      "japaneseBeetle": [
+        "csu5601",
+        "aphis",
+        "cranshaw"
+      ],
+      "hostsBirds": [
+        "ncsu"
+      ],
+      "birdsNote": [
+        "ncsu",
+        "rhs",
+        "tso"
+      ],
+      "beneficialInsects": [
+        "ncsu",
+        "rhs"
+      ],
+      "insectsNote": [
+        "ncsu",
+        "rhs"
+      ],
+      "soilHealth": [
+        "ncsu"
+      ],
+      "soilPreferences": [
+        "rhs",
+        "ncsu"
+      ],
+      "plantingMethods": [
+        "rhs",
+        "ncsu",
+        "psflyer"
+      ],
+      "planting": [
+        "csu7404",
+        "csu7229",
+        "psflyer",
+        "ncsu",
+        "rhs"
+      ],
+      "growthRate": [
+        "ncsu"
+      ],
+      "seasonsToEstablish": [
+        "csu7229"
+      ]
+    }
   },
   "humulus-lupulus": {
     "researchScope": "species",
@@ -28696,6 +29266,173 @@
     "notApplicable": [],
     "notes": "Rosaceae; deciduous, spreading shrub with shreddy/exfoliating bark; persistent tan-rust fruit clusters give winter interest (Colorado Springs Utilities). Drought tolerant, moderate life span (FEIS). Sprouts from the root crown after fire. Light browse for mule deer, elk, bighorn sheep and mountain goats; relatively unpalatable (FEIS). Protect young seedlings from rabbits (Wild Ones). Colorado Springs Utilities: zones 4-8, hardy to 10,000 ft, minimal maintenance. Self-check: re-fetched NPIN (s2) - confirmed 'Bloom Time: Jun, Jul, Aug', 'CaCO3 Tolerance: High' and cold stratification at 41 degrees for up to 18 weeks; CSU 7.229 (s4) re-read for 'White/May - Jun' and red fall foliage."
   },
+  "hypericum-kalmianum-h-kouytchense": {
+    "researchScope": "species",
+    "nativeRange": "Two species, neither native to Colorado. H. kalmianum: eastern North America - Ontario and Quebec south to New York, Ohio, Indiana, Illinois and Wisconsin, mainly the Great Lakes region (NPIN, NCSU, MBG). H. kouytchense: southern China, Guizhou (Kweichow) province (TSO, RHS, MBG).",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      7,
+      8
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "No fall leaf color recorded for either: H. kalmianum is evergreen (MBG, TSO); H. kouytchense is semi-evergreen with green autumn foliage in RHS's seasonal table, though its capsules turn bright red after flowering (TSO, RHS).",
+    "japaneseBeetle": null,
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay"
+      ],
+      "drainage": "Well-drained, average to medium moisture (MBG, both species; RHS for H. kouytchense: moist but well-drained or well-drained). NCSU says H. kalmianum also takes occasionally dry or occasionally wet soil.",
+      "pH": "Acid, neutral or alkaline (NCSU for H. kalmianum; RHS for H. kouytchense).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "Front Range xeric guidance: inorganic amendment (squeegee) rather than organic matter (Plant Select/DBG, general). MBG says both prefer moist, rich, sandy loams but tolerate poorer soil (H. kalmianum) or some drought.",
+      "watering": "Water during establishment, then gradually reduce irrigation (CSU 7.229, general); MBG: established plants tolerate some drought (both species).",
+      "season": "Container shrubs can be planted any time during the growing season (CSU 7.422, general)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2+",
+    "sources": [
+      {
+        "id": "csu7229",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "csu7422",
+        "title": "CSU Extension Fact Sheet 7.422, Native Shrubs for Colorado Landscapes (Culture and Maintenance; general guidance for container-grown shrubs)",
+        "url": "https://extension.colostate.edu/resource/native-shrubs-for-colorado-landscapes/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "coweeds",
+        "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed lists A, B, C",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "mbgk",
+        "title": "Missouri Botanical Garden Plant Finder: Hypericum kalmianum",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279217&isprofile=1"
+      },
+      {
+        "id": "mbgy",
+        "title": "Missouri Botanical Garden Plant Finder: Hypericum kouytchense",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=279225&isprofile=1"
+      },
+      {
+        "id": "ncsu",
+        "title": "NC State Extension Plant Toolbox: Hypericum kalmianum",
+        "url": "https://plants.ces.ncsu.edu/plants/hypericum-kalmianum/"
+      },
+      {
+        "id": "npin",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Hypericum kalmianum (HYKA)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=HYKA"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plants: Hypericum kouytchense",
+        "url": "https://www.rhs.org.uk/plants/9013/hypericum-kouytchense/details"
+      },
+      {
+        "id": "tsok",
+        "title": "Trees and Shrubs Online: Hypericum kalmianum",
+        "url": "https://www.treesandshrubsonline.org/articles/hypericum/hypericum-kalmianum/"
+      },
+      {
+        "id": "tsoy",
+        "title": "Trees and Shrubs Online: Hypericum kouytchense",
+        "url": "https://www.treesandshrubsonline.org/articles/hypericum/hypericum-kouytchense/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "npin",
+        "ncsu",
+        "mbgk",
+        "tsoy",
+        "rhs",
+        "mbgy"
+      ],
+      "flowering": [
+        "mbgk",
+        "mbgy",
+        "ncsu",
+        "npin"
+      ],
+      "bloomMonths": [
+        "mbgk",
+        "npin",
+        "mbgy"
+      ],
+      "grass": [
+        "mbgk",
+        "mbgy"
+      ],
+      "fallColor": [
+        "mbgk",
+        "tsok",
+        "rhs"
+      ],
+      "fallColorNote": [
+        "mbgk",
+        "tsok",
+        "rhs",
+        "tsoy"
+      ],
+      "soilPreferences": [
+        "mbgk",
+        "mbgy",
+        "ncsu",
+        "rhs"
+      ],
+      "plantingMethods": [
+        "psflyer"
+      ],
+      "planting": [
+        "psflyer",
+        "csu7229",
+        "csu7422",
+        "mbgk",
+        "mbgy"
+      ],
+      "seasonsToEstablish": [
+        "csu7229"
+      ]
+    },
+    "needsReview": [
+      "Multi-species entry: values are given only where both species agree; species-specific findings are in notes.",
+      "habitat: null - H. kalmianum grows on cliffs of rivers and lakes, rocky or sandy soil, from dry open woods to moist lakeshores (TSO, NPIN, MBG, NCSU), but no opened source gives the native habitat of H. kouytchense (a Hypericum monograph site and Flora of China were blocked/not reached).",
+      "bloomMonths: [7,8] is the overlap: H. kalmianum Jul-Aug (MBG, NPIN); H. kouytchense Jun-Sep (MBG; TSO 'midsummer until September'). No Colorado source.",
+      "fallColor: false by convention (evergreen / RHS autumn foliage green), not an explicit 'no fall color' statement.",
+      "beneficialInsects: null - NCSU says H. kalmianum attracts bees and butterflies, but no opened source documents insect value for H. kouytchense.",
+      "growthRate: null - NCSU gives 'Slow' for H. kalmianum; nothing found for H. kouytchense.",
+      "soilPreferences.texture: NCSU lists clay, loam and sand for H. kalmianum; RHS lists chalk, clay, loam and sand for H. kouytchense. fertility null: MBG says both prefer rich sandy loams, but H. kalmianum tolerates poor soils.",
+      "Hardiness: RHS rates H. kouytchense H5 (-15 to -10 C), less hardy than the Front Range's zone 5b-6a minimums; NCSU calls H. kalmianum the most cold-hardy Hypericum (zone 4a). Owner may want to check H. kouytchense's Front Range winter survival.",
+      "Weed status: neither species is on Colorado's noxious weed lists; only common St. Johnswort (H. perforatum) is, on List C (2023 rule text).",
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+    ],
+    "notApplicable": [],
+    "notes": "H. kalmianum (Kalm's St. John's wort): small dense evergreen shrub 2-3 ft, bluish-green leaves on 4-angled stems, 1-1.5 in. golden flowers in mid-late summer, brown capsules persisting into spring (MBG); NCSU: drought, salt and deer tolerant, shallow spreading woody roots, state-endangered in Illinois, attracts bees and butterflies, slow growth. H. kouytchense: semi-evergreen mounded shrub 2-3 ft x 3-5 ft with 2.5 in. flowers and very prominent stamens, capsules turning bright red (MBG, TSO); MBG notes that many authorities, including RHS, treat 'Sungold' as synonymous. TSO warns that some plants sold as H. kouytchense before 1970 were H. acmosepalum. Japanese beetle: Hypericum is not in the reference lists. Self-check: re-read the saved NPIN page (Bloom Time 'Jul, Aug'; habitat 'Rocky or sandy soil') and MBG H. kouytchense ('June to September') - both match."
+  },
   "juniperus": {
     "researchScope": "genus",
     "nativeRange": "Northern Hemisphere (North America, Asia, Europe), from the Arctic south to tropical Africa (NCSU genus page). Several species are native to Colorado, e.g. common juniper (J. communis) in the Foothills-Subalpine zones (CSU 7.422).",
@@ -28793,6 +29530,331 @@
       "firstSeasonBloom"
     ],
     "notes": "Cupressaceae (GBIF, class Pinopsida). NCSU genus page: up to 73 species; trees to 130 ft or creeping groundcovers; leaves needle-like or scale-like; cedar-apple rust, twig blight, scale, bagworms and mites can be problems; 'Copious amounts of wind-borne pollen are produced by some species.' Self-check: re-read the APHIS handbook resistant woody list (pdftotext) and confirmed '11. Juniper Juniperus spp.'; re-read the UNL page and confirmed 'juniper' in the 'Plant for Resistance' shrubs line."
+  },
+  "kolkwitzia-amabilis": {
+    "researchScope": "species",
+    "nativeRange": "Central and east-central China (NCSU): Anhui, Gansu, Hebei, Henan, Hubei, Shaanxi and Shanxi, in the Han and Yangtze watersheds; rare in the wild (TSO). Not native to Colorado; introduced in the US (NCSU).",
+    "habitat": [
+      "mountain slopes",
+      "scrub and roadsides",
+      "among rocks, 300-1300 m"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": "Conflicting: NCSU lists leaf fall color gold/yellow and red/burgundy; MBG calls the fall yellow 'undistinguished'; RHS's seasonal table shows green autumn foliage. Fuzzy capsules persist and peeling bark gives some winter interest (MBG).",
+    "japaneseBeetle": null,
+    "hostsBirds": true,
+    "birdsNote": "Hummingbirds visit the flowers (NCSU 'Attracts: Hummingbirds'). No fruit or cover value documented.",
+    "beneficialInsects": true,
+    "insectsNote": "NCSU: the flowers attract pollinators; attracts bees.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy",
+        "clay"
+      ],
+      "drainage": "Well-drained; any well-drained soil (RHS; MBG 'average, medium moisture, well-drained').",
+      "pH": "Acid, neutral or alkaline (NCSU; RHS).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": null,
+      "amendment": "Front Range xeric guidance: inorganic amendment (squeegee) rather than organic matter (Plant Select/DBG, general); CSU 7.229 notes organic amendment can help dense clay during establishment (general). RHS: grows best in any well-drained soil.",
+      "watering": "Water during establishment, then gradually reduce irrigation (CSU 7.229, general). MBG rates water 'medium'; NCSU lists drought among its tolerances.",
+      "season": "Container shrubs can be planted any time during the growing season (CSU 7.422, general)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2+",
+    "sources": [
+      {
+        "id": "csu7229",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "csu7422",
+        "title": "CSU Extension Fact Sheet 7.422, Native Shrubs for Colorado Landscapes (Culture and Maintenance; general guidance for container-grown shrubs)",
+        "url": "https://extension.colostate.edu/resource/native-shrubs-for-colorado-landscapes/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "ncsu",
+        "title": "NC State Extension Plant Toolbox: Kolkwitzia amabilis",
+        "url": "https://plants.ces.ncsu.edu/plants/kolkwitzia-amabilis/"
+      },
+      {
+        "id": "mbg",
+        "title": "Missouri Botanical Garden Plant Finder: Kolkwitzia amabilis",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278986&isprofile=1"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plants: Kolkwitzia amabilis",
+        "url": "https://www.rhs.org.uk/plants/9780/kolkwitzia-amabilis/details"
+      },
+      {
+        "id": "tso",
+        "title": "Trees and Shrubs Online: Kolkwitzia amabilis",
+        "url": "https://www.treesandshrubsonline.org/articles/kolkwitzia/kolkwitzia-amabilis/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "ncsu",
+        "tso"
+      ],
+      "habitat": [
+        "tso"
+      ],
+      "flowering": [
+        "ncsu",
+        "mbg"
+      ],
+      "bloomMonths": [
+        "tso",
+        "rhs",
+        "mbg",
+        "ncsu"
+      ],
+      "grass": [
+        "ncsu"
+      ],
+      "fallColorNote": [
+        "ncsu",
+        "mbg",
+        "rhs"
+      ],
+      "hostsBirds": [
+        "ncsu"
+      ],
+      "birdsNote": [
+        "ncsu"
+      ],
+      "beneficialInsects": [
+        "ncsu"
+      ],
+      "insectsNote": [
+        "ncsu"
+      ],
+      "soilPreferences": [
+        "ncsu",
+        "rhs",
+        "mbg"
+      ],
+      "plantingMethods": [
+        "psflyer"
+      ],
+      "planting": [
+        "psflyer",
+        "csu7229",
+        "csu7422",
+        "rhs",
+        "mbg",
+        "ncsu"
+      ],
+      "seasonsToEstablish": [
+        "csu7229"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: no Colorado source. Used [5,6] from TSO (May-June) and RHS ('late spring to early summer'); MBG (St. Louis) and NCSU give April-May, which is likely early for the Front Range.",
+      "fallColor: null because sources conflict - NCSU lists gold/yellow and red/burgundy fall color, MBG calls the fall yellow 'undistinguished', RHS shows green autumn foliage.",
+      "hostsBirds: true rests only on NCSU's 'Attracts: Hummingbirds' (owner rule counts hummingbird nectar).",
+      "soilPreferences.texture: NCSU lists clay, loam and sand; RHS lists chalk, clay, loam and sand; MBG says it tolerates clay soil.",
+      "growthRate: null - no opened source states a rate.",
+      "plantingMethods: transplant only (Plant Select recommends 1-gal shrubs); NCSU recommends stem cuttings and RHS semi-hardwood cuttings or suckers for propagation; no seeding guidance found.",
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+    ],
+    "notApplicable": [],
+    "notes": "Beautybush: arching, vase-shaped, suckering deciduous shrub 6-10 ft (MBG, RHS) with masses of pink bell-shaped flowers with yellow throats; blooms on old wood, so prune right after flowering; old stems can be cut to the ground every few years to renew (MBG, NCSU). NCSU: deer and drought tolerant, no serious pests. MBG lists tolerance of deer, clay soil and black walnut. RHS rates it H6 (hardy to -20 C). WFO treats it as Linnaea amabilis (name_review minority view); all other authorities keep Kolkwitzia. Japanese beetle: Kolkwitzia is not in the reference lists. Self-check: re-read the saved NCSU page (Leaf Fall Color 'Gold/Yellow, Red/Burgundy'; Attracts 'Bees, Hummingbirds') and MBG ('undistinguished yellow in fall') - both match."
+  },
+  "lespedeza-thunbergii": {
+    "researchScope": "species",
+    "nativeRange": "Eastern Asia: northern China and Japan (TSO; MBG 'Japan, China'); NCSU gives E. Himalaya to central and southern China and temperate E. Asia. Not native to Colorado; introduced in the US (planted for wildlife and conservation, WPSM).",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      8,
+      9
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "No fall leaf color recorded (RHS seasonal table: autumn foliage blue-green); the stems die back in hard winters (MBG).",
+    "japaneseBeetle": null,
+    "hostsBirds": true,
+    "birdsNote": "Hummingbirds visit the flowers (NCSU). Shrub lespedezas, including Thunberg lespedeza, are planted for wildlife food and cover, and the seeds are preferred quail food (USFS WPSM, genus account).",
+    "beneficialInsects": true,
+    "insectsNote": "NCSU: attracts butterflies. USFS WPSM (genus): honeybees, bumblebees and other insects are necessary for pollination.",
+    "soilHealth": "Legume: shrub lespedezas (including L. thunbergii) are planted for erosion control, and soil enrichment by nitrogen-fixing symbionts is a potential benefit; seed should be inoculated with a cowpea-group Rhizobium at planting (USFS WPSM). MBG lists erosion among its tolerances.",
+    "soilPreferences": {
+      "texture": [
+        "sandy",
+        "loamy"
+      ],
+      "drainage": "Good drainage is essential (MBG); well-drained (RHS, NCSU).",
+      "pH": "Acid, neutral or alkaline (RHS). NCSU lists acid to neutral only; WPSM says shrub lespedezas grow best in well-drained, non-acidic soils.",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": "Seed: scarify, inoculate with cowpea-group Rhizobium and cover 1/4-1/2 in. (6-13 mm) deep (USFS WPSM, shrub lespedezas).",
+      "amendment": "None/lean: performs well in infertile sandy soils; avoid over-fertilizing (MBG). Front Range xeric guidance: inorganic amendment (squeegee) rather than organic matter (Plant Select/DBG, general).",
+      "watering": "Tolerates drought once established (MBG, NCSU). Water during establishment, then gradually reduce irrigation (CSU 7.229, general).",
+      "season": "Seed in mid-spring, from the last expected frost for about 6 weeks (USFS WPSM). Container shrubs can be planted any time during the growing season (CSU 7.422, general)."
+    },
+    "growthRate": "medium",
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2+",
+    "sources": [
+      {
+        "id": "csu7229",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "csu7422",
+        "title": "CSU Extension Fact Sheet 7.422, Native Shrubs for Colorado Landscapes (Culture and Maintenance; general guidance for container-grown shrubs)",
+        "url": "https://extension.colostate.edu/resource/native-shrubs-for-colorado-landscapes/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "coweeds",
+        "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed lists A, B, C",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "ncsu",
+        "title": "NC State Extension Plant Toolbox: Lespedeza thunbergii",
+        "url": "https://plants.ces.ncsu.edu/plants/lespedeza-thunbergii/"
+      },
+      {
+        "id": "mbg",
+        "title": "Missouri Botanical Garden Plant Finder: Lespedeza thunbergii",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280669&isprofile=1"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plants: Lespedeza thunbergii",
+        "url": "https://www.rhs.org.uk/plants/73337/lespedeza-thunbergii/details"
+      },
+      {
+        "id": "tso",
+        "title": "Trees and Shrubs Online: Lespedeza thunbergii",
+        "url": "https://www.treesandshrubsonline.org/articles/lespedeza/lespedeza-thunbergii/"
+      },
+      {
+        "id": "wpsm",
+        "title": "USDA Forest Service Woody Plant Seed Manual (Ag. Handbook 727): Lespedeza (Busing & Vogel)",
+        "url": "https://www.fs.usda.gov/nsl/Wpsm/Lespedeza.pdf"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "tso",
+        "mbg",
+        "ncsu",
+        "wpsm"
+      ],
+      "flowering": [
+        "ncsu",
+        "mbg"
+      ],
+      "bloomMonths": [
+        "mbg",
+        "ncsu",
+        "rhs",
+        "tso"
+      ],
+      "grass": [
+        "ncsu"
+      ],
+      "fallColor": [
+        "rhs"
+      ],
+      "fallColorNote": [
+        "rhs",
+        "mbg"
+      ],
+      "hostsBirds": [
+        "ncsu",
+        "wpsm"
+      ],
+      "birdsNote": [
+        "ncsu",
+        "wpsm"
+      ],
+      "beneficialInsects": [
+        "ncsu",
+        "wpsm"
+      ],
+      "insectsNote": [
+        "ncsu",
+        "wpsm"
+      ],
+      "soilHealth": [
+        "wpsm",
+        "mbg"
+      ],
+      "soilPreferences": [
+        "mbg",
+        "rhs",
+        "ncsu",
+        "wpsm"
+      ],
+      "plantingMethods": [
+        "wpsm",
+        "psflyer"
+      ],
+      "planting": [
+        "wpsm",
+        "mbg",
+        "ncsu",
+        "psflyer",
+        "csu7229",
+        "csu7422"
+      ],
+      "growthRate": [
+        "ncsu"
+      ],
+      "seasonsToEstablish": [
+        "csu7229"
+      ]
+    },
+    "needsReview": [
+      "soilHealth / birdsNote / insectsNote / planting.depth: the nitrogen-fixation, erosion-control, quail-food, bee-pollination and seeding details come from the USFS Woody Plant Seed Manual's genus account of shrub lespedezas (it names Thunberg lespedeza among them), not a species-only source. The brief expected nitrogen fixation; WPSM calls it a 'potential benefit' and recommends Rhizobium inoculation.",
+      "bloomMonths: MBG Aug-Sep; NCSU summer-fall (flowers 'appear from Aug'); RHS 'early autumn'; TSO starts in September (UK). No Colorado source; used [8,9].",
+      "growthRate: 'medium' from NCSU's attribute; MBG describes rapid annual regrowth to 3-6 ft after cutting back. Owner may prefer 'fast'.",
+      "fallColor: false by convention (RHS autumn foliage blue-green), not an explicit statement.",
+      "soilPreferences.texture: NCSU lists clay, loam and sand; RHS lists chalk, loam and sand (no clay); MBG says it performs well in infertile sandy soils. Clay left out.",
+      "Hardiness: MBG says roots are hardy only to USDA zone 6 and top growth dies to the ground in hard winters; RHS rates it H5 (-15 to -10 C). The Front Range (5b-6a) is at the edge - treat as a die-back subshrub (as the book's size note says).",
+      "Weed status: MBG says it 'has been found to be weedy and potentially invasive and should not be planted in Midwestern gardens'; it naturalizes by reseeding and by stems rooting at the nodes (MBG, NCSU 'Problems: Weedy'). Not on Colorado's noxious weed Lists A, B or C (2023 rule text searched).",
+      "habitat: null - no opened source describes the native habitat.",
+      "plantingMethods: direct-seed-spring per WPSM (scarified, inoculated seed sown mid-spring; no cold stratification); transplant listed first per Plant Select's 1-gal shrub advice.",
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+    ],
+    "notApplicable": [],
+    "notes": "Semi-woody, fountain-like subshrub: stems die back in winter and regrow 3-6 ft (TSO, MBG); rosy-purple pea flowers in long drooping racemes in late summer-early autumn; blooms on new growth, so cut to the ground in late winter-early spring (MBG, NCSU, TSO). RHS Award of Garden Merit. TSO notes it leafs out late in spring. WPSM: a light seed crop may occur the first year from 1-year-old transplants (shrub lespedezas generally) - firstSeasonBloom left null because this is genus-level. Japanese beetle: Lespedeza is not in the reference lists. Self-check: re-read the saved MBG page ('Bloom Time: August to September'; weedy/potentially invasive warning) and NCSU ('Growth Rate: Medium') - both match."
   },
   "mahonia-fremontii": {
     "researchScope": "species",
@@ -28996,6 +30058,186 @@
     ],
     "notApplicable": [],
     "notes": "Berberidaceae; evergreen, spiny holly-like blue-green leaflets; fragrant yellow flowers; yellow, red or purple berries are edible but tart (contain berberine - mild stomach upset). Deer and drought resistant (NCSU, USU); does not tolerate shade (USU). Can become small-tree sized (NPIN). Wild Ones FR: low maintenance, 3-8 ft, 4,500-7,000 ft. CSU 7.422 rates moisture L, planting altitude 4,500-7,000 ft. Wild Ones germination guide: B. fremontii has physiologic dormancy only. Self-check: re-fetched NCSU (s6) - confirmed soil texture 'Shallow Rocky', soil pH 'Alkaline (>8.0)', drainage good/occasionally dry/very dry; re-read Pollinator Partnership Colorado Plateau chart (s5) - 'flies, bees, wasps, butterflies', Apr-Jun."
+  },
+  "mahonia-haematocarpa": {
+    "researchScope": "species",
+    "nativeRange": "Southwestern US and northern Mexico: eastern Mojave Desert to western Texas and Sonora; AZ, CA, CO, NM, NV, TX (NPIN; FNA via SEINet). Colorado is within the published range (FNA, NPIN), but the only wild Colorado specimen found is from Las Animas County, south of Trinidad (COLO herbarium, 1902, via GBIF); not native to the Front Range.",
+    "habitat": [
+      "slopes and flats in desert shrubland and desert grassland",
+      "dry oak woodland",
+      "rocky slopes and mountain canyons",
+      "900-2300 m (3,000-7,500 ft)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Evergreen; grey-silver-green foliage in every season in RHS's seasonal table. Purplish-red berries in summer (NPIN, RHS).",
+    "japaneseBeetle": null,
+    "hostsBirds": true,
+    "birdsNote": "Fruit: Audubon lists it as thought to attract crows, magpies and jays; mockingbirds and thrashers; blackbirds and orioles; thrushes; waxwings; and woodpeckers. USFS WPSM: Oregon-grapes are of value for wildlife food and cover, and seeds are dispersed by birds and mammals (genus account).",
+    "beneficialInsects": true,
+    "insectsNote": "RHS lists it under 'Plants for Pollinators' (pollen and/or nectar for bees, butterflies and hoverflies); flowers fragrant (NPIN, RHS).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "rocky/gravelly",
+        "sandy",
+        "loamy",
+        "clay"
+      ],
+      "drainage": "Dry, rocky soils (NPIN; Audubon); well-drained or moist but well-drained (RHS).",
+      "pH": "Acid, neutral or alkaline (RHS).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling",
+      "direct-seed-fall",
+      "direct-seed-spring"
+    ],
+    "planting": {
+      "depth": "Seed: cover 1/8-1/2 in. (0.3-1.3 cm) of soil plus about 1/4 in. sand (USFS WPSM, Mahonia genus nursery practice).",
+      "amendment": "Little needed - grows in dry, rocky soils (NPIN). Front Range xeric guidance: inorganic amendment (squeegee) rather than organic matter (Plant Select/DBG, general); CSU 7.422 suggests some organic material for container-grown native shrubs (general).",
+      "watering": "Low to medium water use (NPIN). Native shrubs may need supplemental moisture after planting; once established, watering can be reduced or eliminated (CSU 7.422, general). Front Range xeric guidance: ~1 in./month during establishment (Plant Select/DBG, general).",
+      "season": "Seed: clean seed sown in fall, or in spring - red barberry seed usually germinates without pretreatment (USFS WPSM). Container shrubs can be planted any time during the growing season (CSU 7.422, general)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2+",
+    "sources": [
+      {
+        "id": "csu7229",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "csu7422",
+        "title": "CSU Extension Fact Sheet 7.422, Native Shrubs for Colorado Landscapes (Culture and Maintenance; general guidance for container-grown shrubs)",
+        "url": "https://extension.colostate.edu/resource/native-shrubs-for-colorado-landscapes/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "npin",
+        "title": "Lady Bird Johnson Wildflower Center NPIN: Mahonia haematocarpa (MAHA4; syn. Berberis haematocarpa)",
+        "url": "https://www.wildflower.org/plants/result.php?id_plant=MAHA4"
+      },
+      {
+        "id": "seinet",
+        "title": "SEINet: Mahonia haematocarpa [Berberis haematocarpa] - includes Whittemore, Flora of North America vol. 3, and SW field guide text",
+        "url": "https://swbiodiversity.org/seinet/taxa/index.php?taxon=Mahonia%20haematocarpa"
+      },
+      {
+        "id": "gbif",
+        "title": "GBIF occurrence search: Berberis/Mahonia haematocarpa in Colorado (5 records; wild specimen COLO, Las Animas Co., 1902)",
+        "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Berberis%20haematocarpa&country=US&stateProvince=Colorado&limit=50"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plants: Mahonia haematocarpa",
+        "url": "https://www.rhs.org.uk/plants/10733/mahonia-haematocarpa/details"
+      },
+      {
+        "id": "audubon",
+        "title": "National Audubon Society Native Plants Database: Red Oregon-Grape (Mahonia haematocarpa)",
+        "url": "https://www.audubon.org/native-plants/species/red-oregon-grape"
+      },
+      {
+        "id": "wpsm",
+        "title": "USDA Forest Service Woody Plant Seed Manual (Ag. Handbook 727): Mahonia, Oregon-grape",
+        "url": "https://www.fs.usda.gov/nsl/Wpsm/Mahonia.pdf"
+      },
+      {
+        "id": "vt",
+        "title": "Virginia Tech Dendrology fact sheet: red barberry, Mahonia haematocarpa",
+        "url": "https://dendro.cnre.vt.edu/dendrology/syllabus/factsheet.cfm?ID=873"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "npin",
+        "seinet",
+        "gbif"
+      ],
+      "habitat": [
+        "seinet",
+        "npin"
+      ],
+      "flowering": [
+        "npin",
+        "vt"
+      ],
+      "bloomMonths": [
+        "npin",
+        "seinet"
+      ],
+      "grass": [
+        "npin"
+      ],
+      "fallColor": [
+        "npin",
+        "rhs"
+      ],
+      "fallColorNote": [
+        "rhs",
+        "npin"
+      ],
+      "hostsBirds": [
+        "audubon",
+        "wpsm"
+      ],
+      "birdsNote": [
+        "audubon",
+        "wpsm"
+      ],
+      "beneficialInsects": [
+        "rhs"
+      ],
+      "insectsNote": [
+        "rhs",
+        "npin"
+      ],
+      "soilPreferences": [
+        "npin",
+        "audubon",
+        "rhs"
+      ],
+      "plantingMethods": [
+        "wpsm",
+        "psflyer"
+      ],
+      "planting": [
+        "wpsm",
+        "npin",
+        "psflyer",
+        "csu7422"
+      ],
+      "seasonsToEstablish": [
+        "csu7229"
+      ]
+    },
+    "needsReview": [
+      "Taxon (owner name review): researched as Mahonia haematocarpa (USDA, SEINet, NPIN, RHS) and Berberis haematocarpa (POWO, WFO, ITIS, FNA); GBIF uses Alloberberis haematocarpa. Not renamed.",
+      "nativeRange / coNative: data/plants.json says coNative 'No', but FNA (via SEINet) and NPIN include Colorado in the range. GBIF shows only one wild Colorado specimen (south of Trinidad, Las Animas Co., 1902); the other CO records are cultivated plants at Denver Botanic Gardens. Owner should decide whether to mark it native to Colorado (far south only) - it is not native to the Front Range.",
+      "bloomMonths: Feb-Jun from NPIN and FNA (desert Southwest range); no Colorado garden source. Front Range bloom is probably confined to the later part (spring).",
+      "japaneseBeetle: null. The reference has a genus-level 'barberry' (Berberis) resistant listing from UNL, mapped from a common name; it is not applied because this record is filed under Mahonia and the genus placement is under owner review. If the owner adopts Berberis haematocarpa, the genus rule would give resistant: true / attracts: false.",
+      "soilPreferences.texture: NPIN/Audubon 'dry, rocky soils'; RHS lists chalk, clay, loam, sand. RHS's cultivation text (written for mahonias generally) says humus-rich moist soil and partial shade, which conflicts with the dry rocky native habitat; fertility left null.",
+      "hostsBirds: Audubon says the bird families are 'thought to' be attracted (fruit); WPSM wildlife value is genus-level.",
+      "plantingMethods: WPSM says red barberry seed usually germinates without pretreatment, so spring sowing is supported as well as fall sowing (genus nursery practice); transplant listed first per Plant Select's 1-gal shrub advice. RHS also propagates by semi-hardwood cuttings.",
+      "growthRate: null - only a nursery (Las Pilitas, not used) says it is not fast-growing.",
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+    ],
+    "notApplicable": [],
+    "notes": "Red barberry / algerita: stiff, rounded evergreen shrub usually 3-8 ft (to 12 ft) with spiny grey-green, holly-like leaflets, fragrant yellow flowers and juicy purplish-red berries 5-8 mm (NPIN, VT, SEINet); berries make good jelly (SEINet). FNA notes intermediates with B. fremontii and susceptibility to Puccinia graminis (wheat stem rust) - relevant because Berberis is a rust host. CSU 7.422 lists the related Mahonia fremontii and M. repens as Colorado native shrubs but not this species. Self-check: re-read the saved NPIN page ('USA: AZ, CA, CO, NM, NV, TX'; Bloom Time 'Feb, Mar, Apr, May, Jun'; 'Dry, rocky soils') and the SEINet FNA text ('Ariz., Calif., Colo., Nev., N.Mex, Tex.; Mexico (Sonora)') - both match."
   },
   "peraphyllum-ramosissimum": {
     "researchScope": "species",
@@ -29827,6 +31069,577 @@
     "notApplicable": [],
     "notes": "Rhamnaceae; large, upright, thornless deciduous shrub (8-10 ft; NPIN up to ~10 ft) with dark green shiny leaves; dioecious - black fruit only on female plants (CSU 7.422). Plant Select (2002): easy care, deer resistant, zones 4-8, elevation up to 7,500 ft, grown at the Upper Colorado Environmental Plant Center (Meeker, CO) for nearly 20 years; can be pruned into a multi-stem small tree; long-lived if sited well. Good screen plant (CSU 7.422). NM Rare Plants calls it 'evergreen', which conflicts with CSU 7.422 and Plant Select (deciduous, yellow fall color). Unlike the invasive common buckthorn (R. cathartica), no invasiveness is reported. Self-check: re-read Plant Select (s2) - confirmed 'Flowering Season Insignificant', 'Soil Type Clay, Loam, Sandy', 'Good for Pollination Yes' and the bird/black-fruit sentence; re-read CSU 7.422 (s3) - confirmed 'Foothills3a', 'yellow fall color' and 'black fruit in late summer on female plants'."
   },
+  "rosa-foetida": {
+    "researchScope": "species",
+    "nativeRange": "South-west Asia (RHS 'SW Asia'; Colorado Springs Utilities 'western Asia'). TSO: reported from SW and western Central Asia, but over much of that area only cultivated or naturalized; not wild in Europe (escapes in central and SE Europe); some botanists consider it an ancient hybrid spread by people. Not native to Colorado.",
+    "habitat": null,
+    "flowering": "showy",
+    "bloomMonths": [
+      6
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "No fall color recorded: RHS seasonal table lists autumn foliage as green; hips are rarely produced on cultivated plants (TSO).",
+    "japaneseBeetle": {
+      "attracts": true,
+      "resistant": false
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "RHS 'Plants for Pollinators'; Conservation Garden Park rates 'Bicolor' a 'Pollinator Favorite'. Single flowers with prominent stamens (RHS).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Moist but well-drained or well-drained (RHS).",
+      "pH": "Acid, neutral or alkaline (RHS).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Own-root roses: crown 1-2 in. below soil line; grafted roses: bud union 2-4 in. below (CSU 7.404, roses generally).",
+      "amendment": "CSU 7.404 (roses generally) calls for good or improved soil and setting the roots on a small cone of amended soil; for xeric Front Range beds Plant Select/DBG instead recommends lean, well-drained soil with inorganic amendment (squeegee) rather than organic matter.",
+      "watering": "Settle soil by watering rather than packing; water deeply at planting (CSU 7.404). Water during establishment, then gradually reduce irrigation (CSU 7.229, general). Austrian copper: Colorado Springs Utilities rates it two droplets (water about once a week once established); Conservation Garden Park (Utah) rates irrigation 'Low' (1/2 in. every 10-14 days).",
+      "season": "Bare-root: spring, finished by mid-April at lower elevations; potted: any time after the last killing frost, leaving time to establish before the first killing frost (CSU 7.404)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2+",
+    "needsReview": [
+      "bloomMonths: Colorado Springs Utilities (Colorado, for 'Bicolor') 'June'; Conservation Garden Park (Utah) 'May - Jul'; RHS 'early summer'. Used the Colorado value [6]; May bloom is possible.",
+      "Identity: the regional sources (Colorado Springs Utilities, Conservation Garden Park, PlantTalk 1087) describe 'Bicolor' (Austrian copper), the copper-red sport; RHS and TSO describe the yellow species. TSO says 'Bicolor' is otherwise similar and often throws yellow branches.",
+      "fallColor: set false from RHS's seasonal colour table (autumn foliage green), a structured attribute rather than an explicit statement.",
+      "soilPreferences.fertility left null: RHS's generic shrub-rose text says fertile, humus-rich soil; no species-specific statement found.",
+      "plantingMethods: transplant only. TSO says R. foetida rarely produces fertile pollen or seed (at least clones grown in Europe since the early 1800s), so seeding is not listed.",
+      "Hardiness conflict: PlantTalk 1087 says many old garden roses are not hardy to Colorado and names 'Austrian Copper' as an example of the group, while Colorado Springs Utilities says Austrian copper is hardy to 8,500 ft (USDA zones 3-8) and has been grown in its demonstration garden for years.",
+      "growthRate: Conservation Garden Park says 'grows vigorously' and spreads by underground shoots ('Bicolor'); no rate category found. Left null.",
+      "japaneseBeetle: genus-level match only. CSU 5.601 Table 1 'Some plants that are most commonly damaged by Japanese beetle adults' lists 'Rose' (text: rose flowers are particularly susceptible); APHIS lists 'Rose' (primary); Cranshaw/CSU 2018 lists 'Roses' as an uber-host in CO. No list names this taxon specifically.",
+      "planting.*: CSU 7.404 guidance is for roses generally (written mostly for grafted modern roses), not specific to this taxon.",
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+    ],
+    "notApplicable": [],
+    "notes": "Austrian briar / Austrian yellow rose; Austrian copper is the sport 'Bicolor' (copper-red petals with a yellow reverse; grown since the late 16th century, TSO). The flowers smell unpleasant, hence 'foetida' (TSO). Colorado Springs Utilities: blooms once in June, hardy to 8,500 ft, not eye-catching out of flower. Conservation Garden Park: spreads by underground shoots; heavy pruning limits bloom. habitat null: TSO says its true native home is uncertain. hostsBirds null: no source; TSO says hips are rarely seen on cultivated plants. firstSeasonBloom null: no source. Self-check: re-opened the Colorado Springs Utilities page and confirmed 'Bloom time June', 'Natural Habitat western Asia' and 'hardy to 8,500 ft.'",
+    "sources": [
+      {
+        "id": "csu7404",
+        "title": "CSU Extension Fact Sheet 7.404, Selecting and Planting Roses",
+        "url": "https://extension.colostate.edu/resource/selecting-and-planting-roses/"
+      },
+      {
+        "id": "csu7229",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (2022)",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "csu5601",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle",
+        "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+      },
+      {
+        "id": "aphis",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "cranshaw",
+        "title": "Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides",
+        "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plant Profile: Rosa foetida (S), Austrian briar",
+        "url": "https://www.rhs.org.uk/plants/16033/rosa-foetida-s/details"
+      },
+      {
+        "id": "tso",
+        "title": "Trees and Shrubs Online: Rosa foetida (Bean)",
+        "url": "https://www.treesandshrubsonline.org/articles/rosa/rosa-foetida/"
+      },
+      {
+        "id": "csuorg",
+        "title": "Colorado Springs Utilities, Water Wise Plants: Austrian Copper Rose (Rosa foetida 'Bicolor')",
+        "url": "https://www.csu.org/water-wise-plants/austrian-copper-rose"
+      },
+      {
+        "id": "cgp",
+        "title": "Conservation Garden Park (Jordan Valley Water, Utah): Austrian Copper Rose",
+        "url": "https://conservationgardenpark.jvwcd.gov/plants/456/austrian-copper-rose"
+      },
+      {
+        "id": "pt1087",
+        "title": "CSU PlantTalk Colorado 1087, Roses for Colorado",
+        "url": "https://planttalk.colostate.edu/topics/annuals-perennials/1087-roses-colorado/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "rhs",
+        "csuorg",
+        "tso"
+      ],
+      "flowering": [
+        "rhs",
+        "csuorg"
+      ],
+      "bloomMonths": [
+        "csuorg",
+        "cgp",
+        "rhs"
+      ],
+      "grass": [
+        "rhs"
+      ],
+      "fallColor": [
+        "rhs"
+      ],
+      "fallColorNote": [
+        "rhs",
+        "tso"
+      ],
+      "japaneseBeetle": [
+        "csu5601",
+        "aphis",
+        "cranshaw"
+      ],
+      "beneficialInsects": [
+        "rhs",
+        "cgp"
+      ],
+      "insectsNote": [
+        "rhs",
+        "cgp"
+      ],
+      "soilPreferences": [
+        "rhs"
+      ],
+      "plantingMethods": [
+        "csu7404",
+        "psflyer",
+        "tso"
+      ],
+      "planting": [
+        "csu7404",
+        "csu7229",
+        "psflyer",
+        "csuorg",
+        "cgp"
+      ],
+      "seasonsToEstablish": [
+        "csu7229"
+      ]
+    }
+  },
+  "rosa-glauca": {
+    "researchScope": "species",
+    "nativeRange": "Mountains of central and southern Europe, from the Pyrenees to the Carpathians and south through the western Balkans to Albania (TSO; MBG). Not native to Colorado (Colorado Springs Utilities; Plant Select 'North American Native: No').",
+    "habitat": [
+      "mountain areas of central and southern Europe"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": true,
+    "fallColorNote": "Illinois Extension lists fall foliage red and green; the plum-purple, blue-grey summer foliage is the main feature (MBG, Plant Select), and red hips persist into winter (Plant Select, CSU PlantTalk 1745, Colorado Springs Utilities).",
+    "japaneseBeetle": {
+      "attracts": true,
+      "resistant": false
+    },
+    "hostsBirds": true,
+    "birdsNote": "MBG lists 'Attracts: Birds'; abundant orange-red hips ripen in fall and persist into winter (MBG, Plant Select). Which birds use them is not stated.",
+    "beneficialInsects": true,
+    "insectsNote": "MBG lists 'Attracts: Butterflies'; Plant Select rates it 'Good for Pollination: Yes'.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Well-drained (MBG; Illinois Extension 'moist, well-drained soil is best').",
+      "pH": null,
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Own-root roses: crown 1-2 in. below soil line; grafted roses: bud union 2-4 in. below (CSU 7.404, roses generally).",
+      "amendment": "CSU 7.404 (roses generally) calls for good or improved soil and setting roots on a small cone of amended soil; for xeric Front Range beds Plant Select/DBG instead recommends lean, well-drained soil with inorganic amendment (squeegee).",
+      "watering": "Settle soil by watering rather than packing; water deeply at planting (CSU 7.404). Plant Select rates water 'moderate to xeric': 1-2 in./month during establishment, then rain plus irrigation to 1-2 in./month, or irrigation only in drought (Plant Select/DBG flyer). Colorado Springs Utilities: drought tolerant once established.",
+      "season": "Bare-root: spring, finished by mid-April at lower elevations; potted: any time after the last killing frost, leaving time to establish before the first killing frost (CSU 7.404)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2+",
+    "sources": [
+      {
+        "id": "csu7404",
+        "title": "CSU Extension Fact Sheet 7.404, Selecting and Planting Roses",
+        "url": "https://extension.colostate.edu/resource/selecting-and-planting-roses/"
+      },
+      {
+        "id": "csu7229",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (updated 12/2022) - Front Range soil prep, watering & plant sizes",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "csu5601",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle (Table 1, plants most commonly damaged)",
+        "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+      },
+      {
+        "id": "aphis",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook (plant lists pp. 12-15)",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "cranshaw",
+        "title": "Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides",
+        "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf"
+      },
+      {
+        "id": "coweeds",
+        "title": "Colorado Dept. of Agriculture, Notice of rulemaking 2023: amended 8 CCR 1206-2 noxious weed lists A, B, C",
+        "url": "https://coloradosos.gov/CCR/Upload/NoticeOfRulemaking/ProposedRuleAttach2023-00037.pdf"
+      },
+      {
+        "id": "ps",
+        "title": "Plant Select: Redleaf rose, Rosa glauca (R. rubrifolia) - 2010 introduction",
+        "url": "https://plantselect.org/plant/rosa-glauca-r-rubrifolia/"
+      },
+      {
+        "id": "csuorg",
+        "title": "Colorado Springs Utilities Water Wise Plants: Redleaf Rose",
+        "url": "https://www.csu.org/water-wise-plants/redleaf-rose"
+      },
+      {
+        "id": "pt1745",
+        "title": "CSU PlantTalk Colorado 1745, Rose: Shrub Roses",
+        "url": "https://planttalk.colostate.edu/topics/trees-shrubs-vines/1745-rose-shrub-roses/"
+      },
+      {
+        "id": "mbg",
+        "title": "Missouri Botanical Garden Plant Finder: Rosa glauca",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286362&isprofile=1"
+      },
+      {
+        "id": "tso",
+        "title": "Trees and Shrubs Online: Rosa glauca",
+        "url": "https://www.treesandshrubsonline.org/articles/rosa/rosa-glauca/"
+      },
+      {
+        "id": "ill",
+        "title": "University of Illinois Extension Selector: Redleaf Rose, Rosa glauca",
+        "url": "https://selectors.extension.illinois.edu/node/4247"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "tso",
+        "mbg",
+        "csuorg",
+        "ps"
+      ],
+      "habitat": [
+        "mbg",
+        "tso"
+      ],
+      "flowering": [
+        "ps",
+        "mbg"
+      ],
+      "bloomMonths": [
+        "ps",
+        "csuorg",
+        "mbg",
+        "ill"
+      ],
+      "grass": [
+        "mbg"
+      ],
+      "fallColor": [
+        "ill"
+      ],
+      "fallColorNote": [
+        "ill",
+        "mbg",
+        "ps",
+        "pt1745",
+        "csuorg"
+      ],
+      "japaneseBeetle": [
+        "csu5601",
+        "aphis",
+        "cranshaw"
+      ],
+      "hostsBirds": [
+        "mbg"
+      ],
+      "birdsNote": [
+        "mbg",
+        "ps"
+      ],
+      "beneficialInsects": [
+        "mbg",
+        "ps"
+      ],
+      "insectsNote": [
+        "mbg",
+        "ps"
+      ],
+      "soilPreferences": [
+        "ps",
+        "mbg",
+        "ill"
+      ],
+      "plantingMethods": [
+        "ps",
+        "psflyer",
+        "csu7404"
+      ],
+      "planting": [
+        "csu7404",
+        "psflyer",
+        "ps",
+        "csuorg"
+      ],
+      "seasonsToEstablish": [
+        "csu7229"
+      ]
+    },
+    "needsReview": [
+      "bloomMonths: Plant Select (Colorado) 'May to June'; Colorado Springs Utilities 'June'; MBG May-June; Illinois June. Used [5,6].",
+      "fallColor: true rests on Illinois Extension's 'Fall Foliage Color: Red, Green' attribute; no source describes a notable fall change - the purple foliage is colourful all season. Owner may prefer null.",
+      "japaneseBeetle: genus-level match only. CSU 5.601 Table 1 'Some plants that are most commonly damaged by Japanese beetle adults' lists 'Rose' (text: rose flowers are particularly susceptible); APHIS lists 'Rose' (primary); Cranshaw/CSU 2018 lists 'Roses' as an uber-host in CO. No list names this taxon specifically.",
+      "soilPreferences: Plant Select lists clay, loam and sandy soils. fertility null: MBG says organically rich loams, while Plant Select grows it as a moderate-to-xeric shrub. pH null: no source found.",
+      "planting.*: CSU 7.404 guidance is for roses generally (written mostly for grafted modern roses), not specific to this species.",
+      "Weediness: Plant Select's 5-10 year maintenance note says 'Remove any stray seedlings if needed', so it self-sows somewhat. Not on Colorado's noxious weed Lists A, B or C (2023 rule text searched).",
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+    ],
+    "notApplicable": [],
+    "notes": "Redleaf rose (syn. R. rubrifolia; USDA uses R. ferruginea): vase-shaped suckering species rose 6-8 ft with plum-purple/blue-grey leaves, reddish canes with few thorns, small single pink flowers once a year, and showy orange-red hips into winter (MBG, Plant Select, CSU PlantTalk 1745). Plant Select 2010 woody plant; hardy to zone 3; Plant Select elevation guide to 8,125 ft, Colorado Springs Utilities 'hardy to 9,000 ft'. Don't deadhead if hips are wanted (Plant Select). Good natural resistance to common foliar diseases (MBG); has had unsightly but harmless galls in Colorado Springs (Colorado Springs Utilities). Self-check: re-read the saved Plant Select page ('Flowering Season May to June'; 'Soil Type Clay, Loam, Sandy'; 'Good for Pollination Yes') - matches."
+  },
+  "rosa-hugonis": {
+    "researchScope": "species",
+    "nativeRange": "North-west China: described from seed collected in Shaanxi (Shensi) and also found wild in the Min Valley, NW Sichuan (TSO); RHS gives 'China, N Korea' for f. hugonis. The species R. xanthina ranges across N China, Korea and Mongolia (MBG). Not native to Colorado.",
+    "habitat": [
+      "open slopes and scrubby areas (R. xanthina, central China)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": true,
+    "fallColorNote": "Fern-like foliage turns bronzy-orange in autumn (RHS); 'intense red fall foliage' (Chicago Botanic Garden). Small dark red to blackish-red hips ripen in late summer (Cornell, TSO).",
+    "japaneseBeetle": {
+      "attracts": true,
+      "resistant": false
+    },
+    "hostsBirds": true,
+    "birdsNote": "MBG lists R. xanthina as attracting birds and hummingbirds (species-level page); bears small red hips that turn black and ripen in August (Cornell). Whether birds use it for food, cover or nectar is not stated.",
+    "beneficialInsects": true,
+    "insectsNote": "RHS 'Plants for Pollinators' (f. hugonis); MBG lists butterflies (R. xanthina).",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Moist but well-drained or well-drained (RHS); tolerates some dryness (Illinois, MBG).",
+      "pH": "RHS: acid, neutral or alkaline; Cornell: acid to neutral (pH 5.0-7.4).",
+      "fertility": "lean"
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Own-root roses: crown 1-2 in. below soil line; grafted roses: bud union 2-4 in. below (CSU 7.404, roses generally). Use own-root plants: TSO says it is hardy and free on its own roots but does not thrive grafted on canina stocks.",
+      "amendment": "CSU 7.404 (roses generally) calls for good or improved soil and setting the roots on a small cone of amended soil; for xeric Front Range beds Plant Select/DBG instead recommends lean, well-drained soil with inorganic amendment (squeegee) rather than organic matter.",
+      "watering": "Settle soil by watering rather than packing; water deeply at planting (CSU 7.404). Water during establishment, then gradually reduce irrigation (CSU 7.229, general).",
+      "season": "Bare-root: spring, finished by mid-April at lower elevations; potted: any time after the last killing frost, leaving time to establish before the first killing frost (CSU 7.404)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2+",
+    "needsReview": [
+      "Taxon: book name Rosa hugonis; data/plants.json uses Rosa xanthina. RHS treats it as R. xanthina f. hugonis (R. hugonis a synonym); Illinois as R. xanthina forma hugonis; TSO (Bean) keeps R. hugonis separate but 'closely allied' to R. xanthina, differing in its bristly strong shoots and finely toothed, glabrous leaflets. Typical R. xanthina has double flowers; the wild single form is f. spontanea (syn. f. normalis in part), to which 'Canary Bird' belongs (TSO). The MBG page used for habitat, birds and insects covers R. xanthina in general, not hugonis.",
+      "bloomMonths: TSO 'usually by mid-May', one of the earliest roses; Chicago Botanic Garden 'May - June'; Cornell 'May/June'; RHS 'late spring'; MBG 'April to May' for R. xanthina in St. Louis. No Colorado source; used [5,6].",
+      "fallColor: RHS and Chicago Botanic Garden note autumn color, but the Illinois selector lists 'Fall Foliage Color: Green' and MBG says R. xanthina usually has insignificant fall color. Set true on the two explicit positive sources.",
+      "soilPreferences.pH conflict: RHS says any pH; Cornell 'acid to neutral (pH 5.0-7.4)'. No source read addresses alkaline Front Range clay.",
+      "soilPreferences.fertility 'lean': based on tolerance of poor soils (RHS, Illinois, MBG), not a stated preference; RHS's cultivation text also says fertile, humus-rich soil.",
+      "hostsBirds rests on MBG's species-level 'Attracts: Birds, Hummingbirds' for R. xanthina.",
+      "plantingMethods: transplant only (RHS lists hardwood cuttings in autumn as the propagation method).",
+      "japaneseBeetle: genus-level match only. CSU 5.601 Table 1 'Some plants that are most commonly damaged by Japanese beetle adults' lists 'Rose' (text: rose flowers are particularly susceptible); APHIS lists 'Rose' (primary); Cranshaw/CSU 2018 lists 'Roses' as an uber-host in CO. No list names this taxon specifically.",
+      "planting.*: CSU 7.404 guidance is for roses generally (written mostly for grafted modern roses), not specific to this taxon.",
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+    ],
+    "notApplicable": [],
+    "notes": "Father Hugo's rose: named for Father Hugh Scallan (Pater Hugo), who sent seed to Kew; described in 1905 (TSO). Single, cupped, creamy to primrose-yellow flowers about 2 in. across; among the first roses to bloom (RHS, TSO, Chicago Botanic Garden). Tolerates poor soil and some dryness (Illinois, RHS, MBG). growthRate null: RHS and TSO call it 'vigorous' but give no rate. firstSeasonBloom null: no source. Self-check: re-opened the RHS f. hugonis page and confirmed 'fern-like foliage turning bronzy-orange in autumn', 'Plant Range China N Korea' and 'pH Acid or Alkaline or Neutral'.",
+    "sources": [
+      {
+        "id": "csu7404",
+        "title": "CSU Extension Fact Sheet 7.404, Selecting and Planting Roses",
+        "url": "https://extension.colostate.edu/resource/selecting-and-planting-roses/"
+      },
+      {
+        "id": "csu7229",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (2022)",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "csu5601",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle",
+        "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+      },
+      {
+        "id": "aphis",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "cranshaw",
+        "title": "Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides",
+        "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plant Profile: Rosa xanthina f. hugonis, Hugo's rose",
+        "url": "https://www.rhs.org.uk/plants/90051/rosa-xanthina-f-hugonis/details"
+      },
+      {
+        "id": "tso",
+        "title": "Trees and Shrubs Online: Rosa hugonis (Bean)",
+        "url": "https://www.treesandshrubsonline.org/articles/rosa/rosa-hugonis/"
+      },
+      {
+        "id": "tsox",
+        "title": "Trees and Shrubs Online: Rosa xanthina (Bean)",
+        "url": "https://www.treesandshrubsonline.org/articles/rosa/rosa-xanthina/"
+      },
+      {
+        "id": "mbg",
+        "title": "Missouri Botanical Garden Plant Finder: Rosa xanthina (Manchu rose)",
+        "url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=286365&isprofile=1"
+      },
+      {
+        "id": "ill",
+        "title": "University of Illinois Extension plant selector: Father Hugo Rose (Rosa xanthina forma hugonis)",
+        "url": "https://selectors.extension.illinois.edu/node/4249"
+      },
+      {
+        "id": "cornell",
+        "title": "Cornell University Woody Plants Database: Rosa hugonis",
+        "url": "https://woodyplants.cals.cornell.edu/plant/223"
+      },
+      {
+        "id": "cbg",
+        "title": "Chicago Botanic Garden Plant Finder: Rosa hugonis (archived)",
+        "url": "https://www.chicagobotanic.org/plant-information/plant-finder/rosa-hugonis-father-hugo-rose"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "tso",
+        "rhs",
+        "mbg"
+      ],
+      "habitat": [
+        "mbg"
+      ],
+      "flowering": [
+        "rhs",
+        "ill"
+      ],
+      "bloomMonths": [
+        "tso",
+        "cbg",
+        "cornell",
+        "rhs",
+        "mbg"
+      ],
+      "grass": [
+        "rhs"
+      ],
+      "fallColor": [
+        "rhs",
+        "cbg"
+      ],
+      "fallColorNote": [
+        "rhs",
+        "cbg",
+        "cornell",
+        "tso"
+      ],
+      "japaneseBeetle": [
+        "csu5601",
+        "aphis",
+        "cranshaw"
+      ],
+      "hostsBirds": [
+        "mbg",
+        "cornell"
+      ],
+      "birdsNote": [
+        "mbg",
+        "cornell"
+      ],
+      "beneficialInsects": [
+        "rhs",
+        "mbg"
+      ],
+      "insectsNote": [
+        "rhs",
+        "mbg"
+      ],
+      "soilPreferences": [
+        "rhs",
+        "ill",
+        "mbg",
+        "cornell"
+      ],
+      "plantingMethods": [
+        "csu7404",
+        "psflyer",
+        "rhs"
+      ],
+      "planting": [
+        "csu7404",
+        "csu7229",
+        "psflyer",
+        "tso"
+      ],
+      "seasonsToEstablish": [
+        "csu7229"
+      ]
+    }
+  },
   "rosa-woodsii": {
     "researchScope": "species",
     "nativeRange": "Widespread in western and central North America: Alaska and Yukon to Ontario, south through Wisconsin, Iowa and the Great Plains to Texas, northern Mexico and California. Native throughout Colorado from the plains to subalpine (~3,500-10,500 ft; to 11,700 ft per Wild Ones Front Range).",
@@ -30061,6 +31874,341 @@
     ],
     "notApplicable": [],
     "notes": "Rosaceae; suckering, thicket-forming native rose with prickly reddish-brown stems; spreads by rhizomes (plan for suckering). Browsed by deer and elk. Susceptible to fungal problems - leaf spots, rusts, mildews (NPIN, GTR-136). Hips edible, high in vitamin C. Wild Ones FR: don't deadhead if you want hips. Listed in CoNPS 'Low-Water Native Plants for Colorado Gardens: Front Range' as western wild rose (shrub list). Wild Ones FR germination guide treats R. blanda as a synonym (Ackerfield's Flora of Colorado), a broader circumscription than USDA. Japanese beetle (genus-level): CSU 5.601 Table 1 lists 'Rose' ('Rose blossoms are one of the most highly' favored foods); APHIS 'Rose Rosa spp.' (primary list); Cranshaw/CSU 2018 'Roses' as a CO uber-host; UNL 'rose' under 'Eliminate Problem Plants'. Self-check: re-read NPIN (s1) - confirmed 'Bloom Time: May, Jun, Jul', 'CaCO3 Tolerance: Low', 'Soil Description: Sandy or light clay soils' and the Xerces bee items; re-read UNL (s13) - confirmed 'rose' under shrubs in 'Eliminate Problem Plants'."
+  },
+  "rosa-x-alba": {
+    "researchScope": "species",
+    "nativeRange": "No wild native range: an ancient hybrid of European gardens. Parentage is debated: long accepted as R. gallica x a dog rose (R. dumetorum/corymbifera), more recently suggested to be a complex hybrid of R. gallica, R. arvensis and a white-flowered member of the Canina group (TSO). Not native to Colorado.",
+    "habitat": [
+      "garden origin (no wild habitat)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      6,
+      7
+    ],
+    "grass": false,
+    "fallColor": null,
+    "fallColorNote": null,
+    "japaneseBeetle": {
+      "attracts": true,
+      "resistant": false
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": null,
+    "insectsNote": null,
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": [
+        "clay",
+        "loamy",
+        "sandy"
+      ],
+      "drainage": "Moist but well-drained or well-drained (RHS, for 'Alba Semiplena' and 'Alba Maxima').",
+      "pH": "Acid, neutral or alkaline (RHS, for 'Alba Semiplena' and 'Alba Maxima').",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Own-root roses: crown 1-2 in. below soil line; grafted roses: bud union 2-4 in. below (CSU 7.404, roses generally).",
+      "amendment": "CSU 7.404 (roses generally) calls for good or improved soil and setting the roots on a small cone of amended soil; for xeric Front Range beds Plant Select/DBG instead recommends lean, well-drained soil with inorganic amendment (squeegee) rather than organic matter.",
+      "watering": "Settle soil by watering rather than packing; water deeply at planting (CSU 7.404). Water during establishment, then gradually reduce irrigation (CSU 7.229, general).",
+      "season": "Bare-root: spring, finished by mid-April at lower elevations; potted: any time after the last killing frost, leaving time to establish before the first killing frost (CSU 7.404)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2+",
+    "needsReview": [
+      "Identity: TSO says typical R. x alba is little known today and its description is drawn from old accounts; gardens grow cultivars such as 'Alba Semiplena' (white rose of York) and 'Alba Maxima' (Jacobite rose). Soil and bloom values come from cultivar pages (RHS, Chicago Botanic Garden), not the species entry, which has no growing data.",
+      "bloomMonths: RHS says alba roses flower 'in midsummer' (UK); Chicago Botanic Garden's text says 'Semiplena' blooms 'in mid-June' (its structured field says 'March - April', clearly an error). No Colorado source; used [6,7].",
+      "fallColor null: no source; RHS tables for the cultivars list autumn foliage as grey/silver/green with red hips.",
+      "beneficialInsects/hostsBirds null: no source found. TSO says the hips are 'said to ripen rarely' on typical alba; RHS says 'Alba Semiplena' has oval red hips and 'Alba Maxima' occasionally does.",
+      "soilPreferences.fertility left null: RHS cultivation text says fertile, humus-rich soil (generic rose advice); Chicago Botanic Garden lists soil as 'Moderate' (unclear).",
+      "plantingMethods: transplant only (clonal garden hybrid; RHS lists cuttings and chip budding).",
+      "Drought: no source read addresses drought tolerance or Front Range performance for alba roses.",
+      "japaneseBeetle: genus-level match only. CSU 5.601 Table 1 'Some plants that are most commonly damaged by Japanese beetle adults' lists 'Rose' (text: rose flowers are particularly susceptible); APHIS lists 'Rose' (primary); Cranshaw/CSU 2018 lists 'Roses' as an uber-host in CO. No list names this taxon specifically.",
+      "planting.*: CSU 7.404 guidance is for roses generally (written mostly for grafted modern roses), not specific to this taxon.",
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+    ],
+    "notApplicable": [],
+    "notes": "Alba roses: very hardy large shrubs with sparsely prickly stems, greyish-green leaves and clusters of fragrant double or semi-double flowers in midsummer (RHS group description). Highly polyploid (hexaploid) like the dog roses (TSO). 'Alba Semiplena' grows about 2.5 m and tolerates part shade (RHS); it dates from before 1600 and is listed for zones 3-9 (Chicago Botanic Garden). firstSeasonBloom null: no source. Self-check: re-opened the TSO page and confirmed 'An ancient hybrid of European gardens' and the R. gallica / R. arvensis / Canina parentage discussion.",
+    "sources": [
+      {
+        "id": "csu7404",
+        "title": "CSU Extension Fact Sheet 7.404, Selecting and Planting Roses",
+        "url": "https://extension.colostate.edu/resource/selecting-and-planting-roses/"
+      },
+      {
+        "id": "csu7229",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (2022)",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "csu5601",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle",
+        "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+      },
+      {
+        "id": "aphis",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "cranshaw",
+        "title": "Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides",
+        "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf"
+      },
+      {
+        "id": "tso",
+        "title": "Trees and Shrubs Online: Rosa x alba (Bean)",
+        "url": "https://www.treesandshrubsonline.org/articles/rosa/rosa-x-alba/"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plant Profile: Rosa x alba (A), white rose",
+        "url": "https://www.rhs.org.uk/plants/90185/rosa-alba-a/details"
+      },
+      {
+        "id": "rhssemi",
+        "title": "RHS Plant Profile: Rosa x alba 'Alba Semiplena' (A), white rose of York",
+        "url": "https://www.rhs.org.uk/plants/57281/rosa-alba-alba-semiplena-a/details"
+      },
+      {
+        "id": "rhsmax",
+        "title": "RHS Plant Profile: Rosa x alba 'Alba Maxima' (A)",
+        "url": "https://www.rhs.org.uk/plants/90476/rosa-alba-alba-maxima-a/details"
+      },
+      {
+        "id": "cbg",
+        "title": "Chicago Botanic Garden Plant Finder: Rosa x alba 'Semiplena' (archived)",
+        "url": "https://www.chicagobotanic.org/plant-information/plant-finder/rosa-x-alba-semiplena-white-rose-york"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "tso"
+      ],
+      "habitat": [
+        "tso"
+      ],
+      "flowering": [
+        "rhs",
+        "cbg"
+      ],
+      "bloomMonths": [
+        "rhs",
+        "cbg"
+      ],
+      "grass": [
+        "rhs"
+      ],
+      "japaneseBeetle": [
+        "csu5601",
+        "aphis",
+        "cranshaw"
+      ],
+      "soilPreferences": [
+        "rhssemi",
+        "rhsmax"
+      ],
+      "plantingMethods": [
+        "csu7404",
+        "psflyer",
+        "rhssemi"
+      ],
+      "planting": [
+        "csu7404",
+        "csu7229",
+        "psflyer"
+      ],
+      "seasonsToEstablish": [
+        "csu7229"
+      ]
+    }
+  },
+  "rosa-x-harisonii": {
+    "researchScope": "species",
+    "nativeRange": "No wild native range: a garden hybrid raised in New York by George Folliott Harison (or his father Richard), R. pimpinellifolia (spinosissima) x almost certainly R. foetida (TSO); the Post Independent dates it to 1824 as a chance hybrid of uncertain parentage. Not native to Colorado, but persists at old homesteads across the West (Post Independent).",
+    "habitat": [
+      "garden origin (no wild habitat)"
+    ],
+    "flowering": "showy",
+    "bloomMonths": [
+      5,
+      6
+    ],
+    "grass": false,
+    "fallColor": false,
+    "fallColorNote": "Illinois Extension lists fall foliage color as green; hips are small and black and 'not visually effective' (Illinois; TSO 'almost black').",
+    "japaneseBeetle": {
+      "attracts": true,
+      "resistant": false
+    },
+    "hostsBirds": null,
+    "birdsNote": null,
+    "beneficialInsects": true,
+    "insectsNote": "Conservation Garden Park (Utah) rates it a 'Pollinator Favorite'; no detail on which insects.",
+    "soilHealth": null,
+    "soilPreferences": {
+      "texture": null,
+      "drainage": "Well-drained (Conservation Garden Park; Illinois 'moist, well-drained soil is best').",
+      "pH": "Tolerates alkaline soils (Conservation Garden Park).",
+      "fertility": null
+    },
+    "plantingMethods": [
+      "transplant-seedling"
+    ],
+    "planting": {
+      "depth": "Own-root roses: crown 1-2 in. below soil line; grafted roses: bud union 2-4 in. below (CSU 7.404, roses generally). Buy own-root plants: a Colorado rose nursery owner quoted by the Post Independent says even grafting onto hardier rootstock gives limited success.",
+      "amendment": "CSU 7.404 (roses generally) calls for good or improved soil and setting the roots on a small cone of amended soil; for xeric Front Range beds Plant Select/DBG instead recommends lean, well-drained soil with inorganic amendment (squeegee) rather than organic matter.",
+      "watering": "Settle soil by watering rather than packing; water deeply at planting (CSU 7.404). Water during establishment, then gradually reduce irrigation (CSU 7.229, general). Conservation Garden Park (Utah) rates irrigation 'Low' (1/2 in. every 10-14 days) and says it tolerates drought; PlantTalk 1745 says established shrub roses tolerate arid conditions.",
+      "season": "Bare-root: spring, finished by mid-April at lower elevations; potted: any time after the last killing frost, leaving time to establish before the first killing frost (CSU 7.404)."
+    },
+    "growthRate": null,
+    "firstSeasonBloom": null,
+    "seasonsToEstablish": "2+",
+    "needsReview": [
+      "Parentage/date: TSO says R. pimpinellifolia x 'almost certainly' R. foetida, raised by G. F. Harison (d. 1846) or his father; the Post Independent says a chance hybrid of uncertain parentage from 1824 (the brief had c. 1830). USDA PLANTS gives [foetida x spinosissima] (seen only in the prefill cache; the USDA page/API was down, so not cited).",
+      "Naming: RHS 67235 gives the common name 'Hogg's double yellow' and synonym R. pimpinellifolia 'Harisonii'; TSO explains it was sold by Thomas Hogg's New York nursery, hence R. lutea var. hoggii. Also sold as 'Yellow Rose of Texas' (Conservation Garden Park) and called Pioneer Rose / Oregon Trail Rose (Post Independent).",
+      "Suckering conflict: TSO says the typical clone 'does not sucker freely', but Conservation Garden Park calls it a 'suckering shrubby rose' that 'can be very aggressive', and the Post Independent says it suckers on its own roots and is hard to eradicate. The book calls it suckering.",
+      "bloomMonths: Conservation Garden Park (Utah, nearest regional source) 'May - Jun'; TSO 'June'; RHS group text 'early summer'. No Colorado source; used [5,6].",
+      "fallColor: set false from the Illinois selector's 'Fall Foliage Color: Green' attribute.",
+      "beneficialInsects rests on a single regional source (Conservation Garden Park 'Pollinator Favorite: Yes').",
+      "seasonsToEstablish: the Post Independent says it is 'notoriously difficult to establish' but tough once rooted; no figure given.",
+      "Post Independent is a newspaper feature quoting a Colorado rose nursery owner and a rosarian, not an extension source; it is used only for history, homestead persistence and establishment remarks.",
+      "japaneseBeetle: genus-level match only. CSU 5.601 Table 1 'Some plants that are most commonly damaged by Japanese beetle adults' lists 'Rose' (text: rose flowers are particularly susceptible); APHIS lists 'Rose' (primary); Cranshaw/CSU 2018 lists 'Roses' as an uber-host in CO. No list names this taxon specifically.",
+      "planting.*: CSU 7.404 guidance is for roses generally (written mostly for grafted modern roses), not specific to this taxon.",
+      "seasonsToEstablish: '2+' is CSU 7.229's general statement that many xeric woody plants need at least two growing seasons to establish; no taxon-specific figure found."
+    ],
+    "notApplicable": [],
+    "notes": "Harison's Yellow: loosely double, brilliant sulphur-yellow flowers once a year (TSO); fragrant (Conservation Garden Park, Illinois). Hardy to USDA zone 3 mountain areas in Colorado (PlantTalk 1745, as 'Harrison's Yellow'). Western homestead rose: pioneers carried suckers and cuttings west; it persists along the Oregon Trail and at old homesteads, and a plant at the Bowles House in Westminster, CO, was likely planted in 1875 (Post Independent). Once rooted it is drought- and cold-tolerant and hard to remove (Post Independent). hostsBirds null: no source; hips are small and black (Illinois). firstSeasonBloom null: no source. Self-check: re-opened the Conservation Garden Park page and confirmed 'Bloom Period: May - Jun', 'Tolerates alkaline soils and drought' and 'Pollinator Favorite: Yes'.",
+    "sources": [
+      {
+        "id": "csu7404",
+        "title": "CSU Extension Fact Sheet 7.404, Selecting and Planting Roses",
+        "url": "https://extension.colostate.edu/resource/selecting-and-planting-roses/"
+      },
+      {
+        "id": "csu7229",
+        "title": "CSU Extension Fact Sheet 7.229, Xeriscaping: Trees and Shrubs",
+        "url": "https://extension.colostate.edu/resource/xeriscaping-trees-and-shrubs/"
+      },
+      {
+        "id": "psflyer",
+        "title": "Plant Select / Denver Botanic Gardens, Western Best Practices flyer (2022)",
+        "url": "https://plantselect.org/wp-content/uploads/2022/12/WesternBestPracticesFlyer-2022.pdf"
+      },
+      {
+        "id": "csu5601",
+        "title": "CSU Extension Fact Sheet 5.601, Japanese Beetle",
+        "url": "https://extension.colostate.edu/resource/japanese-beetle/"
+      },
+      {
+        "id": "aphis",
+        "title": "USDA APHIS, Managing the Japanese Beetle: A Homeowner's Handbook",
+        "url": "https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf"
+      },
+      {
+        "id": "cranshaw",
+        "title": "Cranshaw (CSU), Updates on Japanese Beetle and Emerald Ash Borer, ProGreen Expo 2018 slides",
+        "url": "https://webdoc.agsci.colostate.edu/bspm/ProGreenExpo2018/JBEA.pdf"
+      },
+      {
+        "id": "pt1745",
+        "title": "CSU PlantTalk Colorado 1745, Rose: Shrub Roses",
+        "url": "https://planttalk.colostate.edu/topics/trees-shrubs-vines/1745-rose-shrub-roses/"
+      },
+      {
+        "id": "tso",
+        "title": "Trees and Shrubs Online: Rosa x harisonii (Bean)",
+        "url": "https://www.treesandshrubsonline.org/articles/rosa/rosa-x-harisonii/"
+      },
+      {
+        "id": "rhs",
+        "title": "RHS Plant Profile: Rosa x harisonii 'Harison's Yellow' (SpH)",
+        "url": "https://www.rhs.org.uk/plants/67235/rosa-harisonii-harisons-yellow-sph/details"
+      },
+      {
+        "id": "cgp",
+        "title": "Conservation Garden Park (Jordan Valley Water, Utah): Harison's Yellow Rose",
+        "url": "https://conservationgardenpark.jvwcd.gov/plants/734/harisons-yellow-rose"
+      },
+      {
+        "id": "ill",
+        "title": "University of Illinois Extension plant selector: Harrison's Yellow Rose (Rosa x harisonii)",
+        "url": "https://selectors.extension.illinois.edu/node/4248"
+      },
+      {
+        "id": "postind",
+        "title": "Glenwood Springs Post Independent, 'The rose that won the West' (newspaper feature)",
+        "url": "https://www.postindependent.com/news/local/the-rose-that-won-the-west/"
+      }
+    ],
+    "fieldSources": {
+      "nativeRange": [
+        "tso",
+        "postind"
+      ],
+      "habitat": [
+        "tso"
+      ],
+      "flowering": [
+        "tso",
+        "cgp"
+      ],
+      "bloomMonths": [
+        "cgp",
+        "tso",
+        "rhs"
+      ],
+      "grass": [
+        "tso"
+      ],
+      "fallColor": [
+        "ill"
+      ],
+      "fallColorNote": [
+        "ill",
+        "tso"
+      ],
+      "japaneseBeetle": [
+        "csu5601",
+        "aphis",
+        "cranshaw"
+      ],
+      "beneficialInsects": [
+        "cgp"
+      ],
+      "insectsNote": [
+        "cgp"
+      ],
+      "soilPreferences": [
+        "cgp",
+        "ill"
+      ],
+      "plantingMethods": [
+        "csu7404",
+        "psflyer"
+      ],
+      "planting": [
+        "csu7404",
+        "csu7229",
+        "psflyer",
+        "postind",
+        "cgp",
+        "pt1745"
+      ],
+      "seasonsToEstablish": [
+        "csu7229"
+      ]
+    }
   },
   "rubus-deliciosus": {
     "researchScope": "species",
