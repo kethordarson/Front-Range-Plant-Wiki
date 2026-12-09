@@ -461,13 +461,13 @@
     "widthMaxIn": 8
   },
   "salvia-perennial": {
-    "matureHeight": "1–4 ft",
-    "matureWidth": "1–3 ft",
-    "heightMinIn": 12,
-    "heightMaxIn": 48,
-    "widthMinIn": 12,
-    "widthMaxIn": 36,
-    "sizeNote": "Genus range"
+    "matureHeight": "3–5 ft",
+    "matureWidth": "2–4 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 60,
+    "widthMinIn": 24,
+    "widthMaxIn": 48,
+    "sizeNote": "Clumping prairie perennial; stems can flop under the flower spikes (NCSU)"
   },
   "saponaria": {
     "matureHeight": "0.33–3 ft",
@@ -488,13 +488,13 @@
     "sizeNote": "Genus range; basal rosettes with tall spikes"
   },
   "artemisia": {
-    "matureHeight": "1–5 ft",
-    "matureWidth": "1–5 ft",
-    "heightMinIn": 12,
-    "heightMaxIn": 60,
-    "widthMinIn": 12,
-    "widthMaxIn": 60,
-    "sizeNote": "Genus range; dwarf subshrubs to sagebrush"
+    "matureHeight": "3–4 ft",
+    "matureWidth": "3–4 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 48,
+    "widthMinIn": 36,
+    "widthMaxIn": 48,
+    "sizeNote": "rounded, silvery, fine-leaved shrub; does best on sandy, well-drained soil"
   },
   "cytisus": {
     "matureHeight": "2–8 ft",
@@ -515,13 +515,13 @@
     "sizeNote": "Genus range; basal rosettes with tall spikes"
   },
   "achillea": {
-    "matureHeight": "1–4 ft",
-    "matureWidth": "1–3 ft",
-    "heightMinIn": 12,
-    "heightMaxIn": 48,
-    "widthMinIn": 12,
+    "matureHeight": "2–3 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 24,
     "widthMaxIn": 36,
-    "sizeNote": "Genus range"
+    "sizeNote": "Spreading, mat-forming perennial; flower stalks 2-3 ft (Conservation Garden Park: 2-3 ft tall and wide); LBJ: up to about 3 ft"
   },
   "alyssum": {
     "matureHeight": "4–12 in",
@@ -533,13 +533,13 @@
     "sizeNote": "Genus range; low spreading mats"
   },
   "cerastium": {
-    "matureHeight": "4–10 in",
-    "matureWidth": "1–3 ft",
-    "heightMinIn": 4,
-    "heightMaxIn": 10,
-    "widthMinIn": 12,
-    "widthMaxIn": 36,
-    "sizeNote": "Genus range; creeping groundcover mat"
+    "matureHeight": "6–12 in",
+    "matureWidth": "4–16 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 4,
+    "widthMaxIn": 16,
+    "sizeNote": "Loose to dense mat; foliage to about 6 in, flowering stems to about 1 ft (NPIN); clumps 10–40 cm across (SoRo)"
   },
   "hemerocallis": {
     "matureHeight": "1.5–4 ft",
@@ -569,13 +569,13 @@
     "sizeNote": "Genus range; mat-forming to bushy subshrubs"
   },
   "oenothera-perennial": {
-    "matureHeight": "0.5–4 ft",
-    "matureWidth": "1–3 ft",
-    "heightMinIn": 6,
-    "heightMaxIn": 48,
+    "matureHeight": "8–12 in",
+    "matureWidth": "1–2 ft",
+    "heightMinIn": 8,
+    "heightMaxIn": 12,
     "widthMinIn": 12,
-    "widthMaxIn": 36,
-    "sizeNote": "Genus range; prostrate groundcovers to tall spikes"
+    "widthMaxIn": 24,
+    "sizeNote": "low, stemless rosette; large white flowers open in the evening and age pink"
   },
   "origanum": {
     "matureHeight": "6–24 in",
@@ -587,13 +587,13 @@
     "sizeNote": "Genus range"
   },
   "sedum": {
-    "matureHeight": "2–24 in",
-    "matureWidth": "6–24 in",
+    "matureHeight": "2–6 in",
+    "matureWidth": "6–8 in",
     "heightMinIn": 2,
-    "heightMaxIn": 24,
+    "heightMaxIn": 6,
     "widthMinIn": 6,
-    "widthMaxIn": 24,
-    "sizeNote": "Genus range; creeping mats to upright stonecrops"
+    "widthMaxIn": 8,
+    "sizeNote": "Low tufted rosettes 2-5 cm tall with flower stems to about 16 cm, spread 15-20 cm (NVK Nurseries); LBJ: up to about 6 in in flower; FNA flowering shoots 3-18 cm"
   },
   "stachys": {
     "matureHeight": "1–3 ft",
@@ -659,13 +659,13 @@
     "sizeNote": "Genus range; compact alpine subshrubs"
   },
   "agastache": {
-    "matureHeight": "1.5–4 ft",
-    "matureWidth": "1–2.5 ft",
-    "heightMinIn": 18,
-    "heightMaxIn": 48,
-    "widthMinIn": 12,
-    "widthMaxIn": 30,
-    "sizeNote": "Genus range"
+    "matureHeight": "3–5 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 60,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Upright clumping perennial; NC State Extension 3-5 ft x 1.5-3 ft; LBJ up to about 4 ft"
   },
   "agave-parryi": {
     "matureHeight": "1.5–3 ft",
@@ -735,13 +735,13 @@
     "widthMaxIn": 9
   },
   "antennaria": {
-    "matureHeight": "3–12 in",
-    "matureWidth": "6–24 in",
-    "heightMinIn": 3,
-    "heightMaxIn": 12,
+    "matureHeight": "2–6 in",
+    "matureWidth": "6–8 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 6,
     "widthMinIn": 6,
-    "widthMaxIn": 24,
-    "sizeNote": "Genus range; mat-forming groundcover"
+    "widthMaxIn": 8,
+    "sizeNote": "Stoloniferous evergreen mat; foliage to about 3 in (SoRo: to 8 cm)"
   },
   "aquilegia-bertolonii-a-laramiensis-a-saximontana": {
     "matureHeight": "2–14 in",
@@ -762,13 +762,13 @@
     "sizeNote": "Genus range; low rock-garden mat"
   },
   "argemone": {
-    "matureHeight": "1.5–4 ft",
-    "matureWidth": "12–24 in",
-    "heightMinIn": 18,
-    "heightMaxIn": 48,
+    "matureHeight": "1–3 ft",
+    "matureWidth": "1–2 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
     "widthMinIn": 12,
     "widthMaxIn": 24,
-    "sizeNote": "Genus range"
+    "sizeNote": "Blue-green spiny plant with large white flowers; Colorado Springs Utilities 1-3 ft x 1-2 ft; FNA stems 4-8(-12) dm"
   },
   "armeria": {
     "matureHeight": "6–18 in",
@@ -828,13 +828,13 @@
     "widthMaxIn": 12
   },
   "astragalus": {
-    "matureHeight": "2 in–3 ft",
-    "matureWidth": "6–18 in",
-    "heightMinIn": 2,
-    "heightMaxIn": 36,
-    "widthMinIn": 6,
-    "widthMaxIn": 18,
-    "sizeNote": "Genus range; low mat-forming natives (A. missouriensis, A. crassicarpus) to upright A. canadensis"
+    "matureHeight": "4–24 in",
+    "matureWidth": "1–2 ft",
+    "heightMinIn": 4,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "low, sprawling stems from a taproot; spread 1–2 ft (Native Plant Society of Texas)"
   },
   "aubrieta": {
     "matureHeight": "3–6 in",
@@ -923,13 +923,13 @@
     "sizeNote": "Genus range"
   },
   "callirhoe": {
-    "matureHeight": "6–12 in",
-    "matureWidth": "1–3 ft",
-    "heightMinIn": 6,
+    "matureHeight": "5–12 in",
+    "matureWidth": "20–36 in",
+    "heightMinIn": 5,
     "heightMaxIn": 12,
-    "widthMinIn": 12,
+    "widthMinIn": 20,
     "widthMaxIn": 36,
-    "sizeNote": "Genus range; trailing mat-former"
+    "sizeNote": "trailing mat-former from a large taproot"
   },
   "campanula-aucheri-c-bellidifolia-c-sarmatica-c-thessala-c-tridentata": {
     "matureHeight": "4–20 in",
@@ -950,13 +950,13 @@
     "sizeNote": "Genus range; stemless alpine thistle rosettes"
   },
   "castilleja": {
-    "matureHeight": "6–24 in",
-    "matureWidth": "6–18 in",
-    "heightMinIn": 6,
-    "heightMaxIn": 24,
-    "widthMinIn": 6,
-    "widthMaxIn": 18,
-    "sizeNote": "Genus range across drought-tolerant western species (e.g., C. integra, C. chromosa, C. linariifolia)"
+    "matureHeight": "4–20 in",
+    "matureWidth": "8–12 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 20,
+    "widthMinIn": 8,
+    "widthMaxIn": 12,
+    "sizeNote": "Red-bracted perennial from a woody rootstock; SEINet SW field guide 10-50 cm; LBJ up to about 40 in, usually much shorter; spread: Easyscape (0.8–1 ft); single secondary source"
   },
   "catananche": {
     "matureHeight": "18–24 in",
@@ -985,13 +985,13 @@
     "sizeNote": "Spreading mat-forming groundcover"
   },
   "chrysopsis": {
-    "matureHeight": "6–24 in",
-    "matureWidth": "12–24 in",
+    "matureHeight": "6–20 in",
+    "matureWidth": "18 in",
     "heightMinIn": 6,
-    "heightMaxIn": 24,
-    "widthMinIn": 12,
-    "widthMaxIn": 24,
-    "sizeNote": "Genus range across golden asters (syn. Heterotheca)"
+    "heightMaxIn": 20,
+    "widthMinIn": 18,
+    "widthMaxIn": 18,
+    "sizeNote": "Taprooted, mounding perennial; 10–50 cm tall (SoRo); CoNPS gives 12 in x 18 in"
   },
   "coreopsis-grandiflora": {
     "matureHeight": "18–24 in",
@@ -1088,22 +1088,22 @@
     "sizeNote": "Genus range across perennial garden species"
   },
   "echinacea": {
-    "matureHeight": "2–4 ft",
-    "matureWidth": "18–24 in",
-    "heightMinIn": 24,
-    "heightMaxIn": 48,
-    "widthMinIn": 18,
-    "widthMaxIn": 24,
-    "sizeNote": "Genus range across coneflower species and hybrids"
+    "matureHeight": "1–2 ft",
+    "matureWidth": "10–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 10,
+    "widthMaxIn": 18,
+    "sizeNote": "Taprooted clump; NC State Extension 1-2 ft x 10-18 in; LBJ up to about 28 in"
   },
   "echinocereus": {
-    "matureHeight": "4–12 in",
-    "matureWidth": "6–18 in",
-    "heightMinIn": 4,
-    "heightMaxIn": 12,
-    "widthMinIn": 6,
-    "widthMaxIn": 18,
-    "sizeNote": "Genus range; clumping cold-hardy hedgehog cacti"
+    "matureHeight": "6–10 in",
+    "matureWidth": "about 12 in, widening slowly as the clump adds stems",
+    "heightMinIn": 6,
+    "heightMaxIn": 10,
+    "widthMinIn": 12,
+    "widthMaxIn": 12,
+    "sizeNote": "Clumping hedgehog cactus; stems to about 10 in (NPIN); CoNPS SE guide gives 6 in x 12 in"
   },
   "echinops": {
     "matureHeight": "2.5–4 ft",
@@ -1124,22 +1124,22 @@
     "sizeNote": "Genus range; basal foliage 6–16 in, flower stalks 1–2.5 ft"
   },
   "erigeron": {
-    "matureHeight": "4–24 in",
-    "matureWidth": "6–18 in",
-    "heightMinIn": 4,
-    "heightMaxIn": 24,
-    "widthMinIn": 6,
-    "widthMaxIn": 18,
-    "sizeNote": "Genus range from alpine cushions to taller prairie fleabanes"
+    "matureHeight": "6–28 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 28,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "rhizomatous clump that slowly spreads; CSU gives 12–18 in tall"
   },
   "eriogonum": {
-    "matureHeight": "0.5–3 ft",
+    "matureHeight": "6–15 in",
     "matureWidth": "1–3 ft",
     "heightMinIn": 6,
-    "heightMaxIn": 36,
+    "heightMaxIn": 15,
     "widthMinIn": 12,
     "widthMaxIn": 36,
-    "sizeNote": "Genus range from mat-forming species to shrubby buckwheats"
+    "sizeNote": "Evergreen mat of leaves with umbels of yellow flowers; Conservation Garden Park 6-12 in x 36 in; Plant Select and Colorado Springs Utilities (KANNAH CREEK, var. aureum) 12-15 in x 12-24 in"
   },
   "eriophyllum-lanatum": {
     "matureHeight": "12–18 in",
@@ -1159,13 +1159,13 @@
     "sizeNote": "Genus range across xeric sea hollies"
   },
   "erysimum": {
-    "matureHeight": "6–24 in",
-    "matureWidth": "12–18 in",
-    "heightMinIn": 6,
+    "matureHeight": "1–2 ft",
+    "matureWidth": "6–18 in",
+    "heightMinIn": 12,
     "heightMaxIn": 24,
-    "widthMinIn": 12,
+    "widthMinIn": 6,
     "widthMaxIn": 18,
-    "sizeNote": "Genus range across perennial wallflowers"
+    "sizeNote": "Biennial or short-lived perennial, often flowering the first year (NPIN); very variable in size"
   },
   "euphorbia-epithymoides-aka-e-polychroma": {
     "matureHeight": "12–18 in",
@@ -1201,22 +1201,22 @@
     "sizeNote": "Genus range; foliage mound 3–4 ft, flower stalks 6–8+ ft"
   },
   "festuca": {
-    "matureHeight": "6–18 in",
-    "matureWidth": "8–18 in",
-    "heightMinIn": 6,
-    "heightMaxIn": 18,
-    "widthMinIn": 8,
-    "widthMaxIn": 18,
-    "sizeNote": "Genus range across ornamental dryland fescues"
-  },
-  "gaillardia": {
-    "matureHeight": "1–2.5 ft",
-    "matureWidth": "12–24 in",
+    "matureHeight": "1–3 ft",
+    "matureWidth": "1–2 ft",
     "heightMinIn": 12,
-    "heightMaxIn": 30,
+    "heightMaxIn": 36,
     "widthMinIn": 12,
     "widthMaxIn": 24,
-    "sizeNote": "Genus range across blanket flowers"
+    "sizeNote": "fine-textured bunchgrass; height includes the June flower stems"
+  },
+  "gaillardia": {
+    "matureHeight": "18–24 in",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 24,
+    "widthMinIn": 18,
+    "widthMaxIn": 24,
+    "sizeNote": "Short-lived perennial; Colorado Springs Utilities 18-24 in x 18-24 in; FNA 20-80 cm"
   },
   "geranium-cinereum-g-sanguineum-g-sessiliflorum-nigricans-g-subcaulescens": {
     "matureHeight": "4–15 in",
@@ -1245,13 +1245,13 @@
     "sizeNote": "Woody-based subshrub"
   },
   "haplopappus": {
-    "matureHeight": "6–18 in",
-    "matureWidth": "12–18 in",
-    "heightMinIn": 6,
-    "heightMaxIn": 18,
-    "widthMinIn": 12,
-    "widthMaxIn": 18,
-    "sizeNote": "Genus range across rock-garden perennial species"
+    "matureHeight": "4–24 in",
+    "matureWidth": "8–24 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 24,
+    "widthMinIn": 8,
+    "widthMaxIn": 24,
+    "sizeNote": "Perennial subshrub from a woody caudex (Wild Ones; SoRo 10–100 cm)"
   },
   "hedysarum-alpinum": {
     "matureHeight": "1–3 ft",
@@ -1279,22 +1279,22 @@
     "widthMaxIn": 36
   },
   "heliopsis": {
-    "matureHeight": "2–4 ft",
+    "matureHeight": "3–4 ft",
     "matureWidth": "18–24 in",
-    "heightMinIn": 24,
+    "heightMinIn": 36,
     "heightMaxIn": 48,
     "widthMinIn": 18,
     "widthMaxIn": 24,
-    "sizeNote": "Genus range across false sunflowers"
+    "sizeNote": "upright clump; figures are for 'Summer Sun' (var. scabra)"
   },
   "hymenoxys": {
-    "matureHeight": "6–15 in",
-    "matureWidth": "8–15 in",
+    "matureHeight": "6–12 in",
+    "matureWidth": "6–9 in",
     "heightMinIn": 6,
-    "heightMaxIn": 15,
-    "widthMinIn": 8,
-    "widthMaxIn": 15,
-    "sizeNote": "Genus range (syn. Tetraneuris)"
+    "heightMaxIn": 12,
+    "widthMinIn": 6,
+    "widthMaxIn": 9,
+    "sizeNote": "Tufted basal leaves with single yellow daisies on leafless stalks; Conservation Garden Park ('Western Sundancer', T. acaulis) 6-12 in x 6-9 in; LBJ up to about 1 ft"
   },
   "iberis": {
     "matureHeight": "6–12 in",
@@ -1450,12 +1450,12 @@
   },
   "linum": {
     "matureHeight": "12–24 in",
-    "matureWidth": "12–18 in",
+    "matureWidth": "12 in",
     "heightMinIn": 12,
     "heightMaxIn": 24,
     "widthMinIn": 12,
-    "widthMaxIn": 18,
-    "sizeNote": "Genus range across perennial blue and yellow flaxes"
+    "widthMaxIn": 12,
+    "sizeNote": "Upright, fine-textured clump; reseeds readily (CSU)"
   },
   "lithospermum-canescens-l-caroliniense-l-incisum": {
     "matureHeight": "6–18 in",
@@ -1553,13 +1553,13 @@
     "sizeNote": "Genus range across rock-garden species"
   },
   "opuntia": {
-    "matureHeight": "0.5–4 ft",
-    "matureWidth": "1.5–5 ft",
-    "heightMinIn": 6,
-    "heightMaxIn": 48,
-    "widthMinIn": 18,
-    "widthMaxIn": 60,
-    "sizeNote": "Genus range from prostrate prickly pears to upright chollas"
+    "matureHeight": "4–12 in",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 4,
+    "heightMaxIn": 12,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "low, spreading pad cactus; colonies can spread 6–9 ft over time (Wild Ones); Colorado Springs Utilities gives 1–2 ft tall"
   },
   "oryzopsis-hymenoides": {
     "matureHeight": "12–24 in",
@@ -1571,13 +1571,13 @@
     "sizeNote": "Bunchgrass (syn. Achnatherum hymenoides)"
   },
   "oxytropis": {
-    "matureHeight": "4–15 in",
-    "matureWidth": "6–15 in",
-    "heightMinIn": 4,
-    "heightMaxIn": 15,
-    "widthMinIn": 6,
-    "widthMaxIn": 15,
-    "sizeNote": "Genus range across tufted dryland species"
+    "matureHeight": "12–20 in",
+    "matureWidth": "8–16 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 20,
+    "widthMinIn": 8,
+    "widthMaxIn": 16,
+    "sizeNote": "Tufted silvery-leaved perennial with magenta-purple spikes; Prairie Moon 12 in; LBJ up to about 20 in; spread: Wild Ones Front Range data sheet (spread 8–16 in)"
   },
   "paeonia": {
     "matureHeight": "2–3 ft",
@@ -1615,13 +1615,13 @@
     "sizeNote": "Small solitary or sparingly clustering globular cactus"
   },
   "penstemon": {
-    "matureHeight": "0.5–3 ft",
-    "matureWidth": "8–24 in",
+    "matureHeight": "6–20 in",
+    "matureWidth": "4–12 in",
     "heightMinIn": 6,
-    "heightMaxIn": 36,
-    "widthMinIn": 8,
-    "widthMaxIn": 24,
-    "sizeNote": "Genus range from alpine mat-formers to tall border beardtongues"
+    "heightMaxIn": 20,
+    "widthMinIn": 4,
+    "widthMaxIn": 12,
+    "sizeNote": "short-lived clumping perennial; CSU gives 6–18 in tall"
   },
   "petrorhagia-saxifraga-aka-tunica-saxifraga": {
     "matureHeight": "6–10 in",
@@ -1736,22 +1736,22 @@
     "widthMaxIn": 16
   },
   "physaria": {
-    "matureHeight": "4–12 in",
-    "matureWidth": "6–12 in",
-    "heightMinIn": 4,
-    "heightMaxIn": 12,
-    "widthMinIn": 6,
-    "widthMaxIn": 12,
-    "sizeNote": "Genus range across tufted dryland bladderpods"
+    "matureHeight": "2–8 in",
+    "matureWidth": "4–10 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 8,
+    "widthMinIn": 4,
+    "widthMaxIn": 10,
+    "sizeNote": "Silvery basal rosette with yellow to orange flowers; FNA stems 0.5-2(-3.5) dm; LBJ up to about 14 in; spread: rosette spread not documented; estimated"
   },
   "psilostrophe": {
-    "matureHeight": "12–18 in",
-    "matureWidth": "12–18 in",
-    "heightMinIn": 12,
-    "heightMaxIn": 18,
-    "widthMinIn": 12,
-    "widthMaxIn": 18,
-    "sizeNote": "Genus range (e.g., P. tagetina, P. bakeri)"
+    "matureHeight": "2–8 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 8,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "low, rounded tuft; spread not documented for this species, estimated"
   },
   "pterocephalus": {
     "matureHeight": "2–6 in",
@@ -1772,22 +1772,22 @@
     "sizeNote": "Compact woody subshrub (syn. Hormathophylla spinosa)"
   },
   "pulsatilla": {
-    "matureHeight": "6–12 in",
-    "matureWidth": "8–12 in",
-    "heightMinIn": 6,
+    "matureHeight": "3 in–1 ft",
+    "matureWidth": "3–6 in",
+    "heightMinIn": 3,
     "heightMaxIn": 12,
-    "widthMinIn": 8,
-    "widthMaxIn": 12,
-    "sizeNote": "Genus range across pasqueflowers"
+    "widthMinIn": 3,
+    "widthMaxIn": 6,
+    "sizeNote": "woolly clump; taller in seed (feathery seed heads)"
   },
   "ratibida": {
-    "matureHeight": "1.5–3 ft",
-    "matureWidth": "12–24 in",
+    "matureHeight": "18–24 in",
+    "matureWidth": "12–18 in",
     "heightMinIn": 18,
-    "heightMaxIn": 36,
+    "heightMaxIn": 24,
     "widthMinIn": 12,
-    "widthMaxIn": 24,
-    "sizeNote": "Genus range across prairie coneflowers"
+    "widthMaxIn": 18,
+    "sizeNote": "Short-lived and reseeding; Colorado Springs Utilities 18-24 in x 12-18 in; LBJ up to about 3 ft"
   },
   "rudbeckia": {
     "matureHeight": "1.5–3 ft",
@@ -1865,22 +1865,22 @@
     "widthMaxIn": 4
   },
   "schrankia": {
-    "matureHeight": "6–24 in",
-    "matureWidth": "3–4 ft",
-    "heightMinIn": 6,
-    "heightMaxIn": 24,
-    "widthMinIn": 36,
-    "widthMaxIn": 48,
-    "sizeNote": "Genus range; trailing prickly perennial"
-  },
-  "scutellaria": {
-    "matureHeight": "6–24 in",
-    "matureWidth": "12–24 in",
-    "heightMinIn": 6,
+    "matureHeight": "1–2 ft",
+    "matureWidth": "stems 1–6 ft long",
+    "heightMinIn": 12,
     "heightMaxIn": 24,
     "widthMinIn": 12,
-    "widthMaxIn": 24,
-    "sizeNote": "Genus range; compact mounding perennials and subshrubs"
+    "widthMaxIn": 72,
+    "sizeNote": "sprawling, prickly-stemmed perennial; width given as stem length (Kansas Wildflowers)"
+  },
+  "scutellaria": {
+    "matureHeight": "4–8 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 8,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "low, rhizomatous native of dry slopes and open pine woods; height from American Southwest and LBJ; spread not documented, estimated"
   },
   "sempervivum": {
     "matureHeight": "2–8 in",
@@ -1935,13 +1935,13 @@
     "widthMaxIn": 36
   },
   "sphaeralcea": {
-    "matureHeight": "0.5–4 ft",
-    "matureWidth": "1–4 ft",
-    "heightMinIn": 6,
-    "heightMaxIn": 48,
+    "matureHeight": "8–12 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 12,
     "widthMinIn": 12,
-    "widthMaxIn": 48,
-    "sizeNote": "Genus range; from low creeping S. coccinea to shrubby S. ambigua"
+    "widthMaxIn": 18,
+    "sizeNote": "low, gray-leaved and spreading by vigorous rhizomes (CSU); High Plains Gardening gives 18–24 in tall"
   },
   "sphaeromeria-capitata": {
     "matureHeight": "4–8 in",
@@ -1960,13 +1960,13 @@
     "widthMaxIn": 6
   },
   "stanleya": {
-    "matureHeight": "2–5 ft",
-    "matureWidth": "2–3 ft",
-    "heightMinIn": 24,
-    "heightMaxIn": 60,
-    "widthMinIn": 24,
+    "matureHeight": "5–6 ft in flower",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 60,
+    "heightMaxIn": 72,
+    "widthMinIn": 12,
     "widthMaxIn": 36,
-    "sizeNote": "Genus range; woody-based native perennial"
+    "sizeNote": "Woody-based perennial with tall yellow flower plumes; Gardenia 5-6 ft x 1-3 ft; LBJ up to about 6 ft"
   },
   "stipa-comata": {
     "matureHeight": "1.5–3 ft",
@@ -1993,13 +1993,13 @@
     "widthMaxIn": 30
   },
   "teucrium": {
-    "matureHeight": "6–24 in",
-    "matureWidth": "12–24 in",
-    "heightMinIn": 6,
-    "heightMaxIn": 24,
+    "matureHeight": "3–6 in (rarely 10 in)",
+    "matureWidth": "1–2 ft",
+    "heightMinIn": 3,
+    "heightMaxIn": 6,
     "widthMinIn": 12,
     "widthMaxIn": 24,
-    "sizeNote": "Genus range; hardy creeping to mounding subshrubs"
+    "sizeNote": "rhizomatous, mat-forming; spread not documented for this species, estimated"
   },
   "thermopsis-fabacea": {
     "matureHeight": "2–4 ft",
@@ -2019,13 +2019,13 @@
     "sizeNote": "Genus range; creeping mats to low subshrubs"
   },
   "townsendia": {
-    "matureHeight": "2–6 in",
-    "matureWidth": "4–10 in",
-    "heightMinIn": 2,
-    "heightMaxIn": 6,
-    "widthMinIn": 4,
-    "widthMaxIn": 10,
-    "sizeNote": "Genus range; cushion-forming alpine and plains perennials"
+    "matureHeight": "1–3 in",
+    "matureWidth": "2–6 in",
+    "heightMinIn": 1,
+    "heightMaxIn": 3,
+    "widthMinIn": 2,
+    "widthMaxIn": 6,
+    "sizeNote": "stemless cushion from a woody taproot; spread estimated from 'compact mounds a few inches wide' (Yavapai County Native & Naturalized Plants)"
   },
   "tradescantia-occidentalis": {
     "matureHeight": "1–2.5 ft",
@@ -2045,13 +2045,13 @@
     "sizeNote": "Compact spiny subshrub"
   },
   "verbena-perennial": {
-    "matureHeight": "0.5–4 ft",
-    "matureWidth": "1–3 ft",
-    "heightMinIn": 6,
+    "matureHeight": "2–4 ft",
+    "matureWidth": "1.5–2 ft",
+    "heightMinIn": 24,
     "heightMaxIn": 48,
-    "widthMinIn": 12,
-    "widthMaxIn": 36,
-    "sizeNote": "Genus range; from trailing groundcovers to upright V. stricta"
+    "widthMinIn": 18,
+    "widthMaxIn": 24,
+    "sizeNote": "Upright perennial with spikes of purple flowers; NC State Extension 2-4 ft x 1.5-2 ft; Gleason & Cronquist stems 2-12 dm"
   },
   "veronica": {
     "matureHeight": "0.25–2.5 ft",
@@ -2088,13 +2088,13 @@
     "widthMaxIn": 18
   },
   "allium": {
-    "matureHeight": "0.5–4 ft",
-    "matureWidth": "6–24 in",
-    "heightMinIn": 6,
-    "heightMaxIn": 48,
-    "widthMinIn": 6,
-    "widthMaxIn": 24,
-    "sizeNote": "Genus range; dwarf rock-garden onions to tall globe alliums"
+    "matureHeight": "1–2 ft",
+    "matureWidth": "3–5 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 3,
+    "widthMaxIn": 5,
+    "sizeNote": "clump-forming bulb with nodding pink flower heads in summer"
   },
   "anemone-blanda": {
     "matureHeight": "4–6 in",
@@ -2114,13 +2114,13 @@
     "sizeNote": "Genus range; upright clumping perennials/bulbs"
   },
   "calochortus": {
-    "matureHeight": "6–24 in",
+    "matureHeight": "9–22 in",
     "matureWidth": "3–6 in",
-    "heightMinIn": 6,
-    "heightMaxIn": 24,
+    "heightMinIn": 9,
+    "heightMaxIn": 22,
     "widthMinIn": 3,
     "widthMaxIn": 6,
-    "sizeNote": "Genus range; slender native bulbs"
+    "sizeNote": "Single slender stem with 1-3 tulip-like white to purple flowers; FNA stems 2.4-5.5 dm; LBJ up to about 20 in; spread: single-stemmed bulb with narrow leaves; spread estimated"
   },
   "colchicum": {
     "matureHeight": "4–10 in",
@@ -2526,31 +2526,31 @@
     "sizeNote": "Genus range; tight spiny cushion subshrubs"
   },
   "amorpha": {
-    "matureHeight": "1.5–10 ft",
-    "matureWidth": "2–10 ft",
-    "heightMinIn": 18,
-    "heightMaxIn": 120,
+    "matureHeight": "2–4 ft",
+    "matureWidth": "2–5 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
     "widthMinIn": 24,
-    "widthMaxIn": 120,
-    "sizeNote": "Genus range; from compact A. nana/A. canescens to tall A. fruticosa"
+    "widthMaxIn": 60,
+    "sizeNote": "Deciduous silvery subshrub; CoNPS gives 4 ft x 3 ft"
   },
   "arctostaphylos": {
-    "matureHeight": "0.5–6 ft",
-    "matureWidth": "2–8 ft",
-    "heightMinIn": 6,
-    "heightMaxIn": 72,
-    "widthMinIn": 24,
-    "widthMaxIn": 96,
-    "sizeNote": "Genus range; prostrate groundcovers to upright manzanitas"
+    "matureHeight": "10–15 in",
+    "matureWidth": "3–5 ft",
+    "heightMinIn": 10,
+    "heightMaxIn": 15,
+    "widthMinIn": 36,
+    "widthMaxIn": 60,
+    "sizeNote": "low, mounding evergreen shrub; slow to establish"
   },
   "atriplex": {
-    "matureHeight": "1–6 ft",
-    "matureWidth": "2–8 ft",
-    "heightMinIn": 12,
-    "heightMaxIn": 72,
-    "widthMinIn": 24,
-    "widthMaxIn": 96,
-    "sizeNote": "Genus range; mounding xeric shrubs"
+    "matureHeight": "3–4 ft",
+    "matureWidth": "3–4 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 48,
+    "widthMinIn": 36,
+    "widthMaxIn": 48,
+    "sizeNote": "Irregular, mounding shrub with blue-green leaves; Colorado Springs Utilities 3-4 ft x 3-4 ft; LBJ up to about 8 ft"
   },
   "berberis-koreana": {
     "matureHeight": "4–6 ft",
@@ -2577,13 +2577,13 @@
     "widthMaxIn": 36
   },
   "cercocarpus": {
-    "matureHeight": "3–15 ft",
-    "matureWidth": "3–12 ft",
-    "heightMinIn": 36,
-    "heightMaxIn": 180,
-    "widthMinIn": 36,
-    "widthMaxIn": 144,
-    "sizeNote": "Genus range; dwarf C. intricatus to tree-like C. ledifolius"
+    "matureHeight": "5–8 ft",
+    "matureWidth": "4–6 ft",
+    "heightMinIn": 60,
+    "heightMaxIn": 96,
+    "widthMinIn": 48,
+    "widthMaxIn": 72,
+    "sizeNote": "Upright shrub or small tree, sometimes taller (SoRo: usually 2–4 m); feathery-tailed fruit"
   },
   "chamaebatiaria-millefolium": {
     "matureHeight": "3–6 ft",
@@ -2603,13 +2603,13 @@
     "sizeNote": "Genus range; low to medium mounding brooms"
   },
   "chrysothamnus": {
-    "matureHeight": "1.5–6 ft",
-    "matureWidth": "2–6 ft",
-    "heightMinIn": 18,
+    "matureHeight": "2–6 ft",
+    "matureWidth": "4–6 ft",
+    "heightMinIn": 24,
     "heightMaxIn": 72,
-    "widthMinIn": 24,
+    "widthMinIn": 48,
     "widthMaxIn": 72,
-    "sizeNote": "Genus range; rounded xeric shrubs"
+    "sizeNote": "rounded shrub, size varies by variety; dwarf blue forms are 1–3 ft (Colorado Springs Utilities)"
   },
   "cotinus-coggygria-c-obovatus": {
     "matureHeight": "10–20 ft",
@@ -2636,7 +2636,7 @@
     "heightMaxIn": 60,
     "widthMinIn": 24,
     "widthMaxIn": 60,
-    "sizeNote": "Genus range; stiff twiggy evergreen shrubs"
+    "sizeNote": "Broom-like evergreen shrub of jointed green stems; Conservation Garden Park 2-5 ft tall and wide; LBJ up to about 3 ft"
   },
   "fallugia-paradoxa": {
     "matureHeight": "3–6 ft",
@@ -2716,13 +2716,13 @@
     "sizeNote": "Genus range; compact aromatic subshrub"
   },
   "juniperus": {
-    "matureHeight": "0.5–8 ft",
-    "matureWidth": "3–12 ft",
-    "heightMinIn": 6,
-    "heightMaxIn": 96,
-    "widthMinIn": 36,
+    "matureHeight": "1–4 ft",
+    "matureWidth": "8–12 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 48,
+    "widthMinIn": 96,
     "widthMaxIn": 144,
-    "sizeNote": "Genus range; prostrate groundcovers to spreading evergreen shrubs"
+    "sizeNote": "Low spreading evergreen forming wide circular mats; Colorado plants rarely exceed 1 m (SoRo); NCSU lists var. depressa at 3–4 ft x 8–12 ft"
   },
   "kolkwitzia-amabilis": {
     "matureHeight": "6–10 ft",
@@ -2796,13 +2796,13 @@
     "sizeNote": "Genus range; upright subshrub"
   },
   "philadelphus": {
-    "matureHeight": "3–10 ft",
-    "matureWidth": "3–8 ft",
-    "heightMinIn": 36,
-    "heightMaxIn": 120,
-    "widthMinIn": 36,
-    "widthMaxIn": 96,
-    "sizeNote": "Genus range; deciduous multi-stemmed shrub"
+    "matureHeight": "2–6 ft",
+    "matureWidth": "2–6 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 72,
+    "widthMinIn": 24,
+    "widthMaxIn": 72,
+    "sizeNote": "rounded, compact, slow-growing deciduous shrub; CSU lists it among small shrubs under 4 ft"
   },
   "prunus-besseyi": {
     "matureHeight": "3–6 ft",
@@ -2967,13 +2967,13 @@
     "sizeNote": "Genus range; creeping mats to low subshrubs"
   },
   "yucca": {
-    "matureHeight": "1.5–8 ft",
-    "matureWidth": "2–5 ft",
-    "heightMinIn": 18,
-    "heightMaxIn": 96,
-    "widthMinIn": 24,
-    "widthMaxIn": 60,
-    "sizeNote": "Genus range for drought-tolerant garden yuccas"
+    "matureHeight": "1–3 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Evergreen rosette of sword-like leaves; Colorado Springs Utilities 1-3 ft x 1-3 ft; LBJ: leaves to about 18 in, flower stalk to about 4.5 ft"
   },
   "parthenocissus-quinquefolia": {
     "matureHeight": "30–50 ft",
@@ -2985,13 +2985,13 @@
     "sizeNote": "Vigorous climbing deciduous vine"
   },
   "abronia": {
-    "matureHeight": "6–12 in",
-    "matureWidth": "1.5–3 ft",
-    "heightMinIn": 6,
-    "heightMaxIn": 12,
-    "widthMinIn": 18,
+    "matureHeight": "1–3 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
     "widthMaxIn": 36,
-    "sizeNote": "Genus range; low trailing habit"
+    "sizeNote": "Trailing to semi-erect perennial; stems 20–100 cm (SoRo), up to about 40 in long (NPIN)"
   },
   "aeoniopsis-cabulica": {
     "matureHeight": "10–14 in",
@@ -3084,13 +3084,13 @@
     "widthMaxIn": 18
   },
   "cleome": {
-    "matureHeight": "2–5 ft",
-    "matureWidth": "1.5–3 ft",
-    "heightMinIn": 24,
+    "matureHeight": "3–5 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 36,
     "heightMaxIn": 60,
-    "widthMinIn": 18,
+    "widthMinIn": 24,
     "widthMaxIn": 36,
-    "sizeNote": "Genus range"
+    "sizeNote": "stout reseeding annual; taller with more water"
   },
   "consolida-ambigua": {
     "matureHeight": "2–4 ft",
@@ -3109,13 +3109,13 @@
     "widthMaxIn": 18
   },
   "cosmos": {
-    "matureHeight": "1.5–5 ft",
-    "matureWidth": "1–3 ft",
-    "heightMinIn": 18,
-    "heightMaxIn": 60,
+    "matureHeight": "1–3 ft",
+    "matureWidth": "1–1.5 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
     "widthMinIn": 12,
-    "widthMaxIn": 36,
-    "sizeNote": "Genus range"
+    "widthMaxIn": 18,
+    "sizeNote": "Slender, airy annual; FNA gives 30-90 cm, Arizona extension and NPIN 2-3 ft; spread not documented for this species, estimated"
   },
   "crepis-rubra": {
     "matureHeight": "12–24 in",
@@ -3233,13 +3233,13 @@
     "widthMaxIn": 18
   },
   "gilia-ipomopsis": {
-    "matureHeight": "1–3.5 ft",
-    "matureWidth": "10–18 in",
-    "heightMinIn": 12,
-    "heightMaxIn": 42,
-    "widthMinIn": 10,
-    "widthMaxIn": 18,
-    "sizeNote": "Covers Gilia and Ipomopsis (e.g. I. aggregata)"
+    "matureHeight": "2–3 ft",
+    "matureWidth": "1 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 12,
+    "sizeNote": "Biennial: a basal rosette the first year, then a red-flowered spike; Gardenia 2-3 ft x 1 ft; LBJ up to about 3 ft"
   },
   "glaucium": {
     "matureHeight": "1.5–3 ft",
@@ -3366,13 +3366,13 @@
     "widthMaxIn": 18
   },
   "machaeranthera": {
-    "matureHeight": "1–2.5 ft",
-    "matureWidth": "10–24 in",
-    "heightMinIn": 12,
-    "heightMaxIn": 30,
+    "matureHeight": "6–18 in",
+    "matureWidth": "10–18 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 18,
     "widthMinIn": 10,
-    "widthMaxIn": 24,
-    "sizeNote": "Genus range"
+    "widthMaxIn": 18,
+    "sizeNote": "Branching annual (occasionally biennial)"
   },
   "matricaria-recutita": {
     "matureHeight": "12–24 in",
@@ -3391,13 +3391,13 @@
     "widthMaxIn": 15
   },
   "mentzelia": {
-    "matureHeight": "1–4 ft",
-    "matureWidth": "1–2.5 ft",
+    "matureHeight": "1–3 ft",
+    "matureWidth": "1.5–3 ft",
     "heightMinIn": 12,
-    "heightMaxIn": 48,
-    "widthMinIn": 12,
-    "widthMaxIn": 30,
-    "sizeNote": "Genus range"
+    "heightMaxIn": 36,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "biennial or short-lived perennial; large creamy flowers open in the evening"
   },
   "michauxia": {
     "matureHeight": "3–5 ft",
@@ -3443,13 +3443,13 @@
     "widthMaxIn": 18
   },
   "oenothera-annual-biennial": {
-    "matureHeight": "0.5–4 ft",
-    "matureWidth": "1–3 ft",
+    "matureHeight": "6–18 in",
+    "matureWidth": "1–2 ft",
     "heightMinIn": 6,
-    "heightMaxIn": 48,
+    "heightMaxIn": 18,
     "widthMinIn": 12,
-    "widthMaxIn": 36,
-    "sizeNote": "Genus range; prostrate groundcovers to tall spikes"
+    "widthMaxIn": 24,
+    "sizeNote": "Low annual; central stem erect or ascending, the other stems ascending to sprawling, up to about 1 ft long (LBJ); spread: Easyscape (0.5–1 ft tall, 1–2 ft wide); Yavapai extension (1–1.5 ft tall)"
   },
   "orthocarpus-purpurascens": {
     "matureHeight": "6–18 in",
@@ -3583,22 +3583,22 @@
     "widthMaxIn": 12
   },
   "talinum": {
-    "matureHeight": "10–24 in",
-    "matureWidth": "10–18 in",
-    "heightMinIn": 10,
-    "heightMaxIn": 24,
-    "widthMinIn": 10,
-    "widthMaxIn": 18,
-    "sizeNote": "Genus range"
+    "matureHeight": "3–9 in",
+    "matureWidth": "4–6 in",
+    "heightMinIn": 3,
+    "heightMaxIn": 9,
+    "widthMinIn": 4,
+    "widthMaxIn": 6,
+    "sizeNote": "small succulent-leaved tuft from a taproot; spread taken from the close relative P. calycinus (Grow Native!), none found for this species"
   },
   "thelesperma": {
-    "matureHeight": "1–2.5 ft",
-    "matureWidth": "12–24 in",
+    "matureHeight": "1–2 ft",
+    "matureWidth": "1–2 ft",
     "heightMinIn": 12,
-    "heightMaxIn": 30,
+    "heightMaxIn": 24,
     "widthMinIn": 12,
     "widthMaxIn": 24,
-    "sizeNote": "Genus range"
+    "sizeNote": "Annual with thread-like leaves and yellow daisies; NPSOT 1-2 ft x 1-2 ft; LBJ up to about 30 in"
   },
   "tropaeolum-majus": {
     "matureHeight": "10–18 in",

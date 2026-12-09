@@ -1,0 +1,162 @@
+{
+ "_note": "Orchestrator review edits applied on top of the r1-X.json agent decisions by the R-1 apply script. Widths fill gaps the agents left; 'Some spp.' fixes genus entries marked 'No' although the genus has Colorado natives.",
+ "decisions": {
+  "townsendia": {
+   "sizes": {
+    "matureWidth": "2–6 in",
+    "widthMinIn": 2,
+    "widthMaxIn": 6,
+    "sizeNote": "stemless cushion from a woody taproot; spread estimated from 'compact mounds a few inches wide' (Yavapai County Native & Naturalized Plants)"
+   }
+  },
+  "talinum": {
+   "sizes": {
+    "matureWidth": "4–6 in",
+    "widthMinIn": 4,
+    "widthMaxIn": 6,
+    "sizeNote": "small succulent-leaved tuft from a taproot; spread taken from the close relative P. calycinus (Grow Native!), none found for this species"
+   }
+  },
+  "astragalus": {
+   "sizes": {
+    "matureWidth": "1–2 ft",
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "low, sprawling stems from a taproot; spread 1–2 ft (Native Plant Society of Texas)"
+   }
+  },
+  "psilostrophe": {
+   "sizes": {
+    "matureWidth": "6–12 in",
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "low, rounded tuft; spread not documented for this species, estimated"
+   }
+  },
+  "teucrium": {
+   "sizes": {
+    "matureWidth": "1–2 ft",
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "rhizomatous, mat-forming; spread not documented for this species, estimated"
+   }
+  },
+  "iris": {
+   "coNative": "Some spp.",
+   "nativeSpp": "I. missouriensis (Rocky Mountain iris; wet meadows)"
+  },
+  "papaver-annual-biennial": {
+   "coNative": "Some spp.",
+   "nativeSpp": "P. radicatum subsp. kluanense (alpine poppy; alpine only, perennial)"
+  },
+  "zauschneria": {
+   "coNative": "Some spp.",
+   "nativeSpp": "Several Epilobium (willowherbs of wet or montane sites; none are California fuchsias)"
+  },
+  "convolvulus": {
+   "coNative": "Some spp.",
+   "nativeSpp": "C. equitans (Texas bindweed; southeastern CO)"
+  },
+  "armeria": {
+   "coNative": "Some spp.",
+   "nativeSpp": "A. maritima subsp. sibirica (alpine only; very rare, Hoosier Pass area)"
+  },
+  "lonicera-vine": {
+   "coNative": "Some spp.",
+   "nativeSpp": "L. involucrata (twinberry honeysuckle; a shrub, not a vine)"
+  },
+  "oxytropis": {
+   "sizes": {
+    "matureWidth": "8–16 in",
+    "widthMinIn": 8,
+    "widthMaxIn": 16
+   }
+  },
+  "castilleja": {
+   "sizes": {
+    "matureWidth": "8–12 in",
+    "widthMinIn": 8,
+    "widthMaxIn": 12
+   }
+  },
+  "oenothera-annual-biennial": {
+   "sizes": {
+    "matureHeight": "6–18 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 18,
+    "matureWidth": "1–2 ft",
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+   }
+  },
+  "cosmos": {
+   "sizes": {
+    "matureWidth": "1–1.5 ft",
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Slender, airy annual; FNA gives 30-90 cm, Arizona extension and NPIN 2-3 ft; spread not documented for this species, estimated"
+   }
+  },
+  "physaria": {
+   "sizes": {
+    "matureWidth": "4–10 in",
+    "widthMinIn": 4,
+    "widthMaxIn": 10
+   }
+  },
+  "calochortus": {
+   "sizes": {
+    "matureWidth": "3–6 in",
+    "widthMinIn": 3,
+    "widthMaxIn": 6
+   }
+  },
+  "enceliopsis": {
+   "coNative": "Some spp.",
+   "nativeSpp": "E. nudicaulis (naked-stem sunray; rare, Moffat County badlands)"
+  },
+  "nemophila": {
+   "coNative": "Some spp.",
+   "nativeSpp": "N. breviflora (Great Basin nemophila; western CO)"
+  },
+  "pennisetum": {
+   "coNative": "Some spp.",
+   "nativeSpp": "Native sandburs in Cenchrus (weedy; not fountain grasses)"
+  },
+  "scutellaria": {
+   "newBotanical": "Scutellaria brittonii",
+   "newCommon": "Britton's skullcap",
+   "coNative": "Yes",
+   "category": "Perennial",
+   "invasive": null,
+   "sizes": {
+    "matureHeight": "4–8 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 8,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "low, rhizomatous native of dry slopes and open pine woods; height from American Southwest and LBJ; spread not documented, estimated",
+    "sourceUrls": [
+     "https://www.americansouthwest.net/plants/wildflowers/scutellaria-brittonii.html",
+     "https://www.wildflower.org/plants/result.php?id_plant=SCBR3"
+    ]
+   },
+   "proposedStatusNotes": "Listed in the book as a genus-level entry (Scutellaria). Britton's skullcap is the common true native of the Front Range foothills, on dry slopes in full sun. The garden skullcap sold by Plant Select as 'Smoky Hills' is S. resinosa, which is only borderline in Colorado (few, mostly 1870s records).",
+   "_why": "Owner standing rule: borderline natives default to the true native. Agent had picked borderline S. resinosa for its garden record."
+  }
+ },
+ "widthNotes": {
+  "oxytropis": "Wild Ones Front Range data sheet (spread 8–16 in)",
+  "castilleja": "Easyscape (0.8–1 ft); single secondary source",
+  "oenothera-annual-biennial": "Easyscape (0.5–1 ft tall, 1–2 ft wide); Yavapai extension (1–1.5 ft tall)",
+  "cosmos": "spread not documented for this species; estimated",
+  "physaria": "rosette spread not documented; estimated",
+  "calochortus": "single-stemmed bulb with narrow leaves; spread estimated",
+  "townsendia": "Yavapai extension ('compact mounds a few inches wide')",
+  "talinum": "Grow Native! for P. calycinus",
+  "astragalus": "Native Plant Society of Texas",
+  "psilostrophe": "estimated",
+  "teucrium": "estimated"
+ }
+}

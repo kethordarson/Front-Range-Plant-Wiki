@@ -1,6 +1,7 @@
 {
   "argemone": {
     "researchScope": "genus",
+    "researchTaxon": "Argemone",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -80,6 +81,7 @@
   },
   "astragalus": {
     "researchScope": "genus",
+    "researchTaxon": "Astragalus",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -162,6 +164,7 @@
   },
   "callirhoe": {
     "researchScope": "genus",
+    "researchTaxon": "Callirhoe",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -250,6 +253,7 @@
   },
   "castilleja": {
     "researchScope": "genus",
+    "researchTaxon": "Castilleja",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -351,6 +355,7 @@
   },
   "cerastium": {
     "researchScope": "genus",
+    "researchTaxon": "Cerastium",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -422,6 +427,7 @@
   },
   "chrysopsis": {
     "researchScope": "genus",
+    "researchTaxon": "Chrysopsis",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -663,6 +669,7 @@
   },
   "echinacea": {
     "researchScope": "genus",
+    "researchTaxon": "Echinacea",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -758,6 +765,7 @@
   },
   "echinocereus": {
     "researchScope": "genus",
+    "researchTaxon": "Echinocereus",
     "nativeRange": null,
     "habitat": null,
     "flowering": null,
@@ -832,6 +840,7 @@
   },
   "erigeron": {
     "researchScope": "genus",
+    "researchTaxon": "Erigeron",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -906,6 +915,7 @@
   },
   "eriogonum": {
     "researchScope": "genus",
+    "researchTaxon": "Eriogonum",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -992,6 +1002,7 @@
   },
   "erysimum": {
     "researchScope": "genus",
+    "researchTaxon": "Erysimum",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -1063,6 +1074,7 @@
   },
   "festuca": {
     "researchScope": "genus",
+    "researchTaxon": "Festuca",
     "nativeRange": null,
     "habitat": null,
     "flowering": "inconspicuous",
@@ -1125,6 +1137,7 @@
   },
   "gaillardia": {
     "researchScope": "genus",
+    "researchTaxon": "Gaillardia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",

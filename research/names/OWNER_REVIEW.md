@@ -85,7 +85,9 @@ My recommendation:
 
 For every "keep", I'd add the other current names to the notes (e.g. "aka *Berberis fremontii*") so searches find them.
 
-## D. Genus-only entries whose genus was split (8). Decide with R-1
+## D. Genus-only entries whose genus was split (8): ✅ DONE with R-1
+
+> **Decision (2026-12-08, via R-1):** Chrysopsis → *Heterotheca villosa*, Haplopappus → *Xanthisma spinulosum*, Hymenoxys → *Tetraneuris acaulis*, Chrysothamnus → *Ericameria nauseosa*, Cleome → *Cleomella serrulata*, Talinum → *Phemeranthus parviflorus* (Colorado native species titles); Helipterum → *Rhodanthe* (genus, no native); Lavatera kept (genus vote 4–2). Details in `research/names/r1/R1_DECISIONS.md`.
 
 These are genus-level entries (Chrysopsis, Haplopappus, Hymenoxys, Chrysothamnus, Cleome, Helipterum, Talinum, Lavatera). The right modern name depends on which species the book meant. Their notes already explain the split, e.g. "Perky Sue is now Tetraneuris".
 

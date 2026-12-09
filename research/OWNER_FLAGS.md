@@ -1,6 +1,6 @@
 # Owner review: flags from the roadmap research run
 
-These are the open questions the research run (December 2026) turned up for the site owner. Nothing listed here has been changed in the data. Each item is a suggestion or a question.
+These are the open questions the research run (December 2026) turned up for the site owner. Nothing listed here has been changed in the data unless it is marked ✅. Each item is a suggestion or a question.
 
 The per-value detail (every flagged trait value, with its sources) is in `research/traits/review_sheet.csv`, which has 2,471 rows. This file is the short list of what most likely needs a decision. Plant ids in `code` match the site URLs (`#/plant/<id>`).
 
@@ -8,9 +8,15 @@ The per-value detail (every flagged trait value, with its sources) is in `resear
 
 ## 1. Waiting on you
 
-- **Name review (DB-1):** 6 misapplied names and 17 split votes are in `research/names/OWNER_REVIEW.md`, sections B and C. None has been applied.
-- **R-1, genus-only entries:** 162 entries are genus-only. Their traits are sparse because species within a genus differ, so a field is filled only where the whole genus agrees. Splitting them, or naming the intended species, would let them be filled in. Entries that name no species at all: `linaria`, `malva`, `marrubium`, `origanum`, `onobrychis`. Section D of `OWNER_REVIEW.md` lists 8 split-genus entries waiting on this.
-- **Photo run (UI-1/UI-2):** on hold until you've reviewed the research.
+- **Name review (DB-1):** ✅ done. Sections B and C of `research/names/OWNER_REVIEW.md` are applied.
+- **R-1, genus-only entries:** ✅ applied; see `research/names/r1/R1_DECISIONS.md`. 58 entries now carry a Colorado native species title. Still open:
+  - **Species-level traits for the 58 retitled entries?** Their Growing & ecology values describe the old genus (the site says so). Re-researching them at species level is a new research run.
+  - **22 genus entries whose natives were judged not to fit** (wetland, alpine, weedy, or a different kind of plant). Worth a look, especially `cirsium` (C. undulatum would be the pick), `armeria` (garden sea thrift is the same species as the rare alpine native) and `salvia-annual-biennial`.
+  - **Borderline titles:** `heliopsis`, `schrankia` (Mimosa nuttallii), `salvia-perennial` (Salvia azurea; Ackerfield's checklist calls it non-native, so it could become a genus-exception).
+  - **Picks with a caveat:** `talinum` (the spreadsheet size suggests T. paniculatum, jewels of Opar), `cosmos` (the book likely meant garden cosmos), `psilostrophe` (P. bakeri is small and Western Slope), `arctostaphylos` (A. coloradensis chosen over shade-loving kinnikinnick), `cerastium` (field chickweed, not snow-in-summer).
+  - **Cactus genera disagree** after the majority rule: Escobaria missouriensis (tie broken by SEINet) vs Pelecyphora vivipara (plurality).
+  - **Overlap:** `phlox-bryoides` is now Phlox hoodii subsp. muscoides, a subspecies of the Phlox hoodii entry.
+- **Photo run (UI-1/UI-2):** on hold until you've reviewed the research. When it runs, the 58 R-1 retitled entries need new photos: their current photos are genus-level and mostly show other species.
 
 ## 2. Weeds and invasive plants
 
@@ -65,19 +71,19 @@ The per-value detail (every flagged trait value, with its sources) is in `resear
 - **Wrong or uncertain plant:**
   - Thermopsis fabacea: Plant Select's 'Golden Candles' is probably T. lanceolata.
   - Thermopsis rhombifolia: plains T. divaricarpa or foothills T. montana?
-  - Lathyrus polymorphos: the book misspells L. polymorphus, and the gallery photo is labeled L. decaphyllus incanus.
+  - Lathyrus polymorphos: renamed L. polymorphus ✅; but the gallery photo is labeled L. decaphyllus incanus.
   - Potentilla nevadensis: ambiguous.
   - Orthocarpus purpurascens is Castilleja exserta.
   - Calandrinia umbellata is Montiopsis.
   - Hieracium lanatum and Iris orientalis are homonyms.
 - **Newer names:**
-  - Cowania → Purshia stansburyana?
+  - Cowania → Purshia stansburyana ✅ applied
   - Sphaeromeria capitata → Artemisia capitata
-  - Chrysothamnus → Ericameria nauseosa
+  - Chrysothamnus → Ericameria nauseosa ✅ applied (R-1)
   - Senecio cineraria → Jacobaea maritima
   - Coreopsis verticillata → Anacis
   - Anthemis tinctoria → Cota
-  - Ballota (dry species) → Pseudodictamnus
+  - Ballota (dry species) → Pseudodictamnus ✅ applied (R-1)
   - Calamintha → Clinopodium
   - Lavatera → Malva
   - Perovskia → Salvia yangii
@@ -88,7 +94,7 @@ The per-value detail (every flagged trait value, with its sources) is in `resear
   - Rosa hugonis → R. xanthina f. hugonis
   - Pinus leucodermis → P. heldreichii
   - Tanacetum densum var. amani → subsp. amani
-  - Helipterum → Rhodanthe
+  - Helipterum → Rhodanthe ✅ applied (R-1)
 - **Unclear what the book means:**
   - `alyssum`: basket-of-gold (Aurinia) or sweet alyssum (Lobularia)?
   - `iris`: really arilbred hybrids, so consider renaming it.

@@ -1,6 +1,7 @@
 {
   "haplopappus": {
     "researchScope": "genus",
+    "researchTaxon": "Haplopappus",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -80,6 +81,7 @@
   },
   "heliopsis": {
     "researchScope": "genus",
+    "researchTaxon": "Heliopsis",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -161,6 +163,7 @@
   },
   "hymenoxys": {
     "researchScope": "genus",
+    "researchTaxon": "Hymenoxys",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -307,6 +310,7 @@
   },
   "linum": {
     "researchScope": "genus",
+    "researchTaxon": "Linum",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -384,6 +388,7 @@
   },
   "oenothera-perennial": {
     "researchScope": "genus",
+    "researchTaxon": "Oenothera",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -499,6 +504,7 @@
   },
   "opuntia": {
     "researchScope": "genus",
+    "researchTaxon": "Opuntia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -589,6 +595,7 @@
   },
   "oxytropis": {
     "researchScope": "genus",
+    "researchTaxon": "Oxytropis",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -757,6 +764,7 @@
   },
   "penstemon": {
     "researchScope": "genus",
+    "researchTaxon": "Penstemon",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -850,6 +858,7 @@
   },
   "physaria": {
     "researchScope": "genus",
+    "researchTaxon": "Physaria",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -930,6 +939,7 @@
   },
   "psilostrophe": {
     "researchScope": "genus",
+    "researchTaxon": "Psilostrophe",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -991,6 +1001,7 @@
   },
   "pulsatilla": {
     "researchScope": "genus",
+    "researchTaxon": "Pulsatilla",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -1068,6 +1079,7 @@
   },
   "ratibida": {
     "researchScope": "genus",
+    "researchTaxon": "Ratibida",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",

@@ -1,6 +1,7 @@
 {
   "salvia-perennial": {
     "researchScope": "genus",
+    "researchTaxon": "Salvia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -85,6 +86,7 @@
   },
   "schrankia": {
     "researchScope": "genus",
+    "researchTaxon": "Schrankia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -171,6 +173,7 @@
   },
   "scutellaria": {
     "researchScope": "genus",
+    "researchTaxon": "Scutellaria",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -241,6 +244,7 @@
   },
   "sedum": {
     "researchScope": "genus",
+    "researchTaxon": "Sedum",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -387,6 +391,7 @@
   },
   "sphaeralcea": {
     "researchScope": "genus",
+    "researchTaxon": "Sphaeralcea",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -550,6 +555,7 @@
   },
   "stanleya": {
     "researchScope": "genus",
+    "researchTaxon": "Stanleya",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -624,6 +630,7 @@
   },
   "teucrium": {
     "researchScope": "genus",
+    "researchTaxon": "Teucrium",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -699,6 +706,7 @@
   },
   "townsendia": {
     "researchScope": "genus",
+    "researchTaxon": "Townsendia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -767,6 +775,7 @@
   },
   "verbena-perennial": {
     "researchScope": "genus",
+    "researchTaxon": "Verbena",
     "nativeRange": null,
     "habitat": null,
     "flowering": null,
@@ -927,6 +936,7 @@
   },
   "amorpha": {
     "researchScope": "genus",
+    "researchTaxon": "Amorpha",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -1019,6 +1029,7 @@
   },
   "arctostaphylos": {
     "researchScope": "genus",
+    "researchTaxon": "Arctostaphylos",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -1101,6 +1112,7 @@
   },
   "atriplex": {
     "researchScope": "genus",
+    "researchTaxon": "Atriplex",
     "nativeRange": null,
     "habitat": null,
     "flowering": "inconspicuous",
@@ -1169,6 +1181,7 @@
   },
   "cercocarpus": {
     "researchScope": "genus",
+    "researchTaxon": "Cercocarpus",
     "nativeRange": null,
     "habitat": null,
     "flowering": "inconspicuous",

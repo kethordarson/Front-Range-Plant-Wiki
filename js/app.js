@@ -2297,7 +2297,8 @@ function renderEcologySection(plant) {
       .filter(([path]) => !shownReviewPaths.has(path))
       .flatMap(([path, notes]) => (notes.length ? notes : [`${path}: flagged for review`])),
   ];
-  const genus = plant.genus || String(plant.botanical || '').split(/\s+/)[0];
+  // researchTaxon names what was researched when the entry was later retitled (R-1 genus -> species).
+  const genus = traits.researchTaxon || plant.genus || String(plant.botanical || '').split(/\s+/)[0];
   const sources = [...sourceIndex.values()];
 
   return `

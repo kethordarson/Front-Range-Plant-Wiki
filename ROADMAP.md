@@ -24,7 +24,7 @@ IDs (UI-1, DB-2, …) are for referring to items; they don't imply order.
 
 - [~] **DB-1 · Current scientific names.** Update outdated botanical names from the book to current accepted names; put the old name in "Status notes".
   - **Authority:** the general consensus of national and state sources (e.g. POWO/World Flora Online, USDA PLANTS, and Colorado sources such as SEINet). Where they disagree, flag the name for review rather than guessing.
-  - **Progress:** 42 renames applied. 4 old-name duplicates merged into their current entries (Petalostemon → Dalea purpurea, Lesquerella → Physaria, Jurinella → Jurinea, Gaura → Oenothera); old links and saved lists redirect. Nectaroscordum → Allium siculum. 23 names await owner review in `research/names/OWNER_REVIEW.md`; 8 split-genus entries wait on R-1.
+  - **Progress:** 42 renames applied. 4 old-name duplicates merged into their current entries (Petalostemon → Dalea purpurea, Lesquerella → Physaria, Jurinella → Jurinea, Gaura → Oenothera); old links and saved lists redirect. Nectaroscordum → Allium siculum. The owner's review of the remaining 23 names is applied (sections B and C of `research/names/OWNER_REVIEW.md`: misapplied names fixed, split votes go to the majority with ties to the Colorado source). The 8 split-genus entries were settled by R-1.
 - [x] **DB-2 · "No" option on the invasive/aggressive filter** that shows only plants not tagged invasive or aggressive.
 - [x] **DB-3 · Replace "Book page" with a general "Source" field** so entries can cite other references.
   - Existing entries keep their citation, e.g. *The Undaunted Garden*, p. 42.
@@ -36,7 +36,7 @@ IDs (UI-1, DB-2, …) are for referring to items; they don't imply order.
 
 Progress: **first research pass complete: all 425 plants** (pilot + 32 batches) are researched, merged into `data/traits.json`, and shown in the site's "Growing & ecology" section and filters. Every value cites its sources. Fields are left blank where sources disagree, or where a genus-only entry's species differ too much to give one value. **Next: owner review**: 2,471 needsReview notes are in `research/traits/review_sheet.csv` (one row per note: id, botanical name, field, note, batch file). The photo run stays on hold until the research is reviewed. Owner decisions: hummingbird nectar counts as hosting birds; grasses are tagged "inconspicuous" flowers; bulbs (and rhizomes/corms) get the "plant bulb" planting method; seedling stage includes young plants.
 
-- [?] **R-1 · Genus-only entries.** *(To be decided later.)*
+- [x] **R-1 · Genus-only entries.** Owner rule: if a Colorado native or borderline native species exists, it takes the title, and the notes say the book listed it at genus level; otherwise the entry stays at genus level with a modernized name. Of 158 genus-only entries, 58 were retitled to a native species and 100 stay genus-level (22 of those have natives that don't fit the entry; reasons in `research/names/r1/R1_DECISIONS.md`). Traits and photos of the 58 retitled entries are still genus-level.
 - [x] **R-2 · Native range** *(filled: 324/425)*
 - [x] **R-3 · Preferred habitat / biome** *(filled: 231/425)*
 - [x] **R-4 · Flowering vs. non-flowering tag**, plus an "inconspicuous flowers" tag where it applies *(filled: 407/425)*

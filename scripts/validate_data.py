@@ -56,7 +56,11 @@ def main() -> int:
         assert target in live, f"Redirect {src!r} -> {target!r}: target is not a live plant id"
 
     gilia = [p for p in plants if p["id"] == "gilia-ipomopsis"]
-    assert len(gilia) == 1 and gilia[0]["isGenusOnly"] is True, "Gilia/Ipomopsis must have isGenusOnly=True"
+    # R-1 retitled the book's genus entry "Gilia/Ipomopsis" to its Colorado native species.
+    assert len(gilia) == 1 and gilia[0]["botanical"] == "Ipomopsis aggregata" and gilia[0]["isGenusOnly"] is False, \
+        "gilia-ipomopsis must be the species Ipomopsis aggregata (isGenusOnly=False)"
+    assert all(p["isGenusOnly"] == (len(p["botanical"].split()) == 1) for p in plants), \
+        "isGenusOnly must match one-word botanical names"
 
     trait_errors = [e for p in plants if p.get("traits") is not None for e in check_record(p["id"], p["traits"])]
     assert not trait_errors, "Trait problems:\n  " + "\n  ".join(trait_errors[:50])

@@ -1,0 +1,1797 @@
+{
+ "salvia-perennial": {
+  "bookRow": {
+   "Botanical name": "Salvia",
+   "Common name": "sage",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": "Yes",
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": "Genus has listed spp.",
+   "Status notes": "Mediterranean sage (S. aethiopis) is CO List A",
+   "Book notes": "The less hardy species from Mexico, Central and South America tend to need more water",
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "salvia-perennial"
+  },
+  "sizes": {
+   "matureHeight": "1–4 ft",
+   "matureWidth": "1–3 ft",
+   "heightMinIn": 12,
+   "heightMaxIn": 48,
+   "widthMinIn": 12,
+   "widthMaxIn": 36,
+   "sizeNote": "Genus range"
+  },
+  "someSpp": {
+   "nativeSpp": "S. reflexa (lanceleaf sage), S. azurea var. grandiflora (pitcher sage)",
+   "nonNativeSpp": "S. aethiopis (Mediterranean sage, CO List A), S. nemorosa, S. officinalis, S. greggii"
+  }
+ },
+ "artemisia": {
+  "bookRow": {
+   "Botanical name": "Artemisia",
+   "Common name": "sagebrush",
+   "Category": "Shrub",
+   "Very dry (D)": "Some",
+   "Ground cover (GC)": "Some",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Some evergreen",
+   "Invasive / aggressive": "Genus has listed spp.",
+   "Status notes": "Absinth wormwood (A. absinthium) is CO List B; sagebrushes are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "artemisia"
+  },
+  "sizes": {
+   "matureHeight": "1–5 ft",
+   "matureWidth": "1–5 ft",
+   "heightMinIn": 12,
+   "heightMaxIn": 60,
+   "widthMinIn": 12,
+   "widthMaxIn": 60,
+   "sizeNote": "Genus range; dwarf subshrubs to sagebrush"
+  },
+  "someSpp": {
+   "nativeSpp": "A. tridentata (big sagebrush), A. frigida (prairie sagewort), A. ludoviciana (white sagebrush)",
+   "nonNativeSpp": "A. absinthium (absinth wormwood, CO List B), A. vulgaris (mugwort), A. schmidtiana"
+  }
+ },
+ "achillea": {
+  "bookRow": {
+   "Botanical name": "Achillea",
+   "Common name": "yarrow",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": "Some",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": "Some spp. aggressive",
+   "Status notes": "A. millefolium is native and spreads by rhizome",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "achillea"
+  },
+  "sizes": {
+   "matureHeight": "1–4 ft",
+   "matureWidth": "1–3 ft",
+   "heightMinIn": 12,
+   "heightMaxIn": 48,
+   "widthMinIn": 12,
+   "widthMaxIn": 36,
+   "sizeNote": "Genus range"
+  },
+  "someSpp": {
+   "nativeSpp": "A. millefolium (common yarrow)",
+   "nonNativeSpp": "A. filipendulina (fern-leaf yarrow), A. ptarmica (sneezewort), A. tomentosa (woolly yarrow)"
+  }
+ },
+ "cerastium": {
+  "bookRow": {
+   "Botanical name": "Cerastium",
+   "Common name": "snow-in-summer",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": "Yes",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Semi-evergreen",
+   "Invasive / aggressive": "Some spp. aggressive",
+   "Status notes": "C. arvense is native; garden C. tomentosum spreads hard",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "cerastium"
+  },
+  "sizes": {
+   "matureHeight": "4–10 in",
+   "matureWidth": "1–3 ft",
+   "heightMinIn": 4,
+   "heightMaxIn": 10,
+   "widthMinIn": 12,
+   "widthMaxIn": 36,
+   "sizeNote": "Genus range; creeping groundcover mat"
+  },
+  "someSpp": {
+   "nativeSpp": "C. arvense (field chickweed)",
+   "nonNativeSpp": "C. tomentosum (snow-in-summer), C. fontanum (common mouse-ear chickweed)"
+  }
+ },
+ "oenothera-perennial": {
+  "bookRow": {
+   "Botanical name": "Oenothera",
+   "Common name": "evening primrose",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": "Some",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": "Yes",
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": "Some spp. aggressive",
+   "Status notes": "Many native species; O. speciosa spreads hard; also listed in the book as Gaura (p. 39)",
+   "Book notes": "All species except O. biennis and O. tetragona",
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "oenothera-perennial"
+  },
+  "sizes": {
+   "matureHeight": "0.5–4 ft",
+   "matureWidth": "1–3 ft",
+   "heightMinIn": 6,
+   "heightMaxIn": 48,
+   "widthMinIn": 12,
+   "widthMaxIn": 36,
+   "sizeNote": "Genus range; prostrate groundcovers to tall spikes"
+  },
+  "someSpp": {
+   "nativeSpp": "O. caespitosa (tufted evening primrose), O. suffrutescens (scarlet gaura)",
+   "nonNativeSpp": "O. speciosa (pinkladies), O. lindheimeri (white gaura)"
+  }
+ },
+ "sedum": {
+  "bookRow": {
+   "Botanical name": "Sedum",
+   "Common name": null,
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": "Yes",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Some evergreen",
+   "Invasive / aggressive": "Some spp. aggressive",
+   "Status notes": "S. lanceolatum is native; S. acre spreads hard",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "sedum"
+  },
+  "sizes": {
+   "matureHeight": "2–24 in",
+   "matureWidth": "6–24 in",
+   "heightMinIn": 2,
+   "heightMaxIn": 24,
+   "widthMinIn": 6,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range; creeping mats to upright stonecrops"
+  },
+  "someSpp": {
+   "nativeSpp": "S. lanceolatum (lanceleaf stonecrop), S. integrifolium (king's crown; now Rhodiola integrifolia)",
+   "nonNativeSpp": "S. acre (goldmoss stonecrop), S. rupestre, S. spurium"
+  }
+ },
+ "agastache": {
+  "bookRow": {
+   "Botanical name": "Agastache",
+   "Common name": "giant hyssop",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Winter interest",
+   "Invasive / aggressive": null,
+   "Status notes": "A. urticifolia is native; seedheads stand through winter",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "agastache"
+  },
+  "sizes": {
+   "matureHeight": "1.5–4 ft",
+   "matureWidth": "1–2.5 ft",
+   "heightMinIn": 18,
+   "heightMaxIn": 48,
+   "widthMinIn": 12,
+   "widthMaxIn": 30,
+   "sizeNote": "Genus range"
+  },
+  "someSpp": {
+   "nativeSpp": "A. urticifolia (nettleleaf giant hyssop), A. foeniculum (anise hyssop)",
+   "nonNativeSpp": "A. rupestris (sunset hyssop), A. cana (Texas hummingbird mint), A. rugosa (Korean mint)"
+  }
+ },
+ "antennaria": {
+  "bookRow": {
+   "Botanical name": "Antennaria",
+   "Common name": "pussytoes",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": "Yes",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": "Yes",
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "A. parvifolia and A. rosea are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "antennaria"
+  },
+  "sizes": {
+   "matureHeight": "3–12 in",
+   "matureWidth": "6–24 in",
+   "heightMinIn": 3,
+   "heightMaxIn": 12,
+   "widthMinIn": 6,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range; mat-forming groundcover"
+  },
+  "someSpp": {
+   "nativeSpp": "A. parvifolia (small-leaf pussytoes), A. rosea (rosy pussytoes)",
+   "nonNativeSpp": "A. dioica (mountain everlasting)"
+  }
+ },
+ "argemone": {
+  "bookRow": {
+   "Botanical name": "Argemone",
+   "Common name": "prickly poppy",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "A. polyanthemos is native to the plains",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "argemone"
+  },
+  "sizes": {
+   "matureHeight": "1.5–4 ft",
+   "matureWidth": "12–24 in",
+   "heightMinIn": 18,
+   "heightMaxIn": 48,
+   "widthMinIn": 12,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range"
+  },
+  "someSpp": {
+   "nativeSpp": "A. polyanthemos (crested prickly poppy)",
+   "nonNativeSpp": "A. mexicana (Mexican prickly poppy)"
+  }
+ },
+ "astragalus": {
+  "bookRow": {
+   "Botanical name": "Astragalus",
+   "Common name": "milkvetch",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "Many native species",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "astragalus"
+  },
+  "sizes": {
+   "matureHeight": "2 in–3 ft",
+   "matureWidth": "6–18 in",
+   "heightMinIn": 2,
+   "heightMaxIn": 36,
+   "widthMinIn": 6,
+   "widthMaxIn": 18,
+   "sizeNote": "Genus range; low mat-forming natives (A. missouriensis, A. crassicarpus) to upright A. canadensis"
+  },
+  "someSpp": {
+   "nativeSpp": "A. crassicarpus (groundplum milkvetch), A. drummondii (Drummond's milkvetch), A. missouriensis (Missouri milkvetch)",
+   "nonNativeSpp": "A. cicer (cicer milkvetch, introduced forage)"
+  }
+ },
+ "callirhoe": {
+  "bookRow": {
+   "Botanical name": "Callirhoe",
+   "Common name": "buffalo rose",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": "Yes",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": "Yes",
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "C. involucrata is native to the eastern plains",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "callirhoe"
+  },
+  "sizes": {
+   "matureHeight": "6–12 in",
+   "matureWidth": "1–3 ft",
+   "heightMinIn": 6,
+   "heightMaxIn": 12,
+   "widthMinIn": 12,
+   "widthMaxIn": 36,
+   "sizeNote": "Genus range; trailing mat-former"
+  },
+  "someSpp": {
+   "nativeSpp": "C. involucrata (purple poppy-mallow)",
+   "nonNativeSpp": "C. digitata (standing winecup), C. bushii, C. papaver"
+  }
+ },
+ "castilleja": {
+  "bookRow": {
+   "Botanical name": "Castilleja",
+   "Common name": "Indian paintbrush",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "Many native species",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "castilleja"
+  },
+  "sizes": {
+   "matureHeight": "6–24 in",
+   "matureWidth": "6–18 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 24,
+   "widthMinIn": 6,
+   "widthMaxIn": 18,
+   "sizeNote": "Genus range across drought-tolerant western species (e.g., C. integra, C. chromosa, C. linariifolia)"
+  },
+  "someSpp": {
+   "nativeSpp": "C. miniata (scarlet paintbrush), C. integra (wholeleaf paintbrush), C. linariifolia (Wyoming paintbrush)",
+   "nonNativeSpp": "C. coccinea (eastern scarlet paintbrush), C. indivisa (Texas paintbrush)"
+  }
+ },
+ "chrysopsis": {
+  "bookRow": {
+   "Botanical name": "Chrysopsis",
+   "Common name": "golden aster",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "Now Heterotheca; H. villosa is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "chrysopsis"
+  },
+  "sizes": {
+   "matureHeight": "6–24 in",
+   "matureWidth": "12–24 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 24,
+   "widthMinIn": 12,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range across golden asters (syn. Heterotheca)"
+  },
+  "someSpp": {
+   "nativeSpp": "Heterotheca villosa (hairy goldenaster; formerly C. villosa)",
+   "nonNativeSpp": "C. mariana (Maryland goldenaster)"
+  }
+ },
+ "echinacea": {
+  "bookRow": {
+   "Botanical name": "Echinacea",
+   "Common name": "coneflower",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Winter interest",
+   "Invasive / aggressive": null,
+   "Status notes": "E. angustifolia is native to the eastern plains; seedheads persist",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "echinacea"
+  },
+  "sizes": {
+   "matureHeight": "2–4 ft",
+   "matureWidth": "18–24 in",
+   "heightMinIn": 24,
+   "heightMaxIn": 48,
+   "widthMinIn": 18,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range across coneflower species and hybrids"
+  },
+  "someSpp": {
+   "nativeSpp": "E. angustifolia (narrow-leaf coneflower)",
+   "nonNativeSpp": "E. purpurea (eastern purple coneflower)"
+  }
+ },
+ "echinocereus": {
+  "bookRow": {
+   "Botanical name": "Echinocereus",
+   "Common name": "hedgehog cactus",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "E. triglochidiatus, E. viridiflorus and E. reichenbachii are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "echinocereus"
+  },
+  "sizes": {
+   "matureHeight": "4–12 in",
+   "matureWidth": "6–18 in",
+   "heightMinIn": 4,
+   "heightMaxIn": 12,
+   "widthMinIn": 6,
+   "widthMaxIn": 18,
+   "sizeNote": "Genus range; clumping cold-hardy hedgehog cacti"
+  },
+  "someSpp": {
+   "nativeSpp": "E. triglochidiatus (claret cup), E. viridiflorus (nylon hedgehog cactus), E. reichenbachii (lace hedgehog)",
+   "nonNativeSpp": "E. engelmannii (desert SW), E. pectinatus (rainbow cactus)"
+  }
+ },
+ "erigeron": {
+  "bookRow": {
+   "Botanical name": "Erigeron",
+   "Common name": "fleabane",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "Many native species",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "erigeron"
+  },
+  "sizes": {
+   "matureHeight": "4–24 in",
+   "matureWidth": "6–18 in",
+   "heightMinIn": 4,
+   "heightMaxIn": 24,
+   "widthMinIn": 6,
+   "widthMaxIn": 18,
+   "sizeNote": "Genus range from alpine cushions to taller prairie fleabanes"
+  },
+  "someSpp": {
+   "nativeSpp": "E. speciosus (showy fleabane), E. compositus (cutleaf daisy), E. formosissimus (mountain fleabane)",
+   "nonNativeSpp": "E. karvinskianus (Mexican daisy), E. glaucus (seaside daisy)"
+  }
+ },
+ "eriogonum": {
+  "bookRow": {
+   "Botanical name": "Eriogonum",
+   "Common name": "buckwheat",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": "Yes",
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Some evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "Many native species; dried seedheads persist",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "eriogonum"
+  },
+  "sizes": {
+   "matureHeight": "0.5–3 ft",
+   "matureWidth": "1–3 ft",
+   "heightMinIn": 6,
+   "heightMaxIn": 36,
+   "widthMinIn": 12,
+   "widthMaxIn": 36,
+   "sizeNote": "Genus range from mat-forming species to shrubby buckwheats"
+  },
+  "someSpp": {
+   "nativeSpp": "E. umbellatum (sulphur-flower buckwheat), E. jamesii (James' buckwheat), E. alatum (winged buckwheat)",
+   "nonNativeSpp": "E. giganteum (St. Catherine's lace), E. fasciculatum (CA buckwheat), E. grande"
+  }
+ },
+ "erysimum": {
+  "bookRow": {
+   "Botanical name": "Erysimum",
+   "Common name": "wallflower",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Semi-evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "E. capitatum is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "erysimum"
+  },
+  "sizes": {
+   "matureHeight": "6–24 in",
+   "matureWidth": "12–18 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 24,
+   "widthMinIn": 12,
+   "widthMaxIn": 18,
+   "sizeNote": "Genus range across perennial wallflowers"
+  },
+  "someSpp": {
+   "nativeSpp": "E. capitatum (western wallflower)",
+   "nonNativeSpp": "E. cheiri (garden wallflower)"
+  }
+ },
+ "festuca": {
+  "bookRow": {
+   "Botanical name": "Festuca",
+   "Common name": "fescue",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "F. arizonica, F. idahoensis and F. thurberi are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "festuca"
+  },
+  "sizes": {
+   "matureHeight": "6–18 in",
+   "matureWidth": "8–18 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 18,
+   "widthMinIn": 8,
+   "widthMaxIn": 18,
+   "sizeNote": "Genus range across ornamental dryland fescues"
+  },
+  "someSpp": {
+   "nativeSpp": "F. arizonica (Arizona fescue), F. idahoensis (Idaho fescue), F. thurberi (Thurber's fescue)",
+   "nonNativeSpp": "F. ovina (sheep fescue), F. arundinacea (tall fescue; syn. Schedonorus arundinaceus)"
+  }
+ },
+ "gaillardia": {
+  "bookRow": {
+   "Botanical name": "Gaillardia",
+   "Common name": "Indian blanket",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "G. aristata is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "gaillardia"
+  },
+  "sizes": {
+   "matureHeight": "1–2.5 ft",
+   "matureWidth": "12–24 in",
+   "heightMinIn": 12,
+   "heightMaxIn": 30,
+   "widthMinIn": 12,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range across blanket flowers"
+  },
+  "someSpp": {
+   "nativeSpp": "G. aristata (common blanketflower), G. pulchella (Indian blanket)",
+   "nonNativeSpp": "G. x grandiflora (garden hybrid), G. aestivalis, G. suavis"
+  }
+ },
+ "haplopappus": {
+  "bookRow": {
+   "Botanical name": "Haplopappus",
+   "Common name": null,
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "Old catch-all genus; many CO natives now in Xanthisma, Pyrrocoma, etc.",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "haplopappus"
+  },
+  "sizes": {
+   "matureHeight": "6–18 in",
+   "matureWidth": "12–18 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 18,
+   "widthMinIn": 12,
+   "widthMaxIn": 18,
+   "sizeNote": "Genus range across rock-garden perennial species"
+  },
+  "someSpp": {
+   "nativeSpp": "Xanthisma spinulosum (spiny goldenweed), X. coloradoense, Ericameria nauseosa (rubber rabbitbrush), Pyrrocoma lanceolata",
+   "nonNativeSpp": "H. glutinosus (Chilean ironplant; true Haplopappus is South American)"
+  }
+ },
+ "heliopsis": {
+  "bookRow": {
+   "Botanical name": "Heliopsis",
+   "Common name": "summer sun",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "H. helianthoides occurs on the plains and foothills",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "heliopsis"
+  },
+  "sizes": {
+   "matureHeight": "2–4 ft",
+   "matureWidth": "18–24 in",
+   "heightMinIn": 24,
+   "heightMaxIn": 48,
+   "widthMinIn": 18,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range across false sunflowers"
+  },
+  "someSpp": {
+   "nativeSpp": "H. helianthoides (oxeye sunflower)",
+   "nonNativeSpp": null
+  }
+ },
+ "hymenoxys": {
+  "bookRow": {
+   "Botanical name": "Hymenoxys",
+   "Common name": "perky Sue",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "Perky Sue is now Tetraneuris; T. acaulis is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "hymenoxys"
+  },
+  "sizes": {
+   "matureHeight": "6–15 in",
+   "matureWidth": "8–15 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 15,
+   "widthMinIn": 8,
+   "widthMaxIn": 15,
+   "sizeNote": "Genus range (syn. Tetraneuris)"
+  },
+  "someSpp": {
+   "nativeSpp": "Tetraneuris acaulis (perky Sue / stemless four-nerve daisy), H. hoopesii (orange sneezeweed), T. scaposa",
+   "nonNativeSpp": "H. lemmonii (Lemmon's rubberweed; Great Basin)"
+  }
+ },
+ "linum": {
+  "bookRow": {
+   "Botanical name": "Linum",
+   "Common name": "flax",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": "Yes",
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "L. lewisii is native; L. perenne is not",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 39",
+   "ID": "linum"
+  },
+  "sizes": {
+   "matureHeight": "12–24 in",
+   "matureWidth": "12–18 in",
+   "heightMinIn": 12,
+   "heightMaxIn": 24,
+   "widthMinIn": 12,
+   "widthMaxIn": 18,
+   "sizeNote": "Genus range across perennial blue and yellow flaxes"
+  },
+  "someSpp": {
+   "nativeSpp": "L. lewisii (Lewis blue flax)",
+   "nonNativeSpp": "L. perenne (Eurasian perennial flax), L. usitatissimum (common flax)"
+  }
+ },
+ "opuntia": {
+  "bookRow": {
+   "Botanical name": "Opuntia",
+   "Common name": "prickly pear, beaver tail, cholla cactus",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "O. polyacantha, O. phaeacantha and tree cholla are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "opuntia"
+  },
+  "sizes": {
+   "matureHeight": "0.5–4 ft",
+   "matureWidth": "1.5–5 ft",
+   "heightMinIn": 6,
+   "heightMaxIn": 48,
+   "widthMinIn": 18,
+   "widthMaxIn": 60,
+   "sizeNote": "Genus range from prostrate prickly pears to upright chollas"
+  },
+  "someSpp": {
+   "nativeSpp": "O. polyacantha (plains pricklypear), O. phaeacantha (tulip pricklypear), Cylindropuntia imbricata (tree cholla)",
+   "nonNativeSpp": "O. humifusa (eastern pricklypear), O. ficus-indica (Indian fig)"
+  }
+ },
+ "oxytropis": {
+  "bookRow": {
+   "Botanical name": "Oxytropis",
+   "Common name": "locoweed",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "O. lambertii and others are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "oxytropis"
+  },
+  "sizes": {
+   "matureHeight": "4–15 in",
+   "matureWidth": "6–15 in",
+   "heightMinIn": 4,
+   "heightMaxIn": 15,
+   "widthMinIn": 6,
+   "widthMaxIn": 15,
+   "sizeNote": "Genus range across tufted dryland species"
+  },
+  "someSpp": {
+   "nativeSpp": "O. lambertii (purple locoweed), O. sericea, O. splendens",
+   "nonNativeSpp": "O. riparia (Ruby Valley pointvetch, introduced from Asia)"
+  }
+ },
+ "penstemon": {
+  "bookRow": {
+   "Botanical name": "Penstemon",
+   "Common name": "beardtongue",
+   "Category": "Perennial",
+   "Very dry (D)": "Many",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": "Yes",
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Some evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "Many native species",
+   "Book notes": "Many species insist on very dry conditions",
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "penstemon"
+  },
+  "sizes": {
+   "matureHeight": "0.5–3 ft",
+   "matureWidth": "8–24 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 36,
+   "widthMinIn": 8,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range from alpine mat-formers to tall border beardtongues"
+  },
+  "someSpp": {
+   "nativeSpp": "P. strictus (Rocky Mtn.), P. barbatus, P. unilateralis, P. eatonii",
+   "nonNativeSpp": "P. digitalis ('Husker Red'), P. hartwegii, P. × mexicali hybrids"
+  }
+ },
+ "physaria": {
+  "bookRow": {
+   "Botanical name": "Physaria",
+   "Common name": "bladderpod",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Semi-evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "Also listed in the book as Lesquerella (p. 39)",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "physaria"
+  },
+  "sizes": {
+   "matureHeight": "4–12 in",
+   "matureWidth": "6–12 in",
+   "heightMinIn": 4,
+   "heightMaxIn": 12,
+   "widthMinIn": 6,
+   "widthMaxIn": 12,
+   "sizeNote": "Genus range across tufted dryland bladderpods"
+  },
+  "someSpp": {
+   "nativeSpp": "P. acutifolia, P. bellii (Front Range endemic), P. montana, P. vitulifera, P. fendleri (Fendler's bladderpod)",
+   "nonNativeSpp": "P. gordonii (SW desert), P. engelmannii (TX/OK), P. pallida, P. gracilis (TX/OK)"
+  }
+ },
+ "psilostrophe": {
+  "bookRow": {
+   "Botanical name": "Psilostrophe",
+   "Common name": "paper flower",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "P. bakeri occurs in western CO",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "psilostrophe"
+  },
+  "sizes": {
+   "matureHeight": "12–18 in",
+   "matureWidth": "12–18 in",
+   "heightMinIn": 12,
+   "heightMaxIn": 18,
+   "widthMinIn": 12,
+   "widthMaxIn": 18,
+   "sizeNote": "Genus range (e.g., P. tagetina, P. bakeri)"
+  },
+  "someSpp": {
+   "nativeSpp": "P. bakeri (Baker's paperflower), P. tagetina",
+   "nonNativeSpp": "P. cooperi (SW desert), P. gnaphalodes (TX/Mexico)"
+  }
+ },
+ "pulsatilla": {
+  "bookRow": {
+   "Botanical name": "Pulsatilla",
+   "Common name": "pasqueflower",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "P. patens ssp. multifida is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "pulsatilla"
+  },
+  "sizes": {
+   "matureHeight": "6–12 in",
+   "matureWidth": "8–12 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 12,
+   "widthMinIn": 8,
+   "widthMaxIn": 12,
+   "sizeNote": "Genus range across pasqueflowers"
+  },
+  "someSpp": {
+   "nativeSpp": "P. patens ssp. multifida (American pasqueflower)",
+   "nonNativeSpp": "P. vulgaris (European pasqueflower), P. vernalis, P. alpina"
+  }
+ },
+ "ratibida": {
+  "bookRow": {
+   "Botanical name": "Ratibida",
+   "Common name": "prairie coneflower",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "R. columnifera is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "ratibida"
+  },
+  "sizes": {
+   "matureHeight": "1.5–3 ft",
+   "matureWidth": "12–24 in",
+   "heightMinIn": 18,
+   "heightMaxIn": 36,
+   "widthMinIn": 12,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range across prairie coneflowers"
+  },
+  "someSpp": {
+   "nativeSpp": "R. columnifera (prairie coneflower), R. tagetes",
+   "nonNativeSpp": "R. pinnata (yellow coneflower, eastern/Midwest US)"
+  }
+ },
+ "schrankia": {
+  "bookRow": {
+   "Botanical name": "Mimosa",
+   "Common name": "sensitive briar",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "Book name: Schrankia; M. nuttallii is native to southeastern CO",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "schrankia"
+  },
+  "sizes": {
+   "matureHeight": "6–24 in",
+   "matureWidth": "3–4 ft",
+   "heightMinIn": 6,
+   "heightMaxIn": 24,
+   "widthMinIn": 36,
+   "widthMaxIn": 48,
+   "sizeNote": "Genus range; trailing prickly perennial"
+  },
+  "someSpp": {
+   "nativeSpp": "Mimosa nuttallii (catclaw sensitive briar, SE CO)",
+   "nonNativeSpp": "M. pudica (sensitive plant), M. strigillosa, M. borealis"
+  }
+ },
+ "scutellaria": {
+  "bookRow": {
+   "Botanical name": "Scutellaria",
+   "Common name": "skullcap",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": "Yes",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": "Yes",
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "S. brittonii is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "scutellaria"
+  },
+  "sizes": {
+   "matureHeight": "6–24 in",
+   "matureWidth": "12–24 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 24,
+   "widthMinIn": 12,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range; compact mounding perennials and subshrubs"
+  },
+  "someSpp": {
+   "nativeSpp": "S. brittonii (Britton's skullcap), S. galericulata, S. lateriflora",
+   "nonNativeSpp": "S. baicalensis, S. incana, S. altissima, S. suffrutescens"
+  }
+ },
+ "sphaeralcea": {
+  "bookRow": {
+   "Botanical name": "Sphaeralcea",
+   "Common name": "cowboy's delight",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": "Yes",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "S. coccinea is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "sphaeralcea"
+  },
+  "sizes": {
+   "matureHeight": "0.5–4 ft",
+   "matureWidth": "1–4 ft",
+   "heightMinIn": 6,
+   "heightMaxIn": 48,
+   "widthMinIn": 12,
+   "widthMaxIn": 48,
+   "sizeNote": "Genus range; from low creeping S. coccinea to shrubby S. ambigua"
+  },
+  "someSpp": {
+   "nativeSpp": "S. coccinea (scarlet globemallow), S. parvifolia, S. angustifolia",
+   "nonNativeSpp": "S. ambigua (desert globemallow), S. caespitosa"
+  }
+ },
+ "stanleya": {
+  "bookRow": {
+   "Botanical name": "Stanleya",
+   "Common name": "prince's plume",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "S. pinnata is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "stanleya"
+  },
+  "sizes": {
+   "matureHeight": "2–5 ft",
+   "matureWidth": "2–3 ft",
+   "heightMinIn": 24,
+   "heightMaxIn": 60,
+   "widthMinIn": 24,
+   "widthMaxIn": 36,
+   "sizeNote": "Genus range; woody-based native perennial"
+  },
+  "someSpp": {
+   "nativeSpp": "S. pinnata (desert prince's plume), S. albescens",
+   "nonNativeSpp": "S. elata (Inyo prince's plume), S. confertiflora"
+  }
+ },
+ "teucrium": {
+  "bookRow": {
+   "Botanical name": "Teucrium",
+   "Common name": "germander",
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": "Some",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Semi-evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "T. canadense grows along plains waterways",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "teucrium"
+  },
+  "sizes": {
+   "matureHeight": "6–24 in",
+   "matureWidth": "12–24 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 24,
+   "widthMinIn": 12,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range; hardy creeping to mounding subshrubs"
+  },
+  "someSpp": {
+   "nativeSpp": "T. canadense (American germander), T. laciniatum",
+   "nonNativeSpp": "T. chamaedrys (wall germander), T. fruticans, T. scorodonia"
+  }
+ },
+ "townsendia": {
+  "bookRow": {
+   "Botanical name": "Townsendia",
+   "Common name": "Easter daisy",
+   "Category": "Perennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "Several native species",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "townsendia"
+  },
+  "sizes": {
+   "matureHeight": "2–6 in",
+   "matureWidth": "4–10 in",
+   "heightMinIn": 2,
+   "heightMaxIn": 6,
+   "widthMinIn": 4,
+   "widthMaxIn": 10,
+   "sizeNote": "Genus range; cushion-forming alpine and plains perennials"
+  },
+  "someSpp": {
+   "nativeSpp": "T. exscapa (Easter daisy), T. hookeri, T. incana, T. grandiflora",
+   "nonNativeSpp": "T. florifera (OR/WA), T. condensata (CA/MT/WY), T. scapigera"
+  }
+ },
+ "verbena-perennial": {
+  "bookRow": {
+   "Botanical name": "Verbena",
+   "Common name": null,
+   "Category": "Perennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": "Some",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "V. bracteata and Glandularia bipinnatifida are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "verbena-perennial"
+  },
+  "sizes": {
+   "matureHeight": "0.5–4 ft",
+   "matureWidth": "1–3 ft",
+   "heightMinIn": 6,
+   "heightMaxIn": 48,
+   "widthMinIn": 12,
+   "widthMaxIn": 36,
+   "sizeNote": "Genus range; from trailing groundcovers to upright V. stricta"
+  },
+  "someSpp": {
+   "nativeSpp": "Glandularia bipinnatifida, V. hastata, V. stricta, V. macdougalii",
+   "nonNativeSpp": "V. bonariensis, V. rigida, V. officinalis, G. canadensis"
+  }
+ },
+ "allium": {
+  "bookRow": {
+   "Botanical name": "Allium",
+   "Common name": "ornamental onion",
+   "Category": "Bulb",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": "Yes",
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "A. cernuum and A. textile are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "allium"
+  },
+  "sizes": {
+   "matureHeight": "0.5–4 ft",
+   "matureWidth": "6–24 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 48,
+   "widthMinIn": 6,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range; dwarf rock-garden onions to tall globe alliums"
+  },
+  "someSpp": {
+   "nativeSpp": "A. cernuum (nodding onion), A. textile, A. geyeri",
+   "nonNativeSpp": "A. giganteum, A. aflatunense, A. moly, A. cepa"
+  }
+ },
+ "calochortus": {
+  "bookRow": {
+   "Botanical name": "Calochortus",
+   "Common name": "mariposa, sego lily",
+   "Category": "Bulb",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "C. gunnisonii and C. nuttallii are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "calochortus"
+  },
+  "sizes": {
+   "matureHeight": "6–24 in",
+   "matureWidth": "3–6 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 24,
+   "widthMinIn": 3,
+   "widthMaxIn": 6,
+   "sizeNote": "Genus range; slender native bulbs"
+  },
+  "someSpp": {
+   "nativeSpp": "C. gunnisonii (Gunnison's mariposa), C. nuttallii, C. flexuosus",
+   "nonNativeSpp": "C. venustus, C. luteus, C. superbus (CA species)"
+  }
+ },
+ "amorpha": {
+  "bookRow": {
+   "Botanical name": "Amorpha",
+   "Common name": "leadplant",
+   "Category": "Shrub",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "A. canescens and A. fruticosa are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "amorpha"
+  },
+  "sizes": {
+   "matureHeight": "1.5–10 ft",
+   "matureWidth": "2–10 ft",
+   "heightMinIn": 18,
+   "heightMaxIn": 120,
+   "widthMinIn": 24,
+   "widthMaxIn": 120,
+   "sizeNote": "Genus range; from compact A. nana/A. canescens to tall A. fruticosa"
+  },
+  "someSpp": {
+   "nativeSpp": "A. canescens (leadplant), A. fruticosa, A. nana",
+   "nonNativeSpp": "A. californica, A. herbacea, A. paniculata"
+  }
+ },
+ "arctostaphylos": {
+  "bookRow": {
+   "Botanical name": "Arctostaphylos",
+   "Common name": "bearberry, manzanita",
+   "Category": "Shrub",
+   "Very dry (D)": null,
+   "Ground cover (GC)": "Yes",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "A. uva-ursi is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "arctostaphylos"
+  },
+  "sizes": {
+   "matureHeight": "0.5–6 ft",
+   "matureWidth": "2–8 ft",
+   "heightMinIn": 6,
+   "heightMaxIn": 72,
+   "widthMinIn": 24,
+   "widthMaxIn": 96,
+   "sizeNote": "Genus range; prostrate groundcovers to upright manzanitas"
+  },
+  "someSpp": {
+   "nativeSpp": "A. uva-ursi (kinnikinnick), A. patula, A. × coloradoensis",
+   "nonNativeSpp": "A. densiflora, A. manzanita, A. edmundsii (CA manzanitas)"
+  }
+ },
+ "atriplex": {
+  "bookRow": {
+   "Botanical name": "Atriplex",
+   "Common name": "saltbush",
+   "Category": "Shrub",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": "Some",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Semi-evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "A. canescens is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "atriplex"
+  },
+  "sizes": {
+   "matureHeight": "1–6 ft",
+   "matureWidth": "2–8 ft",
+   "heightMinIn": 12,
+   "heightMaxIn": 72,
+   "widthMinIn": 24,
+   "widthMaxIn": 96,
+   "sizeNote": "Genus range; mounding xeric shrubs"
+  },
+  "someSpp": {
+   "nativeSpp": "A. canescens (fourwing saltbush), A. confertifolia, A. gardneri",
+   "nonNativeSpp": "A. halimus, A. semibaccata, A. hortensis, A. rosea"
+  }
+ },
+ "cercocarpus": {
+  "bookRow": {
+   "Botanical name": "Cercocarpus",
+   "Common name": "mountain mahogany",
+   "Category": "Shrub",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Some evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "C. montanus and C. ledifolius (evergreen) are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 42",
+   "ID": "cercocarpus"
+  },
+  "sizes": {
+   "matureHeight": "3–15 ft",
+   "matureWidth": "3–12 ft",
+   "heightMinIn": 36,
+   "heightMaxIn": 180,
+   "widthMinIn": 36,
+   "widthMaxIn": 144,
+   "sizeNote": "Genus range; dwarf C. intricatus to tree-like C. ledifolius"
+  },
+  "someSpp": {
+   "nativeSpp": "C. montanus (alderleaf mtn. mahogany), C. ledifolius, C. intricatus",
+   "nonNativeSpp": "C. betuloides (CA birchleaf), C. traskiae"
+  }
+ },
+ "chrysothamnus": {
+  "bookRow": {
+   "Botanical name": "Chrysothamnus",
+   "Common name": "rabbit brush, chamisa",
+   "Category": "Shrub",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Winter interest",
+   "Invasive / aggressive": null,
+   "Status notes": "Rabbitbrush is native; seedheads and stems persist",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "chrysothamnus"
+  },
+  "sizes": {
+   "matureHeight": "1.5–6 ft",
+   "matureWidth": "2–6 ft",
+   "heightMinIn": 18,
+   "heightMaxIn": 72,
+   "widthMinIn": 24,
+   "widthMaxIn": 72,
+   "sizeNote": "Genus range; rounded xeric shrubs"
+  },
+  "someSpp": {
+   "nativeSpp": "C. viscidiflorus, Ericameria nauseosa (rubber rabbitbrush), C. depressus",
+   "nonNativeSpp": "C. humilis (CA/NV/OR), C. eremobius (NV)"
+  }
+ },
+ "ephedra": {
+  "bookRow": {
+   "Botanical name": "Ephedra",
+   "Common name": "joint fir",
+   "Category": "Shrub",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "E. viridis and E. torreyana are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "ephedra"
+  },
+  "sizes": {
+   "matureHeight": "2–5 ft",
+   "matureWidth": "2–5 ft",
+   "heightMinIn": 24,
+   "heightMaxIn": 60,
+   "widthMinIn": 24,
+   "widthMaxIn": 60,
+   "sizeNote": "Genus range; stiff twiggy evergreen shrubs"
+  },
+  "someSpp": {
+   "nativeSpp": "E. viridis (Mormon tea), E. torreyana, E. cutleri",
+   "nonNativeSpp": "E. sinica, E. distachya, E. nevadensis"
+  }
+ },
+ "juniperus": {
+  "bookRow": {
+   "Botanical name": "Juniperus",
+   "Common name": null,
+   "Category": "Shrub",
+   "Very dry (D)": null,
+   "Ground cover (GC)": "Some",
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "J. communis, J. scopulorum and others are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "juniperus"
+  },
+  "sizes": {
+   "matureHeight": "0.5–8 ft",
+   "matureWidth": "3–12 ft",
+   "heightMinIn": 6,
+   "heightMaxIn": 96,
+   "widthMinIn": 36,
+   "widthMaxIn": 144,
+   "sizeNote": "Genus range; prostrate groundcovers to spreading evergreen shrubs"
+  },
+  "someSpp": {
+   "nativeSpp": "J. communis, J. scopulorum, J. osteosperma, J. horizontalis",
+   "nonNativeSpp": "J. chinensis, J. sabina, J. squamata, J. virginiana"
+  }
+ },
+ "philadelphus": {
+  "bookRow": {
+   "Botanical name": "Philadelphus",
+   "Common name": "mock orange",
+   "Category": "Shrub",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "P. microphyllus is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "philadelphus"
+  },
+  "sizes": {
+   "matureHeight": "3–10 ft",
+   "matureWidth": "3–8 ft",
+   "heightMinIn": 36,
+   "heightMaxIn": 120,
+   "widthMinIn": 36,
+   "widthMaxIn": 96,
+   "sizeNote": "Genus range; deciduous multi-stemmed shrub"
+  },
+  "someSpp": {
+   "nativeSpp": "P. microphyllus (littleleaf mock orange)",
+   "nonNativeSpp": "P. coronarius, P. lewisii, P. × virginalis"
+  }
+ },
+ "yucca": {
+  "bookRow": {
+   "Botanical name": "Yucca",
+   "Common name": null,
+   "Category": "Shrub",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": "Evergreen",
+   "Invasive / aggressive": null,
+   "Status notes": "Y. glauca, Y. baccata and Y. harrimaniae are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "yucca"
+  },
+  "sizes": {
+   "matureHeight": "1.5–8 ft",
+   "matureWidth": "2–5 ft",
+   "heightMinIn": 18,
+   "heightMaxIn": 96,
+   "widthMinIn": 24,
+   "widthMaxIn": 60,
+   "sizeNote": "Genus range for drought-tolerant garden yuccas"
+  },
+  "someSpp": {
+   "nativeSpp": "Y. glauca (soapweed yucca), Y. baccata, Y. harrimaniae",
+   "nonNativeSpp": "Y. filamentosa, Y. gloriosa, Y. elata, Y. aloifolia"
+  }
+ },
+ "abronia": {
+  "bookRow": {
+   "Botanical name": "Abronia",
+   "Common name": "sand verbena",
+   "Category": "Annual/Biennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": "Yes",
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "A. fragrans is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "abronia"
+  },
+  "sizes": {
+   "matureHeight": "6–12 in",
+   "matureWidth": "1.5–3 ft",
+   "heightMinIn": 6,
+   "heightMaxIn": 12,
+   "widthMinIn": 18,
+   "widthMaxIn": 36,
+   "sizeNote": "Genus range; low trailing habit"
+  },
+  "someSpp": {
+   "nativeSpp": "Tripterocalyx micranthus (formerly A. micrantha; annual); A. fragrans (perennial)",
+   "nonNativeSpp": "A. umbellata (pink sand verbena, coastal CA), A. villosa, A. maritima"
+  }
+ },
+ "cleome": {
+  "bookRow": {
+   "Botanical name": "Cleome",
+   "Common name": "spider flower",
+   "Category": "Annual/Biennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "Rocky Mountain bee plant (now Peritoma serrulata) is native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "cleome"
+  },
+  "sizes": {
+   "matureHeight": "2–5 ft",
+   "matureWidth": "1.5–3 ft",
+   "heightMinIn": 24,
+   "heightMaxIn": 60,
+   "widthMinIn": 18,
+   "widthMaxIn": 36,
+   "sizeNote": "Genus range"
+  },
+  "someSpp": {
+   "nativeSpp": "Peritoma serrulata (Rocky Mtn. bee plant), P. lutea, P. multicaulis",
+   "nonNativeSpp": "Tarenaya hassleriana (garden spider flower), C. spinosa, C. viscosa"
+  }
+ },
+ "cosmos": {
+  "bookRow": {
+   "Botanical name": "Cosmos",
+   "Common name": null,
+   "Category": "Annual/Biennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "No",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": null,
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "cosmos"
+  },
+  "sizes": {
+   "matureHeight": "1.5–5 ft",
+   "matureWidth": "1–3 ft",
+   "heightMinIn": 18,
+   "heightMaxIn": 60,
+   "widthMinIn": 12,
+   "widthMaxIn": 36,
+   "sizeNote": "Genus range"
+  },
+  "someSpp": null
+ },
+ "gilia-ipomopsis": {
+  "bookRow": {
+   "Botanical name": "Gilia/Ipomopsis",
+   "Common name": "skyrocket",
+   "Category": "Annual/Biennial",
+   "Very dry (D)": "Partial",
+   "Ground cover (GC)": null,
+   "Biennial (B)": "Yes",
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "I. aggregata and I. longiflora are native",
+   "Book notes": "D for all except I. rubra",
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "gilia-ipomopsis"
+  },
+  "sizes": {
+   "matureHeight": "1–3.5 ft",
+   "matureWidth": "10–18 in",
+   "heightMinIn": 12,
+   "heightMaxIn": 42,
+   "widthMinIn": 10,
+   "widthMaxIn": 18,
+   "sizeNote": "Covers Gilia and Ipomopsis (e.g. I. aggregata)"
+  },
+  "someSpp": {
+   "nativeSpp": "Ipomopsis aggregata (scarlet gilia), I. longiflora, Gilia sinuata",
+   "nonNativeSpp": "Ipomopsis rubra (standing cypress), Gilia tricolor, G. capitata"
+  }
+ },
+ "machaeranthera": {
+  "bookRow": {
+   "Botanical name": "Machaeranthera",
+   "Common name": "Tahoka daisy",
+   "Category": "Annual/Biennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": "Yes",
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "M. tanacetifolia (Tahoka daisy) is native to the eastern plains",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "machaeranthera"
+  },
+  "sizes": {
+   "matureHeight": "1–2.5 ft",
+   "matureWidth": "10–24 in",
+   "heightMinIn": 12,
+   "heightMaxIn": 30,
+   "widthMinIn": 10,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range"
+  },
+  "someSpp": {
+   "nativeSpp": "M. tanacetifolia (Tahoka daisy)",
+   "nonNativeSpp": null
+  }
+ },
+ "mentzelia": {
+  "bookRow": {
+   "Botanical name": "Mentzelia",
+   "Common name": "blazing star",
+   "Category": "Annual/Biennial",
+   "Very dry (D)": "Yes",
+   "Ground cover (GC)": null,
+   "Biennial (B)": "Some",
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "M. nuda and M. decapetala are native",
+   "Book notes": "Book: 'some B, D'",
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "mentzelia"
+  },
+  "sizes": {
+   "matureHeight": "1–4 ft",
+   "matureWidth": "1–2.5 ft",
+   "heightMinIn": 12,
+   "heightMaxIn": 48,
+   "widthMinIn": 12,
+   "widthMaxIn": 30,
+   "sizeNote": "Genus range"
+  },
+  "someSpp": {
+   "nativeSpp": "M. nuda, M. decapetala, M. albicaulis, M. multiflora",
+   "nonNativeSpp": "M. lindleyi (CA blazing star, garden annual)"
+  }
+ },
+ "oenothera-annual-biennial": {
+  "bookRow": {
+   "Botanical name": "Oenothera",
+   "Common name": "annual evening primrose",
+   "Category": "Annual/Biennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": null,
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "oenothera-annual-biennial"
+  },
+  "sizes": {
+   "matureHeight": "0.5–4 ft",
+   "matureWidth": "1–3 ft",
+   "heightMinIn": 6,
+   "heightMaxIn": 48,
+   "widthMinIn": 12,
+   "widthMaxIn": 36,
+   "sizeNote": "Genus range; prostrate groundcovers to tall spikes"
+  },
+  "someSpp": {
+   "nativeSpp": "O. albicaulis (prairie evening primrose), O. villosa, O. harringtonii",
+   "nonNativeSpp": "O. glazioviana, O. stricta, O. laciniata"
+  }
+ },
+ "talinum": {
+  "bookRow": {
+   "Botanical name": "Talinum",
+   "Common name": "fame flower",
+   "Category": "Annual/Biennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "Native species now in Phemeranthus",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "talinum"
+  },
+  "sizes": {
+   "matureHeight": "10–24 in",
+   "matureWidth": "10–18 in",
+   "heightMinIn": 10,
+   "heightMaxIn": 24,
+   "widthMinIn": 10,
+   "widthMaxIn": 18,
+   "sizeNote": "Genus range"
+  },
+  "someSpp": {
+   "nativeSpp": "Phemeranthus parviflorus (sunbright), P. calycinus",
+   "nonNativeSpp": "Talinum paniculatum (jewels of Opar), T. fruticosum"
+  }
+ },
+ "thelesperma": {
+  "bookRow": {
+   "Botanical name": "Thelesperma",
+   "Common name": "greenthread",
+   "Category": "Annual/Biennial",
+   "Very dry (D)": null,
+   "Ground cover (GC)": null,
+   "Biennial (B)": null,
+   "Plant portrait (PP)": null,
+   "CO native": "Some spp.",
+   "Evergreen / winter interest": null,
+   "Invasive / aggressive": null,
+   "Status notes": "T. filifolium and T. megapotamicum are native",
+   "Book notes": null,
+   "Source": "The Undaunted Garden, p. 43",
+   "ID": "thelesperma"
+  },
+  "sizes": {
+   "matureHeight": "1–2.5 ft",
+   "matureWidth": "12–24 in",
+   "heightMinIn": 12,
+   "heightMaxIn": 30,
+   "widthMinIn": 12,
+   "widthMaxIn": 24,
+   "sizeNote": "Genus range"
+  },
+  "someSpp": {
+   "nativeSpp": "T. filifolium (stiff greenthread), T. megapotamicum, T. subnudum",
+   "nonNativeSpp": "T. burridgeanum (garden cosmidium, TX native)"
+  }
+ }
+}

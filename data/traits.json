@@ -7385,6 +7385,7 @@
   },
   "salvia-perennial": {
     "researchScope": "genus",
+    "researchTaxon": "Salvia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -7664,6 +7665,7 @@
   },
   "artemisia": {
     "researchScope": "genus",
+    "researchTaxon": "Artemisia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "inconspicuous",
@@ -7995,6 +7997,7 @@
   },
   "achillea": {
     "researchScope": "genus",
+    "researchTaxon": "Achillea",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -8180,6 +8183,7 @@
   },
   "cerastium": {
     "researchScope": "genus",
+    "researchTaxon": "Cerastium",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -8583,6 +8587,7 @@
   },
   "oenothera-perennial": {
     "researchScope": "genus",
+    "researchTaxon": "Oenothera",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -8813,6 +8818,7 @@
   },
   "sedum": {
     "researchScope": "genus",
+    "researchTaxon": "Sedum",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -9767,6 +9773,7 @@
   },
   "agastache": {
     "researchScope": "genus",
+    "researchTaxon": "Agastache",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -10937,6 +10944,7 @@
   },
   "antennaria": {
     "researchScope": "genus",
+    "researchTaxon": "Antennaria",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -11213,6 +11221,7 @@
   },
   "argemone": {
     "researchScope": "genus",
+    "researchTaxon": "Argemone",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -12323,6 +12332,7 @@
   },
   "astragalus": {
     "researchScope": "genus",
+    "researchTaxon": "Astragalus",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -13788,6 +13798,7 @@
   },
   "callirhoe": {
     "researchScope": "genus",
+    "researchTaxon": "Callirhoe",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -14084,6 +14095,7 @@
   },
   "castilleja": {
     "researchScope": "genus",
+    "researchTaxon": "Castilleja",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -14569,6 +14581,7 @@
   },
   "chrysopsis": {
     "researchScope": "genus",
+    "researchTaxon": "Chrysopsis",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -16145,6 +16158,7 @@
   },
   "echinacea": {
     "researchScope": "genus",
+    "researchTaxon": "Echinacea",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -16240,6 +16254,7 @@
   },
   "echinocereus": {
     "researchScope": "genus",
+    "researchTaxon": "Echinocereus",
     "nativeRange": null,
     "habitat": null,
     "flowering": null,
@@ -16521,6 +16536,7 @@
   },
   "erigeron": {
     "researchScope": "genus",
+    "researchTaxon": "Erigeron",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -16595,6 +16611,7 @@
   },
   "eriogonum": {
     "researchScope": "genus",
+    "researchTaxon": "Eriogonum",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -16914,6 +16931,7 @@
   },
   "erysimum": {
     "researchScope": "genus",
+    "researchTaxon": "Erysimum",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -17493,6 +17511,7 @@
   },
   "festuca": {
     "researchScope": "genus",
+    "researchTaxon": "Festuca",
     "nativeRange": null,
     "habitat": null,
     "flowering": "inconspicuous",
@@ -17555,6 +17574,7 @@
   },
   "gaillardia": {
     "researchScope": "genus",
+    "researchTaxon": "Gaillardia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -18098,6 +18118,7 @@
   },
   "haplopappus": {
     "researchScope": "genus",
+    "researchTaxon": "Haplopappus",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -18576,6 +18597,7 @@
   },
   "heliopsis": {
     "researchScope": "genus",
+    "researchTaxon": "Heliopsis",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -18657,6 +18679,7 @@
   },
   "hymenoxys": {
     "researchScope": "genus",
+    "researchTaxon": "Hymenoxys",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -21007,6 +21030,7 @@
   },
   "linum": {
     "researchScope": "genus",
+    "researchTaxon": "Linum",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -22580,6 +22604,7 @@
   },
   "opuntia": {
     "researchScope": "genus",
+    "researchTaxon": "Opuntia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -22840,6 +22865,7 @@
   },
   "oxytropis": {
     "researchScope": "genus",
+    "researchTaxon": "Oxytropis",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -23437,6 +23463,7 @@
   },
   "penstemon": {
     "researchScope": "genus",
+    "researchTaxon": "Penstemon",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -25198,6 +25225,7 @@
   },
   "physaria": {
     "researchScope": "genus",
+    "researchTaxon": "Physaria",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -25278,6 +25306,7 @@
   },
   "psilostrophe": {
     "researchScope": "genus",
+    "researchTaxon": "Psilostrophe",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -25538,6 +25567,7 @@
   },
   "pulsatilla": {
     "researchScope": "genus",
+    "researchTaxon": "Pulsatilla",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -25615,6 +25645,7 @@
   },
   "ratibida": {
     "researchScope": "genus",
+    "researchTaxon": "Ratibida",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -26892,6 +26923,7 @@
   },
   "schrankia": {
     "researchScope": "genus",
+    "researchTaxon": "Schrankia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -26978,6 +27010,7 @@
   },
   "scutellaria": {
     "researchScope": "genus",
+    "researchTaxon": "Scutellaria",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -27736,6 +27769,7 @@
   },
   "sphaeralcea": {
     "researchScope": "genus",
+    "researchTaxon": "Sphaeralcea",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -28076,6 +28110,7 @@
   },
   "stanleya": {
     "researchScope": "genus",
+    "researchTaxon": "Stanleya",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -28541,6 +28576,7 @@
   },
   "teucrium": {
     "researchScope": "genus",
+    "researchTaxon": "Teucrium",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -28835,6 +28871,7 @@
   },
   "townsendia": {
     "researchScope": "genus",
+    "researchTaxon": "Townsendia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -29171,6 +29208,7 @@
   },
   "verbena-perennial": {
     "researchScope": "genus",
+    "researchTaxon": "Verbena",
     "nativeRange": null,
     "habitat": null,
     "flowering": null,
@@ -29809,6 +29847,7 @@
   },
   "allium": {
     "researchScope": "genus",
+    "researchTaxon": "Allium",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -30153,6 +30192,7 @@
   },
   "calochortus": {
     "researchScope": "genus",
+    "researchTaxon": "Calochortus",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -38290,6 +38330,7 @@
   },
   "amorpha": {
     "researchScope": "genus",
+    "researchTaxon": "Amorpha",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -38382,6 +38423,7 @@
   },
   "arctostaphylos": {
     "researchScope": "genus",
+    "researchTaxon": "Arctostaphylos",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -38464,6 +38506,7 @@
   },
   "atriplex": {
     "researchScope": "genus",
+    "researchTaxon": "Atriplex",
     "nativeRange": null,
     "habitat": null,
     "flowering": "inconspicuous",
@@ -39066,6 +39109,7 @@
   },
   "cercocarpus": {
     "researchScope": "genus",
+    "researchTaxon": "Cercocarpus",
     "nativeRange": null,
     "habitat": null,
     "flowering": "inconspicuous",
@@ -39441,6 +39485,7 @@
   },
   "chrysothamnus": {
     "researchScope": "genus",
+    "researchTaxon": "Chrysothamnus",
     "nativeRange": "Western North America (both principal rabbitbrushes are widespread western rangeland shrubs). Native to Colorado: rubber rabbitbrush (Ericameria nauseosa, listed by CSU as Chrysothamnus nauseosus) occurs from the Plains to the Foothills and Upper Sonoran zones.",
     "habitat": null,
     "flowering": "showy",
@@ -39919,6 +39964,7 @@
   },
   "ephedra": {
     "researchScope": "genus",
+    "researchTaxon": "Ephedra",
     "nativeRange": null,
     "habitat": null,
     "flowering": "none",
@@ -41457,6 +41503,7 @@
   },
   "juniperus": {
     "researchScope": "genus",
+    "researchTaxon": "Juniperus",
     "nativeRange": "Northern Hemisphere (North America, Asia, Europe), from the Arctic south to tropical Africa (NCSU genus page). Several species are native to Colorado, e.g. common juniper (J. communis) in the Foothills-Subalpine zones (CSU 7.422).",
     "habitat": null,
     "flowering": "none",
@@ -42755,6 +42802,7 @@
   },
   "philadelphus": {
     "researchScope": "genus",
+    "researchTaxon": "Philadelphus",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -45849,6 +45897,7 @@
   },
   "yucca": {
     "researchScope": "genus",
+    "researchTaxon": "Yucca",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -46137,6 +46186,7 @@
   },
   "abronia": {
     "researchScope": "genus",
+    "researchTaxon": "Abronia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -47427,6 +47477,7 @@
   },
   "cleome": {
     "researchScope": "genus",
+    "researchTaxon": "Cleome",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -47855,6 +47906,7 @@
   },
   "cosmos": {
     "researchScope": "genus",
+    "researchTaxon": "Cosmos",
     "nativeRange": "North and South America, including Mexico (NCSU genus page: 'native to North and South America').",
     "habitat": null,
     "flowering": "showy",
@@ -49593,6 +49645,7 @@
   },
   "gilia-ipomopsis": {
     "researchScope": "genus",
+    "researchTaxon": "Gilia/Ipomopsis",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -51484,6 +51537,7 @@
   },
   "machaeranthera": {
     "researchScope": "genus",
+    "researchTaxon": "Machaeranthera",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -51795,6 +51849,7 @@
   },
   "mentzelia": {
     "researchScope": "genus",
+    "researchTaxon": "Mentzelia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -52428,6 +52483,7 @@
   },
   "oenothera-annual-biennial": {
     "researchScope": "genus",
+    "researchTaxon": "Oenothera",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -54623,6 +54679,7 @@
   },
   "talinum": {
     "researchScope": "genus",
+    "researchTaxon": "Talinum",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -54702,6 +54759,7 @@
   },
   "thelesperma": {
     "researchScope": "genus",
+    "researchTaxon": "Thelesperma",
     "nativeRange": null,
     "habitat": null,
     "flowering": null,

@@ -1,6 +1,7 @@
 {
   "chrysothamnus": {
     "researchScope": "genus",
+    "researchTaxon": "Chrysothamnus",
     "nativeRange": "Western North America (both principal rabbitbrushes are widespread western rangeland shrubs). Native to Colorado: rubber rabbitbrush (Ericameria nauseosa, listed by CSU as Chrysothamnus nauseosus) occurs from the Plains to the Foothills and Upper Sonoran zones.",
     "habitat": null,
     "flowering": "showy",
@@ -101,6 +102,7 @@
   },
   "ephedra": {
     "researchScope": "genus",
+    "researchTaxon": "Ephedra",
     "nativeRange": null,
     "habitat": null,
     "flowering": "none",
@@ -184,6 +186,7 @@
   },
   "juniperus": {
     "researchScope": "genus",
+    "researchTaxon": "Juniperus",
     "nativeRange": "Northern Hemisphere (North America, Asia, Europe), from the Arctic south to tropical Africa (NCSU genus page). Several species are native to Colorado, e.g. common juniper (J. communis) in the Foothills-Subalpine zones (CSU 7.422).",
     "habitat": null,
     "flowering": "none",
@@ -373,6 +376,7 @@
   },
   "philadelphus": {
     "researchScope": "genus",
+    "researchTaxon": "Philadelphus",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -455,6 +459,7 @@
   },
   "yucca": {
     "researchScope": "genus",
+    "researchTaxon": "Yucca",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -639,6 +644,7 @@
   },
   "cosmos": {
     "researchScope": "genus",
+    "researchTaxon": "Cosmos",
     "nativeRange": "North and South America, including Mexico (NCSU genus page: 'native to North and South America').",
     "habitat": null,
     "flowering": "showy",

@@ -1,0 +1,2411 @@
+{
+ "caragana": {
+  "decision": "genus",
+  "bookName": "Caragana",
+  "newBotanical": "Caragana",
+  "nameVotes": {
+   "powo": "Caragana",
+   "wfo": "Caragana",
+   "usda": "Caragana",
+   "itis": "Caragana",
+   "gbif": "Caragana",
+   "seinet": "Caragana"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Shrub",
+  "sizes": null,
+  "invasive": "Aggressive",
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Ackerfield's Colorado checklist (SoRo clid 4172) lists only C. arborescens and C. aurantiaca, both marked non-native; all Caragana is Asian."
+   }
+  ],
+  "rationale": "Caragana has no Colorado native or borderline species: the Ackerfield-based Colorado checklist lists only two introduced species. The genus name is accepted by all 6 sources, so it stays Caragana.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Caragana&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=7884007&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:21935-1",
+   "https://list.worldfloraonline.org/wfo-4000006638",
+   "https://plants.usda.gov/plant-profile/CARAG",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=26528",
+   "https://www.gbif.org/species/7884007",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Caragana"
+  ]
+ },
+ "gypsophila": {
+  "decision": "genus",
+  "bookName": "Gypsophila",
+  "newBotanical": "Gypsophila",
+  "nameVotes": {
+   "powo": "Gypsophila",
+   "wfo": "Gypsophila",
+   "usda": "Gypsophila",
+   "itis": "Gypsophila",
+   "gbif": "Gypsophila",
+   "seinet": "Gypsophila"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": "CO Watch List",
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist lists G. elegans, G. paniculata and G. scorzonerifolia, all non-native; Gleason & Cronquist/FNA (trait record) say none is native to North America."
+   }
+  ],
+  "rationale": "No Colorado native or borderline Gypsophila exists; the Colorado checklist marks every species non-native. All 6 sources accept Gypsophila. G. paniculata remains on the Colorado Watch List per the existing status note.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Gypsophila&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=3085251&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:6285-1",
+   "https://list.worldfloraonline.org/wfo-4000016600",
+   "https://plants.usda.gov/plant-profile/GYPSO",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=20289",
+   "https://www.gbif.org/species/3085251",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Gypsophila"
+  ]
+ },
+ "centaurea": {
+  "decision": "genus",
+  "bookName": "Centaurea",
+  "newBotanical": "Centaurea",
+  "nameVotes": {
+   "powo": "Centaurea",
+   "wfo": "Centaurea",
+   "usda": "Centaurea",
+   "itis": "Centaurea",
+   "gbif": "Centaurea",
+   "seinet": "Centaurea"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": "Genus has listed spp.",
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist lists 9 Centaurea taxa (cyanus, diffusa, jacea, macrocephala, montana, solstitialis, stoebe subsp. micranthos, virgata, plus Acroptilon repens via synonymy), all non-native. Plectocephalus (C. americana) returns nothing for Colorado. GBIF Colorado herbarium records are all introduced species."
+   }
+  ],
+  "rationale": "Centaurea has no Colorado native or borderline species; every Colorado taxon is introduced and several are List A/B weeds. All 6 sources accept Centaurea.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Centaurea&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Plectocephalus&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=3127469&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330045-2",
+   "https://list.worldfloraonline.org/wfo-4000007161",
+   "https://plants.usda.gov/plant-profile/CENTA",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=36950",
+   "https://www.gbif.org/species/3127469",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Centaurea"
+  ]
+ },
+ "linaria": {
+  "decision": "genus",
+  "bookName": "Linaria",
+  "newBotanical": "Linaria",
+  "nameVotes": {
+   "powo": "Linaria",
+   "wfo": "Linaria",
+   "usda": "Linaria",
+   "itis": "Linaria",
+   "gbif": "Linaria",
+   "seinet": "Linaria"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": "Genus has listed spp.",
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "Nuttallanthus texanus (syn. Linaria texana, L. canadensis var. texana)",
+    "status": "native (Ackerfield checklist lists it as Linaria canadensis var. texana)",
+    "why": "By the 6-source rule this native is NOT a Linaria: WFO, ITIS, GBIF and SEINet accept Nuttallanthus texanus; only POWO keeps Linaria texana (USDA unavailable, API HTTP 500). It is also a small annual, unlike the perennial toadflaxes the entry means."
+   }
+  ],
+  "rationale": "Colorado's only native 'toadflax' is accepted as Nuttallanthus texanus by 4 of 5 answering sources, so Linaria itself has no Colorado native; the Colorado Linaria (vulgaris, dalmatica) are introduced List B weeds. Keep the genus Linaria (6 of 6 accept it).",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Linaria&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Nuttallanthus&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Nuttallanthus%20texanus",
+   "https://list.worldfloraonline.org/wfo-0001239143",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=503971",
+   "https://www.gbif.org/species/3172129",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:279678-2",
+   "https://www.gbif.org/occurrence/search?taxon_key=3172168&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325776-2",
+   "https://list.worldfloraonline.org/wfo-4000021818",
+   "https://plants.usda.gov/plant-profile/LINAR",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=33210",
+   "https://www.gbif.org/species/3172168",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Linaria"
+  ],
+  "nameVotesNote": "Genus votes from name_review.json. Species check for the one native: Linaria texana -> Nuttallanthus texanus in WFO, ITIS, GBIF, SEINet (4); Linaria texana in POWO (1); USDA no answer."
+ },
+ "cytisus": {
+  "decision": "genus",
+  "bookName": "Cytisus",
+  "newBotanical": "Cytisus",
+  "nameVotes": {
+   "powo": "Cytisus",
+   "wfo": "Cytisus",
+   "usda": "Cytisus",
+   "itis": "Cytisus",
+   "gbif": "Cytisus",
+   "seinet": "Cytisus"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Shrub",
+  "sizes": null,
+  "invasive": "Genus has listed spp.",
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Cytisus taxa; the genus is Eurasian/North African (trait record, RHS/WPSM)."
+   }
+  ],
+  "rationale": "No Colorado native Cytisus exists. All 6 sources accept Cytisus.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Cytisus&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=8089532&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60455196-2",
+   "https://list.worldfloraonline.org/wfo-4000010595",
+   "https://plants.usda.gov/plant-profile/CYTIS",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=500235",
+   "https://www.gbif.org/species/8089532",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Cytisus"
+  ]
+ },
+ "hemerocallis": {
+  "decision": "genus",
+  "bookName": "Hemerocallis",
+  "newBotanical": "Hemerocallis",
+  "nameVotes": {
+   "powo": "Hemerocallis",
+   "wfo": "Hemerocallis",
+   "usda": "Hemerocallis",
+   "itis": "Hemerocallis",
+   "gbif": "Hemerocallis",
+   "seinet": "Hemerocallis"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": "Some spp. aggressive",
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist lists only H. fulva, marked non-native; the genus is Eurasian (FNA via trait record)."
+   }
+  ],
+  "rationale": "No Colorado native Hemerocallis exists. All 6 sources accept Hemerocallis.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Hemerocallis&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=9557223&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:24324-1",
+   "https://list.worldfloraonline.org/wfo-4000017336",
+   "https://plants.usda.gov/plant-profile/HEMER",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42942",
+   "https://www.gbif.org/species/9557223",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Hemerocallis"
+  ]
+ },
+ "origanum": {
+  "decision": "genus",
+  "bookName": "Origanum",
+  "newBotanical": "Origanum",
+  "nameVotes": {
+   "powo": "Origanum",
+   "wfo": "Origanum",
+   "usda": "Origanum",
+   "itis": "Origanum",
+   "gbif": "Origanum",
+   "seinet": "Origanum"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": "Some spp. aggressive",
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Origanum; the genus is Macaronesian/Mediterranean to central Asian (NCSU via trait record). GBIF Colorado specimens are garden plants."
+   }
+  ],
+  "rationale": "No Colorado native Origanum exists. All 6 sources accept Origanum.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Origanum&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=2926611&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:21080-1",
+   "https://list.worldfloraonline.org/wfo-4000027145",
+   "https://plants.usda.gov/plant-profile/ORIGA",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=32630",
+   "https://www.gbif.org/species/2926611",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Origanum"
+  ]
+ },
+ "calamintha": {
+  "decision": "genus",
+  "bookName": "Calamintha",
+  "newBotanical": "Clinopodium",
+  "nameVotes": {
+   "powo": "Clinopodium",
+   "wfo": "Clinopodium",
+   "usda": "Calamintha",
+   "itis": "Clinopodium",
+   "gbif": "Clinopodium",
+   "seinet": "Calamintha"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": "Book name: Calamintha",
+  "candidates": [
+   {
+    "name": "Clinopodium vulgare",
+    "status": "non-native in Colorado (Ackerfield checklist)",
+    "why": "The only Clinopodium on the Colorado checklist is marked non-native, so there is no native candidate."
+   }
+  ],
+  "rationale": "Calamintha is accepted as Clinopodium by 4 of 6 sources (POWO, WFO, ITIS, GBIF; USDA and SEINet keep Calamintha), so the modernized genus is Clinopodium, as the data already has it. No Clinopodium is native to Colorado: Ackerfield's checklist marks C. vulgare non-native.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Clinopodium&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Calamintha&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=2926907&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30008690-2",
+   "https://list.worldfloraonline.org/wfo-4000008626",
+   "https://plants.usda.gov/plant-profile/CALAM4",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=500207",
+   "https://www.gbif.org/species/2926907",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Calamintha"
+  ]
+ },
+ "crambe": {
+  "decision": "genus",
+  "bookName": "Crambe",
+  "newBotanical": "Crambe",
+  "nameVotes": {
+   "powo": "Crambe",
+   "wfo": "Crambe",
+   "usda": "Crambe",
+   "itis": "Crambe",
+   "gbif": "Crambe",
+   "seinet": "Crambe"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Crambe; the genus is Eurasian."
+   }
+  ],
+  "rationale": "No Colorado native Crambe exists. All 6 sources accept Crambe.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Crambe&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=3041334&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:12477-1",
+   "https://list.worldfloraonline.org/wfo-4000009551",
+   "https://plants.usda.gov/plant-profile/CRAMB",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=23107",
+   "https://www.gbif.org/species/3041334",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Crambe"
+  ]
+ },
+ "dictamnus": {
+  "decision": "genus",
+  "bookName": "Dictamnus",
+  "newBotanical": "Dictamnus",
+  "nameVotes": {
+   "powo": "Dictamnus",
+   "wfo": "Dictamnus",
+   "usda": "Dictamnus",
+   "itis": "Dictamnus",
+   "gbif": "Dictamnus",
+   "seinet": "Dictamnus"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Dictamnus; native SW Europe to E Asia (RHS via trait record)."
+   }
+  ],
+  "rationale": "No Colorado native Dictamnus exists. All 6 sources accept Dictamnus.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Dictamnus&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=3190395&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:35678-1",
+   "https://list.worldfloraonline.org/wfo-4000011558",
+   "https://plants.usda.gov/plant-profile/DICTA",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=500242",
+   "https://www.gbif.org/species/3190395",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Dictamnus"
+  ]
+ },
+ "eryngium": {
+  "decision": "genus",
+  "bookName": "Eryngium",
+  "newBotanical": "Eryngium",
+  "nameVotes": {
+   "powo": "Eryngium",
+   "wfo": "Eryngium",
+   "usda": "Eryngium",
+   "itis": "Eryngium",
+   "gbif": "Eryngium",
+   "seinet": "Eryngium"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist lists only E. planum, marked non-native. GBIF Colorado herbarium records (E. planum, E. yuccifolium, E. giganteum, E. bourgatii etc.) are garden plants; the E. yuccifolium specimens are all from Denver Botanic Gardens beds."
+   }
+  ],
+  "rationale": "No Colorado native or borderline Eryngium was found: the Ackerfield checklist has only introduced E. planum, and plains species of neighbouring states appear in Colorado only as Denver Botanic Gardens cultivated specimens. All 6 sources accept Eryngium.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Eryngium&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=3034387&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30001853-2",
+   "https://list.worldfloraonline.org/wfo-4000013959",
+   "https://plants.usda.gov/plant-profile/ERYNG",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=29479",
+   "https://www.gbif.org/species/3034387",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Eryngium"
+  ]
+ },
+ "iberis": {
+  "decision": "genus",
+  "bookName": "Iberis",
+  "newBotanical": "Iberis",
+  "nameVotes": {
+   "powo": "Iberis",
+   "wfo": "Iberis",
+   "usda": "Iberis",
+   "itis": "Iberis",
+   "gbif": "Iberis",
+   "seinet": "Iberis"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist lists only I. amara, marked non-native; genus is Old World."
+   }
+  ],
+  "rationale": "No Colorado native Iberis exists. All 6 sources accept Iberis.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Iberis&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=5377149&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30024607-2",
+   "https://list.worldfloraonline.org/wfo-4000018920",
+   "https://plants.usda.gov/plant-profile/IBERI",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=23143",
+   "https://www.gbif.org/species/5377149",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Iberis"
+  ]
+ },
+ "kniphofia": {
+  "decision": "genus",
+  "bookName": "Kniphofia",
+  "newBotanical": "Kniphofia",
+  "nameVotes": {
+   "powo": "Kniphofia",
+   "wfo": "Kniphofia",
+   "usda": "Kniphofia",
+   "itis": "Kniphofia",
+   "gbif": null,
+   "seinet": "Kniphofia"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Kniphofia; the genus is African (NCSU via trait record)."
+   }
+  ],
+  "rationale": "No Colorado native Kniphofia exists. 5 of 5 answering sources accept Kniphofia.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Kniphofia&showauthors=0&searchsynonyms=1",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331220-2",
+   "https://list.worldfloraonline.org/wfo-4000020094",
+   "https://plants.usda.gov/plant-profile/KNIPH",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=500358",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Kniphofia"
+  ],
+  "nameVotesNote": "GBIF gave no genus match in the earlier run, so 5 of 5 answering sources accept Kniphofia."
+ },
+ "nepeta": {
+  "decision": "genus",
+  "bookName": "Nepeta",
+  "newBotanical": "Nepeta",
+  "nameVotes": {
+   "powo": "Nepeta",
+   "wfo": "Nepeta",
+   "usda": "Nepeta",
+   "itis": "Nepeta",
+   "gbif": "Nepeta",
+   "seinet": "Nepeta"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist lists N. cataria and N. racemosa (plus Glechoma via synonymy), all non-native; genus is Eurasian/African."
+   }
+  ],
+  "rationale": "No Colorado native Nepeta exists. All 6 sources accept Nepeta.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Nepeta&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=2927325&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328179-2",
+   "https://list.worldfloraonline.org/wfo-4000025901",
+   "https://plants.usda.gov/plant-profile/NEPET",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=32622",
+   "https://www.gbif.org/species/2927325",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Nepeta"
+  ]
+ },
+ "paeonia": {
+  "decision": "genus",
+  "bookName": "Paeonia",
+  "newBotanical": "Paeonia",
+  "nameVotes": {
+   "powo": "Paeonia",
+   "wfo": "Paeonia",
+   "usda": "Paeonia",
+   "itis": "Paeonia",
+   "gbif": "Paeonia",
+   "seinet": "Paeonia"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Paeonia. The two North American species are far-western (NCSU via trait record); GBIF Colorado specimens (P. lactiflora, P. suffruticosa, P. tenuifolia, etc.) are garden species."
+   }
+  ],
+  "rationale": "No Colorado native or borderline Paeonia exists. All 6 sources accept Paeonia.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Paeonia&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=3083483&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:329475-2",
+   "https://list.worldfloraonline.org/wfo-4000027742",
+   "https://plants.usda.gov/plant-profile/PAEON",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=18794",
+   "https://www.gbif.org/species/3083483",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Paeonia"
+  ]
+ },
+ "ruellia": {
+  "decision": "genus",
+  "bookName": "Ruellia",
+  "newBotanical": "Ruellia",
+  "nameVotes": {
+   "powo": "Ruellia",
+   "wfo": "Ruellia",
+   "usda": "Ruellia",
+   "itis": "Ruellia",
+   "gbif": "Ruellia",
+   "seinet": "Ruellia"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "Ruellia humilis",
+    "status": "not native to Colorado",
+    "why": "Not on the Colorado checklist. All 5 Colorado herbarium specimens in GBIF come from Denver (4 are Denver Botanic Gardens garden beds); its native range reaches eastern Kansas (trait record, Gleason & Cronquist)."
+   }
+  ],
+  "rationale": "No Colorado native or borderline Ruellia was found: the Ackerfield checklist has none, and the only Colorado specimens of the nearest native (R. humilis) are cultivated plants at Denver Botanic Gardens. All 6 sources accept Ruellia.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Ruellia&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=3171840&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326011-2",
+   "https://list.worldfloraonline.org/wfo-4000033594",
+   "https://plants.usda.gov/plant-profile/RUELL",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=34371",
+   "https://www.gbif.org/species/3171840",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Ruellia"
+  ]
+ },
+ "colchicum": {
+  "decision": "genus",
+  "bookName": "Colchicum",
+  "newBotanical": "Colchicum",
+  "nameVotes": {
+   "powo": "Colchicum",
+   "wfo": "Colchicum",
+   "usda": "Colchicum",
+   "itis": "Colchicum",
+   "gbif": "Colchicum",
+   "seinet": "Colchicum"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Bulb",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Colchicum; genus is Eurasian/N African (NCSU via trait record)."
+   }
+  ],
+  "rationale": "No Colorado native Colchicum exists. All 6 sources accept Colchicum.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Colchicum&showauthors=0&searchsynonyms=1",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:24150-1",
+   "https://list.worldfloraonline.org/wfo-4000008882",
+   "https://plants.usda.gov/plant-profile/COLCH",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42906",
+   "https://www.gbif.org/species/2739608",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Colchicum"
+  ]
+ },
+ "sternbergia": {
+  "decision": "genus",
+  "bookName": "Sternbergia",
+  "newBotanical": "Sternbergia",
+  "nameVotes": {
+   "powo": "Sternbergia",
+   "wfo": "Sternbergia",
+   "usda": "Sternbergia",
+   "itis": "Sternbergia",
+   "gbif": null,
+   "seinet": "Sternbergia"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Bulb",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Sternbergia; genus is Mediterranean/Middle Eastern (PBS via trait record)."
+   }
+  ],
+  "rationale": "No Colorado native Sternbergia exists. 5 of 5 answering sources accept Sternbergia.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Sternbergia&showauthors=0&searchsynonyms=1",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330296-2",
+   "https://list.worldfloraonline.org/wfo-4000036649",
+   "https://plants.usda.gov/plant-profile/STERN",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=500867",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Sternbergia"
+  ],
+  "nameVotesNote": "GBIF gave no genus match in the earlier run, so 5 of 5 answering sources accept Sternbergia."
+ },
+ "chamaecytisus": {
+  "decision": "genus",
+  "bookName": "Chamaecytisus",
+  "newBotanical": "Chamaecytisus",
+  "nameVotes": {
+   "powo": "Chamaecytisus",
+   "wfo": "Chamaecytisus",
+   "usda": "Chamaecytisus",
+   "itis": "Chamaecytisus",
+   "gbif": "Chamaecytisus",
+   "seinet": "Chamaecytisus"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Shrub",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Chamaecytisus; genus is European."
+   }
+  ],
+  "rationale": "No Colorado native Chamaecytisus exists. All 6 sources accept Chamaecytisus (RHS lumps it into Cytisus, but none of the 6 voting sources does).",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Chamaecytisus&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=8090366&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:21983-1",
+   "https://list.worldfloraonline.org/wfo-4000007587",
+   "https://plants.usda.gov/plant-profile/CHAMA20",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=819605",
+   "https://www.gbif.org/species/8090366",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Chamaecytisus"
+  ]
+ },
+ "hyssopus": {
+  "decision": "genus",
+  "bookName": "Hyssopus",
+  "newBotanical": "Hyssopus",
+  "nameVotes": {
+   "powo": "Dracocephalum",
+   "wfo": "Hyssopus",
+   "usda": "Hyssopus",
+   "itis": "Hyssopus",
+   "gbif": "Hyssopus",
+   "seinet": "Hyssopus"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Shrub",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "Dracocephalum parviflorum",
+    "status": "native (Ackerfield checklist)",
+    "why": "Relevant only if Hyssopus were sunk into Dracocephalum, which only POWO does; by the majority rule Hyssopus stays a separate genus with no Colorado native. (The checklist's synonym search also returns Agastache foeniculum, an unrelated genus.)"
+   }
+  ],
+  "rationale": "Hyssopus is accepted by 5 of 6 sources (only POWO places it in Dracocephalum), so the genus stays Hyssopus. Hyssopus is Old World and has no Colorado native.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Hyssopus&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Dracocephalum&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=2926805&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331573-2",
+   "https://list.worldfloraonline.org/wfo-4000018903",
+   "https://plants.usda.gov/plant-profile/HYSSO",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=32535",
+   "https://www.gbif.org/species/2926805",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Hyssopus"
+  ]
+ },
+ "diascia": {
+  "decision": "genus",
+  "bookName": "Diascia",
+  "newBotanical": "Diascia",
+  "nameVotes": {
+   "powo": "Diascia",
+   "wfo": "Diascia",
+   "usda": null,
+   "itis": null,
+   "gbif": "Diascia",
+   "seinet": "Diascia"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Annual/Biennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Diascia; genus is southern African."
+   }
+  ],
+  "rationale": "No Colorado native Diascia exists. 4 of 4 answering sources accept Diascia.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Diascia&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=3233414&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:37587-1",
+   "https://list.worldfloraonline.org/wfo-4000011338",
+   "https://www.gbif.org/species/3233414",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Diascia"
+  ],
+  "nameVotesNote": "USDA and ITIS had no record of the genus in the earlier run, so 4 of 4 answering sources accept Diascia."
+ },
+ "glaucium": {
+  "decision": "genus",
+  "bookName": "Glaucium",
+  "newBotanical": "Glaucium",
+  "nameVotes": {
+   "powo": "Glaucium",
+   "wfo": "Glaucium",
+   "usda": "Glaucium",
+   "itis": "Glaucium",
+   "gbif": "Glaucium",
+   "seinet": "Glaucium"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Annual/Biennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist lists G. corniculatum and G. flavum, both non-native."
+   }
+  ],
+  "rationale": "No Colorado native Glaucium exists. All 6 sources accept Glaucium.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Glaucium&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=2888419&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:31676-1",
+   "https://list.worldfloraonline.org/wfo-4000015710",
+   "https://plants.usda.gov/plant-profile/GLAUC",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=500296",
+   "https://www.gbif.org/species/2888419",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Glaucium"
+  ]
+ },
+ "layia": {
+  "decision": "genus",
+  "bookName": "Layia",
+  "newBotanical": "Layia",
+  "nameVotes": {
+   "powo": "Layia",
+   "wfo": "Layia",
+   "usda": "Layia",
+   "itis": "Layia",
+   "gbif": "Layia",
+   "seinet": "Layia"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Annual/Biennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Layia. GBIF has 3 Colorado specimens: one labelled 'Cultivated' (Boulder, COLO), one 1987 roadside record of the Californian L. chrysanthemoides (Las Animas Co.), and an 1853 Parry sheet whose label is hard to read."
+   }
+  ],
+  "rationale": "Layia is a western (mainly Californian) genus with no Colorado native recognised by the Ackerfield checklist; the few Colorado specimens are cultivated or stray records. All 6 sources accept Layia.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Layia&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=3110054&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331703-2",
+   "https://list.worldfloraonline.org/wfo-4000020799",
+   "https://plants.usda.gov/plant-profile/LAYIA",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=37855",
+   "https://www.gbif.org/species/3110054",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Layia"
+  ]
+ },
+ "nigella": {
+  "decision": "genus",
+  "bookName": "Nigella",
+  "newBotanical": "Nigella",
+  "nameVotes": {
+   "powo": "Nigella",
+   "wfo": "Nigella",
+   "usda": "Nigella",
+   "itis": "Nigella",
+   "gbif": "Nigella",
+   "seinet": "Nigella"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Annual/Biennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Nigella; genus is Mediterranean/W Asian."
+   }
+  ],
+  "rationale": "No Colorado native Nigella exists. All 6 sources accept Nigella.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Nigella&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=3033657&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:33199-1",
+   "https://list.worldfloraonline.org/wfo-4000026121",
+   "https://plants.usda.gov/plant-profile/NIGEL",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=18792",
+   "https://www.gbif.org/species/3033657",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Nigella"
+  ]
+ },
+ "thymus-perennial": {
+  "decision": "genus",
+  "bookName": "Thymus",
+  "newBotanical": "Thymus",
+  "nameVotes": {
+   "powo": "Thymus",
+   "wfo": "Thymus",
+   "usda": "Thymus",
+   "itis": "Thymus",
+   "gbif": "Thymus",
+   "seinet": "Thymus"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Thymus; NCSU's naturalized-state list does not include Colorado (trait record)."
+   }
+  ],
+  "rationale": "No Colorado native Thymus exists. All 6 sources accept Thymus. Same genus decision as thymus-shrub; the two entries overlap and could be merged.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Thymus&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=2926960&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30002942-2",
+   "https://list.worldfloraonline.org/wfo-4000038335",
+   "https://plants.usda.gov/plant-profile/THYMU",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=32820",
+   "https://www.gbif.org/species/2926960",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Thymus"
+  ]
+ },
+ "thymus-shrub": {
+  "decision": "genus",
+  "bookName": "Thymus",
+  "newBotanical": "Thymus",
+  "nameVotes": {
+   "powo": "Thymus",
+   "wfo": "Thymus",
+   "usda": "Thymus",
+   "itis": "Thymus",
+   "gbif": "Thymus",
+   "seinet": "Thymus"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Shrub",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Thymus."
+   }
+  ],
+  "rationale": "No Colorado native Thymus exists. All 6 sources accept Thymus. Same genus decision as thymus-perennial; the two entries overlap and could be merged.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Thymus&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=2926960&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30002942-2",
+   "https://list.worldfloraonline.org/wfo-4000038335",
+   "https://plants.usda.gov/plant-profile/THYMU",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=32820",
+   "https://www.gbif.org/species/2926960",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Thymus"
+  ]
+ },
+ "perovskia": {
+  "decision": "genus",
+  "bookName": "Perovskia",
+  "newBotanical": "Perovskia",
+  "nameVotes": {
+   "powo": "Salvia",
+   "wfo": "Salvia",
+   "usda": "Perovskia",
+   "itis": "Perovskia",
+   "gbif": "Salvia",
+   "seinet": "Perovskia"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Shrub",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "none found",
+    "status": "no Colorado native",
+    "why": "Colorado checklist returns no Perovskia. (Even if sunk into Salvia, Russian sage is a central Asian species.)"
+   }
+  ],
+  "rationale": "Russian sage has no Colorado native. The genus vote is a 3-3 tie, which the owner's rule breaks in favour of SEINet, so the name stays Perovskia. The species-level check of P. atriplicifolia leans 3-2 toward Salvia yangii with USDA unavailable, so revisit this when the USDA API is back.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Perovskia&showauthors=0&searchsynonyms=1",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77161669-1",
+   "https://list.worldfloraonline.org/wfo-0001427364",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=832843",
+   "https://www.gbif.org/species/10801424",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Perovskia%20atriplicifolia",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30000096-2",
+   "https://list.worldfloraonline.org/wfo-4000033888",
+   "https://plants.usda.gov/plant-profile/PEROV",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=825868",
+   "https://www.gbif.org/species/2926981",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Perovskia"
+  ],
+  "nameVotesNote": "Genus tie 3-3: Salvia (POWO, WFO, GBIF) vs Perovskia (USDA, ITIS, SEINet); tie goes to SEINet = Perovskia. Species re-check of P. atriplicifolia in this run: Salvia yangii in POWO, WFO, GBIF; Perovskia atriplicifolia in ITIS, SEINet; USDA unavailable (API HTTP 500)."
+ },
+ "salvia-perennial": {
+  "decision": "species",
+  "bookName": "Salvia",
+  "newBotanical": "Salvia azurea",
+  "nameVotes": {
+   "powo": "Salvia azurea",
+   "wfo": "Salvia azurea",
+   "usda": null,
+   "itis": "Salvia azurea",
+   "gbif": "Salvia azurea",
+   "seinet": "Salvia azurea"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "pitcher sage",
+  "coNative": "Borderline",
+  "coRange": "eastern plains edge of range: wild specimens from sandy plains near Eads (Kiowa Co., 1949) and sandy fields in Washington Co. (1960), plus 1860s 'Rocky Mountains, Plains' collections; also locally established escapes near Boulder (GBIF). Ackerfield's checklist marks var. grandiflora non-native; CoNPS and Wild Ones Front Range treat it as a Colorado native.",
+  "category": "Perennial",
+  "sizes": {
+   "matureHeight": "3–5 ft",
+   "matureWidth": "2–4 ft",
+   "heightMinIn": 36,
+   "heightMaxIn": 60,
+   "widthMinIn": 24,
+   "widthMaxIn": 48,
+   "sizeNote": "Clumping prairie perennial; stems can flop under the flower spikes (NCSU)",
+   "sourceUrls": [
+    "https://plants.ces.ncsu.edu/plants/salvia-azurea/",
+    "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Salvia-azurea-var-grandiflora-full-page-Reduced-File-Size.pdf"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Salvia). Pitcher sage is a borderline Colorado native: old wild records from the eastern plains, but Ackerfield's Flora of Colorado checklist treats var. grandiflora as non-native. Low water once established; cut back by half in late spring to reduce flopping. Mediterranean sage (S. aethiopis), a different species, is CO List A.",
+  "candidates": [
+   {
+    "name": "Salvia reflexa",
+    "status": "native (Ackerfield checklist)",
+    "why": "An annual, so the wrong kind of plant for this perennial entry."
+   },
+   {
+    "name": "Salvia dorrii, S. officinalis, S. lavandulifolia, S. sclarea, S. aethiopis",
+    "status": "not native / already have their own entries",
+    "why": "S. dorrii is not on the Colorado checklist; the rest are non-native, and all already have entries."
+   }
+  ],
+  "rationale": "No true-native perennial sage exists in Colorado, so the best borderline native takes the title. Pitcher sage has old wild records on the sandy eastern plains at the edge of its prairie range, while Ackerfield's checklist treats it as non-native, which is exactly the 'records uncertain' case. The Colorado Native Plant Society's Front Range low-water guide (2016) and Wild Ones Front Range list it as a native for Front Range gardens (CoNPS in its 'Low-Water Native Plants' guide; Wild Ones rates its water needs low). Owner check: if Ackerfield's 'non-native' verdict should override, change this to genus-exception.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Salvia&showauthors=0&searchsynonyms=1",
+   "https://www.gbif.org/occurrence/search?taxon_key=8283204&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://conps.org/nativegarden-front-range-4-11-2016",
+   "https://frontrange.wildones.org/salvia-azurea-var-grandiflora-pitcher-sage-blue-sage-forb-native-plant-species-sheet/",
+   "https://plants.ces.ncsu.edu/plants/salvia-azurea/",
+   "https://www.wildflower.org/plants/result.php?id_plant=SAAZ",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:455727-1",
+   "https://list.worldfloraonline.org/wfo-0000300369",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=32699",
+   "https://www.gbif.org/species/8283204",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Salvia%20azurea"
+  ]
+ },
+ "salvia-annual-biennial": {
+  "decision": "genus-exception",
+  "bookName": "Salvia",
+  "newBotanical": "Salvia",
+  "nameVotes": {
+   "powo": "Salvia",
+   "wfo": "Salvia",
+   "usda": "Salvia",
+   "itis": "Salvia",
+   "gbif": "Salvia",
+   "seinet": "Salvia"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Annual/Biennial",
+  "sizes": null,
+  "invasive": "Genus has listed spp.",
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "Salvia reflexa (lanceleaf sage)",
+    "status": "native (Ackerfield checklist); annual",
+    "why": "Same category, but not the kind of plant the entry means: the book means tender ornamental sages grown as annuals, while S. reflexa is a branching annual with small blue flowers (corolla 8-12 mm, Gleason & Cronquist) found in dry fields and flats 'where there is little competition'. Texas A&M says it is proven toxic to cattle, horses and sheep when baled in hay. No garden or nursery use was found."
+   }
+  ],
+  "rationale": "The only native annual sage, Salvia reflexa, is a small-flowered plant of dry, sparsely vegetated ground with no ornamental use, and is toxic to livestock in hay. It does not fit an entry for showy tender sages grown as annuals, so keep the genus (reason: the native is a different kind of plant from what the entry means; it was not assessed as a listed weed). This is a judgment call for the owner: S. reflexa is a true dry-plains native, and it would be the title if a plain native annual is acceptable.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Salvia&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Salvia%20reflexa&clid=4172",
+   "https://www.wildflower.org/plants/result.php?id_plant=SARE3",
+   "https://rangeplants.tamu.edu/plant/lanceleaf-salvia/",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30000096-2",
+   "https://list.worldfloraonline.org/wfo-4000033888",
+   "https://plants.usda.gov/plant-profile/SALVI",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=32680",
+   "https://www.gbif.org/species/2926981",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Salvia"
+  ]
+ },
+ "stachys": {
+  "decision": "genus-exception",
+  "bookName": "Stachys",
+  "newBotanical": "Stachys",
+  "nameVotes": {
+   "powo": "Stachys",
+   "wfo": "Stachys",
+   "usda": "Stachys",
+   "itis": "Stachys",
+   "gbif": "Stachys",
+   "seinet": "Stachys"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": "Some spp. aggressive",
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "Stachys pilosa (syn. S. palustris var. pilosa), hairy hedgenettle",
+    "status": "native (Ackerfield checklist, as S. palustris var. pilosa)",
+    "why": "Wetland plant: SoRo page gives wetland indicator FACW and 'prefers a moist or wet sandy habitat'. It is the only native Stachys in Colorado."
+   }
+  ],
+  "rationale": "Colorado's only native Stachys is the moist-site hairy hedgenettle, so keep the genus (reason: every native is wetland-only). All 6 sources accept Stachys, and all 6 accept the name Stachys pilosa.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Stachys&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Stachys%20pilosa&clid=4172",
+   "https://www.gbif.org/species/2927278",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325931-2",
+   "https://list.worldfloraonline.org/wfo-4000036243",
+   "https://plants.usda.gov/plant-profile/STACH",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=32310",
+   "https://www.gbif.org/species/2927228",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Stachys"
+  ]
+ },
+ "papaver-perennial": {
+  "decision": "genus-exception",
+  "bookName": "Papaver",
+  "newBotanical": "Papaver",
+  "nameVotes": {
+   "powo": "Papaver",
+   "wfo": "Papaver",
+   "usda": "Papaver",
+   "itis": "Papaver",
+   "gbif": "Papaver",
+   "seinet": "Papaver"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "Papaver radicatum subsp. kluanense (alpine poppy)",
+    "status": "native, rare (Ackerfield checklist)",
+    "why": "Alpine only: Colorado herbarium specimens (GBIF) run from about 3,600 to 4,230 m on alpine fellfields and scree (Park, Summit, Clear Creek, Gunnison, Costilla counties). Not a plant for a plains/foothills garden. The checklist marks P. nudicaule subsp. americanum, P. orientale and P. somniferum non-native."
+   }
+  ],
+  "rationale": "The only Colorado native poppy is a rare alpine plant of fellfields above about 11,800 ft, so keep the genus (reason: every native is alpine-only). All 6 sources accept Papaver. The paired papaver-annual-biennial entry has no native annual poppy either.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Papaver&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Papaver%20radicatum&clid=4172",
+   "https://www.gbif.org/occurrence/search?taxon_key=8348125&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30000445-2",
+   "https://list.worldfloraonline.org/wfo-4000027914",
+   "https://plants.usda.gov/plant-profile/PAPAV",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=18881",
+   "https://www.gbif.org/species/2888431",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Papaver"
+  ]
+ },
+ "rudbeckia": {
+  "decision": "genus-exception",
+  "bookName": "Rudbeckia",
+  "newBotanical": "Rudbeckia",
+  "nameVotes": {
+   "powo": "Rudbeckia",
+   "wfo": "Rudbeckia",
+   "usda": "Rudbeckia",
+   "itis": "Rudbeckia",
+   "gbif": "Rudbeckia",
+   "seinet": "Rudbeckia"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "Rudbeckia hirta (var. pulcherrima native)",
+    "status": "native (Ackerfield checklist)",
+    "why": "The best fit, but it already has its own entry (rudbeckia-hirta)."
+   },
+   {
+    "name": "Rudbeckia laciniata var. ampla",
+    "status": "native",
+    "why": "Moist-site plant: 'Moist places' (Gleason & Cronquist via SoRo), 50-300 cm tall and colonial (FNA via SoRo). Not suited to a dry garden."
+   },
+   {
+    "name": "Rudbeckia montana",
+    "status": "native",
+    "why": "'Hillside seeps, streams; 2400-2800 m' (FNA via SoRo): moist, montane."
+   },
+   {
+    "name": "Rudbeckia triloba",
+    "status": "non-native in Colorado (checklist)",
+    "why": "Not native; also already has its own entry."
+   }
+  ],
+  "rationale": "The one dry-garden native black-eyed Susan, R. hirta, already has its own entry, and the other natives (R. laciniata var. ampla, R. montana) grow in seeps and moist places. So keep the genus (reason: every suitable native already has its own entry). All 6 sources accept Rudbeckia.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Rudbeckia&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Rudbeckia%20laciniata&clid=4172",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Rudbeckia%20montana&clid=4172",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:329766-2",
+   "https://list.worldfloraonline.org/wfo-4000033584",
+   "https://plants.usda.gov/plant-profile/RUDBE",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=36764",
+   "https://www.gbif.org/species/3114220",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Rudbeckia"
+  ]
+ },
+ "sidalcea": {
+  "decision": "genus-exception",
+  "bookName": "Sidalcea",
+  "newBotanical": "Sidalcea",
+  "nameVotes": {
+   "powo": "Sidalcea",
+   "wfo": "Sidalcea",
+   "usda": "Sidalcea",
+   "itis": "Sidalcea",
+   "gbif": "Sidalcea",
+   "seinet": "Sidalcea"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "Sidalcea neomexicana",
+    "status": "native (Ackerfield checklist)",
+    "why": "'Found in moist soils of wet meadows and along watercourses from 5,000-9,500 ft' (SW Field Guide via SoRo); NPIN gives Soil Moisture: Wet."
+   },
+   {
+    "name": "Sidalcea candida",
+    "status": "native (Ackerfield checklist)",
+    "why": "Moist meadows and streambanks, 6,500-11,000 ft (Colorado Wildbuds)."
+   }
+  ],
+  "rationale": "Both Colorado checkermallows are plants of wet meadows and streambanks, so neither suits a dry, sunny garden; keep the genus (reason: every native is wetland/moist-site only). OWNER_FLAGS already noted the Sidalcea natives are a poor dry-garden fit. All 6 sources accept Sidalcea.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Sidalcea&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Sidalcea%20neomexicana&clid=4172",
+   "https://coloradowildbuds.com/sidalcea-candida.html",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:26066-1",
+   "https://list.worldfloraonline.org/wfo-4000035306",
+   "https://plants.usda.gov/plant-profile/SIDAL",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=21854",
+   "https://www.gbif.org/species/7447889",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Sidalcea"
+  ]
+ },
+ "veronica": {
+  "decision": "genus-exception",
+  "bookName": "Veronica",
+  "newBotanical": "Veronica",
+  "nameVotes": {
+   "powo": "Veronica",
+   "wfo": "Veronica",
+   "usda": "Veronica",
+   "itis": "Veronica",
+   "gbif": "Veronica",
+   "seinet": "Veronica"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "Veronica americana",
+    "status": "native",
+    "why": "'Springs, slow-flowing streams, lake margins, meadows, often rooted in saturated soils' (SW Field Guide via SoRo): wetland."
+   },
+   {
+    "name": "Veronica wormskjoldii",
+    "status": "native",
+    "why": "Colorado specimens (GBIF) mostly 2,900-3,850 m: subalpine-alpine moist meadows."
+   },
+   {
+    "name": "Veronica scutellata",
+    "status": "native",
+    "why": "'Swamps and bogs' (Gleason & Cronquist via SoRo)."
+   },
+   {
+    "name": "Veronica serpyllifolia subsp. humifusa",
+    "status": "native",
+    "why": "'Moist woods and alpine meadows' (Gleason & Cronquist via SoRo)."
+   },
+   {
+    "name": "Veronica peregrina subsp. xalapensis",
+    "status": "native",
+    "why": "A small annual of 'moist places', usually along streams and washes (SoRo)."
+   }
+  ],
+  "rationale": "Every Colorado native speedwell is a wetland, moist-meadow or alpine plant (or a weedy moist-site annual), while the book means the 'shorter and mat-forming' dry-garden speedwells, which are Eurasian. Keep the genus (reason: every native is wetland or alpine). All 6 sources accept Veronica.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Veronica&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Veronica%20americana&clid=4172",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Veronica%20wormskjoldii&clid=4172",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Veronica%20scutellata&clid=4172",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Veronica%20peregrina&clid=4172",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30005997-2",
+   "https://list.worldfloraonline.org/wfo-4000040171",
+   "https://plants.usda.gov/plant-profile/VERON",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=33396",
+   "https://www.gbif.org/species/3172047",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Veronica"
+  ]
+ },
+ "verbena-annual-biennial": {
+  "decision": "genus-exception",
+  "bookName": "Verbena",
+  "newBotanical": "Verbena",
+  "nameVotes": {
+   "powo": "Verbena",
+   "wfo": "Verbena",
+   "usda": "Verbena",
+   "itis": "Verbena",
+   "gbif": "Verbena",
+   "seinet": "Verbena"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Annual/Biennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "Verbena bracteata (prostrate vervain)",
+    "status": "disputed: Ackerfield's Colorado checklist marks it NON-native; Colorado Wildbuds (cited in the trait record) and NPIN/Gleason & Cronquist treat it as native across the US",
+    "why": "A prostrate, hirsute weed of 'prairies, fields, roadsides, and waste places' with tiny flowers (corolla limb 2-3 mm, Gleason & Cronquist via SoRo; Colorado Wildbuds '1/8-inch across'). Not the kind of plant the entry means (bedding verbenas, V. bonariensis)."
+   },
+   {
+    "name": "Verbena stricta, V. hastata, V. macdougalii, V. plicata",
+    "status": "native",
+    "why": "All perennials, so they belong to the separate verbena-perennial entry, not this annual/biennial one. Glandularia bipinnatifida is native but in another genus."
+   }
+  ],
+  "rationale": "The only annual/biennial Verbena in Colorado, V. bracteata, is a weedy prostrate plant with tiny flowers, and its native status is itself disputed (Ackerfield's checklist says non-native). The other natives are perennials for the verbena-perennial entry. Keep the genus (reasons: the native is weedy and a different kind of plant from the ornamental annual verbenas meant). All 6 sources accept Verbena.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Verbena&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Verbena%20bracteata&clid=4172",
+   "https://www.gbif.org/species/2925532",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330551-2",
+   "https://list.worldfloraonline.org/wfo-4000040140",
+   "https://plants.usda.gov/plant-profile/VERBE",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=32070",
+   "https://www.gbif.org/species/2925470",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Verbena"
+  ]
+ },
+ "lonicera-vine": {
+  "decision": "genus-exception",
+  "bookName": "Lonicera",
+  "newBotanical": "Lonicera",
+  "nameVotes": {
+   "powo": "Lonicera",
+   "wfo": "Lonicera",
+   "usda": "Lonicera",
+   "itis": "Lonicera",
+   "gbif": "Lonicera",
+   "seinet": "Lonicera"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Vine",
+  "sizes": null,
+  "invasive": "Some spp. aggressive",
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "Lonicera involucrata (twinberry)",
+    "status": "native (Ackerfield checklist; the only native Lonicera on it)",
+    "why": "A shrub, not a climber, of 'streamsides, moist forests, thickets from 7,500-11,000 ft' (SW Field Guide via SoRo): a different kind of plant and a moist montane one."
+   },
+   {
+    "name": "Lonicera utahensis",
+    "status": "not on the Ackerfield checklist; 4 old Colorado specimens (Larimer, La Plata, Ute Mtns) in GBIF",
+    "why": "A shrub, not a vine, of aspen/subalpine sites."
+   },
+   {
+    "name": "Lonicera ciliosa",
+    "status": "not on the Ackerfield checklist",
+    "why": "The only Colorado specimens (Mineral Co., 1980) say 'found in shrub form near snow stream'; probably misidentified. No native climbing honeysuckle is recognised for Colorado."
+   }
+  ],
+  "rationale": "Colorado has no native climbing honeysuckle; its native Lonicera are moist-site montane shrubs. Keep the genus for this vine entry (reason: the natives are a different kind of plant). All 6 sources accept Lonicera. The separate lonicera-shrub entry is handled elsewhere.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Lonicera&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Lonicera%20involucrata&clid=4172",
+   "https://www.gbif.org/occurrence/search?taxon_key=2888645&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30006074-2",
+   "https://list.worldfloraonline.org/wfo-4000022170",
+   "https://plants.usda.gov/plant-profile/LONIC",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=35281",
+   "https://www.gbif.org/species/2888645",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Lonicera"
+  ]
+ },
+ "armeria": {
+  "decision": "genus-exception",
+  "bookName": "Armeria",
+  "newBotanical": "Armeria",
+  "nameVotes": {
+   "powo": "Armeria",
+   "wfo": "Armeria",
+   "usda": "Armeria",
+   "itis": "Armeria",
+   "gbif": "Armeria",
+   "seinet": "Armeria"
+  },
+  "newCommon": null,
+  "coNative": null,
+  "coRange": null,
+  "category": "Perennial",
+  "sizes": null,
+  "invasive": null,
+  "proposedStatusNotes": null,
+  "candidates": [
+   {
+    "name": "Armeria maritima subsp. sibirica (syn. A. scabra subsp. sibirica, A. maritima var. labradorica)",
+    "status": "native, rare (Ackerfield checklist)",
+    "why": "Alpine only and very local: every wild Colorado specimen in GBIF comes from the Hoosier Ridge / Hoosier Pass / Mt. Silverheels area (Park and Summit counties), on tundra, scree and snowmelt sand; a DBG label calls it 'very rare, found in America only in the vicinity of Hoosier' Pass. POWO, WFO, GBIF and SEINet accept A. maritima subsp. sibirica (ITIS treats A. scabra as its synonym)."
+   },
+   {
+    "name": "Armeria maritima (species, as sold: subsp. maritima)",
+    "status": "species includes the native subspecies above, but garden sea thrift is the European coastal subspecies",
+    "why": "This is exactly the plant the entry means, and CSU 7.405 recommends it for sunny Front Range sites, so the owner could choose 'Armeria maritima' as the species title. I did not, because the native taxon is an alpine rarity that is not what gardeners buy or what suits a plains garden."
+   }
+  ],
+  "rationale": "The only Colorado native thrift is a rare alpine subspecies known from one ridge system, so under the brief it is an alpine-only native (reason: every native is alpine-only) and the genus stays. All 6 sources accept Armeria. Owner decision point: because the garden sea thrift and the native belong to the same species, titling the entry 'Armeria maritima' (with a note that only the alpine subsp. sibirica is native) is a defensible alternative.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Armeria&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Armeria%20maritima%20subsp.%20sibirica",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1135215-2",
+   "https://list.worldfloraonline.org/wfo-0000549088",
+   "https://www.gbif.org/species/4090625",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=21328",
+   "https://www.gbif.org/occurrence/search?taxon_key=8930531&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30024238-2",
+   "https://list.worldfloraonline.org/wfo-4000003077",
+   "https://plants.usda.gov/plant-profile/ARMER",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=21325",
+   "https://www.gbif.org/species/3082288",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Armeria"
+  ]
+ },
+ "cerastium": {
+  "decision": "species",
+  "bookName": "Cerastium",
+  "newBotanical": "Cerastium arvense",
+  "nameVotes": {
+   "powo": "Cerastium arvense",
+   "wfo": "Cerastium arvense",
+   "usda": null,
+   "itis": "Cerastium arvense",
+   "gbif": "Cerastium arvense",
+   "seinet": "Cerastium arvense"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "field chickweed",
+  "coNative": "Yes",
+  "coRange": "widespread, foothills to alpine (about 6,000–12,300 ft in Colorado specimens); common along the Front Range in Larimer, Boulder and Jefferson counties. The Colorado native is subsp. strictum (Ackerfield checklist).",
+  "category": "Perennial",
+  "sizes": {
+   "matureHeight": "6–12 in",
+   "matureWidth": "4–16 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 12,
+   "widthMinIn": 4,
+   "widthMaxIn": 16,
+   "sizeNote": "Loose to dense mat; foliage to about 6 in, flowering stems to about 1 ft (NPIN); clumps 10–40 cm across (SoRo)",
+   "sourceUrls": [
+    "https://www.wildflower.org/plants/result.php?id_plant=CEAR4",
+    "https://soroherbaria.org/portal/taxa/index.php?taxon=Cerastium%20arvense&clid=4172"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Cerastium). The Colorado native is field chickweed (C. arvense subsp. strictum), a white-flowered mat-former of open, dry to moist sites. Garden snow-in-summer (C. tomentosum) is a different, non-native species that spreads hard.",
+  "candidates": [
+   {
+    "name": "Cerastium beeringianum, C. brachypodum",
+    "status": "native (Ackerfield checklist)",
+    "why": "Alpine (C. beeringianum) or a small annual (C. brachypodum), so less suited."
+   },
+   {
+    "name": "Cerastium tomentosum",
+    "status": "non-native",
+    "why": "The garden snow-in-summer the book likely meant; not native."
+   }
+  ],
+  "rationale": "Field chickweed is the closest native match to snow-in-summer: a low, white-flowered, mat-forming perennial that NPIN rates for sun and dry soil. It grows from the Front Range foothills upward. Few nurseries sell it, but it is the only native perennial Cerastium that is not alpine. The species name is accepted by all 5 answering sources; the Colorado plant is subsp. strictum (accepted by WFO and SEINet; GBIF treats it as Cerastium elongatum).",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Cerastium&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Cerastium%20arvense&clid=4172",
+   "https://www.wildflower.org/plants/result.php?id_plant=CEAR4",
+   "https://www.gbif.org/occurrence/search?taxon_key=3085433&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:329786-2",
+   "https://list.worldfloraonline.org/wfo-0000595158",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=19947",
+   "https://www.gbif.org/species/3085433",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Cerastium%20arvense"
+  ]
+ },
+ "antennaria": {
+  "decision": "species",
+  "bookName": "Antennaria",
+  "newBotanical": "Antennaria parvifolia",
+  "nameVotes": {
+   "powo": "Antennaria parvifolia",
+   "wfo": "Antennaria parvifolia",
+   "usda": null,
+   "itis": "Antennaria parvifolia",
+   "gbif": "Antennaria parvifolia",
+   "seinet": "Antennaria parvifolia"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "small-leaf pussytoes",
+  "coNative": "Yes",
+  "coRange": "plains, foothills and montane, 5,000–12,000 ft (SW Field Guide via SoRo); abundant along the Front Range (Boulder, Larimer, Jefferson, El Paso, Douglas counties).",
+  "category": "Perennial",
+  "sizes": {
+   "matureHeight": "2–6 in",
+   "matureWidth": "6–8 in",
+   "heightMinIn": 2,
+   "heightMaxIn": 6,
+   "widthMinIn": 6,
+   "widthMaxIn": 8,
+   "sizeNote": "Stoloniferous evergreen mat; foliage to about 3 in (SoRo: to 8 cm)",
+   "sourceUrls": [
+    "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Antennaria-parviflolia-Full-Page-reduced-size.pdf",
+    "https://conps.org/nativegarden-front-range-4-11-2016",
+    "https://soroherbaria.org/portal/taxa/index.php?taxon=Antennaria%20parvifolia&clid=4172"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Antennaria). Low-water, mat-forming native groundcover for gravel and rock gardens.",
+  "candidates": [
+   {
+    "name": "Antennaria rosea",
+    "status": "native",
+    "why": "Also suitable, but ranges higher, into moist meadows (NPIN via trait record); A. parvifolia is the drier plains-foothills species and is the one CoNPS lists for Front Range gardens."
+   },
+   {
+    "name": "13 other native Antennaria (e.g. A. umbrinella, A. media, A. corymbosa)",
+    "status": "native",
+    "why": "Mostly montane to alpine."
+   }
+  ],
+  "rationale": "Small-leaf pussytoes is the standard Front Range pussytoes. It is a low, evergreen, mat-forming native of plains, foothills and dry forest openings. The Colorado Native Plant Society's Front Range low-water guide lists it as a groundcover, and Wild Ones Front Range lists it as low-water. All 5 answering sources accept the name.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Antennaria&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Antennaria%20parvifolia&clid=4172",
+   "https://conps.org/nativegarden-front-range-4-11-2016",
+   "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Antennaria-parviflolia-Full-Page-reduced-size.pdf",
+   "https://www.gbif.org/occurrence/search?taxon_key=5385520&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:14807-2",
+   "https://list.worldfloraonline.org/wfo-0000129476",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=36749",
+   "https://www.gbif.org/species/5385520",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Antennaria%20parvifolia"
+  ]
+ },
+ "astragalus": {
+  "decision": "species",
+  "bookName": "Astragalus",
+  "newBotanical": "Astragalus crassicarpus",
+  "nameVotes": {
+   "powo": "Astragalus crassicarpus",
+   "wfo": "Astragalus crassicarpus",
+   "usda": null,
+   "itis": "Astragalus crassicarpus",
+   "gbif": "Astragalus crassicarpus",
+   "seinet": "Astragalus crassicarpus"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "groundplum milkvetch",
+  "coNative": "Yes",
+  "coRange": "eastern plains and Front Range foothills, about 3,700–8,800 ft in Colorado specimens (Larimer, Jefferson, El Paso, Boulder, Douglas, Bent, Las Animas counties and others).",
+  "category": "Perennial",
+  "sizes": {
+   "matureHeight": "4–24 in",
+   "matureWidth": "stems sprawl to about 2 ft long; spread not stated",
+   "heightMinIn": 4,
+   "heightMaxIn": 24,
+   "widthMinIn": null,
+   "widthMaxIn": null,
+   "sizeNote": "Decumbent, sprawling stems rising at the tips (NPIN; Minnesota Wildflowers)",
+   "sourceUrls": [
+    "https://www.wildflower.org/plants/result.php?id_plant=ASCR2",
+    "https://www.minnesotawildflowers.info/flower/ground-plum"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Astragalus). Groundplum milkvetch is a low, sprawling native of dry prairie. Toxicity sources conflict: NMSU Circular 557 says it is not known to be toxic, while NPIN flags it 'Plant poisonous'. Many other Astragalus are locoweeds.",
+  "candidates": [
+   {
+    "name": "Astragalus missouriensis",
+    "status": "native",
+    "why": "Equally suitable and lower (to about 6 in, NPIN), but NMSU lists it as containing swainsonine (locoweed toxin), and no garden or nursery use was found. It is the runner-up."
+   },
+   {
+    "name": "Astragalus drummondii",
+    "status": "native",
+    "why": "Taller and contains swainsonine (NMSU via trait record)."
+   },
+   {
+    "name": "about 140 other native Astragalus",
+    "status": "native",
+    "why": "Many are rare, alpine, Western Slope or locoweeds; not checked one by one."
+   }
+  ],
+  "rationale": "The entry names the low natives A. missouriensis and A. crassicarpus. Groundplum is the better pick: a dry-prairie and foothills plant of the Front Range, garden-tested in full-sun rock-garden berms (Plant Delights) and sold as seed by Prairie Moon, and NMSU lists it as not known to be toxic. All 5 answering sources accept the name. Owner check: the entry's 'veryDry' and low-mat notes would also fit A. missouriensis.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Astragalus&showauthors=0&searchsynonyms=1",
+   "https://www.wildflower.org/plants/result.php?id_plant=ASCR2",
+   "https://www.wildflower.org/plants/result.php?id_plant=ASMI10",
+   "https://www.minnesotawildflowers.info/flower/ground-plum",
+   "https://www.plantdelights.com/products/astragalus-crassicarpus",
+   "https://www.prairiemoon.com/astragalus-crassicarpus-ground-plum",
+   "https://www.gbif.org/occurrence/search?taxon_key=5343637&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:24705-2",
+   "https://list.worldfloraonline.org/wfo-0000168952",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=25480",
+   "https://www.gbif.org/species/5343637",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Astragalus%20crassicarpus"
+  ]
+ },
+ "chrysopsis": {
+  "decision": "species",
+  "bookName": "Chrysopsis",
+  "newBotanical": "Heterotheca villosa",
+  "nameVotes": {
+   "powo": "Heterotheca villosa",
+   "wfo": "Chrysopsis villosa",
+   "usda": null,
+   "itis": "Heterotheca villosa",
+   "gbif": "Heterotheca villosa",
+   "seinet": "Heterotheca villosa"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "hairy golden aster",
+  "coNative": "Yes",
+  "coRange": "dry slopes, mesas and plains, 1,500–8,500 ft (SW Field Guide via SoRo); one of the commonest Front Range natives (Larimer, Boulder, Jefferson counties have the most specimens).",
+  "category": "Perennial",
+  "sizes": {
+   "matureHeight": "6–20 in",
+   "matureWidth": "18 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 20,
+   "widthMinIn": 18,
+   "widthMaxIn": 18,
+   "sizeNote": "Taprooted, mounding perennial; 10–50 cm tall (SoRo); CoNPS gives 12 in x 18 in",
+   "sourceUrls": [
+    "https://soroherbaria.org/portal/taxa/index.php?taxon=Heterotheca%20villosa&clid=4172",
+    "https://conps.org/native-plant-guide-prairie"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Chrysopsis). The Colorado golden asters once placed in Chrysopsis are now Heterotheca; this is the common native hairy golden aster of dry plains and foothills.",
+  "candidates": [
+   {
+    "name": "Heterotheca foliosa, H. pumila, H. zionensis, H. subaxillaris subsp. latifolia",
+    "status": "native",
+    "why": "Less common or narrower in range; H. villosa is the widespread Front Range species."
+   },
+   {
+    "name": "Chrysopsis mariana",
+    "status": "not native",
+    "why": "Eastern US; current Chrysopsis has no Colorado species."
+   }
+  ],
+  "rationale": "Under current names Chrysopsis is an eastern genus, and the Colorado golden asters it once held are now Heterotheca. Heterotheca villosa is accepted by 4 of 5 answering sources (WFO alone keeps Chrysopsis villosa; USDA unavailable). It is a low-water, long-blooming yellow daisy of dry Front Range slopes, and CoNPS lists it for plains gardens.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Heterotheca&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Heterotheca%20villosa&clid=4172",
+   "https://www.wildflower.org/plants/result.php?id_plant=HEVI4",
+   "https://conps.org/native-plant-guide-prairie",
+   "https://frontrange.wildones.org/wp-content/images/sites/105/2020/11/Heterotheca-villosa.pdf",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:121482-2",
+   "https://list.worldfloraonline.org/wfo-0000017795",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=37689",
+   "https://www.gbif.org/species/5401977",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Heterotheca%20villosa"
+  ]
+ },
+ "echinocereus": {
+  "decision": "species",
+  "bookName": "Echinocereus",
+  "newBotanical": "Echinocereus triglochidiatus",
+  "nameVotes": {
+   "powo": "Echinocereus triglochidiatus",
+   "wfo": "Echinocereus triglochidiatus",
+   "usda": null,
+   "itis": "Echinocereus triglochidiatus",
+   "gbif": "Echinocereus triglochidiatus",
+   "seinet": "Echinocereus triglochidiatus"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "claret cup cactus",
+  "coNative": "Yes",
+  "coRange": "rock outcrops, cliffs and sandy slopes, 3,500–9,000 ft (SoRo); in Colorado mostly the Western Slope plus the Arkansas Valley and southern Front Range (Fremont, Chaffee, Custer, El Paso, Pueblo counties).",
+  "category": "Perennial",
+  "sizes": {
+   "matureHeight": "6–10 in",
+   "matureWidth": "about 12 in, widening slowly as the clump adds stems",
+   "heightMinIn": 6,
+   "heightMaxIn": 10,
+   "widthMinIn": 12,
+   "widthMaxIn": 12,
+   "sizeNote": "Clumping hedgehog cactus; stems to about 10 in (NPIN); CoNPS SE guide gives 6 in x 12 in",
+   "sourceUrls": [
+    "https://www.wildflower.org/plants/result.php?id_plant=ECTR",
+    "https://conps.org/native-plant-guide-se-colo"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Echinocereus). Claret cup needs sharp drainage and no winter water. Naming note: some Colorado sources (CoNPS SE guide) call these plants E. coccineus; Ackerfield's checklist and SEINet use E. triglochidiatus.",
+  "candidates": [
+   {
+    "name": "Echinocereus viridiflorus",
+    "status": "native",
+    "why": "The truest Front Range native (Larimer, El Paso, Boulder, Jefferson, plains counties) and a solid alternative, but stems are small (to about 3 in) with greenish 1-in flowers (NPIN), less like the clumping showy hedgehogs the entry describes."
+   },
+   {
+    "name": "Echinocereus reichenbachii",
+    "status": "native, rare",
+    "why": "Rare in Colorado; not for collection."
+   },
+   {
+    "name": "Echinocereus fendleri",
+    "status": "native",
+    "why": "Southern Colorado; less garden-proven."
+   }
+  ],
+  "rationale": "Claret cup best fits an entry for clumping, cold-hardy hedgehog cacti: it forms mounds of many stems with showy red flowers, and the CoNPS southeastern Colorado low-water guide recommends it. It is native to the Arkansas Valley and the southern Front Range as well as the Western Slope. All 5 answering sources accept E. triglochidiatus. Owner check: the species concept is unsettled (FNA notes a diploid/polyploid complex; E. coccineus is also accepted by all sources), and E. viridiflorus would be the safer choice if a northern Front Range native is preferred.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Echinocereus&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Echinocereus%20triglochidiatus&clid=4172",
+   "https://www.wildflower.org/plants/result.php?id_plant=ECTR",
+   "https://www.wildflower.org/plants/result.php?id_plant=ECVI2",
+   "https://conps.org/native-plant-guide-se-colo",
+   "https://www.gbif.org/occurrence/search?taxon_key=3084112&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30030656-2",
+   "https://list.worldfloraonline.org/wfo-0000661560",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=19815",
+   "https://www.gbif.org/species/3084112",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Echinocereus%20triglochidiatus"
+  ]
+ },
+ "erysimum": {
+  "decision": "species",
+  "bookName": "Erysimum",
+  "newBotanical": "Erysimum capitatum",
+  "nameVotes": {
+   "powo": "Erysimum capitatum",
+   "wfo": "Erysimum capitatum",
+   "usda": null,
+   "itis": "Erysimum capitatum",
+   "gbif": "Erysimum capitatum",
+   "seinet": "Erysimum capitatum"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "western wallflower",
+  "coNative": "Yes",
+  "coRange": "plains, foothills and mountains to 13,500 ft (Wild Ones; NPIN 'plains; foothills; high elevation coniferous forests'); abundant along the Front Range (Larimer, Boulder, El Paso, Jefferson).",
+  "category": "Perennial",
+  "sizes": {
+   "matureHeight": "1–2 ft",
+   "matureWidth": "6–18 in",
+   "heightMinIn": 12,
+   "heightMaxIn": 24,
+   "widthMinIn": 6,
+   "widthMaxIn": 18,
+   "sizeNote": "Biennial or short-lived perennial, often flowering the first year (NPIN); very variable in size",
+   "sourceUrls": [
+    "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Erysimum-capitatum-full-page-Reduced-File-Size.pdf",
+    "https://conps.org/native-plant-guide-prairie"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Erysimum). Western wallflower is a biennial or short-lived perennial that reseeds; flowers yellow, orange or red. The garden hybrid E. × marshallii has its own entry (cheiranthus-allionii).",
+  "candidates": [
+   {
+    "name": "Erysimum asperum (plains wallflower)",
+    "status": "native",
+    "why": "A plains biennial, also suitable, but less widely grown; CoNPS photos it in Front Range gardens. Runner-up."
+   },
+   {
+    "name": "Erysimum inconspicuum",
+    "status": "native",
+    "why": "Small pale flowers; less ornamental."
+   },
+   {
+    "name": "Erysimum × marshallii",
+    "status": "garden hybrid",
+    "why": "Already has its own entry (cheiranthus-allionii)."
+   }
+  ],
+  "rationale": "Western wallflower is the showiest native wallflower and is widely recommended for Colorado gardens: CoNPS lists it in its plains and mountain guides, and Wild Ones Front Range lists it as low-water. It grows across the Front Range plains and foothills in dry, well-drained soil. All 5 answering sources accept the name. Note that it is biennial to short-lived perennial, which suits wallflowers generally.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Erysimum&showauthors=0&searchsynonyms=1",
+   "https://www.wildflower.org/plants/result.php?id_plant=ERCA14",
+   "https://conps.org/native-plant-guide-prairie",
+   "https://conps.org/native-plant-guide-mountains-11-22-16",
+   "https://frontrange.wildones.org/erysimum-capitatum-western-wallflower-forb-native-plant-species-sheet/",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1171827-2",
+   "https://list.worldfloraonline.org/wfo-0000678546",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=22932",
+   "https://www.gbif.org/species/3048540",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Erysimum%20capitatum"
+  ]
+ },
+ "haplopappus": {
+  "decision": "species",
+  "bookName": "Haplopappus",
+  "newBotanical": "Xanthisma spinulosum",
+  "nameVotes": {
+   "powo": "Sideranthus spinulosus",
+   "wfo": "Xanthisma spinulosum",
+   "usda": null,
+   "itis": "Xanthisma spinulosum",
+   "gbif": "Xanthisma spinulosum",
+   "seinet": "Xanthisma spinulosum"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "spiny goldenweed",
+  "coNative": "Yes",
+  "coRange": "arid plains, mesas and hillsides to 8,000 ft (Wild Ones); widespread on the eastern plains and Front Range (Weld, Larimer, Denver, Boulder, Jefferson) and the Western Slope.",
+  "category": "Perennial",
+  "sizes": {
+   "matureHeight": "4–24 in",
+   "matureWidth": "8–24 in",
+   "heightMinIn": 4,
+   "heightMaxIn": 24,
+   "widthMinIn": 8,
+   "widthMaxIn": 24,
+   "sizeNote": "Perennial subshrub from a woody caudex (Wild Ones; SoRo 10–100 cm)",
+   "sourceUrls": [
+    "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Xanthisma-spinulosum-full-page-Reduced-File-Size.pdf",
+    "https://soroherbaria.org/portal/taxa/index.php?taxon=Xanthisma%20spinulosum&clid=4172"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Haplopappus). The North American species once called Haplopappus are now in other genera; this is the former Haplopappus spinulosus, a xeric native yellow daisy. Wild Ones notes it is 'deemed a weed in NE' (Nebraska); not checked against Colorado's lists.",
+  "candidates": [
+   {
+    "name": "Stenotus acaulis, S. armerioides",
+    "status": "native",
+    "why": "Former Haplopappus too; tiny cushion plants, a narrower rock-garden fit."
+   },
+   {
+    "name": "Xanthisma coloradoense",
+    "status": "native, rare",
+    "why": "Rare; not for general planting."
+   },
+   {
+    "name": "Pyrrocoma spp., Ericameria discoidea, Tonestus spp., Oreochrysum parryi",
+    "status": "native",
+    "why": "Former Haplopappus, but mostly montane to alpine or moist-meadow plants."
+   },
+   {
+    "name": "Haplopappus glutinosus (true Haplopappus)",
+    "status": "not native",
+    "why": "Chilean; current Haplopappus is South American only."
+   }
+  ],
+  "rationale": "Haplopappus in the book's sense included many Colorado natives that are now split into Xanthisma, Stenotus, Pyrrocoma and others; current Haplopappus is South American only. Spiny goldenweed (the former H. spinulosus) is the widespread dry-plains member of that group, fits the entry's 6–18 in xeric perennial, and is a Wild Ones Front Range low-water plant. Its name is accepted by 4 of 5 answering sources (POWO says Sideranthus spinulosus). Owner check: the book may have meant a rock-garden species (e.g. Stenotus acaulis) or the Chilean H. glutinosus; if so, genus-exception would be the fallback.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Haplopappus&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Xanthisma%20spinulosum&clid=4172",
+   "https://www.wildflower.org/plants/result.php?id_plant=MAPI",
+   "https://frontrange.wildones.org/xanthisma-spinulosum-spiny-goldenweed-lacy-tansyaster-forb-native-plant-species-sheet/",
+   "https://www.gbif.org/occurrence/search?taxon_key=3150486&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:249052-1",
+   "https://list.worldfloraonline.org/wfo-0000036538",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=780550",
+   "https://www.gbif.org/species/3150486",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Xanthisma%20spinulosum"
+  ]
+ },
+ "linum": {
+  "decision": "species",
+  "bookName": "Linum",
+  "newBotanical": "Linum lewisii",
+  "nameVotes": {
+   "powo": "Linum lewisii",
+   "wfo": "Linum lewisii",
+   "usda": null,
+   "itis": "Linum lewisii",
+   "gbif": "Linum lewisii",
+   "seinet": "Linum lewisii"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "blue flax",
+  "coNative": "Yes",
+  "coRange": "plains to subalpine, planted to 9,500 ft (CSU); common along the Front Range (Larimer, Boulder, Jefferson, Douglas, El Paso).",
+  "category": "Perennial",
+  "sizes": {
+   "matureHeight": "12–24 in",
+   "matureWidth": "12 in",
+   "heightMinIn": 12,
+   "heightMaxIn": 24,
+   "widthMinIn": 12,
+   "widthMaxIn": 12,
+   "sizeNote": "Upright, fine-textured clump; reseeds readily (CSU)",
+   "sourceUrls": [
+    "https://extension.colostate.edu/resource/native-herbaceous-perennials-for-colorado-landscapes/",
+    "https://conps.org/native-plant-guide-se-colo"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Linum). Native blue flax; low water, well-drained soil, reseeds readily. The look-alike L. perenne is Eurasian.",
+  "candidates": [
+   {
+    "name": "Linum australe, L. compactum, L. pratense, L. puberulum, L. rigidum, L. berlandieri",
+    "status": "native",
+    "why": "Mostly small yellow-flowered or annual flaxes; the entry means perennial blue and yellow flaxes, and L. lewisii is the garden-proven one."
+   },
+   {
+    "name": "Linum grandiflorum, L. usitatissimum",
+    "status": "not native",
+    "why": "Already have their own entries."
+   }
+  ],
+  "rationale": "Blue flax is the classic Colorado native flax. It is listed in CSU's native perennials fact sheet and the CoNPS Front Range and SE guides, and it grows on dry, well-drained plains and foothills soils. All 5 answering sources accept the name, and it has no existing entry.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Linum&showauthors=0&searchsynonyms=1",
+   "https://extension.colostate.edu/resource/native-herbaceous-perennials-for-colorado-landscapes/",
+   "https://conps.org/nativegarden-front-range-4-11-2016",
+   "https://www.wildflower.org/plants/result.php?id_plant=LILE3",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140855-2",
+   "https://list.worldfloraonline.org/wfo-0001073419",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=29214",
+   "https://www.gbif.org/species/2873876",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Linum%20lewisii"
+  ]
+ },
+ "psilostrophe": {
+  "decision": "species",
+  "bookName": "Psilostrophe",
+  "newBotanical": "Psilostrophe bakeri",
+  "nameVotes": {
+   "powo": "Psilostrophe bakeri",
+   "wfo": "Psilostrophe bakeri",
+   "usda": null,
+   "itis": "Psilostrophe bakeri",
+   "gbif": "Psilostrophe bakeri",
+   "seinet": "Psilostrophe bakeri"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "Colorado paperflower",
+  "coNative": "Yes",
+  "coRange": "Western Slope only: rocky, often alkaline slopes and knolls, 1,300–2,000 m / about 4,300–6,500 ft (FNA via SoRo); Mesa, Delta, Montrose and Garfield counties. Not native to the Front Range.",
+  "category": "Perennial",
+  "sizes": {
+   "matureHeight": "2–8 in",
+   "matureWidth": "not found in sources",
+   "heightMinIn": 2,
+   "heightMaxIn": 8,
+   "widthMinIn": null,
+   "widthMaxIn": null,
+   "sizeNote": "Low biennial or perennial, 5–12(–20+) cm (FNA via SoRo)",
+   "sourceUrls": [
+    "https://soroherbaria.org/portal/taxa/index.php?taxon=Psilostrophe%20bakeri&clid=4172"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Psilostrophe). Colorado paperflower is a low Western Slope native of rocky, alkaline ground; CSU calls it 'a nice choice for waterwise gardens'.",
+  "candidates": [
+   {
+    "name": "Psilostrophe tagetina (woolly paperflower)",
+    "status": "borderline: Ackerfield lists it native, but the only Colorado records are 1890s Grand Junction collections and two roadside-ditch plants in Lincoln Co. (1994–95)",
+    "why": "Taller (4–12, rarely 24 in) and sold commercially (NPIN), so a good garden alternative, but a true native beats a borderline one."
+   }
+  ],
+  "rationale": "Both paperflowers are xeric, alkaline-soil plants. P. bakeri is the solidly native one (175 Colorado specimens), and CSU Extension recommends it for waterwise gardens, while P. tagetina's Colorado presence rests on a handful of old or roadside records. All 5 answering sources accept the name. Owner check: P. bakeri is much smaller (2–8 in) than the entry's 12–18 in and its width is unknown; P. tagetina is closer in size if a borderline native is acceptable.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Psilostrophe&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Psilostrophe%20bakeri&clid=4172",
+   "https://extension.colostate.edu/resource/western-slope-wildflowers-and-a-shrub",
+   "https://www.wildflower.org/plants/result.php?id_plant=PSTA",
+   "https://www.gbif.org/occurrence/search?taxon_key=3087651&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://www.gbif.org/occurrence/search?taxon_key=3087652&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:212088-2",
+   "https://list.worldfloraonline.org/wfo-0000131535",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=38312",
+   "https://www.gbif.org/species/3087651",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Psilostrophe%20bakeri"
+  ]
+ },
+ "teucrium": {
+  "decision": "species",
+  "bookName": "Teucrium",
+  "newBotanical": "Teucrium laciniatum",
+  "nameVotes": {
+   "powo": "Teucrium laciniatum",
+   "wfo": "Teucrium laciniatum",
+   "usda": null,
+   "itis": "Teucrium laciniatum",
+   "gbif": "Teucrium laciniatum",
+   "seinet": "Teucrium laciniatum"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "cutleaf germander",
+  "coNative": "Yes",
+  "coRange": "southeastern plains and hills, often on limestone or gypseous soils, about 4,400–6,400 ft (SoRo; Colorado specimens mainly Las Animas, Pueblo, Huerfano, Otero, Bent counties).",
+  "category": "Perennial",
+  "sizes": {
+   "matureHeight": "3–6 in (rarely 10 in)",
+   "matureWidth": "forms a dense mat; spread not stated",
+   "heightMinIn": 3,
+   "heightMaxIn": 6,
+   "widthMinIn": null,
+   "widthMaxIn": null,
+   "sizeNote": "Low rhizomatous/caespitose perennial; 7–15 cm tall (SoRo); 'usually up to about 6 inches tall, rarely up to 10' (NPIN)",
+   "sourceUrls": [
+    "https://www.wildflower.org/plants/result.php?id_plant=TELA",
+    "https://soroherbaria.org/portal/taxa/index.php?taxon=Teucrium%20laciniatum&clid=4172"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Teucrium). Cutleaf germander is a low, extremely drought-tolerant native of the southeastern plains that can form a dense groundcover mat (NPIN). It dies back in winter, unlike the evergreen garden germanders.",
+  "candidates": [
+   {
+    "name": "Teucrium canadense var. occidentale",
+    "status": "native",
+    "why": "A tall (1–1.5 m) rhizomatous plant of moist or wet soil and riparian areas (SoRo); unsuited."
+   }
+  ],
+  "rationale": "Cutleaf germander is a low, white-flowered native germander of dry plains on limestone, gypsum and clay. NPIN calls it extremely drought-tolerant, notes it 'forms a dense mat and can be used as a ground cover', and lists it as commercially available. That matches an entry for hardy, creeping germanders. All 5 answering sources accept the name. Owner check: it is herbaceous rather than an evergreen subshrub like T. chamaedrys, and Colorado nursery availability is unconfirmed.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Teucrium&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Teucrium%20laciniatum&clid=4172",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Teucrium%20canadense&clid=4172",
+   "https://www.wildflower.org/plants/result.php?id_plant=TELA",
+   "https://www.gbif.org/occurrence/search?taxon_key=2926896&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:460495-1",
+   "https://list.worldfloraonline.org/wfo-0000322235",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=32359",
+   "https://www.gbif.org/species/2926896",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Teucrium%20laciniatum"
+  ]
+ },
+ "amorpha": {
+  "decision": "species",
+  "bookName": "Amorpha",
+  "newBotanical": "Amorpha canescens",
+  "nameVotes": {
+   "powo": "Amorpha canescens",
+   "wfo": "Amorpha canescens",
+   "usda": null,
+   "itis": "Amorpha canescens",
+   "gbif": "Amorpha canescens",
+   "seinet": "Amorpha canescens"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "leadplant",
+  "coNative": "Yes",
+  "coRange": "eastern plains and foothills to 6,000 ft, cultivated to 8,000 ft (Wild Ones); Colorado specimens mainly Baca, Yuma, Sedgwick, Las Animas and Boulder counties.",
+  "category": "Shrub",
+  "sizes": {
+   "matureHeight": "2–4 ft",
+   "matureWidth": "2–5 ft",
+   "heightMinIn": 24,
+   "heightMaxIn": 48,
+   "widthMinIn": 24,
+   "widthMaxIn": 60,
+   "sizeNote": "Deciduous silvery subshrub; CoNPS gives 4 ft x 3 ft",
+   "sourceUrls": [
+    "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Amorpha-canescens-Full-Page-reduced-size.pdf",
+    "https://conps.org/nativegarden-front-range-4-11-2016"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Amorpha). Native silvery leadplant; low water, good for erosion control.",
+  "candidates": [
+   {
+    "name": "Amorpha fruticosa",
+    "status": "native",
+    "why": "A tall (to 10 ft) shrub of moister sites."
+   },
+   {
+    "name": "Amorpha nana",
+    "status": "native, rare",
+    "why": "Rare in Colorado."
+   }
+  ],
+  "rationale": "Leadplant matches the entry's own common name and is a xeric native subshrub of the plains and foothills, recommended in the CoNPS Front Range guide (4 ft x 3 ft) and by Wild Ones Front Range. All 5 answering sources accept the name.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Amorpha&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Amorpha%20canescens&clid=4172",
+   "https://www.wildflower.org/plants/result.php?id_plant=AMCA6",
+   "https://conps.org/nativegarden-front-range-4-11-2016",
+   "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Amorpha-canescens-Full-Page-reduced-size.pdf",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60431313-2",
+   "https://list.worldfloraonline.org/wfo-0000178822",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=25371",
+   "https://www.gbif.org/species/5357388",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Amorpha%20canescens"
+  ]
+ },
+ "cercocarpus": {
+  "decision": "species",
+  "bookName": "Cercocarpus",
+  "newBotanical": "Cercocarpus montanus",
+  "nameVotes": {
+   "powo": "Cercocarpus montanus",
+   "wfo": "Cercocarpus montanus",
+   "usda": null,
+   "itis": "Cercocarpus montanus",
+   "gbif": "Cercocarpus montanus",
+   "seinet": "Cercocarpus montanus"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "mountain mahogany",
+  "coNative": "Yes",
+  "coRange": "foothills, shrublands and open woods to 9,500 ft (Wild Ones); the dominant foothills shrub of the Front Range (Larimer, El Paso, Jefferson, Boulder, Douglas).",
+  "category": "Shrub",
+  "sizes": {
+   "matureHeight": "5–8 ft",
+   "matureWidth": "4–6 ft",
+   "heightMinIn": 60,
+   "heightMaxIn": 96,
+   "widthMinIn": 48,
+   "widthMaxIn": 72,
+   "sizeNote": "Upright shrub or small tree, sometimes taller (SoRo: usually 2–4 m); feathery-tailed fruit",
+   "sourceUrls": [
+    "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Cercocarpus-montanus-Full-Page-Reduced-File-Size.pdf",
+    "https://soroherbaria.org/portal/taxa/index.php?taxon=Cercocarpus%20montanus&clid=4172"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Cercocarpus). Native alderleaf mountain mahogany; low water, host plant for the western sheep moth (Wild Ones).",
+  "candidates": [
+   {
+    "name": "Cercocarpus ledifolius",
+    "status": "native",
+    "why": "Evergreen and handsome, but a Western Slope species."
+   },
+   {
+    "name": "Cercocarpus intricatus",
+    "status": "native",
+    "why": "Dwarf; Western Slope canyon country."
+   }
+  ],
+  "rationale": "Alderleaf mountain mahogany is the Front Range foothills mountain mahogany. CoNPS (Front Range guide) and Wild Ones Front Range recommend it as a low-water shrub. All 5 answering sources accept the name.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Cercocarpus&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Cercocarpus%20montanus&clid=4172",
+   "https://www.wildflower.org/plants/result.php?id_plant=CEMO2",
+   "https://conps.org/nativegarden-front-range-4-11-2016",
+   "https://frontrange.wildones.org/cercocarpus-montanus-true-mountain-mahogany-shrub-native-plant-species-sheet/",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30056319-2",
+   "https://list.worldfloraonline.org/wfo-0001016679",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=25136",
+   "https://www.gbif.org/species/3001912",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Cercocarpus%20montanus"
+  ]
+ },
+ "juniperus": {
+  "decision": "species",
+  "bookName": "Juniperus",
+  "newBotanical": "Juniperus communis",
+  "nameVotes": {
+   "powo": "Juniperus communis",
+   "wfo": "Juniperus communis",
+   "usda": null,
+   "itis": "Juniperus communis",
+   "gbif": "Juniperus communis",
+   "seinet": "Juniperus communis"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "common juniper",
+  "coNative": "Yes",
+  "coRange": "foothills to subalpine, about 6,100–11,600 ft in Colorado specimens (Larimer, Boulder, Jefferson, El Paso and mountain counties); Colorado plants are var. depressa (Ackerfield checklist).",
+  "category": "Shrub",
+  "sizes": {
+   "matureHeight": "1–4 ft",
+   "matureWidth": "8–12 ft",
+   "heightMinIn": 12,
+   "heightMaxIn": 48,
+   "widthMinIn": 96,
+   "widthMaxIn": 144,
+   "sizeNote": "Low spreading evergreen forming wide circular mats; Colorado plants rarely exceed 1 m (SoRo); NCSU lists var. depressa at 3–4 ft x 8–12 ft",
+   "sourceUrls": [
+    "https://soroherbaria.org/portal/taxa/index.php?taxon=Juniperus%20communis&clid=4172",
+    "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-depressa/common-name/prostrate-juniper"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Juniperus). Colorado's native common juniper (var. depressa) is a low, wide-spreading evergreen; drought tolerant once established. Fleshy cones and foliage are listed as poisonous by NPIN (berries are used to flavour gin).",
+  "candidates": [
+   {
+    "name": "Juniperus scopulorum",
+    "status": "native",
+    "why": "Already has its own entry; also a tree."
+   },
+   {
+    "name": "Juniperus monosperma",
+    "status": "native",
+    "why": "Already has its own entry; a small tree."
+   },
+   {
+    "name": "Juniperus osteosperma",
+    "status": "native",
+    "why": "A Western Slope tree."
+   },
+   {
+    "name": "Juniperus horizontalis",
+    "status": "not on the Colorado checklist",
+    "why": "Listed as native in the spreadsheet, but Ackerfield's checklist does not include it."
+   }
+  ],
+  "rationale": "The entry covers prostrate to spreading shrub junipers, and the only Colorado native of that form is common juniper (var. depressa). The two native tree junipers already have entries, and J. horizontalis is not on the Colorado checklist. It is a dry rocky-slope plant in NPIN's words, though in Colorado it grows mostly above the plains (foothills upward). All 5 answering sources accept J. communis.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Juniperus&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Juniperus%20communis&clid=4172",
+   "https://www.wildflower.org/plants/result.php?id_plant=JUCO6",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-depressa/common-name/prostrate-juniper",
+   "https://www.gbif.org/occurrence/search?taxon_key=2684709&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30088655-2",
+   "https://list.worldfloraonline.org/wfo-0000355532",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=194820",
+   "https://www.gbif.org/species/2684709",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Juniperus%20communis"
+  ]
+ },
+ "abronia": {
+  "decision": "species",
+  "bookName": "Abronia",
+  "newBotanical": "Abronia fragrans",
+  "nameVotes": {
+   "powo": "Abronia fragrans",
+   "wfo": "Abronia fragrans",
+   "usda": null,
+   "itis": "Abronia fragrans",
+   "gbif": "Abronia fragrans",
+   "seinet": "Abronia fragrans"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "sweet sand verbena",
+  "coNative": "Yes",
+  "coRange": "sandy plains, grasslands and pinyon-juniper to ponderosa pine, 1,500–7,500 ft (SoRo); common on the eastern plains and Front Range (Weld, El Paso, Larimer, Denver, Boulder).",
+  "category": "Perennial",
+  "sizes": {
+   "matureHeight": "1–3 ft",
+   "matureWidth": "1–3 ft",
+   "heightMinIn": 12,
+   "heightMaxIn": 36,
+   "widthMinIn": 12,
+   "widthMaxIn": 36,
+   "sizeNote": "Trailing to semi-erect perennial; stems 20–100 cm (SoRo), up to about 40 in long (NPIN)",
+   "sourceUrls": [
+    "https://plants.ces.ncsu.edu/plants/abronia-fragrans",
+    "https://www.wildflower.org/plants/result.php?id_plant=ABFR2"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Abronia). Sweet sand verbena is a native perennial (not an annual) of loose, deep, sandy soil, with fragrant white flowers that open in the evening. Category changed from Annual/Biennial to Perennial.",
+  "candidates": [
+   {
+    "name": "Abronia elliptica, A. glabrifolia",
+    "status": "native",
+    "why": "Western Colorado species."
+   },
+   {
+    "name": "Abronia nana var. nana",
+    "status": "native, rare",
+    "why": "Rare cushion plant."
+   },
+   {
+    "name": "Tripterocalyx micranthus",
+    "status": "native annual",
+    "why": "Now in a different genus (Tripterocalyx), so not an Abronia."
+   }
+  ],
+  "rationale": "Sweet sand verbena is the Front Range sand verbena: a very drought-tolerant native of sandy plains that NPIN lists for rock gardens and as commercially available. It is a perennial, so the entry's Annual/Biennial category should change (OWNER_FLAGS already flagged this). The only native annual in the old sense is now Tripterocalyx. All 5 answering sources accept the name.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Abronia&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Abronia%20fragrans&clid=4172",
+   "https://www.wildflower.org/plants/result.php?id_plant=ABFR2",
+   "https://plants.ces.ncsu.edu/plants/abronia-fragrans",
+   "https://www.gbif.org/occurrence/search?taxon_key=5384889&country=US&state_province=Colorado&basis_of_record=PRESERVED_SPECIMEN",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326889-2",
+   "https://list.worldfloraonline.org/wfo-0000511536",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=19557",
+   "https://www.gbif.org/species/5384889",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Abronia%20fragrans"
+  ]
+ },
+ "machaeranthera": {
+  "decision": "species",
+  "bookName": "Machaeranthera",
+  "newBotanical": "Machaeranthera tanacetifolia",
+  "nameVotes": {
+   "powo": "Machaeranthera tanacetifolia",
+   "wfo": "Machaeranthera tanacetifolia",
+   "usda": null,
+   "itis": "Machaeranthera tanacetifolia",
+   "gbif": "Machaeranthera tanacetifolia",
+   "seinet": "Machaeranthera tanacetifolia"
+  },
+  "nameVotesNote": "USDA PLANTS API returned HTTP 500 during this run, so usda is null; majority taken over the 5 answering sources.",
+  "newCommon": "Tahoka daisy",
+  "coNative": "Yes",
+  "coRange": "plains, slopes and shortgrass meadows to 7,000 ft (Wild Ones); eastern plains and Front Range (Weld, Pueblo, Larimer, Denver, Prowers counties).",
+  "category": "Annual/Biennial",
+  "sizes": {
+   "matureHeight": "6–18 in",
+   "matureWidth": "10–18 in",
+   "heightMinIn": 6,
+   "heightMaxIn": 18,
+   "widthMinIn": 10,
+   "widthMaxIn": 18,
+   "sizeNote": "Branching annual (occasionally biennial)",
+   "sourceUrls": [
+    "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Machaeranthera-tanacetifolia-full-page-Reduced-File-Size.pdf"
+   ]
+  },
+  "invasive": null,
+  "proposedStatusNotes": "Listed in the book as a genus-level entry (Machaeranthera). Tahoka daisy is a native annual of sandy and rocky plains; sow in place; grows well between flagstones.",
+  "candidates": [
+   {
+    "name": "Former Machaeranthera natives (Xanthisma spp., Dieteria canescens, Arida parviflora, Xylorhiza spp.)",
+    "status": "native",
+    "why": "Now in other genera, so not Machaeranthera; X. spinulosum is used for the haplopappus entry."
+   }
+  ],
+  "rationale": "The entry's common name is Tahoka daisy, and Machaeranthera tanacetifolia is that plant: a native annual of the eastern plains and Front Range with showy purple daisies, recommended by Wild Ones Front Range. All 5 answering sources accept the name.",
+  "sources": [
+   "https://soroherbaria.org/portal/checklists/checklist.php?clid=4172&taxonfilter=Machaeranthera&showauthors=0&searchsynonyms=1",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Machaeranthera%20tanacetifolia&clid=4172",
+   "https://www.wildflower.org/plants/result.php?id_plant=MATA2",
+   "https://frontrange.wildones.org/wp-content/images/sites/105/2025/06/Machaeranthera-tanacetifolia-full-page-Reduced-File-Size.pdf",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1037598-2",
+   "https://list.worldfloraonline.org/wfo-0000025362",
+   "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=38013",
+   "https://www.gbif.org/species/3095447",
+   "https://soroherbaria.org/portal/taxa/index.php?taxon=Machaeranthera%20tanacetifolia"
+  ]
+ }
+}

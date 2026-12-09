@@ -47,7 +47,7 @@ RESEARCH_FIELDS = [
     "seasonsToEstablish",
 ]
 NOTE_FIELDS = ["fallColorNote", "birdsNote", "insectsNote"]
-META_FIELDS = ["researchScope", "sources", "fieldSources", "needsReview", "notApplicable", "notes"]
+META_FIELDS = ["researchScope", "researchTaxon", "sources", "fieldSources", "needsReview", "notApplicable", "notes"]
 ALLOWED_KEYS = set(RESEARCH_FIELDS) | set(NOTE_FIELDS) | set(META_FIELDS)
 
 
@@ -90,6 +90,8 @@ def check_record(pid: str, rec: Any) -> list[str]:
 
     if rec.get("researchScope") not in SCOPES:
         err(f"researchScope must be one of {sorted(SCOPES)}")
+    if "researchTaxon" in rec and not _opt_str(rec["researchTaxon"]):
+        err("researchTaxon must be a non-empty string or null (the taxon researched when the title changed later)")
 
     # --- field types / enums ---
     if not _opt_str(rec.get("nativeRange")):

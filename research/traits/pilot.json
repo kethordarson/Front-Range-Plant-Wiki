@@ -1373,6 +1373,7 @@
   },
   "artemisia": {
     "researchScope": "genus",
+    "researchTaxon": "Artemisia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "inconspicuous",

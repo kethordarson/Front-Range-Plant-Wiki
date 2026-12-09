@@ -1,6 +1,7 @@
 {
   "cleome": {
     "researchScope": "genus",
+    "researchTaxon": "Cleome",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -208,6 +209,7 @@
   },
   "allium": {
     "researchScope": "genus",
+    "researchTaxon": "Allium",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -305,6 +307,7 @@
   },
   "calochortus": {
     "researchScope": "genus",
+    "researchTaxon": "Calochortus",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -415,6 +418,7 @@
   },
   "achillea": {
     "researchScope": "genus",
+    "researchTaxon": "Achillea",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -500,6 +504,7 @@
   },
   "agastache": {
     "researchScope": "genus",
+    "researchTaxon": "Agastache",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -602,6 +607,7 @@
   },
   "abronia": {
     "researchScope": "genus",
+    "researchTaxon": "Abronia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -688,6 +694,7 @@
   },
   "gilia-ipomopsis": {
     "researchScope": "genus",
+    "researchTaxon": "Gilia/Ipomopsis",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -807,6 +814,7 @@
   },
   "machaeranthera": {
     "researchScope": "genus",
+    "researchTaxon": "Machaeranthera",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -878,6 +886,7 @@
   },
   "mentzelia": {
     "researchScope": "genus",
+    "researchTaxon": "Mentzelia",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -967,6 +976,7 @@
   },
   "oenothera-annual-biennial": {
     "researchScope": "genus",
+    "researchTaxon": "Oenothera",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -1046,6 +1056,7 @@
   },
   "talinum": {
     "researchScope": "genus",
+    "researchTaxon": "Talinum",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",
@@ -1125,6 +1136,7 @@
   },
   "thelesperma": {
     "researchScope": "genus",
+    "researchTaxon": "Thelesperma",
     "nativeRange": null,
     "habitat": null,
     "flowering": null,
@@ -1281,6 +1293,7 @@
   },
   "antennaria": {
     "researchScope": "genus",
+    "researchTaxon": "Antennaria",
     "nativeRange": null,
     "habitat": null,
     "flowering": "showy",

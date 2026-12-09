@@ -1,0 +1,2552 @@
+[
+{
+"id": "abronia",
+"botanical": "Abronia",
+"common": "sand verbena",
+"isGenusOnly": true
+},
+{
+"id": "acantholimon",
+"botanical": "Acantholimon",
+"common": "spike thrift",
+"isGenusOnly": true
+},
+{
+"id": "achillea",
+"botanical": "Achillea",
+"common": "yarrow",
+"isGenusOnly": true
+},
+{
+"id": "aethionema",
+"botanical": "Aethionema",
+"common": "stone cress",
+"isGenusOnly": true
+},
+{
+"id": "agastache",
+"botanical": "Agastache",
+"common": "giant hyssop",
+"isGenusOnly": true
+},
+{
+"id": "agave-parryi",
+"botanical": "Agave parryi",
+"common": "century plant",
+"isGenusOnly": false
+},
+{
+"id": "agave-utahensis",
+"botanical": "Agave utahensis",
+"common": "century plant",
+"isGenusOnly": false
+},
+{
+"id": "ailanthus-altissima",
+"botanical": "Ailanthus altissima",
+"common": "tree of heaven",
+"isGenusOnly": false
+},
+{
+"id": "alcea",
+"botanical": "Alcea",
+"common": "hollyhock",
+"isGenusOnly": true
+},
+{
+"id": "allium",
+"botanical": "Allium",
+"common": "ornamental onion",
+"isGenusOnly": true
+},
+{
+"id": "nectaroscordum",
+"botanical": "Allium siculum",
+"common": "Sicilian honey garlic",
+"isGenusOnly": false
+},
+{
+"id": "alyssoides-utriculata",
+"botanical": "Alyssoides utriculata",
+"common": "bladder pod",
+"isGenusOnly": false
+},
+{
+"id": "alyssum",
+"botanical": "Alyssum",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "amelanchier-alnifolia",
+"botanical": "Amelanchier alnifolia",
+"common": "western serviceberry",
+"isGenusOnly": false
+},
+{
+"id": "amorpha",
+"botanical": "Amorpha",
+"common": "leadplant",
+"isGenusOnly": true
+},
+{
+"id": "amsonia-jonesii",
+"botanical": "Amsonia jonesii",
+"common": "desert blue stars",
+"isGenusOnly": false
+},
+{
+"id": "anacyclus-depressus",
+"botanical": "Anacyclus pyrethrum",
+"common": "Mt. Atlas daisy",
+"isGenusOnly": false
+},
+{
+"id": "anchusa-azurea",
+"botanical": "Anchusa azurea",
+"common": "alkanet",
+"isGenusOnly": false
+},
+{
+"id": "andryala-agardhii",
+"botanical": "Andryala agardhii",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "anemone-blanda",
+"botanical": "Anemone blanda",
+"common": "Grecian windflower",
+"isGenusOnly": false
+},
+{
+"id": "antennaria",
+"botanical": "Antennaria",
+"common": "pussytoes",
+"isGenusOnly": true
+},
+{
+"id": "anthemis",
+"botanical": "Anthemis",
+"common": "marguerite",
+"isGenusOnly": true
+},
+{
+"id": "antirrhinum-majus",
+"botanical": "Antirrhinum majus",
+"common": "snapdragon",
+"isGenusOnly": false
+},
+{
+"id": "aquilegia-bertolonii-a-laramiensis-a-saximontana",
+"botanical": "Aquilegia bertolonii, A. laramiensis, A. saximontana",
+"common": "columbine",
+"isGenusOnly": false
+},
+{
+"id": "arabis",
+"botanical": "Arabis",
+"common": "rock cress",
+"isGenusOnly": true
+},
+{
+"id": "arctostaphylos",
+"botanical": "Arctostaphylos",
+"common": "bearberry, manzanita",
+"isGenusOnly": true
+},
+{
+"id": "arctotis",
+"botanical": "Arctotis",
+"common": "African daisy",
+"isGenusOnly": true
+},
+{
+"id": "argemone",
+"botanical": "Argemone",
+"common": "prickly poppy",
+"isGenusOnly": true
+},
+{
+"id": "armeria",
+"botanical": "Armeria",
+"common": "sea thrift",
+"isGenusOnly": true
+},
+{
+"id": "artemisia",
+"botanical": "Artemisia",
+"common": "sagebrush",
+"isGenusOnly": true
+},
+{
+"id": "asclepias-tuberosa",
+"botanical": "Asclepias tuberosa",
+"common": "butterfly weed",
+"isGenusOnly": false
+},
+{
+"id": "asphodeline",
+"botanical": "Asphodeline",
+"common": "Jacob's rod",
+"isGenusOnly": true
+},
+{
+"id": "astragalus",
+"botanical": "Astragalus",
+"common": "milkvetch",
+"isGenusOnly": true
+},
+{
+"id": "atriplex",
+"botanical": "Atriplex",
+"common": "saltbush",
+"isGenusOnly": true
+},
+{
+"id": "aubrieta",
+"botanical": "Aubrieta",
+"common": "rock cress",
+"isGenusOnly": true
+},
+{
+"id": "aurinia-saxatilis",
+"botanical": "Aurinia saxatilis",
+"common": "basket-of-gold",
+"isGenusOnly": false
+},
+{
+"id": "baileya-multiradiata",
+"botanical": "Baileya multiradiata",
+"common": "desert marigold",
+"isGenusOnly": false
+},
+{
+"id": "ballota",
+"botanical": "Ballota",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "baptisia-leucantha",
+"botanical": "Baptisia alba var. macrophylla",
+"common": "white prairie indigo",
+"isGenusOnly": false
+},
+{
+"id": "baptisia-australis",
+"botanical": "Baptisia australis",
+"common": "wild blue indigo",
+"isGenusOnly": false
+},
+{
+"id": "kochia-scoparia",
+"botanical": "Bassia scoparia",
+"common": "burning bush",
+"isGenusOnly": false
+},
+{
+"id": "mahonia-fremontii",
+"botanical": "Berberis fremontii",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "mahonia-haematocarpa",
+"botanical": "Berberis haematocarpa",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "berberis-koreana",
+"botanical": "Berberis koreana",
+"common": "Korean barberry",
+"isGenusOnly": false
+},
+{
+"id": "berberis-thunbergii-atropurpurea-aurea",
+"botanical": "Berberis thunbergii, 'Atropurpurea', 'Aurea'",
+"common": "barberry",
+"isGenusOnly": false
+},
+{
+"id": "berlandiera-lyrata",
+"botanical": "Berlandiera lyrata",
+"common": "chocolate flower",
+"isGenusOnly": false
+},
+{
+"id": "borago-officinalis",
+"botanical": "Borago officinalis",
+"common": "borage",
+"isGenusOnly": false
+},
+{
+"id": "buchloe-dactyloides",
+"botanical": "Bouteloua dactyloides",
+"common": "buffalo grass",
+"isGenusOnly": false
+},
+{
+"id": "bouteloua-gracilis",
+"botanical": "Bouteloua gracilis",
+"common": "blue grama",
+"isGenusOnly": false
+},
+{
+"id": "brachycome-iberidifolia",
+"botanical": "Brachyscome iberidifolia",
+"common": "Swan River daisy",
+"isGenusOnly": false
+},
+{
+"id": "buddleia",
+"botanical": "Buddleja",
+"common": "butterfly bush",
+"isGenusOnly": true
+},
+{
+"id": "aeoniopsis-cabulica",
+"botanical": "Bukiniczia cabulica",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "calamagrostis-x-acutiflora-stricta",
+"botanical": "Calamagrostis x acutiflora 'Stricta'",
+"common": "feather reed grass",
+"isGenusOnly": false
+},
+{
+"id": "calendula-officinalis",
+"botanical": "Calendula officinalis",
+"common": "pot marigold",
+"isGenusOnly": false
+},
+{
+"id": "callirhoe",
+"botanical": "Callirhoe",
+"common": "buffalo rose",
+"isGenusOnly": true
+},
+{
+"id": "calochortus",
+"botanical": "Calochortus",
+"common": "mariposa, sego lily",
+"isGenusOnly": true
+},
+{
+"id": "campanula-aucheri-c-bellidifolia-c-sarmatica-c-thessala-c-tridentata",
+"botanical": "Campanula saxifraga subsp. aucheri, C. bellidifolia, C. sarmatica, C. thessala, C. tridentata",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "campsis-radicans",
+"botanical": "Campsis radicans",
+"common": "trumpet creeper",
+"isGenusOnly": false
+},
+{
+"id": "caragana",
+"botanical": "Caragana",
+"common": "Siberian pea shrub",
+"isGenusOnly": true
+},
+{
+"id": "carlina",
+"botanical": "Carlina",
+"common": "thistle",
+"isGenusOnly": true
+},
+{
+"id": "caryopteris-x-clandonensis",
+"botanical": "Caryopteris x clandonensis",
+"common": "blue mist spirea",
+"isGenusOnly": false
+},
+{
+"id": "castilleja",
+"botanical": "Castilleja",
+"common": "Indian paintbrush",
+"isGenusOnly": true
+},
+{
+"id": "orthocarpus-purpurascens",
+"botanical": "Castilleja exserta",
+"common": "owl clover",
+"isGenusOnly": false
+},
+{
+"id": "catalpa-speciosa",
+"botanical": "Catalpa speciosa",
+"common": "western catalpa",
+"isGenusOnly": false
+},
+{
+"id": "catananche",
+"botanical": "Catananche",
+"common": "Cupid's dart",
+"isGenusOnly": true
+},
+{
+"id": "catharanthus-roseus",
+"botanical": "Catharanthus roseus",
+"common": "Madagascar periwinkle",
+"isGenusOnly": false
+},
+{
+"id": "celtis-occidentalis",
+"botanical": "Celtis occidentalis",
+"common": "hackberry",
+"isGenusOnly": false
+},
+{
+"id": "pennisetum",
+"botanical": "Cenchrus",
+"common": "fountain grass",
+"isGenusOnly": true
+},
+{
+"id": "centaurea",
+"botanical": "Centaurea",
+"common": "knapweed",
+"isGenusOnly": true
+},
+{
+"id": "centaurea-cyanus",
+"botanical": "Centaurea cyanus",
+"common": "bachelor's button",
+"isGenusOnly": false
+},
+{
+"id": "centranthus-ruber",
+"botanical": "Centranthus ruber",
+"common": "red valerian, Jupiter's beard",
+"isGenusOnly": false
+},
+{
+"id": "cephalaria-alpina",
+"botanical": "Cephalaria alpina",
+"common": "yellow scabious",
+"isGenusOnly": false
+},
+{
+"id": "cerastium",
+"botanical": "Cerastium",
+"common": "snow-in-summer",
+"isGenusOnly": true
+},
+{
+"id": "ceratostigma-plumbaginoides",
+"botanical": "Ceratostigma plumbaginoides",
+"common": "false plumbago, leadwort",
+"isGenusOnly": false
+},
+{
+"id": "cercocarpus",
+"botanical": "Cercocarpus",
+"common": "mountain mahogany",
+"isGenusOnly": true
+},
+{
+"id": "chamaebatiaria-millefolium",
+"botanical": "Chamaebatiaria millefolium",
+"common": "fern bush",
+"isGenusOnly": false
+},
+{
+"id": "chamaecytisus",
+"botanical": "Chamaecytisus",
+"common": "broom",
+"isGenusOnly": true
+},
+{
+"id": "chrysopsis",
+"botanical": "Chrysopsis",
+"common": "golden aster",
+"isGenusOnly": true
+},
+{
+"id": "chrysothamnus",
+"botanical": "Chrysothamnus",
+"common": "rabbit brush, chamisa",
+"isGenusOnly": true
+},
+{
+"id": "cirsium",
+"botanical": "Cirsium",
+"common": "thistle",
+"isGenusOnly": true
+},
+{
+"id": "spraguea-umbellata",
+"botanical": "Cistanthe umbellata",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "godetia",
+"botanical": "Clarkia",
+"common": "satin flower",
+"isGenusOnly": true
+},
+{
+"id": "clarkia-amoena",
+"botanical": "Clarkia amoena",
+"common": "satin flower",
+"isGenusOnly": false
+},
+{
+"id": "clematis-ligusticifolia-c-orientalis-c-tangutica",
+"botanical": "Clematis ligusticifolia, C. orientalis, C. tangutica",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "cleome",
+"botanical": "Cleome",
+"common": "spider flower",
+"isGenusOnly": true
+},
+{
+"id": "calamintha",
+"botanical": "Clinopodium",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "colchicum",
+"botanical": "Colchicum",
+"common": "autumn crocus",
+"isGenusOnly": true
+},
+{
+"id": "convolvulus",
+"botanical": "Convolvulus",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "coreopsis-grandiflora",
+"botanical": "Coreopsis grandiflora",
+"common": "garden coreopsis",
+"isGenusOnly": false
+},
+{
+"id": "coreopsis-tinctoria",
+"botanical": "Coreopsis tinctoria",
+"common": "calliopsis",
+"isGenusOnly": false
+},
+{
+"id": "coreopsis-verticillata",
+"botanical": "Coreopsis verticillata",
+"common": "threadleaf coreopsis",
+"isGenusOnly": false
+},
+{
+"id": "corylus-colurna",
+"botanical": "Corylus colurna",
+"common": "Turkish filbert",
+"isGenusOnly": false
+},
+{
+"id": "cosmos",
+"botanical": "Cosmos",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "cotinus-coggygria-c-obovatus",
+"botanical": "Cotinus coggygria, C. obovatus",
+"common": "smokebush",
+"isGenusOnly": false
+},
+{
+"id": "crambe",
+"botanical": "Crambe",
+"common": "sea kale",
+"isGenusOnly": true
+},
+{
+"id": "crataegus-ambigua",
+"botanical": "Crataegus ambigua",
+"common": "Russian hawthorn",
+"isGenusOnly": false
+},
+{
+"id": "crepis-rubra",
+"botanical": "Crepis rubra",
+"common": "pink hawksbeard",
+"isGenusOnly": false
+},
+{
+"id": "crocus",
+"botanical": "Crocus",
+"common": "crocus",
+"isGenusOnly": true
+},
+{
+"id": "cytisus",
+"botanical": "Cytisus",
+"common": "broom",
+"isGenusOnly": true
+},
+{
+"id": "dalea-purpurea",
+"botanical": "Dalea purpurea",
+"common": "prairie clover",
+"isGenusOnly": false
+},
+{
+"id": "datura-meteloides",
+"botanical": "Datura innoxia",
+"common": "angel's trumpet",
+"isGenusOnly": false
+},
+{
+"id": "daucus-carota",
+"botanical": "Daucus carota",
+"common": "Queen Anne's lace",
+"isGenusOnly": false
+},
+{
+"id": "delosperma",
+"botanical": "Delosperma",
+"common": "iceplant",
+"isGenusOnly": true
+},
+{
+"id": "consolida-ambigua",
+"botanical": "Delphinium ajacis",
+"common": "larkspur",
+"isGenusOnly": false
+},
+{
+"id": "dianthus",
+"botanical": "Dianthus",
+"common": "pinks",
+"isGenusOnly": true
+},
+{
+"id": "dianthus-chinensis",
+"botanical": "Dianthus chinensis",
+"common": "annual pinks",
+"isGenusOnly": false
+},
+{
+"id": "diascia",
+"botanical": "Diascia",
+"common": "twinspur",
+"isGenusOnly": true
+},
+{
+"id": "dictamnus",
+"botanical": "Dictamnus",
+"common": "gas plant",
+"isGenusOnly": true
+},
+{
+"id": "digitalis-lanata",
+"botanical": "Digitalis lanata",
+"common": "Grecian foxglove",
+"isGenusOnly": false
+},
+{
+"id": "digitalis-obscura",
+"botanical": "Digitalis obscura",
+"common": "Spanish foxglove",
+"isGenusOnly": false
+},
+{
+"id": "dimorphotheca",
+"botanical": "Dimorphotheca",
+"common": "Cape marigold",
+"isGenusOnly": true
+},
+{
+"id": "schivereckia-podolica",
+"botanical": "Draba podolica",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "dracocephalum",
+"botanical": "Dracocephalum",
+"common": "dragonshead",
+"isGenusOnly": true
+},
+{
+"id": "dracocephalum-nutans",
+"botanical": "Dracocephalum nutans",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "echinacea",
+"botanical": "Echinacea",
+"common": "coneflower",
+"isGenusOnly": true
+},
+{
+"id": "echinocereus",
+"botanical": "Echinocereus",
+"common": "hedgehog cactus",
+"isGenusOnly": true
+},
+{
+"id": "echinops",
+"botanical": "Echinops",
+"common": "globe thistle",
+"isGenusOnly": true
+},
+{
+"id": "echium",
+"botanical": "Echium",
+"common": "viper's bugloss",
+"isGenusOnly": true
+},
+{
+"id": "elaeagnus-angustifolia",
+"botanical": "Elaeagnus angustifolia",
+"common": "Russian olive",
+"isGenusOnly": false
+},
+{
+"id": "acanthopanax-sieboldianus",
+"botanical": "Eleutherococcus sieboldianus",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "emilia-javanica",
+"botanical": "Emilia coccinea",
+"common": "tassel flower",
+"isGenusOnly": false
+},
+{
+"id": "enceliopsis",
+"botanical": "Enceliopsis",
+"common": "sunray",
+"isGenusOnly": true
+},
+{
+"id": "ephedra",
+"botanical": "Ephedra",
+"common": "joint fir",
+"isGenusOnly": true
+},
+{
+"id": "zauschneria",
+"botanical": "Epilobium",
+"common": "California fuchsia",
+"isGenusOnly": true
+},
+{
+"id": "eremurus",
+"botanical": "Eremurus",
+"common": "foxtail lily",
+"isGenusOnly": true
+},
+{
+"id": "erigeron",
+"botanical": "Erigeron",
+"common": "fleabane",
+"isGenusOnly": true
+},
+{
+"id": "erigeron-karvinskianus",
+"botanical": "Erigeron karvinskianus",
+"common": "Santa Barbara daisy",
+"isGenusOnly": false
+},
+{
+"id": "oryzopsis-hymenoides",
+"botanical": "Eriocoma hymenoides",
+"common": "Indian rice grass",
+"isGenusOnly": false
+},
+{
+"id": "eriogonum",
+"botanical": "Eriogonum",
+"common": "buckwheat",
+"isGenusOnly": true
+},
+{
+"id": "eriogonum-annuum",
+"botanical": "Eriogonum annuum",
+"common": "buckwheat",
+"isGenusOnly": false
+},
+{
+"id": "eriophyllum-lanatum",
+"botanical": "Eriophyllum lanatum",
+"common": "woolly sunflower",
+"isGenusOnly": false
+},
+{
+"id": "erodium",
+"botanical": "Erodium",
+"common": "storksbill",
+"isGenusOnly": true
+},
+{
+"id": "eryngium",
+"botanical": "Eryngium",
+"common": "sea holly",
+"isGenusOnly": true
+},
+{
+"id": "eryngium-giganteum",
+"botanical": "Eryngium giganteum",
+"common": "silver sea holly",
+"isGenusOnly": false
+},
+{
+"id": "erysimum",
+"botanical": "Erysimum",
+"common": "wallflower",
+"isGenusOnly": true
+},
+{
+"id": "cheiranthus-allionii",
+"botanical": "Erysimum x marshallii",
+"common": "Siberian wallflower",
+"isGenusOnly": false
+},
+{
+"id": "eschscholzia",
+"botanical": "Eschscholzia",
+"common": "California poppy",
+"isGenusOnly": true
+},
+{
+"id": "neobesseya-missouriensis",
+"botanical": "Escobaria missouriensis",
+"common": "cactus",
+"isGenusOnly": false
+},
+{
+"id": "euonymus-europaeus",
+"botanical": "Euonymus europaeus",
+"common": "spindle tree",
+"isGenusOnly": false
+},
+{
+"id": "euphorbia-epithymoides-aka-e-polychroma",
+"botanical": "Euphorbia epithymoides (aka E. polychroma)",
+"common": "spring spurge",
+"isGenusOnly": false
+},
+{
+"id": "euphorbia-marginata",
+"botanical": "Euphorbia marginata",
+"common": "snow on the mountain",
+"isGenusOnly": false
+},
+{
+"id": "euphorbia-myrsinites",
+"botanical": "Euphorbia myrsinites",
+"common": "donkey-tail spurge, snakeweed",
+"isGenusOnly": false
+},
+{
+"id": "euphorbia-nicaeensis",
+"botanical": "Euphorbia nicaeensis",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "euphorbia-rigida",
+"botanical": "Euphorbia rigida",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "fallugia-paradoxa",
+"botanical": "Fallugia paradoxa",
+"common": "Apache plume",
+"isGenusOnly": false
+},
+{
+"id": "fendlera-rupicola",
+"botanical": "Fendlera rupicola",
+"common": "fendler bush",
+"isGenusOnly": false
+},
+{
+"id": "ferula",
+"botanical": "Ferula",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "festuca",
+"botanical": "Festuca",
+"common": "fescue",
+"isGenusOnly": true
+},
+{
+"id": "foeniculum-vulgare-purpureum",
+"botanical": "Foeniculum vulgare 'Purpureum'",
+"common": "bronze fennel",
+"isGenusOnly": false
+},
+{
+"id": "forestiera-neomexicana",
+"botanical": "Forestiera pubescens",
+"common": "New Mexico privet",
+"isGenusOnly": false
+},
+{
+"id": "fritillaria-persica",
+"botanical": "Fritillaria persica",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "gaillardia",
+"botanical": "Gaillardia",
+"common": "Indian blanket",
+"isGenusOnly": true
+},
+{
+"id": "gaillardia-pulchella",
+"botanical": "Gaillardia pulchella",
+"common": "annual Indian blanket",
+"isGenusOnly": false
+},
+{
+"id": "galega",
+"botanical": "Galega",
+"common": "goat's rue",
+"isGenusOnly": true
+},
+{
+"id": "gazania-rigens",
+"botanical": "Gazania rigens",
+"common": "treasure flower",
+"isGenusOnly": false
+},
+{
+"id": "genista",
+"botanical": "Genista",
+"common": "broom",
+"isGenusOnly": true
+},
+{
+"id": "geranium-cinereum-g-sanguineum-g-sessiliflorum-nigricans-g-subcaulescens",
+"botanical": "Geranium cinereum, G. sanguineum, G. sessiliflorum 'Nigricans', G. subcaulescens",
+"common": "cranesbill",
+"isGenusOnly": false
+},
+{
+"id": "gilia-ipomopsis",
+"botanical": "Gilia/Ipomopsis",
+"common": "skyrocket",
+"isGenusOnly": true
+},
+{
+"id": "gladiolus-byzantinus",
+"botanical": "Gladiolus byzantinus",
+"common": "hardy gladiolus",
+"isGenusOnly": false
+},
+{
+"id": "glaucium",
+"botanical": "Glaucium",
+"common": "horned poppy",
+"isGenusOnly": true
+},
+{
+"id": "gleditsia-triacanthos",
+"botanical": "Gleditsia triacanthos",
+"common": "honey locust",
+"isGenusOnly": false
+},
+{
+"id": "gomphrena-globosa",
+"botanical": "Gomphrena globosa",
+"common": "globe amaranth",
+"isGenusOnly": false
+},
+{
+"id": "goniolimon-tataricum",
+"botanical": "Goniolimon tataricum",
+"common": "German statice",
+"isGenusOnly": false
+},
+{
+"id": "gutierrezia-sarothrae",
+"botanical": "Gutierrezia sarothrae",
+"common": "broomweed",
+"isGenusOnly": false
+},
+{
+"id": "gymnocladus-dioicus",
+"botanical": "Gymnocladus dioicus",
+"common": "Kentucky coffee tree",
+"isGenusOnly": false
+},
+{
+"id": "gypsophila",
+"botanical": "Gypsophila",
+"common": "baby's breath",
+"isGenusOnly": true
+},
+{
+"id": "gypsophila-elegans",
+"botanical": "Gypsophila elegans",
+"common": "annual baby's breath",
+"isGenusOnly": false
+},
+{
+"id": "haplopappus",
+"botanical": "Haplopappus",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "hedysarum-alpinum",
+"botanical": "Hedysarum alpinum",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "helianthemum",
+"botanical": "Helianthemum",
+"common": "sunrose",
+"isGenusOnly": true
+},
+{
+"id": "helianthus-maximiliani",
+"botanical": "Helianthus maximiliani",
+"common": "Maximilian's sunflower",
+"isGenusOnly": false
+},
+{
+"id": "helichrysum",
+"botanical": "Helichrysum",
+"common": "everlasting",
+"isGenusOnly": true
+},
+{
+"id": "helictotrichon-sempervirens",
+"botanical": "Helictotrichon sempervirens",
+"common": "blue avena grass",
+"isGenusOnly": false
+},
+{
+"id": "viguiera-multiflora",
+"botanical": "Heliomeris multiflora",
+"common": "golden eye",
+"isGenusOnly": false
+},
+{
+"id": "heliopsis",
+"botanical": "Heliopsis",
+"common": "summer sun",
+"isGenusOnly": true
+},
+{
+"id": "helipterum",
+"botanical": "Helipterum",
+"common": "strawflower",
+"isGenusOnly": true
+},
+{
+"id": "hemerocallis",
+"botanical": "Hemerocallis",
+"common": "daylily",
+"isGenusOnly": true
+},
+{
+"id": "stipa-comata",
+"botanical": "Hesperostipa comata",
+"common": "needle and thread grass",
+"isGenusOnly": false
+},
+{
+"id": "hibiscus-syriacus",
+"botanical": "Hibiscus syriacus",
+"common": "rose of Sharon",
+"isGenusOnly": false
+},
+{
+"id": "hieracium-lanatum-h-waldsteinii",
+"botanical": "Hieracium tomentosum, H. waldsteinii",
+"common": "silver hawkweed",
+"isGenusOnly": false
+},
+{
+"id": "hippophae-rhamnoides",
+"botanical": "Hippophae rhamnoides",
+"common": "sea buckthorn",
+"isGenusOnly": false
+},
+{
+"id": "holodiscus-dumosus",
+"botanical": "Holodiscus dumosus",
+"common": "rock spirea",
+"isGenusOnly": false
+},
+{
+"id": "ptilotrichum-spinosum",
+"botanical": "Hormathophylla spinosa",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "humulus-lupulus",
+"botanical": "Humulus lupulus",
+"common": "hops vine",
+"isGenusOnly": false
+},
+{
+"id": "hunnemannia-fumariifolia",
+"botanical": "Hunnemannia fumariifolia",
+"common": "Mexican poppy",
+"isGenusOnly": false
+},
+{
+"id": "hymenoxys",
+"botanical": "Hymenoxys",
+"common": "perky Sue",
+"isGenusOnly": true
+},
+{
+"id": "hypericum",
+"botanical": "Hypericum",
+"common": "St. John's wort",
+"isGenusOnly": true
+},
+{
+"id": "hypericum-kalmianum-h-kouytchense",
+"botanical": "Hypericum kalmianum, H. kouytchense",
+"common": "St. John's wort",
+"isGenusOnly": false
+},
+{
+"id": "hyssopus",
+"botanical": "Hyssopus",
+"common": "hyssop",
+"isGenusOnly": true
+},
+{
+"id": "iberis",
+"botanical": "Iberis",
+"common": "candytuft",
+"isGenusOnly": true
+},
+{
+"id": "iberis-umbellata",
+"botanical": "Iberis umbellata",
+"common": "annual candytuft",
+"isGenusOnly": false
+},
+{
+"id": "incarvillea-olgae",
+"botanical": "Incarvillea olgae",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "aster-linariifolius",
+"botanical": "Ionactis linariifolia",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "ipomoea-leptophylla",
+"botanical": "Ipomoea leptophylla",
+"common": "bush morning glory",
+"isGenusOnly": false
+},
+{
+"id": "ipomoea-purpurea",
+"botanical": "Ipomoea purpurea",
+"common": "morning glory",
+"isGenusOnly": false
+},
+{
+"id": "iris",
+"botanical": "Iris",
+"common": "arilbred hybrids",
+"isGenusOnly": true
+},
+{
+"id": "iris-aucheri",
+"botanical": "Iris aucheri",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "iris-bucharica",
+"botanical": "Iris bucharica",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "iris-danfordiae",
+"botanical": "Iris danfordiae",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "pardanthopsis-dichotoma",
+"botanical": "Iris dichotoma",
+"common": "vesper iris",
+"isGenusOnly": false
+},
+{
+"id": "iris-germanica",
+"botanical": "Iris germanica",
+"common": "bearded iris",
+"isGenusOnly": false
+},
+{
+"id": "iris-graeberiana",
+"botanical": "Iris graeberiana",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "iris-histrioides",
+"botanical": "Iris histrioides",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "iris-oncocyclus-group",
+"botanical": "Iris oncocyclus group",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "iris-orientalis",
+"botanical": "Iris orientalis",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "iris-pallida",
+"botanical": "Iris pallida",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "iris-pumila",
+"botanical": "Iris pumila",
+"common": "dwarf bearded iris",
+"isGenusOnly": false
+},
+{
+"id": "iris-reticulata",
+"botanical": "Iris reticulata",
+"common": "snow iris",
+"isGenusOnly": false
+},
+{
+"id": "iris-spuria",
+"botanical": "Iris spuria",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "senecio-cineraria",
+"botanical": "Jacobaea maritima",
+"common": "dusty miller",
+"isGenusOnly": false
+},
+{
+"id": "juniperus",
+"botanical": "Juniperus",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "juniperus-monosperma",
+"botanical": "Juniperus monosperma",
+"common": "one-seeded juniper",
+"isGenusOnly": false
+},
+{
+"id": "juniperus-scopulorum",
+"botanical": "Juniperus scopulorum",
+"common": "Rocky Mountain juniper",
+"isGenusOnly": false
+},
+{
+"id": "juniperus-virginiana",
+"botanical": "Juniperus virginiana",
+"common": "Eastern red cedar",
+"isGenusOnly": false
+},
+{
+"id": "jurinea",
+"botanical": "Jurinea",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "kallstroemia-grandiflora",
+"botanical": "Kallstroemia grandiflora",
+"common": "desert poppy",
+"isGenusOnly": false
+},
+{
+"id": "knautia-macedonica",
+"botanical": "Knautia macedonica",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "kniphofia",
+"botanical": "Kniphofia",
+"common": "red hot poker",
+"isGenusOnly": true
+},
+{
+"id": "koeleria-cristata",
+"botanical": "Koeleria macrantha",
+"common": "June grass",
+"isGenusOnly": false
+},
+{
+"id": "koelreuteria-paniculata",
+"botanical": "Koelreuteria paniculata",
+"common": "golden rain tree",
+"isGenusOnly": false
+},
+{
+"id": "kolkwitzia-amabilis",
+"botanical": "Kolkwitzia amabilis",
+"common": "beauty bush",
+"isGenusOnly": false
+},
+{
+"id": "ceratoides-lanata",
+"botanical": "Krascheninnikovia lanata",
+"common": "winter fat",
+"isGenusOnly": false
+},
+{
+"id": "lamium-eriocephalum",
+"botanical": "Lamium eriocephalum",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "lathyrus-latifolius",
+"botanical": "Lathyrus latifolius",
+"common": "perennial pea",
+"isGenusOnly": false
+},
+{
+"id": "lathyrus-polymorphos",
+"botanical": "Lathyrus polymorphus",
+"common": "plain's pea",
+"isGenusOnly": false
+},
+{
+"id": "lavandula",
+"botanical": "Lavandula",
+"common": "lavender",
+"isGenusOnly": true
+},
+{
+"id": "lavatera",
+"botanical": "Lavatera",
+"common": "shrub mallow",
+"isGenusOnly": true
+},
+{
+"id": "lavatera-trimestris",
+"botanical": "Lavatera trimestris",
+"common": "rose mallow",
+"isGenusOnly": false
+},
+{
+"id": "layia",
+"botanical": "Layia",
+"common": "tidy tips",
+"isGenusOnly": true
+},
+{
+"id": "lespedeza-thunbergii",
+"botanical": "Lespedeza thunbergii",
+"common": "bush clover",
+"isGenusOnly": false
+},
+{
+"id": "leucocrinum-montanum",
+"botanical": "Leucocrinum montanum",
+"common": "sand lily",
+"isGenusOnly": false
+},
+{
+"id": "leuzea-conifera",
+"botanical": "Leuzea conifera",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "lewisia-rediviva",
+"botanical": "Lewisia rediviva",
+"common": "bitterroot",
+"isGenusOnly": false
+},
+{
+"id": "liatris-aspera-l-punctata-l-spicata",
+"botanical": "Liatris aspera, L. punctata, L. spicata",
+"common": "prairie gayfeather",
+"isGenusOnly": false
+},
+{
+"id": "limonium",
+"botanical": "Limonium",
+"common": "sea lavender",
+"isGenusOnly": true
+},
+{
+"id": "limonium-sinuatum",
+"botanical": "Limonium sinuatum",
+"common": "statice",
+"isGenusOnly": false
+},
+{
+"id": "linaria",
+"botanical": "Linaria",
+"common": "toadflax",
+"isGenusOnly": true
+},
+{
+"id": "linaria-maroccana",
+"botanical": "Linaria maroccana",
+"common": "toadflax",
+"isGenusOnly": false
+},
+{
+"id": "linum",
+"botanical": "Linum",
+"common": "flax",
+"isGenusOnly": true
+},
+{
+"id": "linum-grandiflorum",
+"botanical": "Linum grandiflorum",
+"common": "annual flax",
+"isGenusOnly": false
+},
+{
+"id": "linum-usitatissimum",
+"botanical": "Linum usitatissimum",
+"common": "annual blue flax",
+"isGenusOnly": false
+},
+{
+"id": "lithospermum-canescens-l-caroliniense-l-incisum",
+"botanical": "Lithospermum canescens, L. caroliniense, L. incisum",
+"common": "puccoon",
+"isGenusOnly": false
+},
+{
+"id": "lobularia-maritima",
+"botanical": "Lobularia maritima",
+"common": "sweet alyssum",
+"isGenusOnly": false
+},
+{
+"id": "scabiosa-graminifolia",
+"botanical": "Lomelosia graminifolia",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "lonicera-shrub",
+"botanical": "Lonicera",
+"common": "honeysuckle",
+"isGenusOnly": true
+},
+{
+"id": "lonicera-vine",
+"botanical": "Lonicera",
+"common": "honeysuckle",
+"isGenusOnly": true
+},
+{
+"id": "lupinus-argenteus",
+"botanical": "Lupinus argenteus",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "lycoris-squamigera",
+"botanical": "Lycoris squamigera",
+"common": "naked ladies",
+"isGenusOnly": false
+},
+{
+"id": "maackia-amurensis",
+"botanical": "Maackia amurensis",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "machaeranthera",
+"botanical": "Machaeranthera",
+"common": "Tahoka daisy",
+"isGenusOnly": true
+},
+{
+"id": "malva",
+"botanical": "Malva",
+"common": "mallow",
+"isGenusOnly": true
+},
+{
+"id": "manfreda-virginica-aka-agave-virginica",
+"botanical": "Manfreda virginica (aka Agave virginica)",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "marrubium",
+"botanical": "Marrubium",
+"common": "horehound",
+"isGenusOnly": true
+},
+{
+"id": "matricaria-recutita",
+"botanical": "Matricaria chamomilla",
+"common": "German chamomile",
+"isGenusOnly": false
+},
+{
+"id": "matthiola-bicornis",
+"botanical": "Matthiola longipetala subsp. bicornis",
+"common": "evening scented stock",
+"isGenusOnly": false
+},
+{
+"id": "melampodium-leucanthum",
+"botanical": "Melampodium leucanthum",
+"common": "blackfoot daisy",
+"isGenusOnly": false
+},
+{
+"id": "mentzelia",
+"botanical": "Mentzelia",
+"common": "blazing star",
+"isGenusOnly": true
+},
+{
+"id": "mertensia-lanceolata",
+"botanical": "Mertensia lanceolata",
+"common": "chiming bells",
+"isGenusOnly": false
+},
+{
+"id": "michauxia",
+"botanical": "Michauxia",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "schrankia",
+"botanical": "Mimosa",
+"common": "sensitive briar",
+"isGenusOnly": true
+},
+{
+"id": "mirabilis-jalapa",
+"botanical": "Mirabilis jalapa",
+"common": "four o'clock",
+"isGenusOnly": false
+},
+{
+"id": "mirabilis-multiflora",
+"botanical": "Mirabilis multiflora",
+"common": "desert four o'clock",
+"isGenusOnly": false
+},
+{
+"id": "miscanthus",
+"botanical": "Miscanthus",
+"common": "maiden grass",
+"isGenusOnly": true
+},
+{
+"id": "calandrinia-umbellata",
+"botanical": "Montiopsis umbellata",
+"common": "rock purslane",
+"isGenusOnly": false
+},
+{
+"id": "morus-alba-m-rubra",
+"botanical": "Morus alba, M. rubra",
+"common": "mulberry",
+"isGenusOnly": false
+},
+{
+"id": "muscari",
+"botanical": "Muscari",
+"common": "grape hyacinth",
+"isGenusOnly": true
+},
+{
+"id": "nemastylis-acuta",
+"botanical": "Nemastylis geminiflora",
+"common": "prairie iris",
+"isGenusOnly": false
+},
+{
+"id": "nemophila",
+"botanical": "Nemophila",
+"common": "baby blue-eyes, five-spot",
+"isGenusOnly": true
+},
+{
+"id": "nepeta",
+"botanical": "Nepeta",
+"common": "catmint",
+"isGenusOnly": true
+},
+{
+"id": "nigella",
+"botanical": "Nigella",
+"common": "love-in-a-mist",
+"isGenusOnly": true
+},
+{
+"id": "nolana-paradoxa",
+"botanical": "Nolana paradoxa",
+"common": "Chilean bellflower",
+"isGenusOnly": false
+},
+{
+"id": "nolina-microcarpa",
+"botanical": "Nolina microcarpa",
+"common": "bear grass",
+"isGenusOnly": false
+},
+{
+"id": "oenothera-perennial",
+"botanical": "Oenothera",
+"common": "evening primrose",
+"isGenusOnly": true
+},
+{
+"id": "oenothera-annual-biennial",
+"botanical": "Oenothera",
+"common": "annual evening primrose",
+"isGenusOnly": true
+},
+{
+"id": "onobrychis",
+"botanical": "Onobrychis",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "ononis",
+"botanical": "Ononis",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "onopordum",
+"botanical": "Onopordum",
+"common": "Scots thistle",
+"isGenusOnly": true
+},
+{
+"id": "onosma",
+"botanical": "Onosma",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "opuntia",
+"botanical": "Opuntia",
+"common": "prickly pear, beaver tail, cholla cactus",
+"isGenusOnly": true
+},
+{
+"id": "origanum",
+"botanical": "Origanum",
+"common": "oregano",
+"isGenusOnly": true
+},
+{
+"id": "ornithogalum-umbellatum",
+"botanical": "Ornithogalum umbellatum",
+"common": "star of Bethlehem",
+"isGenusOnly": false
+},
+{
+"id": "oxytropis",
+"botanical": "Oxytropis",
+"common": "locoweed",
+"isGenusOnly": true
+},
+{
+"id": "paeonia",
+"botanical": "Paeonia",
+"common": "peony",
+"isGenusOnly": true
+},
+{
+"id": "papaver-perennial",
+"botanical": "Papaver",
+"common": "poppy",
+"isGenusOnly": true
+},
+{
+"id": "papaver-annual-biennial",
+"botanical": "Papaver",
+"common": "poppy",
+"isGenusOnly": true
+},
+{
+"id": "parthenocissus-quinquefolia",
+"botanical": "Parthenocissus quinquefolia",
+"common": "Virginia creeper, Engelmann ivy",
+"isGenusOnly": false
+},
+{
+"id": "pediocactus-simpsonii",
+"botanical": "Pediocactus simpsonii",
+"common": "snowball cactus",
+"isGenusOnly": false
+},
+{
+"id": "pelargonium-graveolens",
+"botanical": "Pelargonium graveolens",
+"common": "scented geranium",
+"isGenusOnly": false
+},
+{
+"id": "coryphantha-vivipara",
+"botanical": "Pelecyphora vivipara",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "penstemon",
+"botanical": "Penstemon",
+"common": "beardtongue",
+"isGenusOnly": true
+},
+{
+"id": "peraphyllum-ramosissimum",
+"botanical": "Peraphyllum ramosissimum",
+"common": "squaw apple",
+"isGenusOnly": false
+},
+{
+"id": "perilla-frutescens",
+"botanical": "Perilla frutescens",
+"common": "beefsteak plant",
+"isGenusOnly": false
+},
+{
+"id": "perovskia",
+"botanical": "Perovskia",
+"common": "Russian sage",
+"isGenusOnly": true
+},
+{
+"id": "petrorhagia-saxifraga-aka-tunica-saxifraga",
+"botanical": "Petrorhagia saxifraga (aka Tunica saxifraga)",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "phacelia-campanularia",
+"botanical": "Phacelia campanularia",
+"common": "desert bluebells",
+"isGenusOnly": false
+},
+{
+"id": "phellodendron-amurense",
+"botanical": "Phellodendron amurense",
+"common": "cork tree",
+"isGenusOnly": false
+},
+{
+"id": "philadelphus",
+"botanical": "Philadelphus",
+"common": "mock orange",
+"isGenusOnly": true
+},
+{
+"id": "phlomis",
+"botanical": "Phlomis",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "phlox-andicola",
+"botanical": "Phlox andicola",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "phlox-bifida",
+"botanical": "Phlox bifida",
+"common": "sand phlox",
+"isGenusOnly": false
+},
+{
+"id": "phlox-douglasii",
+"botanical": "Phlox caespitosa",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "phlox-drummondii",
+"botanical": "Phlox drummondii",
+"common": "annual phlox",
+"isGenusOnly": false
+},
+{
+"id": "phlox-tumulosa",
+"botanical": "Phlox griseola subsp. tumulosa",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "phlox-hoodii",
+"botanical": "Phlox hoodii",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "phlox-bryoides",
+"botanical": "Phlox hoodii subsp. muscoides",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "phlox-missoulensis",
+"botanical": "Phlox missoulensis",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "phlox-multiflora",
+"botanical": "Phlox multiflora",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "phlox-nana",
+"botanical": "Phlox nana",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "phlox-subulata",
+"botanical": "Phlox subulata",
+"common": "moss phlox",
+"isGenusOnly": false
+},
+{
+"id": "phlox-woodhousei",
+"botanical": "Phlox woodhousei",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "physaria",
+"botanical": "Physaria",
+"common": "bladderpod",
+"isGenusOnly": true
+},
+{
+"id": "picea-omorika",
+"botanical": "Picea omorika",
+"common": "Serbian spruce",
+"isGenusOnly": false
+},
+{
+"id": "pinus-aristata",
+"botanical": "Pinus aristata",
+"common": "bristlecone pine",
+"isGenusOnly": false
+},
+{
+"id": "pinus-edulis",
+"botanical": "Pinus edulis",
+"common": "pinyon pine",
+"isGenusOnly": false
+},
+{
+"id": "pinus-flexilis",
+"botanical": "Pinus flexilis",
+"common": "limber pine",
+"isGenusOnly": false
+},
+{
+"id": "pinus-leucodermis",
+"botanical": "Pinus heldreichii",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "pinus-mugo",
+"botanical": "Pinus mugo",
+"common": "mugo pine",
+"isGenusOnly": false
+},
+{
+"id": "pinus-nigra",
+"botanical": "Pinus nigra",
+"common": "Austrian pine",
+"isGenusOnly": false
+},
+{
+"id": "pinus-parviflora",
+"botanical": "Pinus parviflora",
+"common": "Japanese white pine",
+"isGenusOnly": false
+},
+{
+"id": "pinus-ponderosa",
+"botanical": "Pinus ponderosa",
+"common": "Ponderosa pine",
+"isGenusOnly": false
+},
+{
+"id": "pinus-sylvestris",
+"botanical": "Pinus sylvestris",
+"common": "Scots pine",
+"isGenusOnly": false
+},
+{
+"id": "polygonum-aubertii",
+"botanical": "Polygonum baldschuanicum",
+"common": "silver lace vine",
+"isGenusOnly": false
+},
+{
+"id": "portulaca-grandiflora",
+"botanical": "Portulaca grandiflora",
+"common": "moss rose",
+"isGenusOnly": false
+},
+{
+"id": "potentilla-nevadensis",
+"botanical": "Potentilla nevadensis",
+"common": "creeping cinquefoil",
+"isGenusOnly": false
+},
+{
+"id": "prunus-americana",
+"botanical": "Prunus americana",
+"common": "wild plum",
+"isGenusOnly": false
+},
+{
+"id": "prunus-besseyi",
+"botanical": "Prunus pumila var. besseyi",
+"common": "sand cherry",
+"isGenusOnly": false
+},
+{
+"id": "psilostrophe",
+"botanical": "Psilostrophe",
+"common": "paper flower",
+"isGenusOnly": true
+},
+{
+"id": "ptelea-trifoliata",
+"botanical": "Ptelea trifoliata",
+"common": "hop tree",
+"isGenusOnly": false
+},
+{
+"id": "pterocephalus",
+"botanical": "Pterocephalus",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "pulsatilla",
+"botanical": "Pulsatilla",
+"common": "pasqueflower",
+"isGenusOnly": true
+},
+{
+"id": "cowania-neomexicana",
+"botanical": "Purshia stansburyana",
+"common": "cliff rose",
+"isGenusOnly": false
+},
+{
+"id": "purshia-tridentata",
+"botanical": "Purshia tridentata",
+"common": "antelope bitterbrush",
+"isGenusOnly": false
+},
+{
+"id": "pyrus-ussuriensis",
+"botanical": "Pyrus ussuriensis",
+"common": "Ussurian pear",
+"isGenusOnly": false
+},
+{
+"id": "quercus-gambelii",
+"botanical": "Quercus gambelii",
+"common": "Gambel oak",
+"isGenusOnly": false
+},
+{
+"id": "quercus-macrocarpa",
+"botanical": "Quercus macrocarpa",
+"common": "bur oak",
+"isGenusOnly": false
+},
+{
+"id": "ratibida",
+"botanical": "Ratibida",
+"common": "prairie coneflower",
+"isGenusOnly": true
+},
+{
+"id": "rhamnus-smithii",
+"botanical": "Rhamnus smithii",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "rhus-aromatica-r-glabra-r-trilobata-r-typhina",
+"botanical": "Rhus aromatica, R. glabra, R. trilobata, R. typhina",
+"common": "sumac",
+"isGenusOnly": false
+},
+{
+"id": "robinia-neomexicana",
+"botanical": "Robinia neomexicana",
+"common": "New Mexico locust",
+"isGenusOnly": false
+},
+{
+"id": "robinia-pseudoacacia-r-x-idaho",
+"botanical": "Robinia pseudoacacia, R. x 'Idaho'",
+"common": "black locust",
+"isGenusOnly": false
+},
+{
+"id": "rosa-foetida",
+"botanical": "Rosa foetida",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "rosa-glauca",
+"botanical": "Rosa glauca",
+"common": "red-leaf rose",
+"isGenusOnly": false
+},
+{
+"id": "rosa-eglanteria",
+"botanical": "Rosa rubiginosa",
+"common": "sweet briar rose",
+"isGenusOnly": false
+},
+{
+"id": "rosa-rugosa",
+"botanical": "Rosa rugosa",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "rosa-spinosissima",
+"botanical": "Rosa spinosissima",
+"common": "burnet rose",
+"isGenusOnly": false
+},
+{
+"id": "rosa-woodsii",
+"botanical": "Rosa woodsii",
+"common": "Wood's rose",
+"isGenusOnly": false
+},
+{
+"id": "rosa-x-alba",
+"botanical": "Rosa x alba",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "rosa-x-harisonii",
+"botanical": "Rosa x harisonii",
+"common": "Harison's yellow rose",
+"isGenusOnly": false
+},
+{
+"id": "rosa-hugonis",
+"botanical": "Rosa xanthina",
+"common": "Father Hugo rose",
+"isGenusOnly": false
+},
+{
+"id": "rubus-deliciosus",
+"botanical": "Rubus deliciosus",
+"common": "boulder raspberry",
+"isGenusOnly": false
+},
+{
+"id": "rudbeckia",
+"botanical": "Rudbeckia",
+"common": "black-eyed Susan",
+"isGenusOnly": true
+},
+{
+"id": "rudbeckia-hirta",
+"botanical": "Rudbeckia hirta",
+"common": "Black-eyed Susan",
+"isGenusOnly": false
+},
+{
+"id": "rudbeckia-triloba",
+"botanical": "Rudbeckia triloba",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "ruellia",
+"botanical": "Ruellia",
+"common": "wild petunia",
+"isGenusOnly": true
+},
+{
+"id": "rumex-venosus",
+"botanical": "Rumex venosus",
+"common": "wild begonia",
+"isGenusOnly": false
+},
+{
+"id": "ruta-graveolens",
+"botanical": "Ruta graveolens",
+"common": "rue",
+"isGenusOnly": false
+},
+{
+"id": "salvia-perennial",
+"botanical": "Salvia",
+"common": "sage",
+"isGenusOnly": true
+},
+{
+"id": "salvia-annual-biennial",
+"botanical": "Salvia",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "salvia-aethiopis",
+"botanical": "Salvia aethiopis",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "salvia-coccinea",
+"botanical": "Salvia coccinea",
+"common": "Texas scarlet sage",
+"isGenusOnly": false
+},
+{
+"id": "salvia-columbariae",
+"botanical": "Salvia columbariae",
+"common": "chia",
+"isGenusOnly": false
+},
+{
+"id": "salvia-dorrii",
+"botanical": "Salvia dorrii",
+"common": "gray ball sage",
+"isGenusOnly": false
+},
+{
+"id": "salvia-farinacea",
+"botanical": "Salvia farinacea",
+"common": "mealy-cup sage",
+"isGenusOnly": false
+},
+{
+"id": "salvia-lavandulifolia",
+"botanical": "Salvia lavandulifolia",
+"common": "lavender-leaf sage",
+"isGenusOnly": false
+},
+{
+"id": "salvia-officinalis",
+"botanical": "Salvia officinalis",
+"common": "culinary sage",
+"isGenusOnly": false
+},
+{
+"id": "salvia-sclarea",
+"botanical": "Salvia sclarea",
+"common": "clary sage",
+"isGenusOnly": false
+},
+{
+"id": "santolina",
+"botanical": "Santolina",
+"common": "lavender cotton",
+"isGenusOnly": true
+},
+{
+"id": "sanvitalia-procumbens",
+"botanical": "Sanvitalia procumbens",
+"common": "creeping zinnia",
+"isGenusOnly": false
+},
+{
+"id": "saponaria",
+"botanical": "Saponaria",
+"common": "soapwort",
+"isGenusOnly": true
+},
+{
+"id": "scabiosa-ochroleuca",
+"botanical": "Scabiosa ochroleuca",
+"common": "yellow pincushion flower",
+"isGenusOnly": false
+},
+{
+"id": "schizachyrium-scoparium",
+"botanical": "Schizachyrium scoparium",
+"common": "little bluestem",
+"isGenusOnly": false
+},
+{
+"id": "scilla",
+"botanical": "Scilla",
+"common": "squill",
+"isGenusOnly": true
+},
+{
+"id": "sclerocactus-whipplei",
+"botanical": "Sclerocactus whipplei",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "scutellaria",
+"botanical": "Scutellaria",
+"common": "skullcap",
+"isGenusOnly": true
+},
+{
+"id": "sedum",
+"botanical": "Sedum",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "sempervivum",
+"botanical": "Sempervivum",
+"common": "hens and chicks",
+"isGenusOnly": true
+},
+{
+"id": "senecio-longilobus",
+"botanical": "Senecio flaccidus",
+"common": "silver groundsel",
+"isGenusOnly": false
+},
+{
+"id": "shepherdia-argentea-s-canadensis",
+"botanical": "Shepherdia argentea, S. canadensis",
+"common": "buffalo berry",
+"isGenusOnly": false
+},
+{
+"id": "sidalcea",
+"botanical": "Sidalcea",
+"common": "checkerbloom",
+"isGenusOnly": true
+},
+{
+"id": "sideritis",
+"botanical": "Sideritis",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "silene-armeria",
+"botanical": "Silene armeria",
+"common": "annual catchfly, none-so-pretty",
+"isGenusOnly": false
+},
+{
+"id": "silene-laciniata",
+"botanical": "Silene laciniata",
+"common": "Indian pink",
+"isGenusOnly": false
+},
+{
+"id": "silybum-marianum",
+"botanical": "Silybum marianum",
+"common": "milk thistle",
+"isGenusOnly": false
+},
+{
+"id": "solidago-puberula-s-rugosa-s-sempervirens-s-spathulata",
+"botanical": "Solidago puberula, S. rugosa, S. sempervirens, S. spathulata",
+"common": "goldenrod",
+"isGenusOnly": false
+},
+{
+"id": "sorghastrum-avenaceum",
+"botanical": "Sorghastrum nutans",
+"common": "Indian grass",
+"isGenusOnly": false
+},
+{
+"id": "sphaeralcea",
+"botanical": "Sphaeralcea",
+"common": "cowboy's delight",
+"isGenusOnly": true
+},
+{
+"id": "sphaeromeria-capitata",
+"botanical": "Sphaeromeria capitata",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "stachys",
+"botanical": "Stachys",
+"common": "betony",
+"isGenusOnly": true
+},
+{
+"id": "stanleya",
+"botanical": "Stanleya",
+"common": "prince's plume",
+"isGenusOnly": true
+},
+{
+"id": "sternbergia",
+"botanical": "Sternbergia",
+"common": "autumn daffodil",
+"isGenusOnly": true
+},
+{
+"id": "aster-ericoides",
+"botanical": "Symphyotrichum ericoides",
+"common": "heath aster",
+"isGenusOnly": false
+},
+{
+"id": "aster-kumleinii",
+"botanical": "Symphyotrichum oblongifolium",
+"common": "pink prairie aster",
+"isGenusOnly": false
+},
+{
+"id": "aster-porteri",
+"botanical": "Symphyotrichum porteri",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "aster-sericeus",
+"botanical": "Symphyotrichum sericeum",
+"common": "silky aster",
+"isGenusOnly": false
+},
+{
+"id": "syringa",
+"botanical": "Syringa",
+"common": "lilac",
+"isGenusOnly": true
+},
+{
+"id": "talinum",
+"botanical": "Talinum",
+"common": "fame flower",
+"isGenusOnly": true
+},
+{
+"id": "tamarix-ramosissima",
+"botanical": "Tamarix ramosissima",
+"common": "tamarisk",
+"isGenusOnly": false
+},
+{
+"id": "tanacetum-densum-var-amani",
+"botanical": "Tanacetum densum subsp. amani",
+"common": "partridge feather",
+"isGenusOnly": false
+},
+{
+"id": "tanacetum-niveum",
+"botanical": "Tanacetum niveum",
+"common": "snow daisy",
+"isGenusOnly": false
+},
+{
+"id": "teucrium",
+"botanical": "Teucrium",
+"common": "germander",
+"isGenusOnly": true
+},
+{
+"id": "thelesperma",
+"botanical": "Thelesperma",
+"common": "greenthread",
+"isGenusOnly": true
+},
+{
+"id": "thermopsis-fabacea",
+"botanical": "Thermopsis fabacea",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "thermopsis-rhombifolia",
+"botanical": "Thermopsis rhombifolia",
+"common": "golden banner",
+"isGenusOnly": false
+},
+{
+"id": "dyssodia-tenuiloba",
+"botanical": "Thymophylla tenuiloba",
+"common": "Dahlberg daisy",
+"isGenusOnly": false
+},
+{
+"id": "thymus-perennial",
+"botanical": "Thymus",
+"common": "thyme",
+"isGenusOnly": true
+},
+{
+"id": "thymus-shrub",
+"botanical": "Thymus",
+"common": "thyme",
+"isGenusOnly": true
+},
+{
+"id": "townsendia",
+"botanical": "Townsendia",
+"common": "Easter daisy",
+"isGenusOnly": true
+},
+{
+"id": "tradescantia-occidentalis",
+"botanical": "Tradescantia occidentalis",
+"common": "western spiderwort",
+"isGenusOnly": false
+},
+{
+"id": "erianthus-ravennae",
+"botanical": "Tripidium ravennae",
+"common": "hardy pampas grass",
+"isGenusOnly": false
+},
+{
+"id": "tropaeolum-majus",
+"botanical": "Tropaeolum majus",
+"common": "nasturtium",
+"isGenusOnly": false
+},
+{
+"id": "tulipa",
+"botanical": "Tulipa",
+"common": "tulip",
+"isGenusOnly": true
+},
+{
+"id": "vella-spinosa",
+"botanical": "Vella spinosa",
+"common": null,
+"isGenusOnly": false
+},
+{
+"id": "venidium-fastuosum",
+"botanical": "Venidium fastuosum",
+"common": "Cape daisy",
+"isGenusOnly": false
+},
+{
+"id": "verbascum-perennial",
+"botanical": "Verbascum",
+"common": "mullein",
+"isGenusOnly": true
+},
+{
+"id": "verbascum-annual-biennial",
+"botanical": "Verbascum",
+"common": "mullein",
+"isGenusOnly": true
+},
+{
+"id": "verbena-perennial",
+"botanical": "Verbena",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "verbena-annual-biennial",
+"botanical": "Verbena",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "verbesina-encelioides",
+"botanical": "Verbesina encelioides",
+"common": "butter daisy",
+"isGenusOnly": false
+},
+{
+"id": "veronica",
+"botanical": "Veronica",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "viola-corsica",
+"botanical": "Viola corsica",
+"common": "Corsican pansy",
+"isGenusOnly": false
+},
+{
+"id": "wisteria-floribunda-w-sinensis",
+"botanical": "Wisteria floribunda, W. sinensis",
+"common": "wisteria",
+"isGenusOnly": false
+},
+{
+"id": "xeranthemum-annuum",
+"botanical": "Xeranthemum annuum",
+"common": "immortelle",
+"isGenusOnly": false
+},
+{
+"id": "yucca",
+"botanical": "Yucca",
+"common": null,
+"isGenusOnly": true
+},
+{
+"id": "zinnia-angustifolia",
+"botanical": "Zinnia angustifolia",
+"common": "narrow-leaf zinnia",
+"isGenusOnly": false
+},
+{
+"id": "zinnia-grandiflora",
+"botanical": "Zinnia grandiflora",
+"common": "Rocky Mountain zinnia",
+"isGenusOnly": false
+}
+]
